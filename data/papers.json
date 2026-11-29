@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-11-28T03:56:28.175975+00:00",
+    "updated_at": "2026-11-29T03:03:41.710122+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 6916
+    "count": 6933
   },
   "papers": [
     {
@@ -1437,6 +1437,40 @@
       "url": "https://doi.org/10.1038/s41598-026-72916-x"
     },
     {
+      "id": "openalex-W4406122587",
+      "doi": "10.1186/s13073-026-01829-1",
+      "title": "End-to-end deep learning versus machine learning for biomarker discovery in cancer genomes",
+      "title_zh": "",
+      "authors": [
+        "Michaela Unger",
+        "Chiara Maria Lavinia Loeffler",
+        "Julien Vibert",
+        "Laura Žigutytė",
+        "Srividhya Sainath",
+        "Tim Lenz",
+        "Andreas Möck",
+        "Stefan Fröhling",
+        "Trevor A. Graham",
+        "Zunamys Itzell Carrero",
+        "Jakob Nikolas Kather"
+      ],
+      "year": 2026,
+      "venue": "Genome Medicine",
+      "field": "生物学",
+      "topics": [
+        "Cancer Genomics and Diagnostics",
+        "Genomics and Rare Diseases",
+        "Genetic factors in colorectal cancer"
+      ],
+      "abstract": "Background Accurate determination of genomic biomarkers from tumor sequencing is fundamental to precision oncology. In practice, biomarker inference relies on computational pipelines that compress high-dimensional data into predefined summaries that may not fully capture the complexity of cancer genomes. Deep learning (DL) offers an end-to-end alternative by learning features directly from raw genomic data. However, clinical translation remains limited by insufficient validation and systematic comparisons with established machine learning (ML) baselines, particularly in real-world settings. Here, we compare state-of-the-art DL with ML on mutation data using microsatellite instability (MSI) and homologous recombination deficiency (HRD) prediction as oncologically relevant tasks. We aim to derive practical guidance on mode​ling strategies across data modalities and sequencing contexts. Methods We trained supervised and self-supervised DL encoders alongside ML models using single nucleotide (SNVs) and copy-number variants (CNVs), and their multimodal combinations from TCGA, CPTAC, GENIE, and GeneseeqPrime ® cohorts (n = 5,365). Model performance was evaluated across whole-exome (WES), pseudo and real panel datasets using confidence intervals and clinically motivated operating points. We benchmarked against established MSI and HRD tools, assessed calibration and applied explainability analyses. Results For MSI, DL and ML demonstrated similar generalization on WES data (PR-AUC 1.00 vs. 1.00). DL maintained comparatively high performance under (pseudo-) panel settings, with performance affected by cross-assay variability. For HRD, multimodal integration was the primary determinant of predictive performance, while DL and ML achieved similar external performance (PR-AUC 0.83 vs. 0.84). In panel-based settings, DL retained an advantage over ML (PR-AUC 0.94 vs. 0.89), while panel-specific training improved discrimination performance for both approaches. Comparisons with MANTIS/MSIsensor and HRProfiler/SigMA showed broad concordance, with tool-specific scores capturing related but distinct signals. Model interpretation indicated that both DL and ML relied on mutational patterns consistent with established biomarker biology. Conclusions Overall, predictive performance depended strongly on data availability and sequencing context. With information-rich inputs, DL generally matched classical ML, whereas the clearest advantages emerged in cross-assay and data-sparse settings. The best-performing DL models were lightweight and interpretable. With assay-specific calibration and independent validation, these models could provide complementary computational readouts from routine sequencing data.",
+      "abstract_zh": "",
+      "citations": 4,
+      "popularity": 33,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s13073-026-01829-1"
+    },
+    {
       "id": "openalex-W4366303919",
       "doi": "10.13140/rg.2.2.13759.27048",
       "title": "Antcar: Simple Route Following Task with Ants-Inspired Vision and Neural Model",
@@ -2635,6 +2669,32 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://hal.science/hal-05629540v1"
+    },
+    {
+      "id": "openalex-W4396713579",
+      "doi": "10.1287/trsc.2024.0831",
+      "title": "Learning Multimodal Markov Departure Time Choice",
+      "title_zh": "",
+      "authors": [
+        "Ben Wang",
+        "Qi Luo",
+        "Yafeng Yin"
+      ],
+      "year": 2026,
+      "venue": "Transportation Science",
+      "field": "社会科学",
+      "topics": [
+        "Transportation Planning and Optimization",
+        "Traffic Prediction and Management Techniques",
+        "Urban Transport and Accessibility"
+      ],
+      "abstract": "The morning commute problem is a foundational model for analyzing how individual departure time decisions collectively shape urban traffic congestion. Despite its central role in transportation policymaking, this model still leaves several real-world phenomena unexplained. A persistent challenge lies in guaranteeing stable convergence toward stationary equilibria when commuters strategically adjust their travel choices based on prior experiences. This paper proposes a generalized mean-field game framework for the day-to-day morning commute problem. In our model, commuters with heterogeneous trip lengths and desired arrival times repeatedly receive aggregate population information and adapt their daily choices of departure times and transportation modes. A multimodal bathtub model with inflow rates derived from commuters’ daily decisions captures the evolution of traffic congestion. We establish sufficient conditions for the existence of stationary mean-field equilibria (SMFE) in this stochastic game. Next, we prescribe a hierarchical policy gradient (HPG) learning algorithm for commuters who begin without prior knowledge of population attributes and sequentially optimize their departure and mode decisions. We provide theoretical guarantees of global convergence to approximate SMFE as both the planning horizon and commuter population approach infinity. This prescriptive approach is designed for forward-looking commuters with high computational capabilities in connected urban environments. Lastly, our case studies based on real-world trip data validate the relevance of Markovian travel policies and demonstrate the effectiveness and robustness of the proposed HPG algorithm. Together, these analytical and numerical results advance the understanding of how learning behavior reshapes long-term traffic equilibria and reveal the evolving dynamics of urban mobility systems with emerging transportation modes. Funding: This research is based upon work partially supported by the Division of Civil, Mechanical and Manufacturing Innovation [Grants 1904575, 2233057, and 2308750] and the Air Force Office of Scientific Research [Grant FA9550-25-1-0278]. Supplemental Material: The online appendix is available at https://doi.org/10.1287/trsc.2024.0831 .",
+      "abstract_zh": "",
+      "citations": 2,
+      "popularity": 29,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2139/ssrn.4815590"
     },
     {
       "id": "openalex-W7154965075",
@@ -5460,6 +5520,55 @@
       "open_access": true,
       "pdf_url": "https://www.jobsjournal.eu/_files/ugd/a7cf91_28c93670d8cc4462b13f8750a1b3b6e9.pdf",
       "url": "https://doi.org/10.62222/pefm4824"
+    },
+    {
+      "id": "openalex-W7240220001",
+      "doi": "10.5124/jkma.26.0095",
+      "title": "Multimodal and generative artificial intelligence for automated radiology reporting: a narrative review",
+      "title_zh": "",
+      "authors": [
+        "Kyoung Min Moon"
+      ],
+      "year": 2026,
+      "venue": "Journal of Korean Medical Association",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Multimodal Machine Learning Applications",
+        "Radiology practices and education"
+      ],
+      "abstract": "Purpose: Multimodal and generative artificial intelligence (AI) has shifted medical image analysis from lesion detection toward automated drafting of narrative radiology reports. This review examines the extent of that progress, the points at which AI enters the imaging workflow, and the conditions required for physicians to rely on its output.Current concepts: Image analysis has developed through 3 generations: rule-based computer-aided detection, task-specific convolutional networks, and vision–language foundation models that generate free text. For normal and common findings, AI-generated chest radiograph reports approach the quality of radiologists’ reports and reduce reading or documentation time by 15% to 42%. In complex cases, however, they contain clinically significant errors more often than radiologists’ reports. AI is now used for image reconstruction, worklist prioritization, screening double reading, report drafting, and, within narrowly defined tasks, autonomous reporting. Randomized and real-world studies show benefits in mammographic screening and health-screening chest radiography, whereas a pragmatic emergency department trial found none. In a comparison of 5 models, hallucination rates ranged from 0.3% to 17.4%. Incorrect AI advice reduces the accuracy of even experienced readers, and the benefit of AI assistance varies widely among readers.Discussion and conclusion: Current evidence supports report drafting with human confirmation rather than autonomous interpretation, with autonomy restricted to narrow tasks such as filtering normal studies. Deskilling and inadequate postmarket surveillance remain concerns. Korea has established specific approval criteria for generative AI medical devices, but reimbursement, liability, and governance remain unresolved. Physicians should prepare to supervise AI-generated output rather than receive it passively.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://jkma.org/upload/pdf/jkma-26-0095.pdf",
+      "url": "https://doi.org/10.5124/jkma.26.0095"
+    },
+    {
+      "id": "openalex-W7240215135",
+      "doi": "10.5124/jkma.26.0107",
+      "title": "Current perspectives and review of artificial intelligence solutions in cancer management: a narrative review",
+      "title_zh": "",
+      "authors": [
+        "Sun Hyong You",
+        "Heeboong Park"
+      ],
+      "year": 2026,
+      "venue": "Journal of Korean Medical Association",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "AI in cancer detection",
+        "Radiomics and Machine Learning in Medical Imaging"
+      ],
+      "abstract": "Purpose: Advances in deep learning and graphics processing unit-based computing, together with the growth of digital clinical data, have expanded the medical applications of artificial intelligence (AI). This review examines the performance and clinical evidence for selected AI tools across cancer diagnosis, treatment decision-making, and patient management, emphasizing tools commercially available or authorized in Korea.Current concepts: Software authorized by the Ministry of Food and Drug Safety for mammography (Lunit INSIGHT MMG), low-dose chest computed tomography (AVIEW LCS), and prostate biopsy pathology (DeepDx-Prostate) has been evaluated in a prospective cohort study, retrospective analyses, and an external validation study, respectively. These findings apply specifically to the products and software versions studied. Evidence for the digital breast tomosynthesis tool Genius AI Detection 2.0 remains limited to a retrospective analysis. For treatment planning, the knowledge-based decision support system IBM Watson for Oncology showed variable concordance with Korean multidisciplinary decisions. Multimodal AI models integrating digital pathology and clinical data showed predictive or prognostic performance in post hoc analyses of randomized trials. Electronic patient-reported outcome-based monitoring and large language models are emerging approaches to patient management, although supporting evidence remains preliminary.Discussion and conclusion: The evidence comes predominantly from retrospective or validation studies, with limited data on patient-centered outcomes and cost-effectiveness. AI should assist clinicians while preserving their clinical judgment. Widespread adoption requires external validation of individual products, ongoing performance monitoring, and prospective evaluation in real-world practice.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://jkma.org/upload/pdf/jkma-26-0107.pdf",
+      "url": "https://doi.org/10.5124/jkma.26.0107"
     },
     {
       "id": "openalex-W7117973916",
@@ -172242,7 +172351,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://beei.org/index.php/EEI/article/download/12700/5096",
       "url": "https://doi.org/10.11591/eei.v15i6.12700"
     },
     {
@@ -178227,7 +178336,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://ijirt.org/publishedpaper/IJIRT211670_PAPER.pdf",
       "url": "https://doi.org/10.64643/ijirt211670"
     },
     {
@@ -178592,7 +178701,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://ijirt.org/publishedpaper/IJIRT211656_PAPER.pdf",
       "url": "https://doi.org/10.64643/ijirt211656"
     },
     {
@@ -178744,6 +178853,348 @@
       "open_access": false,
       "pdf_url": "",
       "url": "https://doi.org/10.1080/17501229.2026.2769366"
+    },
+    {
+      "id": "openalex-W7240409382",
+      "doi": "",
+      "title": "Psychosocial functioning after pediatric bone sarcoma and sleep interventions in pediatric oncology: Towards optimal quality of life",
+      "title_zh": "",
+      "authors": [
+        "Hinke van der Hoek",
+        "Martha Grootenhuis",
+        "Hans Merks",
+        "Raphaële R. L. van Litsenburg",
+        "H. Maurice-Stam"
+      ],
+      "year": 2026,
+      "venue": "Utrecht University Repository (Utrecht University)",
+      "field": "医学",
+      "topics": [
+        "Childhood Cancer Survivors' Quality of Life",
+        "Cancer survivorship and care",
+        "Sleep and related disorders"
+      ],
+      "abstract": "Survival rates for childhood cancer have improved substantially over recent decades, resulting in a growing population of childhood cancer survivors. However, cancer and its treatment can have long-term consequences for psychosocial well-being, daily functioning, and quality of life. Therefore, it is important to better understand the psychosocial outcomes and needs of childhood cancer patients and survivors, and to identify ways to support their well-being. This thesis aimed to gain insight into psychosocial outcomes in pediatric bone sarcoma patients and survivors and to evaluate two innovative sleep interventions for children, adolescents, and young adults during or after childhood cancer. The first part of this thesis focused on psychosocial outcomes in pediatric bone sarcoma patients and survivors, including psychosocial functioning, body image and fatigue, as well as factors associated with these outcomes. Overall, patients and survivors reported psychosocial functioning that was largely comparable to, or even more favorable than, normative populations. However, a substantial subgroup experienced difficulties. Body image concerns were common and associated with psychological difficulties. Interestingly, patients who had undergone amputation reported more positive perceptions of their appearance than those treated with limb-sparing surgery. In addition, patients and survivors reported difficulties with cognitive functioning, pain interference, and health-related quality of life. Positive consequences of the cancer experience were reported more frequently than negative consequences, particularly in the social domain. Fatigue was common among children and associated with psychological difficulties, pain, and lower levels of physical activity. Across studies, psychosocial and lifestyle factors appeared to be more strongly associated with outcomes than medical characteristics of the disease or treatment. The second part of this thesis focused on sleep interventions in pediatric oncology. First, the effectiveness and acceptability of an online cognitive behavioral therapy for insomnia program (iSleep youth) were evaluated in a randomized controlled trial (RCT) in adolescents and young adults after childhood cancer. The intervention resulted in significant improvements in insomnia severity, fatigue, and health-related quality of life at 3 and 6 months after randomization. Participants also reported positive experiences with the online, coach-guided intervention. Second, the feasibility and preliminary effectiveness of sleep hygiene education delivered by a social robot were evaluated in school-aged children undergoing active cancer treatment. The intervention was feasible in clinical practice, well received by children and parents, and resulted in some improvements in sleep hygiene. Overall, this thesis shows that many pediatric bone sarcoma patients and survivors report relatively favorable psychosocial functioning, while a subgroup experiences difficulties related to body image, fatigue, cognitive functioning, and quality of life. In addition, the sleep intervention studies demonstrate the potential of accessible and age-appropriate interventions to improve sleep and related outcomes in pediatric oncology. Together, these findings contribute to a better understanding of psychosocial well-being during and after childhood cancer and provide directions for monitoring, clinical care, and psychosocial interventions that may help childhood cancer patients and survivors achieve optimal quality of life.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://dspace.library.uu.nl/handle/1874/493830"
+    },
+    {
+      "id": "openalex-W7240360292",
+      "doi": "",
+      "title": "Contrastive Texture Metric Learning: An Attention-Guided Siamese Model for Fabric Inspection",
+      "title_zh": "",
+      "authors": [
+        "Feyzanur Özden",
+        "Canan Taştimur Temiz"
+      ],
+      "year": 2026,
+      "venue": "Erzincan Binali Yıldırım University - AVESIS",
+      "field": "工程学",
+      "topics": [
+        "Industrial Vision Systems and Defect Detection",
+        "Non-Destructive Testing Techniques",
+        "Infrastructure Maintenance and Monitoring"
+      ],
+      "abstract": "In smart manufacturing systems, it is crucial to diagnose defects as products pass along conveyor belts usingautomated computer vision systems. Compared to traditional manual defect diagnosis methods, this approachreduces time loss, high costs, and operator errors. This study proposes a fast Siamese network supported bycontrastive learning and attention mechanisms for the detection and classification of fabric defects. A ChannelAttention module is integrated during the feature extraction phase to ensure the network focuses on key regions.Thanks to the Siamese structure, samples belonging to the same class are brought closer together in the featurespace, while different classes are distanced from each other. This aims to enable the model to more accuratelydistinguish small defects, especially between similar fabrics. During the training process, contrastive loss andcross-entropy loss were optimized together. In addition, computational costs were reduced using dataaugmentation methods and mixed precision training strategies. Experimental studies showed that the proposedmodel achieved 97% test accuracy. Grad-CAM visualization results showed that the model successfullylocalized defective regions. In conclusion, the proposed method offers a high-performance and practicalsolution for real-time textile quality control applications",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://avesis.ebyu.edu.tr/publication/details/71adb11d-b772-43ce-b09d-1b9689aa3e04/oai"
+    },
+    {
+      "id": "openalex-W7240246414",
+      "doi": "10.22214/ijraset.2026.85917",
+      "title": "Gesture Flow: Vision-Based Game Control",
+      "title_zh": "",
+      "authors": [
+        "Nayan Gour",
+        "Sarvesh V. Warjurkar"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "计算机科学",
+      "topics": [
+        "Hand Gesture Recognition Systems",
+        "Gaze Tracking and Assistive Technology",
+        "Interactive and Immersive Displays"
+      ],
+      "abstract": "This paper presents Gesture Flow, a webcam-based hand gesture recognition system developed to control a computer game without using a traditional physical controller. The system explores an alternative method of human–computer interaction by translating natural hand movements into game control commands. It uses a webcam to capture the user's hand movements, while OpenCV handles video acquisition and image processing. MediaPipe Hands is used to detect the hand and extract 21 key landmarks, which are then examined to identify the performed gesture. Based on the recognized hand position, the application generates keyboard commands through PyAutoGUI to interact with the game. The prototype is implemented using Hill Climb Racing, where an open palm is mapped to the acceleration command and a closed fist is mapped to the braking command. The system provides visual feedback to help the user understand the detected gesture and its corresponding action. This approach demonstrates how commonly available computer vision tools can be combined to develop a gesture-based gaming interface with minimal additional hardware requirements. The project also provides a foundation for exploring more natural and accessible interaction methods in computer applications. Further improvements can focus on recognizing additional gestures, handling variations in lighting and background conditions, and evaluating recognition performance through systematic testing.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.85917",
+      "url": "https://doi.org/10.22214/ijraset.2026.85917"
+    },
+    {
+      "id": "openalex-W7240231147",
+      "doi": "10.5281/zenodo.24602206",
+      "title": "Real-Time Crowd Analytics for Smart Retail Environments",
+      "title_zh": "",
+      "authors": [
+        "Inchara B",
+        "Sanika J",
+        "Sinchana G",
+        "Sneha M R",
+        "Sahana R S"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Video Surveillance and Tracking Methods",
+        "Advanced Neural Network Applications",
+        "Evacuation and Crowd Dynamics"
+      ],
+      "abstract": "Retail businesses increasingly require intelligent systems to understand customer behavior and optimize store operations. Traditional approaches such as manual observation and footfall counters provide limited information about customer movement and engagement. This paper presents a real-time crowd analytics system for smart retail environments using computer vision and deep learning techniques. The proposed system employs the YOLOv8 model for person detection and ByteTrack for multi-object tracking. Video streams obtained from CCTV/IP cameras are processed to generate crowd counts, density heatmaps, customer movement trajectories, and zone-wise dwell time analysis. A Flask-based web dashboard enables visualization of processed videos, heatmaps, and analytical reports. Experimental results demonstrate that the system can accurately detect and track multiple customers in real time while providing useful insights into customer behavior, high-traffic areas, and congestion patterns. The proposed solution offers a cost-effective approach for supporting retail decision-making, store layout optimization, and customer experience enhancement",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24602206"
+    },
+    {
+      "id": "openalex-W4413938936",
+      "doi": "10.1038/s41598-026-73969-8",
+      "title": "Real-time AI-driven fatigue monitoring & ergonomic risk assessment",
+      "title_zh": "",
+      "authors": [
+        "D Goutham",
+        "Subramaniam Saravanasankar"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "社会科学",
+      "topics": [
+        "Ergonomics and Musculoskeletal Disorders",
+        "Human Pose and Action Recognition",
+        "Sleep and Work-Related Fatigue"
+      ],
+      "abstract": "A cutting-edge real-time AI system is proposed, integrating deep learning and computer vision techniques to continuously monitor clinician fatigue and ergonomic posture within clinical workflow environments. By utilizing advanced markerless pose estimation frameworks, such as MediaPipe and MoveNet, along with Spatio-Temporal Graph Convolutional Networks enhanced with attention mechanisms, the system enables the direct computation of RULA and REBA scores from RGB video streams, ensuring low-latency and high-accuracy assessments suitable for real-world deployment. Concurrently, behavioural cues—such as slouching, head droop, blink frequency, and micro-movements—are analyzed in real-time using temporal deep learning models (e.g., LSTM and STC-attention networks) to detect both physical and cognitive fatigue. When ergonomic or fatigue risk thresholds are exceeded, the system triggers dynamic task reallocation alerts and shift management suggestions designed to balance workload and mitigate injuries. In evaluations performed under simulated hospital scenarios, the pipeline achieved posture classification accuracy within a 4% error margin for RULA/REBA, fatigue detection accuracy of over 90%, and real-time responsiveness with a latency of under 200 ms. These results surpass traditional manual assessments and early AI prototypes, demonstrating the system’s potential to support ergonomic monitoring, fatigue assessment, and workflow optimization in simulated clinical environments, with possible applicability to future real-world healthcare settings.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41598-026-73969-8_reference.pdf",
+      "url": "https://doi.org/10.1038/s41598-026-73969-8"
+    },
+    {
+      "id": "openalex-W7160923490",
+      "doi": "10.1007/s13202-026-02253-2",
+      "title": "Machine-learning-driven formation damage classification based on SEM images and petrophysical data: a concept study",
+      "title_zh": "",
+      "authors": [
+        "Yuxing Wu",
+        "Ali Ghalambor",
+        "Saeed Salehi",
+        "Craig phillips"
+      ],
+      "year": 2026,
+      "venue": "Journal of Petroleum Exploration and Production Technology",
+      "field": "Earth and Planetary Sciences",
+      "topics": [
+        "Hydrocarbon exploration and reservoir analysis",
+        "Drilling and Well Engineering",
+        "Enhanced Oil Recovery Techniques"
+      ],
+      "abstract": "Oil and gas recovery is significantly reduced by formation damage caused by improper drilling, completion, and production operations. Conventional evaluation methods rely on core sample analysis, well-logging assessments, and interpretation of production data, which require greater human effort and are susceptible to human error. This study introduces a conceptual framework for automated formation damage classification based on machine learning (ML) and presents an initial investigation of its potential. Computer vision and machine learning are applied to evaluate Scanning Electron Microscopy (SEM) images, petrophysical properties, and mineral data to characterize formation damage mechanisms. A dataset of SEM images taken from core samples is created, including both damaged and undamaged formations. Computer vision technologies, such as OpenCV, are employed to preprocess images. Capillary pressure, X-ray diffraction (XRD), and petrophysical measurements on the same core samples are also included. The two data sources are integrated at the feature level: each SEM image is converted into a 2048-dimensional feature vector by a pretrained ResNet50 network and concatenated with the standardized petrophysical, mineralogical, and capillary-pressure variables of the same sample to form one input vector per sample. The integrated data are used to train four machine learning algorithms, Random Forest (RF), XGBoost, a Convolutional Neural Network (CNN), and a hybrid Light Gradient Boosting Machine (LightGBM) model, to identify different types of formation damage. Four common damage issues, fine migration, phase trapping, rock-fluid interactions, and wettability alteration, are the focus of this paper. On a held-out test set of 27 samples, XGBoost achieves the highest classification accuracy (over 77%). For fine migration, the accuracy of both RF and XGBoost are 85.2%. XGBoost and LightGBM are effective for distinguishing phase-trapping problems, achieving more than 88% accuracy. Rock-fluid interactions and wettability alterations range from 59.3% to 77.8%. The difficulty of detecting geochemical interactions and surface energy changes from the current database results in low accuracy. CNN model has the lowest performance. This suggests that, with few samples, pretrained image features combined with petrophysical inputs may be more effective than direct pixel-level learning, particularly when high-resolution images are not available. If validated on larger datasets, such a workflow could reduce analysis time and interpretation bias compared with conventional evaluation. The present work is an initial, concept-level investigation built on a limited dataset with labels derived from expert heuristics rather than direct flow-based measurements. The reported accuracies should be read as an upper bound on what the current data support. Larger datasets, cross-validation, blind-well external testing, and experimental ground truth are required before the workflow can be applied to operational decision-making in well stimulation design, formation damage mitigation, and production optimization. The high cost and limited availability of SEM data, and their implications for field-scale implementation, are also discussed.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1007/s13202-026-02253-2"
+    },
+    {
+      "id": "openalex-W7215970862",
+      "doi": "10.65206/pajes.78703",
+      "title": "Attention in the frequency domain: A complex phase-shifting spatial attention mechanism for 3D generative models",
+      "title_zh": "",
+      "authors": [
+        "Zafer Serin",
+        "Cihan Karakuzu",
+        "Uğur Yüzgeç"
+      ],
+      "year": 2026,
+      "venue": "Pamukkale University Journal of Engineering Sciences",
+      "field": "计算机科学",
+      "topics": [
+        "3D Shape Modeling and Analysis",
+        "Advanced Neural Network Applications",
+        "Generative Adversarial Networks and Image Synthesis"
+      ],
+      "abstract": "Extracting 3D object geometry from a single 2D image remains a fundamental challenge in computer vision due to inherent information scarcity and ambiguity. To encourage the model to learn fundamental geometric structure rather than over-relying on texture and color cues, we employ a novel data augmentation strategy termed Silhouette Augmentation (SA). Our approach builds upon a voxel-based 3D-VAE-GAN architecture and introduces Complex Phase-Shifting Attention (CPSA), a frequency-domain attention mechanism that performs learned modulation of both phase and amplitude components of feature maps. The CPSA modules are integrated into the encoder after the second, third, and fourth convolutional layers to enhance mid- and high-level feature representations while preserving low-level inductive biases. Experiments are conducted on the widely adopted 13-category ShapeNet subset using an object-instance-level 80/20 train-test split, where all rendered views of each 3D object are assigned exclusively to a single split to prevent data leakage. Quantitative evaluation using the Intersection over Union (IoU) metric demonstrates consistent improvements over the baseline and spatial-domain attention mechanisms (SE and CBAM). When CPSA and SA are jointly applied, the proposed model achieves an average IoU of 0.577 across 13 categories. Multi-seed experiments further confirm the robustness of the improvement, reporting mean ± standard deviation values across independent runs (e.g., 0.6308 ± 0.0040 for Airplane, 0.4326 ± 0.0130 for Display, and 0.5270 ± 0.0023 for Table). Qualitative results show improved global structural coherence, particularly for categories with dominant global geometry. A computational analysis indicates that these gains are obtained with a moderate training-time increase, demonstrating the practical feasibility of frequency-domain attention in voxel-based 3D generative models.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.65206/pajes.78703"
+    },
+    {
+      "id": "openalex-W7240042376",
+      "doi": "10.1038/s41598-026-61372-2",
+      "title": "Comparing attention, CNNs, and SSMs for multi-domain image recognition",
+      "title_zh": "",
+      "authors": [
+        "Amitabha Chakrabarty",
+        "Mondrita Biswas",
+        "Sayeedur Rahman",
+        "Syeda Farhat Tarannum",
+        "Dipro Nishanto",
+        "Fahim Ul Islam",
+        "Siti Sarah Maidin",
+        "Halimaton Hakimi"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "abstract": "Multi-domain image recognition presents a rich and challenging area for computer vision research, with applications ranging from natural disaster detection to medical and agricultural diagnostics and beyond. However, deploying such detection systems in resource-constrained environments has become increasingly challenging due to the advent of the Transformer and other Deep Neural Network (DNN) architectures, which require substantial VRAM and other computational resources for inference on edge devices. As state-of-the-art image classification models grow in size and compute requirements, the search for more resource-efficient alternatives has gained momentum. State-space models (SSMs) have recently emerged as a promising alternative to the much-coveted Transformer-Attention architecture. While these new-generation SSM models have shown promising results in Natural Language tasks, their potential for vision tasks remains underexplored. In this study, we conduct a comparative, performance-focused study of the leading SSM-based vision backbone, Vision Mamba (ViM), against prominent vision backbone models, including CNN and Transformer-based models. We evaluate their performance across three diverse tasks: wildfire detection, plant disease identification, and skin cancer diagnosis. Our results highlight that while CNN-based models consistently achieved higher accuracy, ViM models maintain a lower memory footprint. Moreover, the ViM Tiny model (7.06M params) matched the accuracy of the 12x larger DeiT Base model (85.80M params) in the most challenging of the three tasks, namely, the wildfire detection task. In addition, when distilled from a larger pre-trained and fine-tuned model, ViM-Tiny produced an accuracy score of 85.32%, up from 70.6%, in the wildfire detection task, closely matching the best-performing model in our study while maintaining a fraction of its memory footprint. These findings underscore the potential for Mamba-based vision backbones for producing lightweight and reliable models for deployment in resource-constrained environments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41598-026-61372-2.pdf",
+      "url": "https://doi.org/10.1038/s41598-026-61372-2"
+    },
+    {
+      "id": "openalex-W7240052969",
+      "doi": "10.17632/pjkgsnc78k",
+      "title": "corn_leaf_dataset",
+      "title_zh": "",
+      "authors": [
+        "Shakil Ahmed",
+        "Shawon Sheikh"
+      ],
+      "year": 2026,
+      "venue": "Mendeley Data",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Leaf Properties and Growth Measurement",
+        "Remote Sensing in Agriculture"
+      ],
+      "abstract": "This dataset contains corn leaf images collected directly from corn fields for research on corn leaf disease and insect damage classification. The images were captured at the field level to represent the natural conditions of corn plants. The dataset consists of four classes: Blight, Gray Leaf Spot, Healthy Leaf, and Insect Damage. It was collected to support the development and evaluation of deep learning models for automated corn leaf condition recognition. This dataset can be used for image classification, plant disease detection, agricultural research, and the development of AI-based crop monitoring systems. It also provides a valuable resource for researchers working on computer vision and precision agriculture. The dataset was used in our research to develop and evaluate XFusionNet, a dual-backbone deep learning model for corn leaf condition classification.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17632/pjkgsnc78k"
+    },
+    {
+      "id": "openalex-W7240083275",
+      "doi": "10.66977/xsci.2611.0059",
+      "title": "Nepali Currency Denomination Classification Using Convolutional Neural Networks (CNNs) and MobileNetV2: An Experimental Comparison",
+      "title_zh": "",
+      "authors": [
+        "Sakar Lamichhane",
+        "Sandesh Bhatta",
+        "Aayush Adhikari",
+        "Amir Sapkota"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "计算机科学",
+      "topics": [
+        "Currency Recognition and Detection",
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "abstract": "Automated currency denomination recognition is a computer vision task with applications in cash handling, financial technology, and assistive systems. This study classifies seven Nepali currency denominations (Rs. 5, 10, 20, 50, 100, 500, and 1,000) using three configurations: a conventional convolutional neural network (CNN), MobileNetV2 with transfer learning, and MobileNetV2 with hyperparameter tuning. A compiled dataset of 16,249 images was used, comprising 10,500 training, 3,500 validation, and 2,249 independent test images. Images were resized to 128 x 128 pixels, normalized, and augmented to vary orientation, scale, illumination, and appearance. Models were evaluated using accuracy, precision, recall, F1-score, and precision-recall and ROC analysis. The hyperparameter-tuned MobileNetV2 achieved the highest validation accuracy (95\\%), with precision, recall, and F1-score of 0.93, 0.91, and 0.92, but reached only 84\\% accuracy on the held-out test set. MobileNetV2 with transfer learning but no additional tuning achieved 89\\% test accuracy, and the conventional CNN achieved 85\\%. Transfer learning therefore provided a competitive approach under the evaluated conditions, while higher validation accuracy from tuning did not yield higher test accuracy. To demonstrate practical deployment, a Flask-based web prototype using TensorFlow Lite was developed, supporting image upload and live webcam recognition with both visual and voice output. The study shows the feasibility of combining lightweight deep learning with a voice-assisted web interface for Nepali currency recognition, and highlights the need for more diverse datasets, greater robustness under uncontrolled imaging conditions, and broader real-world evaluation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2611.33713",
+      "url": "https://arxiv.org/abs/2611.33713"
+    },
+    {
+      "id": "openalex-W7240207716",
+      "doi": "10.5281/zenodo.24595861",
+      "title": "Canine Microfilaria Detection Using the Knott Test and AI-Assisted Digital Microscopy: Diagnostic and Object-Level Datasets (2025–2026)",
+      "title_zh": "",
+      "authors": [
+        "Vet-Med-Labor Zrt"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "医学",
+      "topics": [
+        "Parasitic Diseases Research and Treatment",
+        "Helminth infection and control",
+        "Digital Imaging for Blood Diseases"
+      ],
+      "abstract": "Overview This data collection brings together two complementary Excel workbooks documenting canine Knott test results and the evaluation of automated microfilaria detection in digital microscopy. The datasets support research in veterinary parasitology, diagnostic performance assessment, and computer vision applications in laboratory diagnostics. 2025 laboratory diagnostic dataset The file 2025_knott_adatok.xlsx contains 4,094 canine laboratory test records. Variables include sample identifier, animal species, test initiation timestamp, test name, qualification status, diagnostic result, season, month, sampling date, and animal sex where available. The dataset includes 3,868 negative results, 197 positive results across recorded positivity categories, and 29 records without a diagnostic result. Positive results are recorded using qualitative or semiquantitative categories, including sporadic detection and one to three plus signs. Sex is missing in 3,146 records; missing values should be considered in secondary analyses. 2026 automated detection dataset The file 2026_knott_statisztika.xlsx comprises three worksheets: Mintak (sample-level results), Objektumok (object-level annotations), and Kuszob (threshold analysis). The sample-level summary reports 160 samples, including 11 true positives, 133 true negatives, 16 false positives, and no false negatives, corresponding to 100% sensitivity, 89.26% specificity, and 90.00% accuracy in this evaluated sample set. Object-level records include run and sample identifiers, reference labels, detection stage, model magnification (4X or 10X), image filename, detection score, quality label, unique object identifier, and bounding-box coordinates (xmin, ymin, xmax, ymax). The threshold worksheet reports sensitivity and specificity at different detection-score thresholds for both magnifications and at sample level. Reuse and interpretation The workbooks enable descriptive analyses of laboratory diagnostic results, temporal patterns, evaluation of automated detection errors, and exploration of score thresholds. Object annotations are not independent animal-level observations. The two workbooks should not be assumed to contain matched samples. Image filenames are provided as references; the image files themselves are not included in this deposit. The reported performance estimates describe the evaluated sample set and should not be interpreted as evidence of external validation. Original Hungarian worksheet names and variable labels are retained. Keywords: canine microfilariae; Knott test; veterinary parasitology; digital microscopy; artificial intelligence; object detection; diagnostic accuracy; sensitivity; specificity.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24595861"
+    },
+    {
+      "id": "openalex-W7240251751",
+      "doi": "10.64643/ijirt211715",
+      "title": "AI-Enabled Sports Intelligence: An Integrated IoT And Machine-Learning Framework For Real-Time Athlete Performance Monitoring",
+      "title_zh": "",
+      "authors": [
+        "Kirankumar P. Johare"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Innovative Research in Technology",
+      "field": "计算机科学",
+      "topics": [
+        "Internet of Things and AI",
+        "Educational Technology and Pedagogy",
+        "Sports Performance and Training"
+      ],
+      "abstract": "Contemporary sport produces continuous streams of physiological, biomechanical, positional and video data. In practice these streams are often collected by separate devices and examined through disconnected analytical routines. This paper presents an implementation-oriented AI–IoT framework that brings multimodal sensing, secure communication, edge and cloud processing, machine-learning analytics and human-centred decision support into a single coherent architecture for athlete performance monitoring. The framework is organised into five functional layers and is accompanied by a technical workflow, a mathematical design notation, an algorithmic sequence and a comparative table that contrasts conventional, device-isolated and integrated monitoring practices. Its distinctive feature is the joint treatment of athlete-specific baselines, time-synchronised multimodal data, explicit data-quality controls, uncertainty-aware outputs and mandatory human review, while privacy, affordability, interoperability and accessibility are treated as requirements that cut across every layer. The work is conceptual and grounded in the existing literature; it reports neither a recruited athlete cohort, a newly trained model nor measured performance gain. Instead, it sets out a practical pilot pathway together with evaluation criteria that cover measurement validity, data completeness, synchronisation error, latency, calibration, fairness and usability. The framework is intended to guide future sport-specific implementations in professional teams, educational institutions and community programmes, ensuring that algorithmic outputs assist rather than displace coaching and clinical judgement.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijirt.org/publishedpaper/IJIRT211715_PAPER.pdf",
+      "url": "https://doi.org/10.64643/ijirt211715"
+    },
+    {
+      "id": "openalex-W7214726059",
+      "doi": "10.3390/jpm16120600",
+      "title": "Synthetic Dermatology: Applications for Clinical Practice, Research, and Education",
+      "title_zh": "",
+      "authors": [
+        "Simon Francis Thomsen",
+        "Mia‐Louise Nielsen",
+        "Zarqa Ali",
+        "Emma Brogaard"
+      ],
+      "year": 2026,
+      "venue": "Journal of Personalized Medicine",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Cutaneous Melanoma Detection and Management",
+        "Generative Adversarial Networks and Image Synthesis"
+      ],
+      "abstract": "The integration of artificial intelligence (AI) and machine learning into medicine is driving a major technological shift in dermatology, a specialty traditionally anchored in visual pattern recognition. While early machine learning research focused primarily on binary diagnostic classification, contemporary advancements have given rise to the concept of Synthetic Dermatology. This approach uses deep generative models such as Generative Adversarial Networks (GANs) and Latent Diffusion Models (LDMs) together with personalized digital avatars, clinical large language models (LLMs), and multimodal tensor decompositions to synthesize complex clinical and histopathological images, generate structured patient vignettes, and model real-world clinical trajectories. Herein, we review the state-of-the-art applications of synthetic technologies across three fundamental domains: clinical practice, dermatological research, and medical education, with a focus on personalizing dermatological care. By bridging the current clinical realities of human–AI collaboration with a visionary perspective of the next decades, we outline how synthetic methodologies can mitigate data scarcity, address skin phototype disparities in algorithmic diagnostics, optimize therapeutic regimens via cutaneous digital twins, and redefine student curricula. Finally, we critically appraise the technical, ethical, and regulatory hurdles that must be resolved to ensure the safe, equitable, and responsible translation of synthetic dermatology to patients.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/jpm16120600"
     },
     {
       "id": "arxiv-2403.05530",
