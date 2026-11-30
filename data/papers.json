@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-11-29T03:03:41.710122+00:00",
+    "updated_at": "2026-11-30T03:28:40.308956+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 6933
+    "count": 6954
   },
   "papers": [
     {
@@ -71,6 +71,38 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3767308.3835627"
+    },
+    {
+      "id": "openalex-W4415100192",
+      "doi": "10.1145/3829339.3847866",
+      "title": "Motion Anything: Condition Guided Masking for Motion Generation",
+      "title_zh": "",
+      "authors": [
+        "Zeyu Zhang",
+        "Yiran Wang",
+        "Wei Mao",
+        "Danning Li",
+        "Biao Wu",
+        "Zirui Song",
+        "Bohan Zhuang",
+        "Ian D. Reid",
+        "Richard I. Hartley"
+      ],
+      "year": 2026,
+      "venue": "SIGGRAPH Asia Art Gallery",
+      "field": "计算机科学",
+      "topics": [
+        "Human Motion and Animation",
+        "Generative Adversarial Networks and Image Synthesis",
+        "3D Shape Modeling and Analysis"
+      ],
+      "abstract": "Conditional motion generation has been extensively studied in computer vision, yet two critical challenges remain. First, while masked autoregressive methods have recently outperformed diffusion-based approaches, existing masking models lack a mechanism to prioritize dynamic frames and body parts based on given conditions. Second, existing methods for different conditioning modalities often fail to integrate multiple modalities effectively, limiting control and coherence in generated motion. To address these challenges, we propose Motion Anything, a multimodal motion generation framework that introduces an Attention-based Mask Modeling approach, enabling fine-grained spatial and temporal control over key frames and actions. Our model adaptively encodes multimodal conditions, including text and music, improving controllability. Additionally, we introduce Text-Music-Dance (TMD), a new motion dataset consisting of 2,153 pairs of text, music, and dance, making it twice the size of AIST++, thereby filling a critical gap in the community. Extensive experiments demonstrate that Motion Anything surpasses state-of-the-art methods across multiple benchmarks, achieving a 15% improvement in FID on HumanML3D and showing consistent performance gains on AIST++ and TMD.",
+      "abstract_zh": "",
+      "citations": 51,
+      "popularity": 56,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3829339.3847866"
     },
     {
       "id": "openalex-W7164026271",
@@ -2695,6 +2727,32 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.2139/ssrn.4815590"
+    },
+    {
+      "id": "openalex-W7125503074",
+      "doi": "10.1145/3829339.3847851",
+      "title": "SplatBus: A Gaussian Splatting Viewer Framework via GPU Interprocess Communication",
+      "title_zh": "",
+      "authors": [
+        "Yinghan Xu",
+        "Théo Morales",
+        "John Dingliana"
+      ],
+      "year": 2026,
+      "venue": "SIGGRAPH Asia Art Gallery",
+      "field": "计算机科学",
+      "topics": [
+        "Computer Graphics and Visualization Techniques",
+        "3D Shape Modeling and Analysis",
+        "Advanced Vision and Imaging"
+      ],
+      "abstract": "Radiance field-based rendering methods have attracted significant interest from the computer vision and computer graphics communities. They enable high-fidelity reconstruction with complex real-world lighting effects, but at the cost of high rendering time. 3D Gaussian Splatting solves this issue with a rasterization-based approach for real-time rendering, enabling applications such as autonomous driving, robotics, virtual reality, and extended reality. However, due to the lack of format and rendering standardization, the ecosystem is fragmented into specific viewers. This makes it difficult to integrate these methods into traditional mesh-based rendering pipelines, which is a common use case for interactive applications. To address this limitation, we propose a framework that uses Nvidia’s interprocess communication (IPC) APIs to provide an implementation-agnostic rendering server, enabling the results to be viewed in external clients such as Unity, Blender, and OpenGL viewers.",
+      "abstract_zh": "",
+      "citations": 2,
+      "popularity": 29,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3829339.3847851"
     },
     {
       "id": "openalex-W7154965075",
@@ -5571,6 +5629,40 @@
       "url": "https://doi.org/10.5124/jkma.26.0107"
     },
     {
+      "id": "openalex-W4404685791",
+      "doi": "10.1038/s41467-026-79776-z",
+      "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
+      "title_zh": "",
+      "authors": [
+        "Jianche Liu",
+        "Xinlu Zhu",
+        "Yao An",
+        "Yin Yang",
+        "Zefeng Xu",
+        "Aowen Wang",
+        "Zexiang Zhou",
+        "Jialin He",
+        "Lei Xiong",
+        "Xiaoyu Li",
+        "Xushen Xiong"
+      ],
+      "year": 2026,
+      "venue": "Nature Communications",
+      "field": "生物学",
+      "topics": [
+        "RNA modifications and cancer",
+        "RNA Research and Splicing",
+        "RNA regulation and disease"
+      ],
+      "abstract": "RNA binding proteins (RBPs) and N 6 -methyladenosine (m 6 A) are key post-transcriptional regulators in RNA fate decisions. Although extensively studied separately, their interaction remains underexplored, limiting a full mechanistic understanding of RNA and disease regulation. Here we present TransRBP, a multimodal deep learning framework that integrates m 6 A and RNA sequence to model RBP binding at base resolution. We show that incorporating m 6 A information significantly improves model performance, suggesting that TransRBP effectively captures m 6 A-dependent RBP binding regulation. TransRBP achieves a median accuracy of 0.69 across 32 m 6 A-related RBPs, representing a ~50% improvement over the state-of-the-art model. To dissect m 6 A-RBP interactions, we develop an in silico demethylation strategy that mimics experimental m 6 A disruption and quantitatively predicts its impact on RBP binding. Notably, we experimentally validate all 36 selected m 6 A-RBP interaction loci, which show strong concordance in effect size between experiment and prediction. Further, we uncover 1,806 variant–RBP combinations where disease-associated variants strongly perturb RBP binding, including m 6 A cis- acting variants that disrupt UPF1 binding in Alzheimer’s disease and DDX3X binding in cardiomyopathy and muscular dystrophy. Together, TransRBP accurately models m 6 A-RBP interaction and provides multi-layer mechanistic insights into genetic diseases.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1038/s41467-026-79776-z"
+    },
+    {
       "id": "openalex-W7117973916",
       "doi": "10.5281/zenodo.18112866",
       "title": "Artificial Coherence Intelligence (ACI): Behavioral Demonstration of a New Intelligence Class",
@@ -5958,7 +6050,7 @@
         "Artificial Intelligence in Education",
         "English Language Learning and Teaching"
       ],
-      "abstract": "Driven by educational digital transformation and core literacy education, English interdisciplinary teaching has become vital for breaking subject barriers in primary and secondary schools. Traditional English teaching overemphasizes mechanical language drills and neglects interdisciplinary integration and students' problem-solving abilities. AI, big data and cloud teaching platforms can address the prominent drawbacks of conventional interdisciplinary teaching such as fragmented resources, rigid teaching modes, simplistic evaluation and insufficient personalized learning support.This study adopts a mixed-method design combining questionnaires, semi-structured interviews and eight-week classroom action research. It collects empirical data from 168 English teachers and 1,247 students across 32 primary and secondary schools in central and eastern China via quantitative statistics and qualitative coding. Four major bottlenecks limiting AI-interdisciplinary teaching integration are identified: incomplete localized resource systems, teachers' insufficient compound digital literacy, students' ingrained passive learning habits, plus superficial AI application with cultural bias and student data privacy risks.Drawing on two replicable AI classroom cases with specific tool schemes and pre-post test data, this paper proposes five feasible optimization strategies: building regional intelligent interdisciplinary resource banks, developing targeted digital training for teachers, designing layered inquiry learning frameworks, creating differentiated AI interdisciplinary homework systems, and setting norms for technical application and educational risk management. The findings enrich localized empirical evidence for CALL and CLIL theories in China's basic education and offer practical intelligent interdisciplinary teaching frameworks for frontline English teachers.",
+      "abstract": "Driven by educational digital transformation and core literacy education, English interdisciplinary teaching has become vital for breaking subject barriers in primary and secondary schools. Traditional English teaching overemphasizes mechanical language drills and neglects interdisciplinary integration and students' problem-solving abilities. AI, big data and cloud teaching platforms can address the prominent drawbacks of conventional interdisciplinary teaching such as fragmented resources, rigid teaching modes, simplistic evaluation and insufficient personalized learning support. This study adopts a mixed-method design combining questionnaires, semi-structured interviews and eight-week classroom action research. It collects empirical data from 168 English teachers and 1,247 students across 32 primary and secondary schools in central and eastern China via quantitative statistics and qualitative coding. Four major bottlenecks limiting AI-interdisciplinary teaching integration are identified: incomplete localized resource systems, teachers' insufficient compound digital literacy, students' ingrained passive learning habits, plus superficial AI application with cultural bias and student data privacy risks. Drawing on two replicable AI classroom cases with specific tool schemes and pre-post test data, this paper proposes five feasible optimization strategies: building regional intelligent interdisciplinary resource banks, developing targeted digital training for teachers, designing layered inquiry learning frameworks, creating differentiated AI interdisciplinary homework systems, and setting norms for technical application and educational risk management. The findings enrich localized empirical evidence for CALL and CLIL theories in China's basic education and offer practical intelligent interdisciplinary teaching frameworks for frontline English teachers.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -7405,7 +7497,7 @@
         "Structural Health Monitoring Techniques",
         "Industrial Vision Systems and Defect Detection"
       ],
-      "abstract": "This dataset contains crack images and their corresponding annotations collected from the wooden structural components of the Lingyan Wind and Rain Bridge, located in Gantang River Park, Lingchuan County, Guilin City, Guangxi Zhuang Autonomous Region. The dataset covers four common types of cracks observed in wooden bridge structures: split cracks, tearing cracks, linear cracks, and shrinkage cracks. All images were captured in real engineering environments, featuring variations in illumination, surface texture, and background interference, fully reflecting the complexity of wooden bridge service conditions.Each image in the dataset is accompanied by a VOC-format (XML) annotation file, enabling its use in crack detection, classification, segmentation, and robustness evaluation tasks. This dataset is intended to support research in structural health monitoring of wooden bridges, intelligent inspection technologies, and computer-vision-based crack identification.",
+      "abstract": "This dataset contains crack images and their corresponding annotations collected from the wooden structural components of the Lingyan Wind and Rain Bridge, located in Gantang River Park, Lingchuan County, Guilin City, Guangxi Zhuang Autonomous Region. The dataset covers four common types of cracks observed in wooden bridge structures: split cracks, tearing cracks, linear cracks, and shrinkage cracks. All images were captured in real engineering environments, featuring variations in illumination, surface texture, and background interference, fully reflecting the complexity of wooden bridge service conditions. Each image in the dataset is accompanied by a VOC-format (XML) annotation file, enabling its use in crack detection, classification, segmentation, and robustness evaluation tasks. This dataset is intended to support research in structural health monitoring of wooden bridges, intelligent inspection technologies, and computer-vision-based crack identification.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -8398,7 +8490,7 @@
         "Artificial Intelligence in Education",
         "Learning Styles and Cognitive Differences"
       ],
-      "abstract": "Abstract: Students have incredibly different ways of learning, thinking, and processing information today. Traditional pedagogies that may be grounded in age, or contextually within curriculum, or course outline, are often inadequate to address the realities that many learners are faced with—especially children and youth struggling with educational learning challenges associated with disabilities such as dyslexia, ADHD, or in some cases conditions associated with auditory processing. The research introduced NeuroAI, an AI-supported personalized learning tutor designed to help support learners and students with a large variety of learning challenges. NeuroAI combines machine learning capabilities with brain-based education and learning strategies to help engage in lessons specifically for each child's pace, style, and understanding. NeuroAI relies on and integrates natural language processing, affective computing, and real-time analytics of performance data to allow for learning to become a closed loop relationship, ongoing feedback loops that occur between the learner's inputs to the instructional outputs. The affective computing capabilities of NeuroAI will, when a learner has engaged and input data into the system, identify engagement indicators for it to take into consideration, such as time to respond, error trending, and emotional cues, to help define the types and amount of content complexity, and how it is content is presented, and when to reinforce the information.The system will provide a hybrid recommendation engine to determine the most effective pathway to learning but will still offer options for students that encounter learning challenges due to conditions such as dyslexia, ADHD, or auditory processing. The findings highlight that NeuroAI provides not only the customized developed academic content but also an inclusive environment that allows learners with different neurological profiles to thrive. The research identifies a scalable opportunity based on credible research that connects cognitive science and education technology with an impact in schools for educators, developers and policy makers investigating equitable, impactful AI solutions in education. Keywords: NeuroAI, Personalized Learning, Adaptive Tutoring, Neurodiverse Learners, Affective Computing, Educational Technology, Explainable AI",
+      "abstract": "Abstract: Students have incredibly different ways of learning, thinking, and processing information today. Traditional pedagogies that may be grounded in age, or contextually within curriculum, or course outline, are often inadequate to address the realities that many learners are faced with—especially children and youth struggling with educational learning challenges associated with disabilities such as dyslexia, ADHD, or in some cases conditions associated with auditory processing. The research introduced NeuroAI, an AI-supported personalized learning tutor designed to help support learners and students with a large variety of learning challenges. NeuroAI combines machine learning capabilities with brain-based education and learning strategies to help engage in lessons specifically for each child's pace, style, and understanding. NeuroAI relies on and integrates natural language processing, affective computing, and real-time analytics of performance data to allow for learning to become a closed loop relationship, ongoing feedback loops that occur between the learner's inputs to the instructional outputs. The affective computing capabilities of NeuroAI will, when a learner has engaged and input data into the system, identify engagement indicators for it to take into consideration, such as time to respond, error trending, and emotional cues, to help define the types and amount of content complexity, and how it is content is presented, and when to reinforce the information. The system will provide a hybrid recommendation engine to determine the most effective pathway to learning but will still offer options for students that encounter learning challenges due to conditions such as dyslexia, ADHD, or auditory processing. The findings highlight that NeuroAI provides not only the customized developed academic content but also an inclusive environment that allows learners with different neurological profiles to thrive. The research identifies a scalable opportunity based on credible research that connects cognitive science and education technology with an impact in schools for educators, developers and policy makers investigating equitable, impactful AI solutions in education. Keywords: NeuroAI, Personalized Learning, Adaptive Tutoring, Neurodiverse Learners, Affective Computing, Educational Technology, Explainable AI",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -102527,7 +102619,7 @@
         "Structural Health Monitoring Techniques",
         "Autonomous Vehicle Technology and Safety"
       ],
-      "abstract": "Current vehicle-to-infrastructure (V2I) research increasingly relies on synchronized cooperative sensing, but no existing public benchmark was identified that simultaneously provides co-referential vehicle targets and infrastructure-health annotations for the joint problem studied here.The proposed V2I-MACF-IG (Integrity-Gated Multimodal Attention-Capsule Fusion for V2I coordination and infrastructure health monitoring) is therefore evaluated as a proof-of-concept scenario-paired learning framework rather than as a physically synchronized V2I validation.Its methodological contribution is an integrity-gated scenario-pairing approach that partitions source scenes and sensor recordings before pairing, preserves source-record independence, audits operating-state compatibility, and prevents adjacent frames or windows from crossing data splits.Vehicle-side colour imagery, point clouds, trajectories, and inertial features are combined with infrastructure-side vibration, acoustic, and environmental descriptors.Scale-Invariant Feature Transform (SIFT), Speeded-Up Robust Features (SURF), PointNet, Fast Fourier Transform (FFT), and Autoregressive Integrated Moving Average (ARIMA) representations are projected to a common embedding, refined by dense-residual channel/spatial attention, and routed through capsule layers to separate coordination and infrastructure-health heads.Across seeds 42, 123, and 2025, coordination accuracy/F1 was 0.992 +/-0.002/0.988+/-0.002 and maintenance accuracy/F1 was 0.988 +/-0.003/0.983+/-0.003, with a maintenance false-alarm rate of 0.037 +/-0.002.Missing-modality, noise, delay, ablation, and vehicle-side transfer tests show measurable degradation.Recent V2X benchmarks from 2025-2026 are used only for scope-aware context because their datasets, tasks, labels, and metrics are not directly comparable.The reported results support leakage-controlled task-coupled learning within the constructed scenario-pairing protocol; pairing-disruption controls (random-label, shuffled-partner, cross-class) collapse to near-chance performance and an independent infrastructure-holdout evaluation shows only limited degradation, together supporting genuine cross-modal dependence rather than label leakage.The findings still do not establish physically synchronized or field-deployed V2I cooperation, and a head-to-head comparison against a post-2024 cooperative-fusion baseline under an identical protocol remains outstanding.",
+      "abstract": "Current vehicle-to-infrastructure (V2I) research increasingly relies on synchronized cooperative sensing, but no existing public benchmark was identified that simultaneously provides co-referential vehicle targets and infrastructure-health annotations for the joint problem studied here. The proposed V2I-MACF-IG (Integrity-Gated Multimodal Attention-Capsule Fusion for V2I coordination and infrastructure health monitoring) is therefore evaluated as a proof-of-concept scenario-paired learning framework rather than as a physically synchronized V2I validation. Its methodological contribution is an integrity-gated scenario-pairing approach that partitions source scenes and sensor recordings before pairing, preserves source-record independence, audits operating-state compatibility, and prevents adjacent frames or windows from crossing data splits. Vehicle-side colour imagery, point clouds, trajectories, and inertial features are combined with infrastructure-side vibration, acoustic, and environmental descriptors. Scale-Invariant Feature Transform (SIFT), Speeded-Up Robust Features (SURF), PointNet, Fast Fourier Transform (FFT), and Autoregressive Integrated Moving Average (ARIMA) representations are projected to a common embedding, refined by dense-residual channel/spatial attention, and routed through capsule layers to separate coordination and infrastructure-health heads. Across seeds 42, 123, and 2025, coordination accuracy/F1 was 0.992 +/-0.002/0.988+/-0.002 and maintenance accuracy/F1 was 0.988 +/-0.003/0.983+/-0.003, with a maintenance false-alarm rate of 0.037 +/-0.002.Missing-modality, noise, delay, ablation, and vehicle-side transfer tests show measurable degradation. Recent V2X benchmarks from 2025-2026 are used only for scope-aware context because their datasets, tasks, labels, and metrics are not directly comparable. The reported results support leakage-controlled task-coupled learning within the constructed scenario-pairing protocol; pairing-disruption controls (random-label, shuffled-partner, cross-class) collapse to near-chance performance and an independent infrastructure-holdout evaluation shows only limited degradation, together supporting genuine cross-modal dependence rather than label leakage. The findings still do not establish physically synchronized or field-deployed V2I cooperation, and a head-to-head comparison against a post-2024 cooperative-fusion baseline under an identical protocol remains outstanding.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -171547,7 +171639,7 @@
         "Advanced Neural Network Applications",
         "Industrial Vision Systems and Defect Detection"
       ],
-      "abstract": "Plant disease classification is crucial in agriculture for ensuring food security and sustainability.Traditional methods require expert knowledge, are time-consuming, and does not appropriate for large-scale analysis.Deep Learning (DL)-assisted image classification techniques offer effective performance in identifying plant diseases.This research proposes the arecanut leaf disease classification approach called Areca-Convolutional Encoder-Decoder Network (Areca-CEDNet) architecture, which builds on and extends the concepts of the CED-Net and the Temporal Convolutional Network (TCN).The study uses two datasets: a private Arecanut and the publicly available PlantVillage dataset, for implementing the proposed approach.A Visual Geometric Group-16 (VGG16) architecture extracts both low-and high-level features.Experimental results demonstrate that the proposed Areca-CEDNet method achieves an impressive accuracy of 99.93% on Arecanut dataset and 99.65% on PlantVillage dataset.This approach makes a significant contribution to sustainable Artificial Intelligence (AI) for plant disease detection by improving model generalization and allowing precise classification over diverse classes with smaller image sizes in DL-based agricultural applications.",
+      "abstract": "Plant disease classification is crucial in agriculture for ensuring food security and sustainability. Traditional methods require expert knowledge, are time-consuming, and does not appropriate for large-scale analysis. Deep Learning (DL)-assisted image classification techniques offer effective performance in identifying plant diseases. This research proposes the arecanut leaf disease classification approach called Areca-Convolutional Encoder-Decoder Network (Areca-CEDNet) architecture, which builds on and extends the concepts of the CED-Net and the Temporal Convolutional Network (TCN). The study uses two datasets: a private Arecanut and the publicly available PlantVillage dataset, for implementing the proposed approach.A Visual Geometric Group-16 (VGG16) architecture extracts both low-and high-level features. Experimental results demonstrate that the proposed Areca-CEDNet method achieves an impressive accuracy of 99.93% on Arecanut dataset and 99.65% on PlantVillage dataset. This approach makes a significant contribution to sustainable Artificial Intelligence (AI) for plant disease detection by improving model generalization and allowing precise classification over diverse classes with smaller image sizes in DL-based agricultural applications.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -172866,7 +172958,7 @@
         "Artificial Intelligence Applications",
         "Impact of AI and Big Data on Business and Society"
       ],
-      "abstract": "Artificial Intelligence (AI) is revolutionizing the investment banking landscape and its impact on risk management is undeniable, with the ability to analyze vast volumes of complex and heterogeneous data to make more informed and timely decisions regarding market risk, credit risk, operational risk, and compliance risk.The design of this study is qualitative, descriptive, and secondary data analysis, based solely on academic literature that discusses AI applications, benefits, and challenges in investment-banking risk management, from which the synthesis of how AI tools are used in the different stages of the risk management process (identification, measurement, monitoring, and mitigation) is taken.Thematic content analysis is applied to identify the key areas of the common applications of AI: short-term market forecasts, AI-enhanced credit scoring, anomaly-based fraud detection, and natural language processing (NLP) for surveillance, and the perceived benefits and implementation challenges.The review indicates that AI can have a substantial impact on predictive accuracy, early identification of anomalies and unethical activity, operational efficiency, and integration of multiple data sources, which can add to the resilience of banks when implemented in a strong governance structure.Meanwhile, the growing complexity of models, data quality challenges, lack of model explainability, potential model bias, and shifting regulatory expectations add a new layer of model and governance risk that needs to be managed.The study concludes that AI should be considered a useful complementary tool, not a replacement, for the traditional quantitative models and investment bankers' experience, and recommends that investment banks have clear AI strategies, improve model risk management, invest in cross-functional capabilities, and integrate ethical and regulatory aspects throughout the AI lifecycle.",
+      "abstract": "Artificial Intelligence (AI) is revolutionizing the investment banking landscape and its impact on risk management is undeniable, with the ability to analyze vast volumes of complex and heterogeneous data to make more informed and timely decisions regarding market risk, credit risk, operational risk, and compliance risk. The design of this study is qualitative, descriptive, and secondary data analysis, based solely on academic literature that discusses AI applications, benefits, and challenges in investment-banking risk management, from which the synthesis of how AI tools are used in the different stages of the risk management process (identification, measurement, monitoring, and mitigation) is taken. Thematic content analysis is applied to identify the key areas of the common applications of AI: short-term market forecasts, AI-enhanced credit scoring, anomaly-based fraud detection, and natural language processing (NLP) for surveillance, and the perceived benefits and implementation challenges. The review indicates that AI can have a substantial impact on predictive accuracy, early identification of anomalies and unethical activity, operational efficiency, and integration of multiple data sources, which can add to the resilience of banks when implemented in a strong governance structure. Meanwhile, the growing complexity of models, data quality challenges, lack of model explainability, potential model bias, and shifting regulatory expectations add a new layer of model and governance risk that needs to be managed. The study concludes that AI should be considered a useful complementary tool, not a replacement, for the traditional quantitative models and investment bankers' experience, and recommends that investment banks have clear AI strategies, improve model risk management, invest in cross-functional capabilities, and integrate ethical and regulatory aspects throughout the AI lifecycle.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -173332,7 +173424,7 @@
         "Explainable Artificial Intelligence (XAI)",
         "Artificial Intelligence in Healthcare"
       ],
-      "abstract": "Alzheimer's Disease (AD) is a progressive neurodegenerative condition and requires a suitable diagnosis followed by accurate staging and reliable prediction of disease progression, along with continuous decision support to manage patients effectively.It is obvious that despite the fact that existing approaches utilizing artificial intelligence (AI) technologies have shown great promise in terms of diagnostic capabilities, they are more focused on isolated problems, use only unimodal data, and lack proper explanation capabilities and reliability, which creates a serious hindrance to their applying to the clinical practice.Thus, in order to solve these existing issues, the authors of the article present the concept of a Trustworthy Explainable Artificial Intelligence (TXAI) framework based on multimodal data, which can provide comprehensive diagnostic capabilities for Alzheimer's Disease, its staging, progression prediction, and clinical decision support.The TXAI framework utilizes various input data, particularly structural MRI, PET scans, specific cognitive tests (MMSE, CDR, and ADAS-Cog), demographic data, and important biomarkers connected to particular patients.In relation to the issue of trustworthiness, the authors mention that the TXAI framework includes methods of uncertainty estimation, model calibration, reliability evaluation, and techniques of explainable AI that allow providing accurate predictions accompanied by explanations valid in clinical practice.In addition to that, it is worth mentioning that the TXAI framework deals with disease stage estimation, predictions of progression risk, and calculation of the risk score at the same time.The framework was evaluated using publicly available Alzheimer's Disease datasets, including ADNI, OASIS, and AIBL, under patient-independent stratified cross-validation.Comparative experiments with conventional and deep-learning baselines demonstrate the effectiveness of TXAI for multimodal diagnosis and disease staging, while additional analyses assess progression, trustworthiness, explainability, robustness, and personalized risk assessment.",
+      "abstract": "Alzheimer's Disease (AD) is a progressive neurodegenerative condition and requires a suitable diagnosis followed by accurate staging and reliable prediction of disease progression, along with continuous decision support to manage patients effectively. It is obvious that despite the fact that existing approaches utilizing artificial intelligence (AI) technologies have shown great promise in terms of diagnostic capabilities, they are more focused on isolated problems, use only unimodal data, and lack proper explanation capabilities and reliability, which creates a serious hindrance to their applying to the clinical practice. Thus, in order to solve these existing issues, the authors of the article present the concept of a Trustworthy Explainable Artificial Intelligence (TXAI) framework based on multimodal data, which can provide comprehensive diagnostic capabilities for Alzheimer's Disease, its staging, progression prediction, and clinical decision support. The TXAI framework utilizes various input data, particularly structural MRI, PET scans, specific cognitive tests (MMSE, CDR, and ADAS-Cog), demographic data, and important biomarkers connected to particular patients. In relation to the issue of trustworthiness, the authors mention that the TXAI framework includes methods of uncertainty estimation, model calibration, reliability evaluation, and techniques of explainable AI that allow providing accurate predictions accompanied by explanations valid in clinical practice. In addition to that, it is worth mentioning that the TXAI framework deals with disease stage estimation, predictions of progression risk, and calculation of the risk score at the same time. The framework was evaluated using publicly available Alzheimer's Disease datasets, including ADNI, OASIS, and AIBL, under patient-independent stratified cross-validation. Comparative experiments with conventional and deep-learning baselines demonstrate the effectiveness of TXAI for multimodal diagnosis and disease staging, while additional analyses assess progression, trustworthiness, explainability, robustness, and personalized risk assessment.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -173357,7 +173449,7 @@
         "Artificial Intelligence in Healthcare",
         "Machine Learning in Healthcare"
       ],
-      "abstract": "Coronary artery disease (CAD) is still the primary cause of cardiovascular mortality in the world.Accurate automated detection systems are essential.In this paper, a novel hybrid deep learning framework is proposed whose primary novelty lies not in the TFT or TabNet architectures individually; both of them are established in their respective domains.This paper focuses on their systematic integration and joint optimisation for multimodal ECG-based identification of ischemic ECG patterns associated with CAD from 12-lead ECG signals and structured clinical metadata.The experiments were performed on the largest public annotated ECG database (PTB-XL).The PTB-XL dataset was not originally assembled as a dedicated ischemic-pattern repository.PTB-XL includes structured SCP-ECG diagnostic annotations, from which ischemic and infarction-related ECG phenotypes associated with CAD can be systematically identified.This paper provides a rigorous, clinically justified derivation of Ischemic-positive and Ischemic-negative labels from PTB-XL and then constructs a 21,837-record binary classification benchmark.The proposed framework is validated using a 5-fold stratified cross-validation method on a training set consisting of 17776 samples, with a mean validation accuracy of 0.9500.Importantly, PTB-XL's labels come from SCP-ECG diagnostic annotations, not angiography-confirmed coronary artery disease diagnoses.This study therefore focuses on identifying ischemic ECG patterns associated with CAD, rather than making a direct clinical CAD diagnosis.",
+      "abstract": "Coronary artery disease (CAD) is still the primary cause of cardiovascular mortality in the world. Accurate automated detection systems are essential. In this paper, a novel hybrid deep learning framework is proposed whose primary novelty lies not in the TFT or TabNet architectures individually; both of them are established in their respective domains. This paper focuses on their systematic integration and joint optimisation for multimodal ECG-based identification of ischemic ECG patterns associated with CAD from 12-lead ECG signals and structured clinical metadata. The experiments were performed on the largest public annotated ECG database (PTB-XL). The PTB-XL dataset was not originally assembled as a dedicated ischemic-pattern repository.PTB-XL includes structured SCP-ECG diagnostic annotations, from which ischemic and infarction-related ECG phenotypes associated with CAD can be systematically identified. This paper provides a rigorous, clinically justified derivation of Ischemic-positive and Ischemic-negative labels from PTB-XL and then constructs a 21,837-record binary classification benchmark. The proposed framework is validated using a 5-fold stratified cross-validation method on a training set consisting of 17776 samples, with a mean validation accuracy of 0.9500. Importantly, PTB-XL's labels come from SCP-ECG diagnostic annotations, not angiography-confirmed coronary artery disease diagnoses. This study therefore focuses on identifying ischemic ECG patterns associated with CAD, rather than making a direct clinical CAD diagnosis.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -173599,7 +173691,7 @@
         "Reliability and Maintenance Optimization",
         "Fault Detection and Control Systems"
       ],
-      "abstract": "This paper proposes a Causal-Inspired Cross-Asset Contrastive Multimodal Maintenance Network (C3M-Farm) for predictive-maintenance research in renewable-energy systems.The architecture combines modality-specific encoders, environment-aware latent disentanglement, cross-modal contrastive learning, attention-based fusion, and graph reasoning.NASA C-MAPSS is used as a turbofan prognostics proxy rather than as direct renewable-energyfarm validation.The reported classification experiment achieved 96.0% accuracy, 95.7% precision, 95.2% recall, 95.4% F1-score, and 97.0%AUC.In the controlled same-pipeline RUL evaluation, C3M-Farm achieved RMSE values of 2.94 ± 0.12, 2.11 ± 0.08, 2.34 ± 0.09, and 2.94 ± 0.11 on FD001, FD002, FD003, and FD004, respectively.The paper reports lower RMSE values for C3M-Farm than for the evaluated baselines on the subsets for which corresponding results are available.These results are interpreted descriptively.The preliminary archived experiments (Tables 3456) are retained only for provenance and do not support superiority claims.The study therefore demonstrates proxy-benchmark performance while retaining explicit limitations concerning cross-study protocol equivalence, proxy-modality construction, physical farm-topology reasoning, and validation on genuinely heterogeneous renewable-energy assets.",
+      "abstract": "This paper proposes a Causal-Inspired Cross-Asset Contrastive Multimodal Maintenance Network (C3M-Farm) for predictive-maintenance research in renewable-energy systems. The architecture combines modality-specific encoders, environment-aware latent disentanglement, cross-modal contrastive learning, attention-based fusion, and graph reasoning.NASA C-MAPSS is used as a turbofan prognostics proxy rather than as direct renewable-energyfarm validation. The reported classification experiment achieved 96.0% accuracy, 95.7% precision, 95.2% recall, 95.4% F1-score, and 97.0%AUC.In the controlled same-pipeline RUL evaluation, C3M-Farm achieved RMSE values of 2.94 ± 0.12, 2.11 ± 0.08, 2.34 ± 0.09, and 2.94 ± 0.11 on FD001, FD002, FD003, and FD004, respectively. The paper reports lower RMSE values for C3M-Farm than for the evaluated baselines on the subsets for which corresponding results are available. These results are interpreted descriptively. The preliminary archived experiments (Tables 3456) are retained only for provenance and do not support superiority claims. The study therefore demonstrates proxy-benchmark performance while retaining explicit limitations concerning cross-study protocol equivalence, proxy-modality construction, physical farm-topology reasoning, and validation on genuinely heterogeneous renewable-energy assets.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -173621,7 +173713,7 @@
         "EEG and Brain-Computer Interfaces",
         "Artificial Intelligence in Healthcare"
       ],
-      "abstract": "A single-modality approach to neurodegenerative disease classification is often limited by heterogeneous clinical manifestations, modality-specific feature distributions, and incomplete data availability.This study proposes an Adaptive Multimodal Meta-Fusion (AMMF) framework integrating cognitive-demographic, structural MRI, and EEG biomarkers for classification of the Alzheimer's disease (AD), Frontotemporal Dementia (FTD), and Cognitively Normal (CN) participants.Three modality-specific cohorts from two public repositories were considered: cognitivedemographic data (n = 679), structural MRI data (n = 595), and EEG data (n = 194; BrainLat n = 106 and OpenNeuro n = 88).Cognitive-demographic features are prioritized using explainable XGBoost with SHAP-based feature analysis, MRI data are processed using ConvNeXt-Small for spatial representation learning, and EEG signals are analyzed using a Transformer-based architecture for temporal and functional representation learning.For the matched BrainLat cohort, the three modality branches generated an 18-dimensional cognitive-demographic representation, a 128-dimensional EEG representation, and a 768-dimensional MRI representation.The proposed framework then applied adaptive late fusion at the modality-probability level: each modality generated an independent three-class probability vector, and a modality-availability mask was used to renormalize the predefined modality weights of 0.20, 0.30, and 0.50 assigned to the cognitive-demographic, EEG, and MRI modalities, respectively.The resulting weighted class-probability vector was supplied to a Random Forest meta-classifier for final three-class classification.The complete multimodal evaluation was performed on 106 subject-level matched participants with all three modalities.The proposed framework achieved an accuracy of 99.06%, demonstrating the utility of combining complementary cognitive, functional, and structural biomarkers through adaptive probability-level meta-fusion for AD, FTD, and CN classification.A continuity-corrected McNemar test yielded χ² = 4.000 (p = 0.0455) for C4 versus C7 and χ² = 4.167 (p = 0.0412) for C5 versus C7, indicating statistically significant paired differences, while C6 versus C7 yielded χ² = 3.200 (p = 0.0736).Integration of cognitive-demographic, MRI, and EEG modalities for multimodal disease classification.The proposed framework integrates cognitive-demographic, MRI, and EEG modalities for multimodal disease classification by combining heterogeneous features in a unified representation space and applying Random Forest-based meta-classification to the fused modality probabilities.",
+      "abstract": "A single-modality approach to neurodegenerative disease classification is often limited by heterogeneous clinical manifestations, modality-specific feature distributions, and incomplete data availability. This study proposes an Adaptive Multimodal Meta-Fusion (AMMF) framework integrating cognitive-demographic, structural MRI, and EEG biomarkers for classification of the Alzheimer's disease (AD), Frontotemporal Dementia (FTD), and Cognitively Normal (CN) participants. Three modality-specific cohorts from two public repositories were considered: cognitivedemographic data (n = 679), structural MRI data (n = 595), and EEG data (n = 194; BrainLat n = 106 and OpenNeuro n = 88). Cognitive-demographic features are prioritized using explainable XGBoost with SHAP-based feature analysis, MRI data are processed using ConvNeXt-Small for spatial representation learning, and EEG signals are analyzed using a Transformer-based architecture for temporal and functional representation learning. For the matched BrainLat cohort, the three modality branches generated an 18-dimensional cognitive-demographic representation, a 128-dimensional EEG representation, and a 768-dimensional MRI representation. The proposed framework then applied adaptive late fusion at the modality-probability level: each modality generated an independent three-class probability vector, and a modality-availability mask was used to renormalize the predefined modality weights of 0.20, 0.30, and 0.50 assigned to the cognitive-demographic, EEG, and MRI modalities, respectively. The resulting weighted class-probability vector was supplied to a Random Forest meta-classifier for final three-class classification. The complete multimodal evaluation was performed on 106 subject-level matched participants with all three modalities. The proposed framework achieved an accuracy of 99.06%, demonstrating the utility of combining complementary cognitive, functional, and structural biomarkers through adaptive probability-level meta-fusion for AD, FTD, and CN classification.A continuity-corrected McNemar test yielded χ² = 4.000 (p = 0.0455) for C4 versus C7 and χ² = 4.167 (p = 0.0412) for C5 versus C7, indicating statistically significant paired differences, while C6 versus C7 yielded χ² = 3.200 (p = 0.0736). Integration of cognitive-demographic, MRI, and EEG modalities for multimodal disease classification. The proposed framework integrates cognitive-demographic, MRI, and EEG modalities for multimodal disease classification by combining heterogeneous features in a unified representation space and applying Random Forest-based meta-classification to the fused modality probabilities.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -174566,7 +174658,7 @@
         "Stochastic Gradient Optimization Techniques",
         "Machine Learning and Data Classification"
       ],
-      "abstract": "Although Federated Learning (FL) allows for collaborative and communication efficient training of a global model without sharing raw data, current FL algorithms still face challenges in low-bandwidth scenarios such as in space or disaster relief.This project introduces FedSym, a novel FL framework based on Symbolic Regression (SR) that distils local models into a set of symbolic expressions for communication-efficient and interpretable FL.Various UCI datasets and the C-MAPSS Jet Engine Simulated datasets were used to evaluate the framework.FedSym methods achieved up to 99.4% inbound and 98.6% outbound communication reduction when compared to FedAvg on real-world datasets from the UCI repository, albeit at the cost of slightly worse performance.However, performance degrades on multimodal and heterogeneous data settings.",
+      "abstract": "Although Federated Learning (FL) allows for collaborative and communication efficient training of a global model without sharing raw data, current FL algorithms still face challenges in low-bandwidth scenarios such as in space or disaster relief. This project introduces FedSym, a novel FL framework based on Symbolic Regression (SR) that distils local models into a set of symbolic expressions for communication-efficient and interpretable FL.Various UCI datasets and the C-MAPSS Jet Engine Simulated datasets were used to evaluate the framework. FedSym methods achieved up to 99.4% inbound and 98.6% outbound communication reduction when compared to FedAvg on real-world datasets from the UCI repository, albeit at the cost of slightly worse performance. However, performance degrades on multimodal and heterogeneous data settings.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -177357,7 +177449,7 @@
       "topics": [
         "Sentiment Analysis and Opinion Mining",
         "Mental Health via Writing",
-        "Emotion and Mood Recognition"
+        "Computational and Text Analysis Methods"
       ],
       "abstract": "Written narratives can provide insight into the mental and affective state of a person. However, current methods of analysis require extensive manual human coding, limiting the sample size that can feasibly be analyzed. Computational approaches using natural language processing offer promise as a rapid means of examining characteristics of narrative texts. Though used extensively in social media and customer reviews in industry, their classification accuracy relative to human coders remains unclear for psychological data. We compared the congruence of two popular lexicon-based sentiment analysis tools, Valence Aware Dictionary and sEntiment Reasoner (VADER) and TextBlob, with self-reported valence, for 3,309 narratives representing autobiographical memories from two different data sets. Both tools, but especially TextBlob, displayed a bias in rating memories as neutral in valence. Across both data sets, VADER consistently produced more congruent classifications than did TextBlob. Accuracy improved significantly, to moderate levels of congruence (rMCC = .32), on par with that of human coders reported in other work, when classification was limited to three valence types (negative, neutral, or positive) rather than five. Tool performance remained consistent regardless of data set size. VADER, more so than TextBlob, is a useful means of rapidly determining the broad emotional valence within large volumes of text data that would be unfeasible for manual coding. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
       "abstract_zh": "",
@@ -178196,7 +178288,7 @@
         "Prostate Cancer Diagnosis and Treatment",
         "Ultrasound Imaging and Elastography"
       ],
-      "abstract": "Background: Ultrasound-guided prostate biopsy remains the gold standard for diagnosing prostate cancer (PCa). Shear wave elastography (SWE) and contrast-enhanced ultrasound (CEUS) have achieved promising performance in differentiating malignant prostate lesions from benign ones. Radiomics has garnered increasing clinical interest in imaging diagnosis.This study aimsto construct a prediction model for benign and malignant prostate lesions by integrating ultrasound radiomics (UR), multiparametric ultrasound, and clinical indicators based on SHapley Additive exPlanations (SHAP) framework, and to further establish a prediction model for high-grade PCa. Methods: A retrospective study enrolled 459 biopsy-proven patients who underwent transrectal ultrasound (TRUS), SWE, and CEUS. Radiomics features were extracted from the whole prostate and peripheral zone, and their diagnostic performance across different machine learning algorithms was compared. Logistic regression identified independent predictors from multimodal ultrasound and clinical features for PCa and high-grade PCa. These predictors, combined with radiomics features, were used to construct separate combined models for differentiating benign vs. malignant lesions and high-grade PCa. Model performance was validated via receiver operating characteristic (ROC) curves, decision curves analysis, and calibration curves, with component weights analyzed by Shapley explanation. Results: Multivariate logistic regression identified age, prostate-specific antigen density (PSAD), SWE, time to peak (reference to interest) [TTP (R-I)], maximum intensity (IMAX), and mean transit time (reference to interest) [mTT (R-I)] as independent predictors (P<0.05). Diagnostic performance of the peripheral zone was superior to the whole prostate [area under the ROC curve (AUC) 0.969 vs. 0.909]. The multiparametric ultrasound radiomics (MUS) clinical model (AUC =0.990) outperformed UR model (AUC =0.969) and UR clinical model (AUC =0.976) with consistent validation (AUC 0.922 vs. 0.883, 0.869, P<0.05). In PCa patients, the model integrating UR, SWE, and PSAD also showed better diagnostic efficacy. Conclusions: In this study, we constructed an integrated predictive model to discriminate benign from malignant prostate lesions, and further developed a specialized model for identifying high-grade PCa. Shapley interpretable analysis was performed to quantify the contribution of each feature in the models, aiming to facilitate the clinical translation and application of the proposed models and help clinicians make precise decisions while reducing unnecessary biopsies.",
+      "abstract": "Background: Ultrasound-guided prostate biopsy remains the gold standard for diagnosing prostate cancer (PCa). Shear wave elastography (SWE) and contrast-enhanced ultrasound (CEUS) have achieved promising performance in differentiating malignant prostate lesions from benign ones. Radiomics has garnered increasing clinical interest in imaging diagnosis. This study aimsto construct a prediction model for benign and malignant prostate lesions by integrating ultrasound radiomics (UR), multiparametric ultrasound, and clinical indicators based on SHapley Additive exPlanations (SHAP) framework, and to further establish a prediction model for high-grade PCa. Methods: A retrospective study enrolled 459 biopsy-proven patients who underwent transrectal ultrasound (TRUS), SWE, and CEUS. Radiomics features were extracted from the whole prostate and peripheral zone, and their diagnostic performance across different machine learning algorithms was compared. Logistic regression identified independent predictors from multimodal ultrasound and clinical features for PCa and high-grade PCa. These predictors, combined with radiomics features, were used to construct separate combined models for differentiating benign vs. malignant lesions and high-grade PCa. Model performance was validated via receiver operating characteristic (ROC) curves, decision curves analysis, and calibration curves, with component weights analyzed by Shapley explanation. Results: Multivariate logistic regression identified age, prostate-specific antigen density (PSAD), SWE, time to peak (reference to interest) [TTP (R-I)], maximum intensity (IMAX), and mean transit time (reference to interest) [mTT (R-I)] as independent predictors (P<0.05). Diagnostic performance of the peripheral zone was superior to the whole prostate [area under the ROC curve (AUC) 0.969 vs. 0.909]. The multiparametric ultrasound radiomics (MUS) clinical model (AUC =0.990) outperformed UR model (AUC =0.969) and UR clinical model (AUC =0.976) with consistent validation (AUC 0.922 vs. 0.883, 0.869, P<0.05). In PCa patients, the model integrating UR, SWE, and PSAD also showed better diagnostic efficacy. Conclusions: In this study, we constructed an integrated predictive model to discriminate benign from malignant prostate lesions, and further developed a specialized model for identifying high-grade PCa. Shapley interpretable analysis was performed to quantify the contribution of each feature in the models, aiming to facilitate the clinical translation and application of the proposed models and help clinicians make precise decisions while reducing unnecessary biopsies.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -178899,12 +178991,12 @@
         "Non-Destructive Testing Techniques",
         "Infrastructure Maintenance and Monitoring"
       ],
-      "abstract": "In smart manufacturing systems, it is crucial to diagnose defects as products pass along conveyor belts usingautomated computer vision systems. Compared to traditional manual defect diagnosis methods, this approachreduces time loss, high costs, and operator errors. This study proposes a fast Siamese network supported bycontrastive learning and attention mechanisms for the detection and classification of fabric defects. A ChannelAttention module is integrated during the feature extraction phase to ensure the network focuses on key regions.Thanks to the Siamese structure, samples belonging to the same class are brought closer together in the featurespace, while different classes are distanced from each other. This aims to enable the model to more accuratelydistinguish small defects, especially between similar fabrics. During the training process, contrastive loss andcross-entropy loss were optimized together. In addition, computational costs were reduced using dataaugmentation methods and mixed precision training strategies. Experimental studies showed that the proposedmodel achieved 97% test accuracy. Grad-CAM visualization results showed that the model successfullylocalized defective regions. In conclusion, the proposed method offers a high-performance and practicalsolution for real-time textile quality control applications",
+      "abstract": "In smart manufacturing systems, it is crucial to diagnose defects as products pass along conveyor belts usingautomated computer vision systems. Compared to traditional manual defect diagnosis methods, this approachreduces time loss, high costs, and operator errors. This study proposes a fast Siamese network supported bycontrastive learning and attention mechanisms for the detection and classification of fabric defects. A ChannelAttention module is integrated during the feature extraction phase to ensure the network focuses on key regions. Thanks to the Siamese structure, samples belonging to the same class are brought closer together in the featurespace, while different classes are distanced from each other. This aims to enable the model to more accuratelydistinguish small defects, especially between similar fabrics. During the training process, contrastive loss andcross-entropy loss were optimized together. In addition, computational costs were reduced using dataaugmentation methods and mixed precision training strategies. Experimental studies showed that the proposedmodel achieved 97% test accuracy. Grad-CAM visualization results showed that the model successfullylocalized defective regions. In conclusion, the proposed method offers a high-performance and practicalsolution for real-time textile quality control applications",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://avesis.ebyu.edu.tr/publication/details/71adb11d-b772-43ce-b09d-1b9689aa3e04/oai/document.pdf",
       "url": "https://avesis.ebyu.edu.tr/publication/details/71adb11d-b772-43ce-b09d-1b9689aa3e04/oai"
     },
     {
@@ -179195,6 +179287,477 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.3390/jpm16120600"
+    },
+    {
+      "id": "openalex-W7240237911",
+      "doi": "10.1002/9781394465026",
+      "title": "Optimizing Laparoscopic Suturing Proficiency Through Data‐Driven Training Analytics",
+      "title_zh": "",
+      "authors": [
+        "Abhishek Kumar",
+        "Priya Batta",
+        "T.  Ganesh Kumar",
+        "C. Dhaya",
+        "R. Srivel",
+        "K. Senthamilselvan"
+      ],
+      "year": 2026,
+      "venue": "Wiley eBooks",
+      "field": "医学",
+      "topics": [
+        "Surgical Simulation and Training",
+        "Innovations in Medical Education",
+        "Anatomy and Medical Technology"
+      ],
+      "abstract": "Discover how integrating AI, computer vision, and real-time data analytics bridge the gap between surgical theory and clinical mastery by replacing subjective training with objective, personalized skill development. The integration of artificial intelligence, machine learning, and optimization techniques into laparoscopic suturing training represents a significant advancement in both medical education and computational intelligence. As minimally invasive surgery becomes the standard in many procedures, the need for precise, efficient, and scalable training methods has intensified. Traditional surgical training relies heavily on subjective assessments and resource-intensive mentorship, which often leads to inconsistencies in skill development. The rise of computer vision, real-time performance tracking, and AI-driven adaptive learning is transforming surgical education by providing objective, data-driven feedback and personalized learning pathways. This book focuses on data-driven optimization techniques for laparoscopic suturing training, employing advanced computational intelligence methods to enhance surgical education. It covers key areas such as machine learning, computer vision, and optimization algorithms to analyze and improve trainees’ performance. The book presents methodologies for evaluating motion efficiency, suturing accuracy, and force application, using data-driven feedback systems to refine surgical skills. Practical case studies and experimental results are included to demonstrate the effectiveness of these techniques. By integrating artificial intelligence and optimization techniques, it offers innovative approaches for objective skill assessment and real-time performance enhancement. The book is structured to provide both theoretical foundations and practical applications, making it accessible to a diverse audience, including researchers, educators, and medical professionals.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1002/9781394465026"
+    },
+    {
+      "id": "openalex-W7240532691",
+      "doi": "10.11591/ijai.v15.i6.pp5125-5135",
+      "title": "Comparative analysis of prakruti using photoplethysmography and facial aspects",
+      "title_zh": "",
+      "authors": [
+        "Suguna Guttoor Chickaramanna",
+        "S. T. Veerabhadrappa",
+        "C. N. Prabhavathi",
+        "Sheela Seenapanahalli Nanjundaiah"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "医学",
+      "topics": [
+        "Traditional Chinese Medicine Studies",
+        "Non-Invasive Vital Sign Monitoring",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "In today's modern technological era, many diagnostic equipment and procedures are used to assess the human's health state, providing a wealth of information about the human, invasively and treated with a single drug for everyone. Root causes of the disease were not thoroughly investigated using modern technology. To overcome this, traditional Ayurvedic science was combined with computer vision technology to accurately characterize an individual's prakruti, thereby identifying the root cause of disease. Major individuals' predominant prakruti might be vata, pitta, or kapha. Imbalance of vata, pitta, and kapha in human body results in disease. The work presents identification predominant prakruti’s vata, pitta, and kapha of an individual using sparshana (photoplethysmography or PPG) and darshana (facial attributes) methods. Morphological attributes of PPG signal such peak, width and interbeat interval were adapted for identification of predominant prakruti in sparshana technique. Facial attributes such mouth aspect ratio, nose aspect ratio, and eye aspect ratio of darshana method were employed for identification of predominant prakruti. An accuracy of 85.7 % and 90.5% using k-nearest neighbors (KNN) was achieved with sparshana and darshana respectively. Comparative analysis of predominant prakruti using PPG of sparshana and facial aspects of darshana methods were carried out.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/30570/15475",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5125-5135"
+    },
+    {
+      "id": "openalex-W7240544016",
+      "doi": "10.11591/ijai.v15.i6.pp5270-5278",
+      "title": "Distance-based fuzzy speed control applied to autonomous vehicles",
+      "title_zh": "",
+      "authors": [
+        "Róbinson Jiménez Moreno",
+        "Ricardo Andrés Castillo Estepa",
+        "Alexander Aponte-Moreno"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "工程学",
+      "topics": [
+        "Autonomous Vehicle Technology and Safety",
+        "Traffic control and management",
+        "Vehicle Dynamics and Control Systems"
+      ],
+      "abstract": "This paper proposes a vehicle speed control system based on a fuzzy proportional integral derivative (PID) controller. The controller dynamically adjusts the vehicle's speed to maintain a minimum safety distance from the vehicle ahead, using visual information obtained through computer vision techniques based on deep learning. Different neural network architectures were evaluated, including residual network (ResNet) and several versions of the you only look once (YOLO) model, for the detection and classification of vehicles using camera-captured images. The results show that YOLO performs better in real-time detection tasks, making it more suitable for assisted driving applications. Its latest version stands out for offering a better balance between accuracy, model complexity, and response time. Additionally, the fuzzy controller showed a steady-state error lower than typically accepted values, validating its effectiveness for speed regulation in intelligent transportation systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/29941/15487",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5270-5278"
+    },
+    {
+      "id": "openalex-W7240544872",
+      "doi": "10.11591/ijai.v15.i6.pp5393-5407",
+      "title": "Computer vision-based system for early detection of lameness in cattle",
+      "title_zh": "",
+      "authors": [
+        "Marcos Darío Aranda",
+        "Javier Andres Redolfi",
+        "Gastón R. Araguás"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Video Surveillance and Tracking Methods",
+        "Animal Behavior and Welfare Studies"
+      ],
+      "abstract": "Lameness in cattle is a prevalent disorder that significantly impacts animal welfare and leads to major economic losses in livestock production. This study evaluates real-field video recordings from six cattle specimens to introduce a real-time and non-invasive computer-vision system for early lameness detection based on you only look once version 7 (YOLOv7) and simple online and real-time tracking (SORT) multi-object tracking. The approach ensures robust identity preservation in challenging farm environments and enables the extraction of movement-based kinematic indicators associated with locomotive impairments. Traditional tracking metrics do not reflect health status; therefore, additional motion variability features were analyzed, including mean velocity, standard deviation, frequency of low-speed frames (≤ 2 px/frame), and abrupt motion changes. Experiments were conducted under natural lighting, variable backgrounds, and partial occlusions using mid-range hardware. High tracking performance was achieved (multiple objects tracking accuracy (MOTA): 91%, multiple objects tracking precision (MOTP): 95%, identification F1-score, (IDF1): 90%), while motion variability and low-speed events were shown to be the most sensitive indicators of early gait alteration. These findings validate the feasibility of automated mobility monitoring through cost-effective vision-based technologies and demonstrate the potential of the proposed system to support proactive decision-making in precision livestock farming.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/30320/15497",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5393-5407"
+    },
+    {
+      "id": "openalex-W7240547605",
+      "doi": "10.5281/zenodo.24620062",
+      "title": "ARTIFICIAL INTELLIGENCE IN AYURVEDA: OPPORTUNITIES, CHALLENGES AND FUTURE PERSPECTIVES",
+      "title_zh": "",
+      "authors": [
+        "K. Sreehari2 Dr. Hrushikesh Behara1*"
+      ],
+      "year": 2026,
+      "venue": "World Journal of Pharmaceutical Research",
+      "field": "医学",
+      "topics": [
+        "Traditional Chinese Medicine Studies",
+        "Artificial Intelligence in Healthcare and Education",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "Ayurveda represents a comprehensive healthcare system founded on individualised assessment, disease prevention and holistic management of health. Its extensive knowledge, preserved in classical texts, manuscripts and traditional practices, offers immense opportunities for integration with modern computational technologies. Artificial Intelligence (AI), through machine learning, natural language processing, computer vision and predictive analytics, may facilitate the preservation, interpretation and scientific exploration of Ayurvedic knowledge. This review explores the potential applications of AI in Ayurveda, particularly in Rasa Shastra and Bhaishajya Kalpana, pharmaceutical research and clinical practice. Major areas include medicinal plant authentication, optimisation of pharmaceutical procedures, analytical quality control, network pharmacology, drug discovery, pharmacovigilance and digital preservation of classical literature. The integration of digital Prakriti assessment, Nadi Tarangini and Rasa Panchaka-based databases may further support personalised healthcare and preventive interventions. Despite these possibilities, challenges involving data standardisation, interpretation of classical concepts, scientific validation, patient safety and ethical considerations remain significant. AI must therefore function as an assistive technology rather than an independent clinical authority. Ultimately, the future of Ayurveda lies in combining technological efficiency with the diagnostic reasoning, experience and therapeutic wisdom of the Vaidya.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24620062"
+    },
+    {
+      "id": "openalex-W7240552359",
+      "doi": "10.11591/ijai.v15.i6.pp5016-5030",
+      "title": "Overview of deep learning: techniques, approaches, and applications",
+      "title_zh": "",
+      "authors": [
+        "Hamza Rabiai",
+        "Sanae Khali Issa",
+        "Kaouthar El Fassi"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Neural Networks and Applications",
+        "Advanced Neural Network Applications",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Deep learning has emerged as the dominant paradigm in machine learning, revolutionizing artificial intelligence through its ability to automatically learn hierarchical data representations. This paper presents a comprehensive survey of deep learning methodologies, systematically reviewing core architectures including convolutional neural networks (CNNs), recurrent neural networks (RNNs), and long short-term memory (LSTM) networks, along with their mathematical foundations and training algorithms. The exploratory analysis across five critical application domains, computer vision, medical image processing, time-series forecasting, natural language processing (NLP), and big data analytics, reveals breakthrough performances in speech recognition, image understanding, and decision-making tasks. This review provides researchers and practitioners with a consolidated understanding of current techniques and highlights emerging trends that will shape the next generation of intelligent systems, particularly in addressing challenges of multimodal learning and limited dataset scenarios.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/27774/15466",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5016-5030"
+    },
+    {
+      "id": "openalex-W7240554676",
+      "doi": "10.11591/ijai.v15.i6.pp5592-5604",
+      "title": "A hybrid deep learning approach for robust facial recognition",
+      "title_zh": "",
+      "authors": [
+        "Hicham Benradi",
+        "Adil Ammar",
+        "Hamza Natek",
+        "Abdelali Lasfar"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Face recognition and analysis",
+        "Face and Expression Recognition",
+        "Biometric Identification and Security"
+      ],
+      "abstract": "Computer vision aims to enable machines to understand and interact in a visual environment. One of its major applications is facial recognition. Its goal is to identify individuals from a facial image, but this operation remains complicated due to variations in lighting, changes in facial expressions, and partial occlusions. This article proposes a hybrid method dedicated to high-performance facial recognition in the presence of variance or occlusion. To do this, preprocessing is applied to the set of images to improve their quality using the histogram equalization technique. Then, reduced in size to eliminate the least relevant features using principal component analysis (PCA). After that, using the histogram-oriented gradient (HOG) descriptor, the features were extracted from the images obtained in the previous step and submitted to an architecture created using a convolutional neural network (CNN) designed to exploit the extracted descriptors to train the model. The results of our simulations using the Olivetti Research Laboratory (ORL) and University of Manchester Institute of Science and Technology (UMIST) databases show high performance, with accuracy rates reaching 99.75% for the ORL dataset and 99.13% for the UMIST dataset, demonstrating the effectiveness of the approach and confirming the value of combining manual descriptors with deep learning architectures.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/30833/15513",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5592-5604"
+    },
+    {
+      "id": "openalex-W7240531173",
+      "doi": "10.11591/ijai.v15.i6.pp5854-5866",
+      "title": "Gramatika: a synthetic Indonesian grammatical error correction dataset generated using a rule-based approach",
+      "title_zh": "",
+      "authors": [
+        "Michael Felix Haryono",
+        "Rico Tadjudin",
+        "Jeremy Victor Andre Napitupulu",
+        "Mirsa Salsabila",
+        "Ika Alfina",
+        "Arlisa Yuliawati"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "abstract": "Grammatical error correction (GEC) is a natural language processing (NLP) task that detects and corrects errors in a text. This task includes correcting grammatical, semantic, and orthographic errors. GEC research for Indonesian, a low-resource language in NLP, has been hindered by the lack of high-quality datasets for training GEC models. This study aims to develop a new GEC dataset for Indonesian using a rule-based approach to automatically generate annotated sentences, as manual annotation is costly. The rule-based approach utilizes a thesaurus, a dictionary, a part-of-speech (POS) tagger, a morphological analyzer, and a dependency parser to generate errors that more closely resemble naturally occurring errors. Grammatically correct sentences from Indonesian Wikipedia are used as source sentences. The resulting dataset, named Gramatika, consists of 1.5 million sentences covering 17 error types and is available in both M.2 and parallel formats. To evaluate the quality of Gramatika, two established models for the GEC task, text-to-text transfer transformer (T5) and grammatical error correction: tag, not rewrite (GECToR), were fine-tuned on the dataset. The results show that multilingual text-to-text transfer transformer (mT5) achieved the highest F0.5 score of 80.30%, outperforming the best-performing GECToR system by 3.84 percentage points, which achieved an F0.5 score of 76.46%.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/28961/15537",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5854-5866"
+    },
+    {
+      "id": "openalex-W7240532943",
+      "doi": "10.11591/ijai.v15.i6.pp5867-5880",
+      "title": "Bilingual explainable paraphrase generation with transformers and reinforcement learning",
+      "title_zh": "",
+      "authors": [
+        "Dalia Sameh",
+        "Ahmed El-Sawy",
+        "Hamada Nayel"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Explainable Artificial Intelligence (XAI)"
+      ],
+      "abstract": "Paraphrase generation is essential in many natural language processing (NLP) applications, including text summarization, semantic search, and question answering. Arabic paraphrase generation is still understudied because of the scarcity of resources and the linguistic complexity of Arabic, although the current transformer-based language models have greatly improved English paraphrasing. To improve bilingual generation, rule-based synonym substitution, transformer-based generation, cross-lingual back-translation, reinforcement learning (RL), and a hybrid approach incorporating Shapley additive explanations (SHAP)-based feedback are employed. The Arabic paraphrasing benchmark (APB) and the Quora question pairs (QQP) benchmarks were used to evaluate the proposed models. The proposed results demonstrate that, although SHAP-enhanced pipelines achieve competitive generation quality while offering greater interpretability, traditional rule-based models are outperformed by cross-lingual and RL–based approaches. The RL-based model achieved the highest English semantic preservation with a bidirectional encoder representations from transformers score (BERTScore) of 0.9234, while the hybrid model achieved the best Arabic performance with a BERTScore of 0.9020. These findings demonstrate that integrating RL with explainable transformer-based models provides an effective and trustworthy solution for bilingual paraphrase generation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/30505/15538",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5867-5880"
+    },
+    {
+      "id": "openalex-W7240535732",
+      "doi": "10.5281/zenodo.24618808",
+      "title": "PHARMACOVIGILANCE: IMPORTANCE, METHODS, ROLE OF ARTIFICIAL INTELLIGENCE, CHALLENGES, AND FUTURE PERSPECTIVES",
+      "title_zh": "",
+      "authors": [
+        "Bhushan V. Pote¹*, Dr. Suraj P. Rajurkar², Mr. Tejas D. Kakad¹, Ms. Samiksha V. Patil¹, Ms. Palak S. Shende¹, Mr. Aditya G. Rudarkar¹"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Pharmacovigilance and Adverse Drug Reactions",
+        "Data-Driven Disease Surveillance",
+        "Pharmaceutical industry and healthcare"
+      ],
+      "abstract": "Pharmacovigilance (PV) is the science and set of activities used to detect, assess, understand, and prevent adverse effects and other medicine-related problems. It supports the continued assessment of medicine safety after approval and helps maintain a favourable balance between therapeutic benefits and risks. Although pre-marketing clinical trials provide important safety information, their size, duration, and selected participant populations limit their ability to identify rare, delayed, or unexpected adverse drug reactions (ADRs). Post-marketing surveillance therefore remains essential. Common PV approaches include spontaneous reporting, intensive monitoring, database studies, and the analysis of individual case safety reports. Artificial intelligence (AI), machine learning, natural language processing, and data-mining methods may assist with processing large volumes of safety information and identifying potential signals. Their use, however, requires reliable data, validation, privacy protection, transparency, and professional oversight. Persistent challenges include under-reporting, incomplete reports, and difficulties in assessing risks in diverse populations. This review outlines the importance, scope, aims, methods, and challenges of PV, with particular attention to AI and future directions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24618808"
+    },
+    {
+      "id": "openalex-W7240545044",
+      "doi": "10.11591/ijai.v15.i6.pp5810-5821",
+      "title": "Arabic data augmentation approaches for enhanced named entity recognition",
+      "title_zh": "",
+      "authors": [
+        "Brahim Ghazoui",
+        "Ismail El Bazi",
+        "Brahim Ait Ben Ali",
+        "H. Moussa"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "abstract": "Named entity recognition (NER) is a basic task in natural language processing (NLP) that is used in information retrieval, question answering, and text summarization. Although there have been recent developments in NER for high-resource languages, Arabic NER remains a complex problem due to the language's rich morphology, dialect variation, and the lack of large annotated corpora. To address these difficulties, the present paper proposes an innovative Arabic data augmentation model that combines three mutually supportive methods: synonym replacement, deletion of person names, and random selection of person names. The suggested augmentation methods are tested on popular Arabic NER datasets, such as the news and X (formerly Twitter) corpora, and combined with the tree-based pipeline optimization tool (TPOT) to optimize the learning pipeline in an automated way. The experiment's outcomes indicate a steady increase in precision, recall, and F1-score across all entity types, especially in informal and low-resource text. Such results demonstrate the importance of well-conceptualized data augmentation for Arabic NER and help advance Arabic NLP research.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/28738/15534",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5810-5821"
+    },
+    {
+      "id": "openalex-W7240551504",
+      "doi": "10.11591/ijai.v15.i6.pp5788-5798",
+      "title": "Magnetic resonance imaging recommendation using electromyography and medical text on edge devices",
+      "title_zh": "",
+      "authors": [
+        "Prashant Ronad",
+        "Eshaan Mathur",
+        "Anirudh Suresh",
+        "Abhishek Manja Naik",
+        "Sudarshan Mahantesh Ullegaddi",
+        "Jayati Vachhani",
+        "Jyoti Shetty"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Machine Learning in Healthcare",
+        "Artificial Intelligence in Healthcare",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "Healthcare faces persistent challenges in managing unstructured clinical information, interpreting physiological signals, and ensuring timely diagnostic decisions, compounded by inconsistent medical terminology and limited diagnostic capabilities. This paper introduces a multimodal diagnostic system combining unstructured text and electromyography (EMG) signals to improve neurological condition detection, using two parallel inference models: a natural language processing (NLP) pipeline that extracts key symptoms via a bidirectional long short-term memory-conditional random field (BiLSTM-CRF) model, and a real-time biosignal analyzer. Experiments show the system’s robustness, achieving an area under the curve (AUC) of 0.99 for the EMG classifier, while the BiLSTM-CRF entity extractor combined with a graph-based SortPooling model achieved 76.35% classification accuracy and 76.10% F1-score. By leveraging textual and biosignal data within a unified, lightweight architecture, the system shows strong potential for scalable, edge-deployable, context-aware healthcare solutions, particularly where specialist access is limited. Unlike prior works focused mainly on disease classification, this study addresses the novel problem of automatically predicting the need for magnetic resonance imaging (MRI). Simultaneously identifying semantic symptom correlations and physiological patterns allows the framework to overcome the limitations of traditional unimodal systems while remaining deployable at edge.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5788-5798"
+    },
+    {
+      "id": "openalex-W7240562280",
+      "doi": "10.11591/ijai.v15.i6.pp5149-5158",
+      "title": "Artificial intelligence language processing issues: language and communication-based perspectives",
+      "title_zh": "",
+      "authors": [
+        "Mohammad Awad AlAfnan",
+        "Siti Fatimah MohdZuki"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "abstract": "Despite remarkable advancements in natural language processing (NLP), artificial intelligence (AI) models struggle to replicate the intricacies of human communication. The article identifies four critical dimensions of these challenges: linguistic nuance, contextual communication, linguistic diversity, and ethical implications. Employing a qualitative methodology, the study integrates insights from an extensive literature review, case studies of prominent AI systems (e.g., chat generative pre-trained transformer 4 (ChatGPT-4), Google Translate, and Siri), and expert interviews. Findings reveal that AI systems often misinterpret ambiguity, idiomatic expressions, and emotional undertones due to a lack of semantic understanding. Additionally, limited contextual awareness and underrepresentation of low-resource languages hinder the inclusivity and effectiveness of these technologies. Ethical concerns, including bias and the potential misuse of AI-generated content, further complicate their deployment in real-world applications. The discussion emphasizes the need for interdisciplinary approaches to address these challenges, combining technological innovation with linguistic and cultural insights. Recommendations include expanding training datasets to include diverse languages, integrating multimodal capabilities to improve contextual understanding, and implementing transparent, ethically guided practices. By addressing these limitations, AI systems can move closer to replicating human-like communication while fostering inclusivity and ethical accountability. This study underscores the critical role of collaborative and holistic strategies in advancing AI language processing technologies.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/31219/15477",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5149-5158"
+    },
+    {
+      "id": "openalex-W7240563155",
+      "doi": "10.11591/ijai.v15.i6.pp5822-5837",
+      "title": "Machine learning techniques for sentiment analysis classification: a comparative study",
+      "title_zh": "",
+      "authors": [
+        "Billal El Khattabi",
+        "Hicham Omara",
+        "Adnan Souri"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Topic Modeling",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "abstract": "With the exponential growth of online communication, there is an urgent need for robust tools to decode human sentiment in digital text. This research utilized the Sentiment140 dataset, capturing a wide range of real-world Twitter (now X) messages, both positive and negative. This study conducted a rigorous comparative evaluation of various algorithms, including traditional classifiers like naive Bayes (NB), support vector machine (SVM), and logistic regression (LR), alongside deep learning architectures such as convolutional neural networks (CNN), recurrent neural networks (RNN), long-short term memory (LSTM), and bidirectional long-short term memory (BiLSTM). To enhance representational quality, feature engineering was approached through unigram, bigram, term frequency-inverse document frequency (TF-IDF), and advanced embeddings like word to vector (Word2Vec) and global vectors for word representation (GloVe). The analysis revealed a clear leader: transformer-based models, with bidirectional encoder representations from transformers (BERT) achieving an impressive accuracy of 92.76%, surpassing both classical and deep architectures. Notably, hybrid approaches like NB-SVM-maximum entropy (ME) and robustly optimized BERT pretraining approach (RoBERTa)-LSTM also demonstrated competitive performance, underscoring the ongoing relevance of feature-driven and ensemble methods. This finding prompts essential reflection: while transformers excel in contextual understanding, the choice of feature representation and hybridization strategies remains critical for optimizing performance. Ultimately, this study highlights the transformative role of modern architectures in sentiment analysis while reinforcing the importance of methodological diversity in advancing natural language processing (NLP).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/30567/15535",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5822-5837"
+    },
+    {
+      "id": "openalex-W7240563732",
+      "doi": "10.5281/zenodo.24619472",
+      "title": "ARTIFICIAL INTELLIGENCE IN DRUG DISCOVERY AND DEVELOPMENT: RECENT ADVANCES, CHALLENGES, AND FUTURE PERSPECTIVES",
+      "title_zh": "",
+      "authors": [
+        "1*Mr. Aditya Gopal Rudarkar, 2Dr. Suraj P. Rajurkar, 3Mr. Tejas D. Kakad, 4Mr. Bhushan V. Pote, 5Ms. Samiksha V. Patil, 6Ms. Palak S. Shende"
+      ],
+      "year": 2026,
+      "venue": "World Journal of Pharmaceutical Research",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Artificial Intelligence in Healthcare and Education",
+        "Machine Learning in Materials Science"
+      ],
+      "abstract": "Artificial intelligence (AI) is emerging as a transformative technology in pharmaceutical research, particularly in drug discovery and development. Conventional drug discovery is a complex, time-consuming, and expensive process involving target identification, lead discovery, molecular optimization, preclinical studies, and clinical trials. AI-based approaches, including machine learning, deep learning, natural language processing, generative AI, and reinforcement learning, offer new opportunities to improve the efficiency and accuracy of these processes. AI supports the identification and validation of therapeutic targets, virtual screening, de novo molecular design, protein structure prediction, and the prediction of absorption, distribution, metabolism, excretion, and toxicity (ADMET) properties. Furthermore, AI can assist in drug repurposing, clinical trial optimization, patient recruitment, and the analysis of complex biological and clinical datasets. Recent developments, including AlphaFold and generative molecular design platforms, demonstrate the growing contribution of AI to pharmaceutical innovation. Despite these advances, several challenges remain, including data quality and availability, algorithmic bias, limited model interpretability, prediction accuracy, regulatory concerns, and the need for experimental validation. Integration of AI with precision medicine, automated laboratory systems, and interdisciplinary research may further enhance its future applications. This review highlights recent advances, major applications, advantages, existing challenges, and future perspectives of AI in drug discovery and development. Overall, AI has the potential to accelerate pharmaceutical research, reduce development costs, and support the development of safer and more effective medicines when combined with appropriate experimental and clinical validation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24619472"
+    },
+    {
+      "id": "openalex-W7240537515",
+      "doi": "10.5281/zenodo.24624364",
+      "title": "ARTIFICIAL INTELLIGENCE-ENABLED WEARABLE BIOSENSORS FOR CONTINUOUS HEALTH MONITORING AND EARLY DETECTION OF CARDIOVASCULAR AND METABOLIC DISORDERS",
+      "title_zh": "",
+      "authors": [
+        "Mohammad Jameel Alhusban Ghassan Jeries Hijazin*"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "Non-Invasive Vital Sign Monitoring",
+        "Advanced Sensor and Energy Harvesting Materials",
+        "Wireless Body Area Networks"
+      ],
+      "abstract": "Accessible, ongoing, and customized health-monitoring technologies are becoming more and more necessary due to the rising incidence of metabolic and cardiovascular diseases. Short-term physiological changes or early indicators of illness development may not be sufficiently captured by conventional clinical assessment, which frequently depends on measurements taken during planned checkups or hospital stays. By enabling the continuous or frequent assessment of physiological and biochemical data using devices integrated into watches, clothing, skin patches, and other body-interfaced platforms, wearable biosensors provide an alternate method. The capabilities of these devices have been extended beyond simple activity tracking to more thorough health assessment thanks to recent developments in flexible electronics, nanomaterials, microfluidics, wireless communication, and artificial intelligence (AI). With a focus on cardiovascular and metabolic health, this study examines the engineering principles and new uses of AI-enabled wearable biosensors. Major sensing methods are covered, such as temperature sensing, blood pressure monitoring, electrocardiography, photo plethysmography, and biochemical detection of glucose and other biomarkers. In order to support risk prediction, enable individualized monitoring, and uncover anomalous trends, the integration of machine learning with multimodal sensor data is also investigated. Despite their potential, wearable biosensors still face significant obstacles in the areas of clinical validation, data privacy, sensor stability, measurement accuracy, calibration, and integration into healthcare systems. A shift toward more proactive, customized, and decentralized healthcare may be aided by the ongoing development of trustworthy sensing platforms and clinically verified AI algorithms.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24624364"
+    },
+    {
+      "id": "openalex-W7240538585",
+      "doi": "10.11591/ijai.v15.i6.pp5031-5039",
+      "title": "Deep learning approaches for lip movement and gesture recognition in dialog generation: a comprehensive review",
+      "title_zh": "",
+      "authors": [
+        "Mohan Aradhya",
+        "Prashanth Keshavamurthy",
+        "Preethika Preethika"
+      ],
+      "year": 2026,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Hand Gesture Recognition Systems",
+        "Speech and Audio Processing",
+        "Speech and dialogue systems"
+      ],
+      "abstract": "This literature review explores recent advancements in lip movement and gesture recognition systems aimed at enhancing human-computer interaction (HCI) and dialog generation. Unlike existing surveys that focus on isolated modalities, this review systematically analyzes multimodal frameworks, including visual speech recognition, gesture-based interaction, emotion-aware systems, and hybrid convolutional neural network-recurrent neural network (CNN-RNN) architectures. Recent advances involving transformers, diffusion models, and neural radiance fields (NeRFs) are critically examined with respect to accuracy, real-time performance, and deployment feasibility. The review highlights methodological trends, comparative performance insights, and practical deployment challenges, particularly in signer independence, multilingual generalization, and edge-device constraints. By consolidating fragmented research directions into a unified analysis, this work identifies key research gaps and future pathways for building robust, inclusive, and real-world deployable dialog generation systems. This review reveals steady progression of gesture recognition and lip-reading systems with accuracy of (91% – 95%) to (98.76% – 99%) from traditional feature-based approaches to advanced deep learning frameworks.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijai.iaescore.com/index.php/IJAI/article/download/30458/15467",
+      "url": "https://doi.org/10.11591/ijai.v15.i6.pp5031-5039"
+    },
+    {
+      "id": "openalex-W7240554293",
+      "doi": "10.26803/ijlter.25.11.42",
+      "title": "At the Carrefour of Language and Mathematics: An Inquiry into Adult Offenders’ Language Practices in Mathematics Classrooms",
+      "title_zh": "",
+      "authors": [
+        "Smangele Xulu",
+        "Siphelele Mbatha"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Learning Teaching and Educational Research",
+      "field": "社会科学",
+      "topics": [
+        "Multilingual Education and Policy",
+        "Mathematics Education and Teaching Techniques",
+        "Second Language Learning and Teaching"
+      ],
+      "abstract": "Research on mathematics and language education has focused on children’s use of multimodality to make sense of mathematical content. Nevertheless, adult offenders’ language practices within correctional centre mathematics classrooms have received minimal scholarly attention. In this paper, we sought to unveil language practices as central organising frameworks for understanding the relationship between language and mathematics. We thereby probed into adult-offenders’ language practices in mathematics learning endeavours. The context of one selected correctional center classroom was brought into sharp focus. We employed a pragmatic paradigm and framed the study within a QUANT-QUAL explanatory sequential mixed-methods research design. We collected qualitative data through semi-structured interviews with 5 purposively sampled adult offenders. Quantitative data were collected through structured questionnaires with 25 randomly sampled adult offenders. Quantitative findings, which were inferred from the analysis of data through the paired samples t-test indicated that positive questionnaire scores were higher than negated questionnaire scores. The t-value of 7,276 unveiled the statistically significant difference between adult offenders’ questionnaire scores. This implied that most adult offenders use conversational language practices in making mathematical meaning. Qualitative data, which were analysed thematically through the Andragogic theory, identified adult offenders’ use of translanguaging as the prevalent language practice. Based on the findings, we argued that language and mathematics are synergized through a “spontaneous translanguaging symbiotic approach.” In our conclusion, we outlined the study's significance in advocating for offenders’ language liberation. We contended for the permeation of prison lingos in mathematics learning situations and andragogic practices.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.26803/ijlter.25.11.42"
     },
     {
       "id": "arxiv-2403.05530",
