@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-11-30T03:28:40.308956+00:00",
+    "updated_at": "2026-12-01T10:56:54.522913+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 6954
+    "count": 6964
   },
   "papers": [
     {
@@ -659,6 +659,34 @@
       "open_access": true,
       "pdf_url": "https://arxiv.org/pdf/2602.14167",
       "url": "http://arxiv.org/abs/2602.14167"
+    },
+    {
+      "id": "openalex-W7154456519",
+      "doi": "10.1515/iral-2026-0092",
+      "title": "A sequential explanatory mixed-methods study on the acceptance of a social robot for EFL speaking practice among Chinese primary school students: insights from the Computers Are Social Actors (CASA) paradigm",
+      "title_zh": "",
+      "authors": [
+        "Yiran Du",
+        "Huimin He",
+        "Chenghao Wang",
+        "Bin Zou",
+        "Yiran Du"
+      ],
+      "year": 2026,
+      "venue": "IRAL - International Review of Applied Linguistics in Language Teaching",
+      "field": "社会科学",
+      "topics": [
+        "Social Robot Interaction and HRI",
+        "EFL/ESL Teaching and Learning",
+        "AI in Service Interactions"
+      ],
+      "abstract": "This study investigates Chinese primary school students’ acceptance of a social robot for English-as-a-foreign-language (EFL) speaking practice through a sequential explanatory mixed-methods design. Integrating the Technology Acceptance Model (TAM) and the Computers Are Social Actors (CASA) paradigm, the research explores both functional and social factors influencing learners’ behavioural intention to use the robot. Quantitative data from 436 students were analysed using structural equation modelling, followed by qualitative interviews with twelve students to interpret the findings. Perceived enjoyment was the strongest direct predictor of behavioural intention, with ease of use also significant, while perceived warmth, anthropomorphism, and social presence were positively associated with enjoyment. Perceived intelligence predicted usefulness but not ease of use. The findings suggest that emotional and social engagement are central to young learners’ acceptance of educational robots, highlighting the importance of designing socially intelligent technologies that promote motivation and speaking confidence in EFL learning contexts.",
+      "abstract_zh": "",
+      "citations": 9,
+      "popularity": 40,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1515/iral-2026-0092"
     },
     {
       "id": "openalex-W4205478776",
@@ -1888,6 +1916,36 @@
       "open_access": true,
       "pdf_url": "https://openreview.net/pdf?id=c2XDHSfZt2",
       "url": "https://openreview.net/pdf?id=c2XDHSfZt2"
+    },
+    {
+      "id": "openalex-W4415239393",
+      "doi": "10.3389/fnins.2026.2029849",
+      "title": "Detecting reading-induced confusion using EEG and eye tracking",
+      "title_zh": "",
+      "authors": [
+        "Haojun Zhuang",
+        "Dünya Baradari",
+        "Nataliya Kosmyna",
+        "Arnav Balyan",
+        "Constanze Albrecht",
+        "Stephenie Chen",
+        "Pattie Maes"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Neuroscience",
+      "field": "Neuroscience",
+      "topics": [
+        "EEG and Brain-Computer Interfaces",
+        "Gaze Tracking and Assistive Technology",
+        "Reading and Literacy Development"
+      ],
+      "abstract": "Humans regularly engage with an overwhelming amount of information via text, whether reading articles, browsing social media, or interacting with chatbots. Confusion naturally arises when new information conflicts with or exceeds a reader's comprehension or prior knowledge, posing a challenge for learning. In this study, we present a multimodal investigation of reading-induced confusion using Electroencephalography (EEG) and eye tracking. We collected neural and gaze data from 11 participants as they read short paragraphs sampled from diverse, real-world sources. We examine temporally aligned word-level EEG and eyetracking signatures, and provide a detailed analysis of the neural and behavioral correlates of confusion during naturalistic reading. Using machine learning, we show that multimodal (EEG + eye tracking) models improve classification accuracy by 4%–22% over unimodal baselines, reaching an average weighted participant accuracy of 77.3% and a best accuracy of 89.6%. Our results highlight the dominance of the brain's temporal regions in these neural signatures of confusion, suggesting avenues for wearable, low-electrode brain-computer interfaces (BCI) for real-time monitoring. These findings lay the foundation for developing adaptive systems that dynamically detect and respond to user confusion, with potential applications in personalized learning, human-computer interaction, and accessibility.",
+      "abstract_zh": "",
+      "citations": 3,
+      "popularity": 31,
+      "open_access": true,
+      "pdf_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2029849/pdf",
+      "url": "https://doi.org/10.3389/fnins.2026.2029849"
     },
     {
       "id": "openalex-W7203974200",
@@ -5661,6 +5719,41 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1038/s41467-026-79776-z"
+    },
+    {
+      "id": "openalex-W4408515208",
+      "doi": "10.1093/gpbjnl/qzag114",
+      "title": "COMRADE: Hybrid Machine Learning Using Biophysicochemical Insights for Protein–Ligand Interaction Discovery",
+      "title_zh": "",
+      "authors": [
+        "Achal Ajeet Rayakar",
+        "Chaitanya Kumar Jaladanki",
+        "Qunxiang Ong",
+        "Bin Tan",
+        "Junjun Chen",
+        "Alicia Qian Ler Tan",
+        "Ler Ting Rachel Lim",
+        "Navita Kohaal",
+        "Yu Chen",
+        "Jun Wang",
+        "Weiping Han",
+        "Jiancheng Hu"
+      ],
+      "year": 2026,
+      "venue": "Genomics Proteomics & Bioinformatics",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Protein Degradation and Inhibitors",
+        "Machine Learning in Bioinformatics"
+      ],
+      "abstract": "Improving in silico compound-protein interaction (CPI) predictability is critical for productive drug discovery. Current deep learning approaches largely rely on end-to-end models trained on limited labeled CPI datasets, overlooking the representational power of large-scale biochemical foundation models. We present the Contrastive Multirepresentation Accelerated Docking Engine (COMRADE), a hybrid virtual screening framework that accelerates docking by triaging compounds using Contrastive Embedding-Screen (CE-Screen). CE-Screen leverages seven high-dimensional pretrained representations - including those from protein language models and molecular transformers, along with an original physics-based interaction potential encoding - for rapid first-pass screening ∼ 100× faster than docking. Its contrastive compression neural network maps these inputs onto a single compact, discriminative representation optimized for CPI prediction via a lightweight ensemble classifier. CE-Screen markedly outperforms state-of-the-art end-to-end models on retrospective benchmarks and is successfully used to triage ∼ 10.8 million compounds against five targets, yielding hits for each one - including a new scaffold for the branched-chain ketoacid dehydrogenase kinase, an understudied yet high-value target in metabolic disease and oncology. COMRADE can be accessed at https://ngdc.cncb.ac.cn/biocode/tool/BT008159. Three-panel, left-to-right workflow for the Contrastive Multirepresentation Accelerated Docking Engine (COMRADE). The left panel shows multimodal inputs comprising the three-dimensional surface structure and amino-acid sequence of a protein target, together with a compound represented by its Simplified Molecular Input Line Entry System (SMILES) string. The center panel shows the Contrastive Embedding-Screen (CE-Screen), a machine-learning (ML) method which combines seven pretrained, descriptor-based, and physics-based feature sets representing the target, compound, and their interaction potential. A residual contrastive neural network compresses the combined features, after which an Extra Trees ensemble assigns compound-protein interaction scores for rapid library triage. The highest-scoring compounds proceed to molecular docking for detailed pose analysis. The right panel summarizes retrospective and prospective evaluation. The colored feature representations and miniature plots are schematic: colours distinguish illustrative components, and bar heights and curves do not represent quantitative measurements. These schematic elements have no numerical scales or units. Retrospective evaluation of approximately one million protein-compound pairs compares CE-Screen with five machine-learning methods, indicating stronger early ligand enrichment and assessing performance across protein families. Prospective evaluation screens approximately 10.8 million compounds against five protein targets, followed by docking and experimental testing. Overall, COMRADE uses rapid hybrid machine learning to focus computationally intensive docking and experimental validation on a substantially smaller set of candidate compounds.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1093/gpbjnl/qzag114"
     },
     {
       "id": "openalex-W7117973916",
@@ -128401,7 +128494,7 @@
         "Customer Service Quality and Loyalty",
         "Technology Adoption and User Behaviour"
       ],
-      "abstract": "Integrating robotic servers in Saudi Arabia's rapidly evolving hospitality sector presents a paradoxical challenge: while robotic assis⁠tance enhanc⁠es operat⁠ional efficiency and add⁠s e⁠xperiential nove⁠lty, its impac⁠t on customer satisfaction and electronic word-of-mouth (eWOM) remains⁠ complex and underexplore⁠d. Anchored in the Stimulus-O⁠rganism-Respon⁠se (S-O-R), Expectation Confirmation Theory (⁠ECT), and Technolo⁠gy Acceptance Model (TAM) framework, this study investigates the mediating impact of perceived novelty (P⁠N) and⁠ perceived efficiency (PE) on the relationship between the use of robo⁠tic assistance (URA) and customer satisfacti⁠on (CS), subsequently influencing eWOM. Addition⁠ally, it examines the moderating role of service context (SC)⁠ on the satisfaction-eWOM linkage wit⁠hin Saudi cu⁠ltural settings. Data were c⁠ollecte⁠d from 348 restaurant customer⁠s across Jeddah, Riyadh, and Madinah wh⁠o experience⁠d robotic service encounters and analyzed using partial least s⁠quares structural equ⁠ation modeling (PLS-SEM).⁠ The findings confirm that URA⁠ significantly enhances both PN and PE, with efficiency showing a stronger mediating effect on customer outcomes. Service context significantly moderates the CS-eWOM relationship, highlighting th⁠e i⁠mportance of cultural and⁠ environmental factors. The results provide actionable insights for restaurant managers to deploy robotic assistance strategically by balancing te⁠chnological functionality with cu lturally resonant service de⁠sign, optimi⁠zing⁠ customer satisfaction an⁠d fostering positive el⁠ectronic advocacy⁠ in the Saudi Arabian hospit⁠ality market. The study distinguishes the experiential appeal of robotic novelty from the functional contribution of service efficiency and examines their sequential indirect associations with electronic word-of-mouth through satisfaction. The analysis focuses on restaurant customers with first-hand experience with robotic service in three Saudi cities, allowing the model to be examined in an emerging, technology-enabled dining context. By assessing these pathways alongside the conditional role of service context, the study clarifies how customer evaluations of robotic assistance relate to post-encounter communication.",
+      "abstract": "Integrating robotic servers in Saudi Arabia's rapidly evolving hospitality sector presents a paradoxical challenge: while robotic assistance enhances operational efficiency and adds experiential novelty, its impact on customer satisfaction and electronic word-of-mouth (eWOM) remains complex and underexplored. Anchored in the Stimulus-Organism-Response (S-O-R), Expectation Confirmation Theory (ECT), and Technology Acceptance Model (TAM) framework, this study investigates the mediating impact of perceived novelty (PN) and perceived efficiency (PE) on the relationship between the use of robotic assistance (URA) and customer satisfaction (CS), subsequently influencing eWOM. Additionally, it examines the moderating role of service context (SC) on the satisfaction-eWOM linkage within Saudi cultural settings. Data were collected from 348 restaurant customers across Jeddah, Riyadh, and Madinah who experienced robotic service encounters and analyzed using partial least squares structural equation modeling (PLS-SEM). The findings confirm that URA significantly enhances both PN and PE, with efficiency showing a stronger mediating effect on customer outcomes. Service context significantly moderates the CS-eWOM relationship, highlighting the importance of cultural and environmental factors. The results provide actionable insights for restaurant managers to deploy robotic assistance strategically by balancing technological functionality with cu lturally resonant service design, optimizing customer satisfaction and fostering positive electronic advocacy in the Saudi Arabian hospitality market. The study distinguishes the experiential appeal of robotic novelty from the functional contribution of service efficiency and examines their sequential indirect associations with electronic word-of-mouth through satisfaction. The analysis focuses on restaurant customers with first-hand experience with robotic service in three Saudi cities, allowing the model to be examined in an emerging, technology-enabled dining context. By assessing these pathways alongside the conditional role of service context, the study clarifies how customer evaluations of robotic assistance relate to post-encounter communication.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -179323,7 +179416,7 @@
       "title": "Comparative analysis of prakruti using photoplethysmography and facial aspects",
       "title_zh": "",
       "authors": [
-        "Suguna Guttoor Chickaramanna",
+        "Suguna G. Chickaramanna",
         "S. T. Veerabhadrappa",
         "C. N. Prabhavathi",
         "Sheela Seenapanahalli Nanjundaiah"
@@ -179758,6 +179851,181 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.26803/ijlter.25.11.42"
+    },
+    {
+      "id": "openalex-W7241612572",
+      "doi": "10.1007/978-3-032-39685-3_24",
+      "title": "Exploring the Relationship Between Perceived Geographic Authenticity and Streetscape Features Using Machine Learning",
+      "title_zh": "",
+      "authors": [
+        "Zixi Zhang",
+        "Wenjing Li",
+        "Waishan Qiu"
+      ],
+      "year": 2026,
+      "venue": "Communications in computer and information science",
+      "field": "社会科学",
+      "topics": [
+        "Urban Design and Spatial Analysis",
+        "Place Attachment and Urban Studies",
+        "Urban Development and Cultural Heritage"
+      ],
+      "abstract": "In the context of globalization and cultural hybridization, immigrant communities significantly shape how streets are perceived. While existing research has utilized machine learning to create quantitative models that link subjective perceptions to street features, a quantitative correlation between geographic authenticity perception and streetscape visual features remains unexplored, highlighting a critical research gap. This research presents a framework to measure geographic authenticity perception by integrating large-scale Street View Images (SVIs) with crowdsourcing, machine learning, and computer vision. The Chinatowns of New York City, as the most prominent immigrant communities, serve as a case study. Using a crowdsourcing survey platform and TrueSkill algorithm, five geographic authenticity perception scores associated with Chinatown were collected from SVIs (sense of Chinatown, sense of Cantonese, sense of China, sense of Asia, and sense of East) along with eleven mainstream streetscape quality perception scores (e.g., attractive, comfortable). Computer vision models were employed to extract key visual features from SVIs, and multiple machine learning algorithms modeled the relationship between each perception score and features. The correlation between geographic authenticity perceptions and mainstream streetscape quality perceptions was also explored. The results indicate that eight out of twenty street visual features significantly correlate with five geographical authenticity perceptions of Chinatown, with varying impacts on each perception, and perceptions of mainstream streetscape quality exhibit different correlations with the five perceptions of geographical authenticity. This study extends existing street perception categories to include geographic authenticity perception related to cultural attributes, providing inspiration for establishing geographic authenticity perception indicators for immigrant communities across various countries and cultures.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-39685-3_24.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-39685-3_24"
+    },
+    {
+      "id": "openalex-W7241617523",
+      "doi": "10.1007/978-3-032-39685-3_20",
+      "title": "Heterogeneity in Travel Preferences Between Residents and Tourists: Evidence from Social Media and Street View Imagery",
+      "title_zh": "",
+      "authors": [
+        "Zhixian Li",
+        "Sisi Zlatanova"
+      ],
+      "year": 2026,
+      "venue": "Communications in computer and information science",
+      "field": "社会科学",
+      "topics": [
+        "Diverse Aspects of Tourism Research",
+        "Urban Design and Spatial Analysis",
+        "Urbanism, Landscape, and Tourism Studies"
+      ],
+      "abstract": "Understanding the heterogeneity of travel preferences between residents and tourists is essential for the sustainable development of tourist cities. However, this heterogeneity remains insufficiently explored, with many previous studies relying primarily on subjective evaluations. This study utilised social media data, natural language processing (NLP) and computer vision (CV) to explore differences in environmental emotional responses between residents and tourists. Specifically, geolocated social media data from Nanjing, China, were collected, and users were classified as either residents or tourists based on their posting behaviour. Based on the geographical location information of the posts, corresponding street view imagery (SVI) was crawled from the Baidu Maps API, and a segmentation network (SegNet) was used to segment these images into common object categories. Then, a bidirectional long short-term memory (BiLSTM) model was developed to extract sentiment from the text content of posts and analyse differences in environmental preferences between the two groups. The results revealed that natural features of the environment were positively associated with sentiment in both residents and tourists, while environmental enclosure was negatively associated with sentiment for both groups. Moreover, environmental imageability exhibited a significant positive correlation with tourists’ sentiment, but no significant effect was observed for residents. These findings contribute to a deeper understanding of human–environment interactions and offer data-driven insights to inform the sustainable planning of future tourist cities.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-39685-3_20.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-39685-3_20"
+    },
+    {
+      "id": "openalex-W7241083103",
+      "doi": "",
+      "title": "Low-Power Transformer Accelerators for Efficient Edge AI in 18nm FD-SOI CMOS",
+      "title_zh": "",
+      "authors": [
+        "Joaquin Cornejo Jimenez"
+      ],
+      "year": 2026,
+      "venue": "HAL",
+      "field": "工程学",
+      "topics": [
+        "Low-power high-performance VLSI design",
+        "Advanced Neural Network Applications",
+        "Advanced Memory and Neural Computing"
+      ],
+      "abstract": "The implementation of artificial intelligence (AI) applications in edge devices demands efficient, low-latency, and power-conscious computing solutions. Transformers, a powerful deep learning architecture originally developed for natural language processing, have demonstrated remarkable versatility and accuracy across various AI domains. However, their substantial computational and memory requirements pose significant challenges for deployment on resource-constrained edge hardware. This thesis explores the design, optimization, and implementation of Transformer models, architected around Flash Attention Mechanism, directly on chip to enable AI inference at the edge. We investigate hardware-aware model compression techniques, quantization strategies, and custom number representations, all tailored to edge devices constraints. Based on this preliminary study, a dataflow-driven, Fused Kernel Flash Attention accelerator, capitalizing on data-level parallelism and memory-hierarchy optimizations, was proposed. This co-processor exploits the Addressable MAC Array (AMA), a custom alternative to Systolic array matrix multiplication operators, better suited for Flash Attention partitioned sub-matrix operations. AMA demonstrates 3x lower latency, achieving a 2.15x energy reduction along with a 6 to 13% area reduction compared to conventional Systolic architectures. The accelerator was embedded in a RISCV SoC, implemented in STMicroelectronics’ 18nm FD-SOI CMOS technology, which targets best-in-class energy-efficiency for embedded applications. It includes a RISCV CPU for non-linearity, control and data conversion. The accelerator and CPU direct address mapping association reduces bus transfers by a factor of 5 compared to a general-purpose system, a dual synthesized register bank is used to enable accelerator parallel loading and computation. The circuit operates at an average of 3 mW, measured on 24 dies. The chip achieves 20 mJ/inference and 248 mJ/inference for BERT-Mini for general language representations and DETR on object detection, respectively. The proposed solution is benchmarked against similar AI accelerators to demonstrate its low-power characteristics; enabling efficient, low-power deployment of conventionally power-hungry systems on the edge.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://hal.science/tel-05885175"
+    },
+    {
+      "id": "openalex-W7241626779",
+      "doi": "10.1515/jwl-2025-0066",
+      "title": "The stylistics of enchantment: finding wonder and awe in the discourse of rewilding",
+      "title_zh": "",
+      "authors": [
+        "Emile Bellewes"
+      ],
+      "year": 2026,
+      "venue": "Journal of World Languages",
+      "field": "社会科学",
+      "topics": [
+        "Discourse Analysis in Language Studies",
+        "Ecocriticism and Environmental Literature",
+        "Linguistics and Discourse Analysis"
+      ],
+      "abstract": "This study draws on systemic functional linguistics and domain theory from an ecostylistic perspective to investigate how the language of enchantment is manifested in two examples of new nature writing on rewilding, taken from George Monbiot’s Feral: Rewilding the Land, the Sea, and Human Life and Benedict MacDonald’s Cornerstones: Wild Forces That Can Change Our World. The concept of enchantment has been associated with the development of a range of positive ethical orientations towards the natural world and, for some theorists, language can play a major role in re-enchanting our relationship with nature. The study found that, in memoir sections, the authors employ a range of grammatical and lexical resources to construct moments of literary enchantment. Specifically, past-participle relational clauses, grammatical and lexical metaphors, but also ergativity, were used to foreground rewilding landscapes as agential realms of mysterious actors and hidden forces. In addition, the backgrounding of organisms within phrases, together with the use of metonymy, presents them as elusive entities that remain just beyond reach. Furthermore, lexical metaphor and circumstantial and transformative processes emphasise the intricate details of the writers’ perceptions of natural entities. Overall, the language of enchantment was often chosen over the use of explanation, categorisation, or the features of an objective or scientific register.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1515/jwl-2025-0066"
+    },
+    {
+      "id": "openalex-W7241659902",
+      "doi": "10.24113/kg0vnh79",
+      "title": "Task-Based Digital Storytelling Curriculum for Developing ESL Speaking Fluency and Classroom Confidence among College-Level Learners",
+      "title_zh": "",
+      "authors": [
+        "R. Senthilkumar"
+      ],
+      "year": 2026,
+      "venue": "SMART MOVES JOURNAL IJELLH",
+      "field": "社会科学",
+      "topics": [
+        "Digital Storytelling and Education",
+        "EFL/ESL Teaching and Learning",
+        "English Language Learning and Teaching"
+      ],
+      "abstract": "This study investigates the pedagogical efficacy of a six-week Task-Based Digital Storytelling (TBDS) curriculum designed to enhance oral fluency and classroom speaking confidence among first-year undergraduate English as a Second Language (ESL) learners in an Indian tertiary context. Traditional higher education English classrooms frequently prioritize teacher-fronted lectures and discrete grammar instruction, resulting in a persistent gap between students’ passive linguistic competence and active communicative performance. Grounded in Task-Based Language Teaching (TBLT), situated learning, and multimodal composition principles, the intervention comprised twelve instructional sessions structured around a recursive three-stage task cycle: Pre-Task Scaffolding, Task Cycle (Production and Rehearsal), and Post-Task Reflection and Feedback. Progressing systematically from low-stakes personal narratives to semi-formal academic and social advocacy, the curriculum utilized accessible digital tools—including presentation slide decks and smartphone voice recorders—to lower affective filters and promote self-regulated oral rehearsal. Using a quasi-experimental pre-test/post-test framework incorporating standardized speaking assessments, classroom confidence surveys, and learner reflections, the framework outlines measurable gains in speech rate, lexical diversity, phonological clarity, and communicative self-efficacy. The findings demonstrate that integrating structured digital storytelling into tertiary ESL curricula offers a scalable, low-cost pathway for transforming hesitant learners into autonomous, confident speakers.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.24113/kg0vnh79"
+    },
+    {
+      "id": "openalex-W7167507116",
+      "doi": "10.1016/j.ssaho.2026.104065",
+      "title": "When drawing and metaphor are read together: A cross-modal typology for research with young EFL learners",
+      "title_zh": "",
+      "authors": [
+        "Rafista Deviyanti",
+        "Marianne Nikolov"
+      ],
+      "year": 2026,
+      "venue": "Social Sciences & Humanities Open",
+      "field": "社会科学",
+      "topics": [
+        "Participatory Visual Research Methods",
+        "Educational Research and Methods",
+        "EFL/ESL Teaching and Learning"
+      ],
+      "abstract": "Qualitative research with young learners increasingly uses multimodal elicitation, yet the analytical relationship between modes remains underdeveloped. Existing studies tend to treat one mode as primary and the other as illustrative, or to read agreement between modes as confirmation and disagreement as noise. Drawing on a study with 112 Indonesian children (ages 10–12) reflecting on their experience of learning English, this article proposes a four-pattern typology for cross-modal analysis, comprising complementary, amplifying, divergent, and undetermined integration. Each pattern names a kind of analytical work that becomes possible when drawing and metaphor data are coded in separate stages and then read against each other. The relationship between the modes is treated as a source of meaning rather than scored for agreement. The framework gives Richardson's (2000) notion of crystallization a procedural form. Developed here for drawings and metaphors, it may also offer a heuristic that future research could explore with other method combinations.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1016/j.ssaho.2026.104065"
+    },
+    {
+      "id": "openalex-W7212222244",
+      "doi": "10.2196/99764",
+      "title": "Diagnostic Performance of Deep Learning Algorithms for Gastric Cancer: Systematic Review and Meta-Analysis",
+      "title_zh": "",
+      "authors": [
+        "Sung Un Kim",
+        "Yul Hee Lee",
+        "Jun Won Chung",
+        "Seon Heui Lee"
+      ],
+      "year": 2026,
+      "venue": "Journal of Medical Internet Research",
+      "field": "计算机科学",
+      "topics": [
+        "AI in cancer detection",
+        "Gastric Cancer Management and Outcomes",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "Background Despite advances in multimodal treatment strategies, the prognosis of patients with advanced gastric cancer (GC) remains poor, with markedly reduced 5-year survival rates compared with cases detected at an early stage. Deep learning (DL)–based AI is emerging as a promising auxiliary tool. Objective This study conducted a systematic review and meta-analysis to evaluate the GC diagnostic performance of DL models using endoscopic images. Methods Literature was retrieved from 5 databases, MEDLINE, Embase, Cochrane Library, IEEE, and Web of Science, according to the PRISMA-DTA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses of Diagnostic Test Accuracy) guidelines. Data were extracted relative to GC diagnostic performance from DL models using endoscopic images. Diagnostic performance was synthesized using bivariate and hierarchical summary receiver operating characteristic (HSROC) models. Results In total, 50 studies were included in the systematic review, of which 19 studies contributed data to the quantitative meta-analysis. The meta-analysis showed that the pooled sensitivity of the DL model was 0.958 (95% CI 0.927‐0.977) and the pooled specificity was 0.959 (95% CI 0.922‐0.979). The diagnostic odds ratio was 423.191, and the area under the HSROC curve was 0.983, indicating very high diagnostic performance. Conclusions DL-based AI models showed excellent accuracy and discrimination in GC diagnosis using endoscopic images, with high clinical applicability. AI contributes to reducing lesion omission rates and interobserver variability by playing an auxiliary role rather than by replacing the judgment of an endoscopic specialist. However, given the retrospective nature of the reviewed studies, further validation using large-scale prospective studies is warranted before clinical application.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/99764"
     },
     {
       "id": "arxiv-2403.05530",
