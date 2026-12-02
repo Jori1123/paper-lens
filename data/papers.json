@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-01T10:56:54.522913+00:00",
+    "updated_at": "2026-12-02T17:28:05.217799+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 6964
+    "count": 6995
   },
   "papers": [
     {
@@ -103,6 +103,28 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3829339.3847866"
+    },
+    {
+      "id": "openalex-W7241962874",
+      "doi": "10.56726/irjmets49059",
+      "title": "LEVERAGING ARTIFICIAL INTELLIGENCE AND DATA ANALYTICS FOR ENHANCING MUSEUM EXPERIENCES: EXPLORING HISTORICAL NARRATIVES, VISITOR ENGAGEMENT, AND DIGITAL TRANSFORMATION IN THE AGE OF INNOVATION",
+      "title_zh": "",
+      "authors": [],
+      "year": 2026,
+      "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+      "field": "社会科学",
+      "topics": [
+        "Museums and Cultural Heritage",
+        "Art, Technology, and Culture",
+        "Libraries and Information Services"
+      ],
+      "abstract": "In the digital era, technology is changing various industries, and museums are no exception. As cultural institutions adapt to the evolving technological landscape, artificial intelligence (AI) and data analytics are emerging as powerful tools to reshape how museums operate, engage visitors, and preserve historical heritage. The integration of AI-driven systems, such as personalized recommendations, virtual assistants, and interactive exhibits, offers a more engaging and tailored experience for museum-goers. These innovations bridge the gap between traditional curation and modern expectations of interactivity and customization. Moreover, data analytics provides invaluable insights into visitor behaviour, enabling museums to optimize exhibition design, crowd management, and resource allocation. Predictive analytics can forecast attendance trends and identify emerging topics of interest, ensuring that museums remain relevant and responsive to public demands. AI technologies also play a critical role in historical preservation, facilitating the digitization and reconstruction of fragile artifacts, as well as enhancing the interpretation of historical texts through natural language processing (NLP). The fusion of AI with virtual and augmented reality (VR/AR) further transforms the visitor experience, allowing immersive, 3D exploration of historical events, artifacts, and narratives. As AI continues to evolve, museums can leverage its potential to not only enhance visitor engagement but also to generate data-driven insights that inform curation and operational decisions. However, the adoption of these technologies raises ethical considerations, particularly around data privacy, accessibility, and bias. This paper explores the transformative impact of AI and data analytics on museums, highlighting both the opportunities and challenges they present in the context of cultural preservation and education.",
+      "abstract_zh": "",
+      "citations": 47,
+      "popularity": 55,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.56726/irjmets49059",
+      "url": "https://doi.org/10.56726/irjmets49059"
     },
     {
       "id": "openalex-W7164026271",
@@ -659,6 +681,32 @@
       "open_access": true,
       "pdf_url": "https://arxiv.org/pdf/2602.14167",
       "url": "http://arxiv.org/abs/2602.14167"
+    },
+    {
+      "id": "openalex-W7163997984",
+      "doi": "10.1145/3801927.3858649",
+      "title": "Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer",
+      "title_zh": "",
+      "authors": [
+        "Sanghoon Lee",
+        "Jiyeong Chae",
+        "Kyung‐Joon Park"
+      ],
+      "year": 2026,
+      "venue": "International Middleware Conference",
+      "field": "机器人学",
+      "topics": [
+        "Robotics and Automated Systems",
+        "Advanced Software Engineering Methodologies",
+        "Real-Time Systems Scheduling"
+      ],
+      "abstract": "Robot middleware faces a new role in the era of Physical AI. Learned policies, planners, and vision-language-action (VLA) models now enter deployed robots as causal participants on the control path, but the layer that integrates them with timing, scheduling, and network guarantees has not been named. Recent language-agent work has begun to name this layer, the harness, the external system that mediates tools, manages state, bounds resources, and records execution. This paper proposes that robot middleware is that harness. A Physical AI harness must mediate at control, computing, and communication simultaneously, because a learned policy's output crosses all three. Its commands shift the controller's trajectory, its inference time shifts the executor's schedule, and its message payload shifts the link bandwidth. Robot middleware is the one robot-stack layer with mediating abstractions over all three at once, so it is best positioned to compose their enforcement. What it lacks is the enforcement mechanism for an AI model. We name this missing enforcement as three functions a Physical AI harness must host. Projection gates each output at emission, Isolation bounds the model's execution and transmission slot, and Transfer falls back to a verified baseline when checks fail. Robot middleware then becomes the layer that holds an AI model to its declared output region, inference budget, and operating regime. We sketch this as a ROS 2 Harness Profile, a deployment artifact that carries the declarations for the middleware to enforce across ROS 2, DDS, and Zenoh. A Nav2 case study over two DDS backends shows a first implementation of the three mechanisms, above the transport, keeping late commands away from the base and handing control to a classical fallback.",
+      "abstract_zh": "",
+      "citations": 10,
+      "popularity": 41,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3801927.3858649"
     },
     {
       "id": "openalex-W7154456519",
@@ -1531,6 +1579,30 @@
       "url": "https://doi.org/10.1186/s13073-026-01829-1"
     },
     {
+      "id": "openalex-W7164203944",
+      "doi": "10.17613/g7mbr-1s626",
+      "title": "The Role of Generative Artificial Intelligence in Korean Language Learning: Applications, Challenges, and Instructional Strategies",
+      "title_zh": "",
+      "authors": [
+        "Yundong Wu"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "EFL/ESL Teaching and Learning",
+        "Mobile Learning in Education"
+      ],
+      "abstract": "This conceptual narrative review examines the role of generative artificial intelligence (AI) in Korean language learning. The paper synthesizes recent scholarship on AI-assisted language learning, Korean language education, technology acceptance, and educational ethics to develop an analytical framework for responsible classroom use. The review focuses on four dimensions: Korean language skills, Korean-specific linguistic and cultural features, instructional design, and governance risks. The analysis suggests that generative AI can support listening, speaking, reading, and writing when tasks are explicitly designed around Korean phonology, morphology, pragmatics, and learner purposes such as TOPIK preparation, study abroad, employment, and popular-culture engagement. It also identifies challenges in cultural-pragmatic accuracy, hallucinated expressions, assessment validity, data privacy, unequal access, teacher readiness, and learner dependency. The paper concludes that generative AI should function as a mediated learning resource rather than a substitute for teachers, learner judgment, or culturally grounded interaction.",
+      "abstract_zh": "",
+      "citations": 4,
+      "popularity": 33,
+      "open_access": true,
+      "url": "https://pub.respai.de/articles/1-2/5ywu.html",
+      "pdf_url": "https://pub.respai.de/articles/1-2/is2-5.pdf"
+    },
+    {
       "id": "openalex-W4366303919",
       "doi": "10.13140/rg.2.2.13759.27048",
       "title": "Antcar: Simple Route Following Task with Ants-Inspired Vision and Neural Model",
@@ -1624,30 +1696,6 @@
       "open_access": true,
       "pdf_url": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTA4MjEyL2VsaWZlLTEwODIxMi12MS5wZGY_Y2Fub25pY2FsVXJpPWh0dHBzOi8vZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTA4MjEy/elife-108212-v1.pdf?_hash=kuT%2F7VkIYZzpYRG3nLEoVuDggQUD5n6UieVyshex5Fw%3D",
       "url": "https://doi.org/10.7554/elife.108212.4"
-    },
-    {
-      "id": "openalex-W7164203944",
-      "doi": "10.17613/g7mbr-1s626",
-      "title": "The Role of Generative Artificial Intelligence in Korean Language Learning: Applications, Challenges, and Instructional Strategies",
-      "title_zh": "",
-      "authors": [
-        "Yundong Wu"
-      ],
-      "year": 2026,
-      "venue": "OpenAlex",
-      "field": "人工智能",
-      "topics": [
-        "Artificial Intelligence in Education",
-        "EFL/ESL Teaching and Learning",
-        "Mobile Learning in Education"
-      ],
-      "abstract": "This conceptual narrative review examines the role of generative artificial intelligence (AI) in Korean language learning. The paper synthesizes recent scholarship on AI-assisted language learning, Korean language education, technology acceptance, and educational ethics to develop an analytical framework for responsible classroom use. The review focuses on four dimensions: Korean language skills, Korean-specific linguistic and cultural features, instructional design, and governance risks. The analysis suggests that generative AI can support listening, speaking, reading, and writing when tasks are explicitly designed around Korean phonology, morphology, pragmatics, and learner purposes such as TOPIK preparation, study abroad, employment, and popular-culture engagement. It also identifies challenges in cultural-pragmatic accuracy, hallucinated expressions, assessment validity, data privacy, unequal access, teacher readiness, and learner dependency. The paper concludes that generative AI should function as a mediated learning resource rather than a substitute for teachers, learner judgment, or culturally grounded interaction.",
-      "abstract_zh": "",
-      "citations": 3,
-      "popularity": 31,
-      "open_access": true,
-      "url": "https://pub.respai.de/articles/1-2/5ywu.html",
-      "pdf_url": "https://pub.respai.de/articles/1-2/is2-5.pdf"
     },
     {
       "id": "openalex-W7161175808",
@@ -2811,6 +2859,59 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3829339.3847851"
+    },
+    {
+      "id": "openalex-W7164128033",
+      "doi": "10.1145/3801927.3858647",
+      "title": "ros2probe: Non-intrusive, Kernel-selective Observability for Robot Operating System 2 Middleware",
+      "title_zh": "",
+      "authors": [
+        "Jisang Yu",
+        "Sanghoon Lee",
+        "Yeonwoo Choi",
+        "Kyung‐Joon Park"
+      ],
+      "year": 2026,
+      "venue": "International Middleware Conference",
+      "field": "机器人学",
+      "topics": [
+        "Robotics and Automated Systems",
+        "Software System Performance and Reliability",
+        "Parallel Computing and Optimization Techniques"
+      ],
+      "abstract": "Robot Operating System 2 (ROS 2), the de facto standard middleware framework for robots, runs each robot as a graph of nodes communicating over the Data Distribution Service (DDS), a publish/subscribe substrate. Observing this inter-node communication in real time is essential to robot development, yet observing it has a price. A tool can receive data only by joining the DDS domain as a subscriber that discovery has matched to the publisher, so the act of observing folds the tool into the system it measures and perturbs it. We define this protocol-inherent perturbation as the observer's probe effect. It inflates the discovery plane, adds deserialization cost on the observer, makes the loss it reports diverge from what the subscriber actually received, and near saturation displaces the subscriber's own messages. The only existing escape, capturing all wire traffic passively, discards the ROS 2 message semantics and scales with total traffic, not with what is observed. We present ros2probe, a non-intrusive observation framework that removes the probe effect. It reconstructs the full ROS 2 communication state from the domain's discovery packets at no bandwidth cost, then drives an in-kernel filter restricted to the topics the user asks for, lifting only those packets at minimal cost and observing the messages the real subscriber receives. Its interfaces and recordings match the standard ROS 2 tools. Across three hardware platforms (laptop, Jetson, and Raspberry Pi), two DDS implementations, and seven robot-operation workloads, ros2probe holds the discovery graph within 0.5% of an unobserved system, whereas domain-joining tools inflate discovery up to 2.6× and drop 38.5% of the subscriber's messages at saturation while ros2probe drops none. It reports loss with a recall of 1.0, cuts observer CPU and memory by up to 7× and 28×, and stays practical on the embedded robots where existing tools overload the system.",
+      "abstract_zh": "",
+      "citations": 2,
+      "popularity": 29,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3801927.3858647"
+    },
+    {
+      "id": "openalex-W7161690067",
+      "doi": "10.1080/17501229.2026.2763681",
+      "title": "AI slop or AI enhancement? Student perceptions of AI-generated media for an English for Academic Purposes course",
+      "title_zh": "",
+      "authors": [
+        "David James Woo",
+        "Deliang Wang",
+        "Kai Guo"
+      ],
+      "year": 2026,
+      "venue": "Innovation in Language Learning and Teaching",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "English Language Learning and Teaching",
+        "Educational Technology and Pedagogy"
+      ],
+      "abstract": "Artificial intelligence (AI) retrieval-augmented generation (RAG) tools now enable educators to transform course materials into diverse multimedia at scale. However, it remains unclear whether such AI-generated content functions as a pedagogical scaffold or AI slop: high volume, low quality material. This innovative practice paper reports on the development, implementation, and evaluation of teacher-prompted, AI-generated supplemental materials in an English for Academic Purposes (EAP) course at a Hong Kong Community College. Using primarily Google Notebook LM, the instructor generated videos, podcasts, infographics, and individualized feedback reports from course materials and student work for 106 English as a Foreign Language learners. An explanatory sequential mixed-methods design comprising a survey, semi-structured interviews, and correlation analysis with academic scores was employed to examine students' preferences, perceptions, and learning outcomes. Findings are framed through the Technology Acceptance Model and Cognitive Load Theory. Students rated the materials highly for perceived usefulness and ease of use, and preferred assessment-linked content presented in visual and multimodal formats, particularly videos and infographics. Video preference correlated positively with academic performance; however, higher cognitive load was negatively associated with course grades, indicating that material complexity must be carefully calibrated. Notably, some lower-performing students independently adopted the materials as remedial scaffolds. The practice demonstrates that RAG tools enable scalable personalized feedback that would be less feasible through traditional methods. When aligned with student goals and cognitive principles, teacher-prompted AI generation can meaningfully enhance the EAP learning ecosystem rather than producing AI slop.",
+      "abstract_zh": "",
+      "citations": 2,
+      "popularity": 29,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2605.16275",
+      "url": "https://arxiv.org/abs/2605.16275"
     },
     {
       "id": "openalex-W7154965075",
@@ -5754,6 +5855,64 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1093/gpbjnl/qzag114"
+    },
+    {
+      "id": "openalex-W7225149288",
+      "doi": "10.71086/iajss/v13i4/iajss1326",
+      "title": "Digital Transformation Strategies for Sustainable Organizational and Workforce Development",
+      "title_zh": "",
+      "authors": [
+        "Lukas Müller",
+        "Anna Keller"
+      ],
+      "year": 2026,
+      "venue": "International Academic Journal of Social Sciences",
+      "field": "社会科学",
+      "topics": [
+        "Corporate Management and Leadership",
+        "Digital Innovation in Industries",
+        "Digital Economy and Transformation"
+      ],
+      "abstract": "Digital transformation has become a highly useful approach that organizations can employ to increase operational efficiency, innovation, competitiveness, and sustainable development. The introduction of technologies such as artificial intelligence (AI), cloud computing, IoT, big data analytics, automation, and digital collaboration platforms affects the way in which organizations deliver value and manage their resources. Nonetheless, digital transformation entails more than the introduction of innovative technologies. The restructuring of organizations, training of their employees, development of their digital skills, leadership, culture, cybersecurity practices, and governance are all essential aspects of digital transformation. The paper focuses on the ways in which digital transformation strategies may lead to sustainable development of organizations by enhancing the capabilities of their employees. The study deals with the interrelationships between digital technologies, organizational operations, sustainability, employee capabilities, and strategic decision-making. Special emphasis is put on such aspects of digital transformation as digital skills development, reskilling and upskilling, digital leadership, data-driven decision-making, process optimization, employee engagement, and flexibility in work organization. Major barriers are also addressed. In addition, a theoretical framework is put forth which outlines how digital transformation could have an impact on economic, social, and environmental sustainability via organizational and workforce development approaches. Finally, it is concluded in the study that organizations can ensure sustainability in their digital transformations when technology adoption is combined with human-centered approaches to workforces.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1326/3163",
+      "url": "https://doi.org/10.71086/iajss/v13i4/iajss1326"
+    },
+    {
+      "id": "openalex-W7223252327",
+      "doi": "10.2196/92961",
+      "title": "Machine Learning Feature Selection and Predictive Modeling of Subjective Workload During Virtual Stress Exposure Training in Civilian Adults With Implications for a Supervised Data-Driven Approach: Exploratory Proof-of-Concept Study",
+      "title_zh": "",
+      "authors": [
+        "Jing Zhang",
+        "Budhachandra S. Khundrakpam",
+        "Nada Pavlovic",
+        "Zohreh Hajiakhondi-Meybodi",
+        "F. Thibault",
+        "Gino De Luca",
+        "Adrienne Sy",
+        "Wasim Merchant",
+        "Nusrat Choudhury",
+        "Joshua A. Granek"
+      ],
+      "year": 2026,
+      "venue": "JMIR XR and spatial computing.",
+      "field": "社会科学",
+      "topics": [
+        "Human-Automation Interaction and Safety",
+        "Emotion and Mood Recognition",
+        "Virtual Reality Applications and Impacts"
+      ],
+      "abstract": "Background Stress exposure training (SET) provides opportunities to practice coping and self-regulation skills under challenging conditions. Immersive virtual reality (VR) enables controlled manipulation of training demands while supporting the collection of physiological and behavioral responses. Subjective workload provides a multidimensional characterization of how individuals experience these demands and may represent a useful proximal state for informing adaptive training. Objective This exploratory proof-of-concept study aimed to develop and evaluate supervised machine learning models for discriminating subjective workload states during immersive VR-based SET using multimodal physiological, behavioral, psychological, individual, and contextual information. Methods Twelve civilian participants completed immersive VR tasks designed to impose emotional, cognitive, physical, and combined demands. Heart rate, heart rate variability, facial electromyography, facial expression features, perceived stress, individual factors, and subjective workload ratings using the NASA Task Load Index (NASA-TLX) were collected. The 6 NASA-TLX dimensions were categorized into 4 application-specific workload states: no, low, moderate, and high. Feature selection and support vector machine (SVM) classification were performed using cross-validation (CV), namely the CV with recursive random forest feature selection and SVM algorithm. Classification performance was evaluated using receiver operating characteristic area under the curve (ROC-AUC) in 10-fold CV and a 20% holdout set. Models were evaluated with scene identity (context-informed) and without scene identity (context-independent). Shapley Additive Explanations (SHAP) analyses were used to examine feature contributions. Results Mean 10-fold CV ROC-AUC values ranged from 0.68 to 0.99 across evaluable workload classifications. Holdout ROC-AUC values ranged from 0.40 to 0.99 and were more variable, with several high-workload classifications not evaluable because of insufficient class representation. Permutation testing was significant for 11 of 12 models (P <.05). The context-independent frustration model was the only nonsignificant model (P =.29). Facial electromyography features were retained across all 6 workload dimensions, whereas cardiac, facial expression, individual, and scene-context features were retained more selectively. SHAP analyses indicated that workload classifications reflected combinations of contextual and participant-level information rather than a single predictive feature. Conclusions These exploratory findings provide an initial basis for investigating how multimodal participant-level responses and known training context may inform subjective workload estimation during immersive VR-based SET. However, variable holdout performance and insufficient representation of some workload states highlight the need for validation in larger independent samples. The limited representation and classification of frustration also suggest opportunities to refine scenario demands. With further validation and prospective evaluation, this approach could inform the development of adaptive SET systems that adjust training demands and support opportunities to apply coping and self-regulation strategies, with the longer-term goal of improving training effectiveness and skill transfer.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/92961"
     },
     {
       "id": "openalex-W7117973916",
@@ -176542,7 +176701,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/24455481/files/Final-Print-AI%20Security%20and%20Trust%20Securing%20Generative%20and%20Agentic%20AI%20Systems.pdf",
       "url": "https://doi.org/10.5281/zenodo.24455480"
     },
     {
@@ -176646,7 +176805,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/24230074/files/98-111%20-%20Mirela%20Valerica%20IVAN.pdf",
       "url": "https://doi.org/10.5281/zenodo.24230073"
     },
     {
@@ -179510,7 +179669,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/24620063/files/27%20WJPR%2043939.pdf",
       "url": "https://doi.org/10.5281/zenodo.24620062"
     },
     {
@@ -179798,7 +179957,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/24624365/files/8%20EJBPS%2016118.pdf",
       "url": "https://doi.org/10.5281/zenodo.24624364"
     },
     {
@@ -179972,7 +180131,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://ijellh.com/index.php/OJS/article/download/11979/9982",
       "url": "https://doi.org/10.24113/kg0vnh79"
     },
     {
@@ -180026,6 +180185,662 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.2196/99764"
+    },
+    {
+      "id": "openalex-W7162901057",
+      "doi": "",
+      "title": "Using Artificial Intelligence to Support Training Needs Analysis",
+      "title_zh": "",
+      "authors": [
+        "Peter Barclay",
+        "Nikil Patel",
+        "David McGuire",
+        "Janice McMillan"
+      ],
+      "year": 2026,
+      "venue": "Edinburgh Napier Research Repository (Edinburgh Napier University)",
+      "field": "社会科学",
+      "topics": [
+        "AI and HR Technologies",
+        "Human Resource Development and Performance Evaluation",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Determining training needs systematically has long challenged organisations due to its multifaceted nature. Conventional Training Needs Analysis (TNA) is often criticized for being overly subjective, highly time-consuming, costly, and misaligned with strategic goals. Conversely, evidence-based practices can overemphasise organisational concerns at the individual’s expense. Artificial Intelligence (AI) presents a revolutionary opportunity to resolve these issues, enabling agile, data-driven, and personalised learning experiences. This paper reports on a project that employs a pragmatic design science approach to develop an AI-powered automated TNA system. Guided by Reeves (2006) four-stage framework of problem identification, solution development, testing and refinement, and reflection and enhancement, the study explores how AI can efficiently automate the TNA process. The proposed platform utilizes three distinct AI agents (virtual concierge, deep research, and execution) to extract vital internal data, analyse competencies against business KPIs, and generate actionable training reports. Crucially, the system incorporates reinforcement learning, AI monitoring, and continuous human-in-the-loop verification to ensure highly accurate, unbiased outputs. Ultimately, this study contributes theoretically by examining agentic AI solutions in Human Resource Development, methodologically by applying design science to AI integration, and practically by offering organisations a cost-effective, unbiased, and accurate mchanism to identify training priorities.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://napier-repository.worktribe.com/5074090/1/The%20Alan%20Moon%20Memorial%20Prize%20-%20Highly%20Commended"
+    },
+    {
+      "id": "openalex-W7241996187",
+      "doi": "10.5281/zenodo.24705361",
+      "title": "A hardware‑analogous augmented reality laboratory for scalable robotics education",
+      "title_zh": "",
+      "authors": [
+        "James Stevens",
+        "Jasper Anderson",
+        "Jasper Arnold",
+        "Riley Hackett",
+        "Om Shah"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "机器人学",
+      "topics": [
+        "Educational Robotics and Engineering",
+        "Experimental Learning in Engineering",
+        "Augmented Reality Applications"
+      ],
+      "abstract": "Conference paper presented at Proceedings of the 37th Annual Conference of the Australasian Association for Engineering Education. Pages 513–522 (10 pages).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24705361"
+    },
+    {
+      "id": "openalex-W7242046198",
+      "doi": "",
+      "title": "Discovering the Open Visual World for Spatial Intelligence From Categories to Cities",
+      "title_zh": "",
+      "authors": [
+        "Elisa Ricci",
+        "Mingxuan Liu"
+      ],
+      "year": 2026,
+      "venue": "Iris (University of Trento)",
+      "field": "计算机科学",
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "abstract": "Visual recognition systems commonly assume that categories are defined before training. Yet unlabelled images and videos may contain unseen categories, support multiple semantic organizations, and lack object annotations or metric 3D structure. This thesis develops methods for recovering categorical, semantic, and spatial structure, progressing from category discovery to urban simulation and embodied navigation. First, it studies incremental novel class discovery: learning new categories while retaining earlier ones and classifying all observed categories with one task agnostic classifier. A corrected evaluation protocol keeps base and novel identities distinct; feature replay and distillation mitigate forgetting; and self training updates the joint classifier. Frozen representations learned through self supervision also provide strong baselines without related labelled data. Next, natural language methods infer fine grained category names from a few unlabelled images and discover both collection criteria and their named groups. For open vocabulary object detection, one method encodes semantic hierarchies in category representations, and the other selects vocabulary entries relevant to each image. They reduce performance variation across hierarchy levels and confusion from irrelevant classes while keeping the detector frozen. Finally, the capstone converts uncalibrated city tour videos into urban simulations. It constructs a candidate vocabulary, parses objects in 2D, estimates camera pose and metric depth, fuses observations into a 3D scene graph, and retrieves assets from more than 100,000 3D urban models with semantic and physical annotations. Navigation policies trained in the resulting digital cousins transfer without further policy training to two physical robot embodiments. Together, these contributions reduce reliance on labels from related tasks, expert category names, predefined grouping criteria, and manually constructed simulations, tracing a path from categories to cities.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://hdl.handle.net/11572/512111"
+    },
+    {
+      "id": "openalex-W7242068428",
+      "doi": "",
+      "title": "Attestation Is Not Detection: A Physical Anchoring Doctrine for Trustworthy AI Agents",
+      "title_zh": "",
+      "authors": [
+        "Yu Chen"
+      ],
+      "year": 2026,
+      "venue": "The Open Repository - Binghamton (Binghamton University)",
+      "field": "计算机科学",
+      "topics": [
+        "Access Control and Trust",
+        "Security and Verification in Computing",
+        "Advanced Authentication Protocols Security"
+      ],
+      "abstract": "A robot's camera can sign a current image of yesterday's successful placement playing on a screen. A content detector can correctly identify it as a camera recording even when the fixture is empty. What would justify advancing the line? The Physical Anchoring Doctrine draws on physical-event verification, remote attestation, and action authorization to address this question. For each proposed action, we ask which measurement can distinguish the physical states that require different decisions, what ties the measurement to the subject and time of interest, and which failures it shares with its reference. We examine three cases from our research in agent co-presence, smart-grid sensing, and media capture. We propose a fixture test that compares camera-only inspection, the ordinary seating switch, and a policy that checks the source and age of readings from that same switch. The test scores incorrect authorizations and actual line advances separately. This article presents a perspective and research agenda.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://orb.binghamton.edu/context/electrical_fac/article/1003/viewcontent/Chen_Physical_Anchoring_Doctrine_2026_11_25.pdf",
+      "url": "https://orb.binghamton.edu/electrical_fac/4"
+    },
+    {
+      "id": "openalex-W7241948535",
+      "doi": "10.5281/zenodo.24734506",
+      "title": "A Reliability-Aware Framework for Autonomous AI Agents: A Mathematical and Experimental Study of Risk-Constrained Decision-Making, Predictive Uncertainty, and Bounded Recovery",
+      "title_zh": "",
+      "authors": [
+        "Arian Shateri Najafabadi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "AI-based Problem Solving and Planning",
+        "Safety Systems Engineering in Autonomy",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "abstract": "This paper introduces RASC (Reliability-Aware Self-Correcting Agent), a risk-aware supervisory framework designed to improve the reliability of autonomous AI agents. The framework combines predictive failure estimation, uncertainty-aware risk thresholds, severity-weighted decision-making, selective abstention, and bounded recovery mechanisms. RASC is formulated as a decision-making framework in which candidate actions are evaluated according to their expected utility and estimated risk. Predictive uncertainty is incorporated into risk adaptation, while recovery actions are constrained to reduce the possibility of repeated or escalating failures. The study presents a mathematical formulation of the framework and evaluates its behaviour in a controlled synthetic simulation. The reported computational results indicate that RASC can reduce high-severity errors relative to selected baseline policies, while illustrating the trade-offs between task completion, operational risk, and recovery costs. The findings are preliminary and simulation-based. They should not be interpreted as evidence of validated performance in real-world LLM agents, physical robots, or human-facing deployments. Further evaluation on established agent benchmarks and real-world tasks is required. The paper contributes a formal framework and an experimental foundation for developing reliability-aware autonomous AI systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24734506"
+    },
+    {
+      "id": "openalex-W7241977112",
+      "doi": "10.26437/mjwypt79",
+      "title": "A Comprehensive Review of Image Processing, Machine Learning, Deep Learning, and Computer Vision: Architectures, Applications, Hybrid Models, and Emerging Trends",
+      "title_zh": "",
+      "authors": [
+        "A. T. Paul",
+        "N. Hatwar",
+        "N. Mahakalkar",
+        "M. Gudadhe",
+        "C. A Tripathi",
+        "B. A. Karare"
+      ],
+      "year": 2026,
+      "venue": "African Journal Of Applied Research",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Computer Science and Engineering",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "abstract": "Purpose: The aim of this study is to compare image processing (IP), machine learning (ML), deep learning (DL) and computer vision (CV) systematically, giving scholars and practitioners a single reference point. Design/Methodology/Approach: This study presents a comparative analysis. It examines the fundamental ideas, architectural techniques, datasets, performance metrics, applications, and implementation strategies across the four domains. The review charts the evolution of image processing from traditional methods to machine learning-based strategies, deep neural networks, transformers, and hybrid models. Comparative tables and architectural representations are offered to assist readers in selecting appropriate approaches for various problem scenarios. Important issues and new directions are also covered in the article. Research Limitation: Given the rapid pace of development in the field, newer designs may appear after the review's coverage period. The depth that can be achieved for any single technique or application domain is similarly constrained by the breadth of covering four distinct fields. Findings: The investigation demonstrates that traditional machine learning performs well in applications requiring interpretability or when dealing with limited data. In complex and large-scale visual applications, DL excels. Hybrid techniques offer the potential to combine the complementary strengths of each approach. The main obstacles are identified as data dependency, computational expense, robustness, and security. Promising new avenues include self-supervised learning, vision-language models, generative models, and foundation models. Practical Implication: Researchers and practitioners can use the comparative tables and architectural summaries to choose the best approaches for their data size, application type, computational budget, and interpretability requirements. Social Implication: While the introduction aids novices and organisations with limited resources in entering the area, the focus on explainable AI, robustness, and security enables more reliable and accountable systems. Originality/Value: The paper's value lies in integrating IP, ML, DL, and CV into a single comparative framework that encompasses transformers, foundation models, hybrid models, and classical approaches.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.26437/mjwypt79"
+    },
+    {
+      "id": "openalex-W7241993769",
+      "doi": "10.1108/dta-11-2025-1070",
+      "title": "Transfer learning-based pill classification: efficient deep models for medication monitoring",
+      "title_zh": "",
+      "authors": [
+        "Gabriel Lowndes Souza Pinto",
+        "Rafael Martins",
+        "Robespierre Ribeiro",
+        "Gustavo A. Corrente",
+        "William Xavier",
+        "Goreti Marreiros",
+        "Luís Conceição"
+      ],
+      "year": 2026,
+      "venue": "Data Technologies and Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Medication Adherence and Compliance",
+        "Smart Agriculture and AI"
+      ],
+      "abstract": "Purpose Medication adherence among elderly populations is a critical public health concern, with non-compliance often leading to preventable complications and hospitalizations. This study aims to evaluate and implement a deep learning-based computer vision system for automatic pill monitoring to improve medication management. Design/methodology/approach The proposed system transitions from an object detection paradigm (YOLOv8) to a binary Pill versus NoPill image classification framework. Twenty-five ImageNet-pretrained CNN variants from six architecture families were fine-tuned and evaluated on a newly collected dataset comprising 21,952 pill and non-pill images acquired under structured, deployment-representative conditions. Evaluation included nominal and controlled perturbation scenarios, paired statistical comparisons, case-level error analysis, and hardware-efficiency profiling. Findings Classification performance was close to saturation under nominal conditions and remained high under controlled perturbations. MobileNetV3-Small achieved perfect classification in both test scenarios while retaining a compact computational profile. SqueezeNet provided the smallest and fastest models but showed a small number of errors under perturbation. Although the global comparison was significant in the augmented scenario, no individual model pair remained statistically significant after Holm correction of exact McNemar tests. Social implications Automated pill monitoring has the potential to enhance patient safety, reduce healthcare costs, and improve the quality of life for older adults managing complex medication regimens. Originality/value Rather than proposing new algorithmic architectures, this study presents a comprehensive empirical evaluation of transfer learning for pill monitoring. By shifting from an object detection paradigm to a binary image classification framework, it systematically assesses the trade-offs between predictive performance and hardware efficiency. Leveraging lightweight architectures and a dataset collected under structured, deployment representative conditions, it provides a foundation for future research in automated medication adherence systems with enhanced scalability and practical applicability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/dta-11-2025-1070"
+    },
+    {
+      "id": "openalex-W7220378466",
+      "doi": "10.2196/89727",
+      "title": "AI-Driven Rehabilitation Systems for Supporting Motivation, Engagement, and Adherence: Scoping Review",
+      "title_zh": "",
+      "authors": [
+        "Tianhang Liu",
+        "Hanna Choi",
+        "Sri Swaminathan",
+        "Heejin Jeong"
+      ],
+      "year": 2026,
+      "venue": "JMIR Rehabilitation and Assistive Technologies",
+      "field": "Health Professions",
+      "topics": [
+        "Mobile Health and mHealth Applications",
+        "Artificial Intelligence in Healthcare and Education",
+        "Stroke Rehabilitation and Recovery"
+      ],
+      "abstract": "Background Telerehabilitation improves access to care; however, without adequate human supervision, patients often struggle to adhere to prescribed programs. Motivation critically influences rehabilitation outcomes, yet sustaining engagement in remote settings remains challenging. Recent advances in AI offer new opportunities to personalize support and enhance patient participation. Objective This scoping review examines AI-driven rehabilitation systems designed to support motivation-related participation outcomes, including motivation, engagement, adherence, activity, completion, and active participation, in self-directed, home-based, or hybrid rehabilitation contexts. The review identifies the AI techniques used, summarizes subjective and objective outcome measures, and synthesizes the reported facilitators and challenges across rehabilitation contexts. Methods Following the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines, the review was conducted according to established scoping review procedures. Of 3119 articles retrieved from the PubMed, IEEE Xplore, CINAHL, and Google Scholar databases (2000‐2025), 152 full-text studies were assessed for eligibility, and 57 met the inclusion criteria. Extracted data were analyzed to identify the types of AI techniques deployed, evaluation methods applied, reported motivation-related participation outcomes, comparisons with traditional rehabilitation when available, and reported challenges and facilitators experienced by patients and health care professionals. Results Across the 57 included studies, diverse AI-driven techniques were deployed to support rehabilitation. According to the AI Watch taxonomy, machine learning had the highest keyword count (n=32), followed by computer vision (n=15) and natural language processing (n=9). Evaluation commonly relied on subjective and/or objective measures, such as self-reported motivation, usage intentions, program adherence, and task completion metrics. In studies that compared AI-driven tools with traditional rehabilitation, AI-driven interventions frequently reported favorable engagement-, adherence-, or participation-related outcomes, particularly when the AI systems incorporated personalization, feedback, monitoring, or conversational support. However, direct comparative evidence was limited, and many studies relied on feasibility, usability, or descriptive outcome reporting rather than inferential tests. Frequently reported challenges included technical issues, usability concerns, and variability in patient responses, while key facilitators included personalized feedback, gamified elements, and remote monitoring capabilities. Conclusions AI-driven rehabilitation systems have been used to support various motivation-related participation outcomes, including perceived motivation, engagement, adherence, activity, completion, usage intention, satisfaction, and active participation. Rather than treating motivation as a uniformly measured primary outcome, the included studies operationalized motivation-related participation through both subjective self-reported measures and objective behavioral indicators. The evidence suggests that AI-driven systems may support engagement and adherence, particularly when they incorporate personalization, feedback, monitoring, or adaptive features, with conversational agents emerging as potentially useful tools. However, heterogeneity in outcome definitions, study designs, and reporting practices limits the strength of conclusions about intervention effectiveness. Future research should prioritize the design, integration, and evaluation of motivational features within AI-assisted rehabilitation systems to clarify their role in supporting sustained participation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/89727"
+    },
+    {
+      "id": "openalex-W7224911428",
+      "doi": "10.1039/d6lc00844e",
+      "title": "A reconfigurable ‘lab-in-the-air’ platform for three-dimensional digital microfluidics via dynamically actuated liquid marbles",
+      "title_zh": "",
+      "authors": [
+        "Jing Jin",
+        "Yuanhao Xie",
+        "Tong Tong",
+        "Lidong Han",
+        "Qigong Huang",
+        "Huaying Chen"
+      ],
+      "year": 2026,
+      "venue": "Lab on a Chip",
+      "field": "工程学",
+      "topics": [
+        "Electrowetting and Microfluidic Technologies",
+        "Microfluidic and Bio-sensing Technologies",
+        "Electrohydrodynamics and Fluid Dynamics"
+      ],
+      "abstract": "Conventional digital microfluidics is confined to two-dimensional electrode arrays, limiting its ability to manipulate droplets along arbitrary paths in three-dimensional (3D) space, which is a capability crucial for emulating complex biological interactions or performing flexible chemical synthesis. Here, we transcend this planar paradigm by introducing a reconfigurable 'lab-in-the-air' platform. This platform achieves software-defined, full 3D manipulation of individual droplets by employing liquid marbles (LMs) as stable, encapsulated carriers and actuating them via programmable DC dielectrophoresis using a set of adjustable suspended electrodes. The system reliably executes the complete sequence of pick-up, precision translation, and gentle release of 5-30 μL LMs in open space under 2 kV DC actuation, overcoming the adhesion forces that typically hinder droplet deposition. Integrated computer vision enables closed-loop, intelligent control for autonomous operations. We demonstrate the platform's versatility by programming complex 3D trajectories and executing a multi-step droplet fusion reaction at an arbitrary location in space. This work establishes a fundamentally new paradigm for microfluidics, shifting from fixed, chip-based architectures to a dynamic, airborne laboratory that can be virtually reconfigured on demand for advanced bioassays and chemical processing.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1039/d6lc00844e"
+    },
+    {
+      "id": "openalex-W7225455914",
+      "doi": "",
+      "title": "HYBRID VERIFICATION OF TARGET POSITIONING IN A CAMERA FRAME USING YOLOV8 AND CONTOUR GEOMETRY",
+      "title_zh": "",
+      "authors": [
+        "Zhanibek Sargazin",
+        "Zhasulan Ashirbekov"
+      ],
+      "year": 2026,
+      "venue": "Journal of problem in computer science and information technologies",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection",
+        "Image and Object Detection Techniques"
+      ],
+      "abstract": "Verifying that an object is correctly positioned in front of a camera is a routine prerequisite in measurement rigs and industrial inspection cells, yet it is still commonly performed by eye, which makes the acceptance criterion implicit and reveals positioning errors only after a whole series of frames has been acquired. This paper proposes a hybrid method that verifies three criteria from a single camera frame: centring of the object, absence of rotation relative to the frame axes, and full visibility within the field of view. The method deliberately divides responsibility between a learned and a deterministic component. Coarse localisation is performed by a lightweight YOLOv8n detector fine-tuned for a single class by transfer learning, while all metrologically meaningful quantities are computed inside the resulting region of interest by classical computer vision: colour segmentation in HSV space, morphological filtering, extraction of the largest external contour, and fitting of a minimum-area bounding rectangle. The training set of 439 frames was annotated programmatically by the very same segmentation module that runs at inference time, which removes manual annotation entirely and enforces a single operational definition of the object across training and deployment. Angular deviation is computed as the distance to the nearest multiple of ninety degrees, which analytically removes the orientation ambiguity inherent in minimum-area rectangle fitting without any additional heuristics or learned parameters. On the validation subset the detector attains a precision of about 0.999, a recall of 1.000, a mAP50 of about 0.995 and a mAP50-95 of about 0.89, indicating that detection is not the accuracy-limiting stage. Decision thresholds were calibrated against the empirical spread of deviations observed over a reference set of correct placements.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doaj.org/article/960a32b65a284ab6a36a4e12a450d197"
+    },
+    {
+      "id": "openalex-W7241580809",
+      "doi": "10.21595/trbs.2025.25869",
+      "title": "Geometric trajectory classification using BiLSTM",
+      "title_zh": "",
+      "authors": [
+        "Hanna Ulyanava",
+        "Baha Çelik",
+        "Vikas Davangere Rajashekar",
+        "Mantas Makulavičius"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "计算机科学",
+      "topics": [
+        "Data Management and Algorithms",
+        "Advanced Neural Network Applications",
+        "Neural Networks and Applications"
+      ],
+      "abstract": "The classification of geometric trajectory segments into fundamental parts such as lines and arcs is one of the challenges in such fields as computer vision, robotics, and automated manufacturing. Traditional rule-based approaches, such as angle-based segmentation, often struggle with noisy data, sampling irregularities, and complex transition regions. This work addresses this problem by proposing a deep learning approach that uses a Bidirectional Long Short-Term Memory (Bi-LSTM) network. The aim of the study is to develop a model that accurately classifies trajectory segments from raw 2D coordinate sequences (Fig. 1(a)). The proposed methodology (Fig. 1(b)) includes dataset preprocessing, Bi-LSTM model construction (Fig. 1(c)), and systematic training and evaluation. The core idea is to make use of the bidirectional nature of architecture to process sequential coordinate data in both forward and backward directions, which allows the model to capture geometric context that single-point analysis misses. Implementation involved the generation and preprocessing of a dataset containing 10,000 different geometric shapes (circles, rectangles, capsules, etc.) (Fig. 1(a)). The raw 2D coordinates were normalized and transformed into sequences of 13 engineered features, including curvature, velocity, acceleration, and cumulative angle changes. A two-layer Bi-LSTM model with dropout regularization was developed and trained on these sequences. The model achieved an accuracy of 99.72 % on the separate test set, effectively distinguishing between linear and curved segments. This method is applicable to robot route planning, and quality control, where reliable analysis of complex trajectories is essential for automated decision-making. Future work will focus on extending the implementation on irregular trajectories generated from real industrial processes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.extrica.com/article/25869/pdf",
+      "url": "https://doi.org/10.21595/trbs.2025.25869"
+    },
+    {
+      "id": "openalex-W7241621212",
+      "doi": "10.70995/conf2026.33",
+      "title": "SE OF ARTIFICIAL INTELLIGENCE IN RISK ASSESSMENT IN THE OCCUPATIONAL HEALTH AND SAFETY SYSTEM IN ACCORDANCE WITH THE CURRENT LEGISLATION OF THE REPUBLIC OF SLOVENIA",
+      "title_zh": "",
+      "authors": [
+        "Leon Vedenik"
+      ],
+      "year": 2026,
+      "venue": "Security and Crisis Management - Theory and Practice (SeCMan)",
+      "field": "医学",
+      "topics": [
+        "Occupational Health and Safety in Workplaces",
+        "Occupational Health and Safety Research",
+        "Occupational Health and Safety Management"
+      ],
+      "abstract": "Occupational risk assessment is a fundamental element of occupational health and safety (OHS) management and a statutory obligation for employers in the Republic of Slovenia. Conventional assessment methods are primarily based on expert judgement, workplace inspections, and historical accident data, which may not adequately reflect rapidly changing working environments. Recent developments in artificial intelligence (AI) provide opportunities to improve hazard identification, predictive risk analysis, and decision-making through machine learning, computer vision, wearable technologies, and intelligent data analytics. This paper examines the applicability of AI in occupational risk assessment while evaluating its compatibility with the Slovenian legislative framework and relevant European Union regulations. A structured review of scientific literature and legislative analysis was conducted. The findings indicate that AI can significantly improve occupational risk assessment when implemented in compliance with legal requirements, ethical principles, and continuous human oversight. The paper proposes recommendations for the responsible integration of AI into occupational safety management systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.70995/conf2026.33",
+      "url": "https://doi.org/10.70995/conf2026.33"
+    },
+    {
+      "id": "openalex-W7241673025",
+      "doi": "10.1007/978-3-032-39685-3_17",
+      "title": "Reading Between the Lines: Bridging AI and Architectural Knowledge in Floorplan Understanding",
+      "title_zh": "",
+      "authors": [
+        "Marija Mateljan",
+        "Seyran Khademi",
+        "Georg Vrachliotis"
+      ],
+      "year": 2026,
+      "venue": "Communications in computer and information science",
+      "field": "工程学",
+      "topics": [
+        "Architecture and Computational Design",
+        "Urban Design and Spatial Analysis",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Architectural drawings are powerful tools for representing spatial, functional, and relational knowledge about buildings and environments. Traditionally interpreted by humans, these drawings are now increasingly analysed by learning machines, opening new possibilities for design. However, machine’s current ability to understand floorplans is still limited compared to human architectural expertise. By enabling machines to read and analyse floorplans as architects do, we unlock new ways to enhance and support the design process in an era of growing visual data. A key challenge is enabling machines to interpret geometry, topology, and architectural semantics with the same depth, fluidity, and understanding as architects. While architects instinctively perceive visuals as cohesive wholes, drawing on tacit knowledge and experience that shape their perception, machines require formalised relationships through annotated knowledge representation. Formalisation is crucial for bridging the gap between human perception and computational analysis in the evolving landscape of intelligent machines. This study proposes a theoretical framework for understanding spatial knowledge in floorplans, addressing the various layers of information embedded within them. By deconstructing implicit information using a case study of a house, this research connects visual features with computer vision tasks such as detection, segmentation, and classification, while also associating architectural semantics with existing knowledge models. The framework outlines 15 information layers that provide a foundation for future architectural datasets. This interdisciplinary approach bridges the gap between human perception and computational analysis, enhancing transparency and accessibility in architectural reasoning, contributing to holistic knowledge representation in the era of multimodal artificial intelligence (AI).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-39685-3_17.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-39685-3_17"
+    },
+    {
+      "id": "openalex-W7241938819",
+      "doi": "10.5281/zenodo.24670939",
+      "title": "Code, results and trained models for: Geometric Perception Under Photometric Stress: Long Skip Connections and Illumination Edges in Surface Normal Estimation",
+      "title_zh": "",
+      "authors": [
+        "Rudra Rajpurohit",
+        "Vivekananda Bhat K"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "3D Shape Modeling and Analysis",
+        "Advanced Vision and Imaging",
+        "Computer Graphics and Visualization Techniques"
+      ],
+      "abstract": "Code, recorded results and six trained models for the paper \"Geometric Perception Under Photometric Stress: Long Skip Connections and Illumination Edges in Surface Normal Estimation\" by Rudra Rajpurohit and Vivekananda Bhat K, submitted to Computer Vision and Image Understanding. The study trains 42 encoder-decoder surface normal estimators, each with a ResNet-101 encoder, on NYU Depth v2 and tests them under darkening, brightening, a colour cast and a hard synthetic shadow. Three experiments vary the long skip connections, the decoder normalisation and the placement of the skips. A control adds photometric augmentation during training. code.zip holds the experiment notebook, the data preprocessing and the scripts that redraw the paper's figures. results.zip holds every recorded result for the 42 models. The NYU Depth v2 data are not included. README.md explains how to obtain them, how each file relates to the paper and how to load the models.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24670939"
+    },
+    {
+      "id": "openalex-W7241941273",
+      "doi": "10.21203/rs.3.rs-11740685/v1",
+      "title": "Chart-to-Table Conversion: A Survey",
+      "title_zh": "",
+      "authors": [
+        "Mohamed Fayed",
+        "Kruthik Ravikanti",
+        "Seraphine Sheena Gunawan",
+        "Bruce Walker"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "计算机科学",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Multimodal Machine Learning Applications",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated impressive visual capabilities in many Visual Question Answering tasks. Chart-to-Table Conversion is the task of extracting structured tabular data out of input images (e.g., graphs), enabling better accessibility for visually impaired users and higher storage efficiency. In this survey, we review the recent advancements in the Chart-to-Table task, tracing its evolution from traditional computer vision and optical character recognition pipelines to transformer-based and MLLM-based end-to-end systems. We analyze existing benchmark datasets, including ICPR22 and PlotQA, and benchmark a range of state-of-the-art specialized and general-purpose models. Our quantitative analysis, using Relative Mapping Similarity and a newly introduced Success Rate metric, together with a qualitative analysis of common failure modes, highlights the strengths and limitations of current approaches in handling complex charts, preserving numerical precision, and generalizing across various chart types. Our study reveals significant room for improvement in Chart-to-Table Conversion, emphasizing the need for more specialized and robust methods, larger and more diverse datasets, and further research into synthetic data generation and multi-task learning.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-11740685/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-11740685/v1"
+    },
+    {
+      "id": "openalex-W7241988388",
+      "doi": "10.1162/artl.a.506",
+      "title": "DNA Tokenization Efficiently Compresses Information and Reflects Domain-Level Taxonomic Structure",
+      "title_zh": "",
+      "authors": [
+        "Tiana Noll-Walker",
+        "Kaoutar Elasri",
+        "Ceren Balkan",
+        "Eungi Jo",
+        "H. James Cleaves",
+        "McCullen Sandora",
+        "Celia Blanco"
+      ],
+      "year": 2026,
+      "venue": "Artificial Life",
+      "field": "生物学",
+      "topics": [
+        "Fractal and DNA sequence analysis",
+        "Algorithms and Data Compression",
+        "Genomics and Phylogenetic Studies"
+      ],
+      "abstract": "Tokenization, a core concept in natural language processing, segments sequences into discrete, repetitive informational units. Here, we fit tokenizers to genomic data from a broad range of organisms to investigate how biological information is structured and compressed. We show that tokenization consistently outperforms standard compression algorithms, particularly for coding sequences. Compression improves with sequence length and varies systematically across taxonomic kingdoms. Token frequency patterns also reflect biological relationships, especially among eukaryotes. Examining the internal structure of the learned vocabularies, we find that token lengths converge on a universal 4-6 nucleotide scale set by information-theoretic constraints, that the tokenizer's effective vocabulary is roughly one-fifth of its nominal size, and that at the phylum level token frequencies separate prokaryotes from eukaryotes but do not resolve within-domain phylogeny. Compared directly against fixed-length k-mer profiles, the two representations share only about 10% of their variance. These findings suggest that tokenization offers a powerful framework for exploring how information is encoded in living systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1162/artl.a.506"
+    },
+    {
+      "id": "openalex-W7242018943",
+      "doi": "10.6084/m9.figshare.35180305",
+      "title": "Planilha de resultado da busca na IEEE - 2026",
+      "title_zh": "",
+      "authors": [
+        "Deborah Almeida"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "计算机科学",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Information Science, Archives and Information Policy",
+        "Library Science and Information Literacy"
+      ],
+      "abstract": "O presente estudo caracteriza-se como uma pesquisa de abordagem qualitativa, de natureza exploratória e descritiva, conduzida por meio de uma revisão de escopo (scoping review), com o objetivo de mapear e analisar a produção científica sobre interação humano-IA, sob a perspectiva da mediação da informação. A revisão foi conduzida conforme as orientações metodológicas do Joanna Briggs Institute (JBI), que propõe uma abordagem sistemática para o mapeamento de evidências em campos emergentes e interdisciplinares. Adicionalmente, foram observadas as recomendações do PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews), visando garantir transparência e rastreabilidade no processo de seleção e análise dos estudos.A estrutura da revisão foi orientada pelo framework PCC (Population, Concept, Context), conforme recomendado pelo JBI, sendo definido da seguinte forma:Population (P): usuários de sistemas de inteligência artificial;Concept (C): interação humano-IA, com ênfase na mediação da informação e na apropriação informacional e nas dimensões simbólicas envolvidas nessa interação;Context (C): produção científica mundial.A partir desse enquadramento, a revisão foi guiada pela questão de pesquisa proposta na introdução:Como as pesquisas sobre interação humano-IA abordam a mediação da informação, a apropriação informacional e as dimensões simbólicas envolvidas nessa relação, e quais metodologias são utilizadas para investigar esses processos? 4.1 IDENTIFICAÇÃO DOS ESTUDOS RELEVANTES A estratégia de busca foi realizada em três etapas, conforme orientações do JBI:4.1.1 Busca exploratória inicial (realizada em trabalho anterior): busca preliminar em bases selecionadas, com o objetivo de identificar termos-chave, descritores e variações linguísticas relevantes para o tema.4.1.2 Refinamento da estratégia de busca (realizada em trabalho anterior): a partir dos resultados iniciais, foram definidos os descritores finais e suas combinações por meio de operadores booleanos (AND, OR), contemplando termos em inglês: human-AI interaction OR human-computer interaction OR human factors AND artificial intelligence OR generative AI OR natural language processing AND information mediation OR information appropriation OR information literacy. Para atender à ampliação do escopo do contexto brasileiro para o contexto mundial em MSI 2, a string foi consolidada em língua inglesa, mantendo o cruzamento entre interação com IA, tecnologias de IA/PLN e noções associadas à mediação, apropriação e competência informacional.4.1.3 Busca final estruturada: inicialmente, a busca definitiva seria realizada nas bases ACM Digital Library e IEEE (Institute of Electrical and Electronics Engineers). Porém, a ACM Digital Library exige pagamento de assinatura para uso de filtros avançados, motivo pelo qual a eliminamos do estudo.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35180305"
+    },
+    {
+      "id": "openalex-W7214911739",
+      "doi": "10.3724/sp.j.1042.2026.2309",
+      "title": "From fetus to newborn: A continuity perspective on the development of speech perception",
+      "title_zh": "",
+      "authors": [
+        "Menghuan Wang",
+        "XU Qiuyang",
+        "LIANG Dandan"
+      ],
+      "year": 2026,
+      "venue": "Advances in Psychological Science",
+      "field": "社会科学",
+      "topics": [
+        "Phonetics and Phonology Research",
+        "Language Development and Disorders",
+        "Neuroscience and Music Perception"
+      ],
+      "abstract": "Newborns show remarkable sensitivity to speech within the first hours and days of life. They can distinguish their native language from unfamiliar languages, prefer their mother's voice, respond to prosodic and emotional features of speech, and show early sensitivity to vowel and consonant contrasts. These findings have often been interpreted as evidence for broad biological preparedness or as the beginning of rapid postnatal language learning. This review adopts a prenatal-postnatal continuity perspective and asks how prenatal auditory experience, especially low-frequency prosodic experience in the womb, may contribute to the emergence of newborn speech perception. The review first considers the physiological and acoustic conditions under which prenatal speech experience occurs. The intrauterine environment functions as a natural low-pass filter. High-frequency components of speech, which are crucial for fine-grained consonantal distinctions, are strongly attenuated by maternal tissues, the uterine wall, and amniotic fluid. By contrast, low-frequency information such as rhythm, stress, intonation, pitch contour, and the temporal envelope of speech is relatively well preserved. Thus, the fetus does not encounter speech as a full-spectrum acoustic signal. Prenatal speech input is mainly composed of prosodic and rhythmic information, with only limited access to segmental cues, especially low-frequency vowel-related information. This acoustic constraint defines what can reasonably be learned before birth and also helps explain why prosody occupies a privileged position in fetal and neonatal speech perception. The review then synthesizes behavioral, physiological, and neuroimaging evidence suggesting that prenatal auditory learning is not limited to general sound exposure. Studies using fetal heart rate, movement responses, fetal magnetoencephalography, electroencephalography, and functional near-infrared spectroscopy indicate that late-gestation fetuses and newborns can respond to frequency changes, rhythm, familiar voices, and repeatedly presented speech materials. After birth, newborns show preferences for the maternal voice, the native language, and speech passages heard prenatally. These findings suggest that prenatal auditory experience can generate memory traces that carry over into the neonatal period. Because prosodic information is the most stable and accessible component of speech in the womb, such learning is most plausibly organized around rhythm, stress, intonation, and other slow temporal properties of speech. On this basis, the review develops a speech-perception-specific account of prenatal-postnatal continuity. This account does not assume that fetuses fully acquire phonemes before birth. Instead, it distinguishes several possible roles of prenatal experience. First, prenatal experience may support familiarity with global prosodic patterns of the maternal language, including rhythm, stress, and intonation. Second, low-frequency vowel-related information, especially cues associated with the first formant, may provide a limited prenatal interface for later segmental processing. Third, prenatal prosodic experience may serve as a slow temporal scaffold that helps the newborn brain organize the full-spectrum speech signal after birth. Once the infant is exposed to air-conducted speech, richer acoustic information becomes available, including consonantal details, spectral contrasts, and fine phonemic cues. Under the joint influence of this new input and rapid cortical maturation, the newborn brain may quickly enter a phase of segmental learning and neural tuning. This framework also highlights the role of neural maturation. The development of speech perception cannot be reduced either to prenatal experience or to postnatal input alone. The fetal auditory system becomes functional during gestation, but cortical and fronto-temporal networks continue to mature rapidly around birth and in early infancy. Prenatal experience provides structured input within the limits of the womb, whereas birth introduces a major acoustic transition from a low-pass-filtered, prosody-dominant environment to a full-spectrum speech environment. The newborn brain must therefore recalibrate its auditory and speech-processing system. In this sense, birth is better understood not as an absolute starting point, but as a transition event that reorganizes the relationship among available input, neural readiness, and learning demands. By integrating findings on intrauterine acoustics, fetal auditory maturation, prenatal prosodic learning, and newborn segmental development, this review attempts to clarify how prenatal and postnatal factors may jointly shape early speech perception. Compared with discussions that focus mainly on postnatal neonatal or infant speech perception, this perspective extends the developmental window backward into fetal life. Compared with broader accounts of prenatal experience or perinatal development, it focuses specifically on speech perception and on the transition from prenatal prosodic predominance to postnatal segmental development. Future research should examine this continuity account using longitudinal and multimodal designs. Combining fetal and neonatal measures such as fetal magnetoencephalography, electroencephalography, functional near-infrared spectroscopy, ultrasound-based behavioral indices, and postnatal behavioral paradigms may help distinguish the respective contributions of prenatal exposure, birth-related recalibration, and postnatal speech input. Studies of preterm infants, tone-language environments, bilingual or multilingual exposure, and high-risk populations will be especially informative. Such work may also help identify early neural markers of atypical speech perception and inform early screening and intervention for developmental language disorders.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://journal.psych.ac.cn/xlkxjz/CN/article/downloadArticleFile.do?attachType=PDF&id=7923",
+      "url": "https://doi.org/10.3724/sp.j.1042.2026.2309"
+    },
+    {
+      "id": "openalex-W7214960872",
+      "doi": "10.3724/sp.j.1042.2026.2219",
+      "title": "The dual-edged sword impact of generative AI product usage on consumer memory efficacy and behavior",
+      "title_zh": "",
+      "authors": [
+        "Xuefeng WANG",
+        "Zengguang Ma"
+      ],
+      "year": 2026,
+      "venue": "Advances in Psychological Science",
+      "field": "社会科学",
+      "topics": [
+        "AI in Service Interactions",
+        "Technology Adoption and User Behaviour",
+        "Memory Processes and Influences"
+      ],
+      "abstract": "The rapid proliferation of Generative Artificial Intelligence (GenAI) is fundamentally reshaping consumer landscapes. Yet its profound implications for consumer cognition and subsequent behavioral outcomes remain insufficiently explored. Prior research has predominantly focused on short-term drivers of technology adoption, such as perceived usefulness and trust, while largely neglecting the deeper cognitive consequences of generative AI use. In particular, little is known about how generative AI affects memory efficacy and metamemory monitoring. Moreover, existing studies rarely connect the distinctive technological affordances of generative AI (e.g., content generation and natural-language interaction) to their downstream behavioral consequences, resulting in a fragmented understanding of how technology use shapes consumer behavior through cognitive pathways. To address these gaps, this research develops an interdisciplinary “technology-cognition-behavior” framework to systematically examine the dynamic, dual-edged effects of generative AI product usage on consumer memory efficacy and behavior. We propose that the impact of generative AI usage is temporally contingent. In the short term, it enhances memory efficacy and judgment confidence through cognitive offloading, yielding positive or neutral behavioral outcomes; over time, however, prolonged reliance may undermine individuals’ memory processing capabilities and impair metamemory calibration, producing negative behavioral consequences. Building on this premise, the research addresses four research questions: (1) whether and how generative AI usage affects consumer memory efficacy, and how such effects evolve over time; (2) how short-term improvements in memory efficacy translate into positive or neutral consumer behaviors; (3) how long-term impairments in memory efficacy generate negative behavioral outcomes; and (4) which marketing interventions can effectively mitigate these adverse effects. To empirically investigate these questions, the research is organized into four sequential studies. Study 1 adopts a longitudinal and exploratory approach, combining machine learning-based text analysis with survey and interview data to uncover the non-linear relationship between generative AI usage and memory efficacy. We anticipate an inverted U-shaped trajectory, moderated by factors such as cognitive autonomy and usage patterns. Building on these findings, Studies 2 and 3 examine the downstream effects of memory efficacy changes. Study 2 focuses on the positive and neutral behavioral consequences arising from short-term cognitive gains, whereas Study 3 investigates the negative outcomes associated with long-term cognitive inhibition. Finally, Study 4 identifies and experimentally evaluates marketing interventions —specifically, “assistant role positioning” and “cyclical temporal interfaces”—designed to mitigate the negative effects identified in Study 3. This work offers three primary theoretical contributions. First, by integrating insights from information systems (IS), cognitive psychology, and marketing, it proposes a cross-layer framework that elucidates how generative AI alters memory processing, judgment confidence, and choice. By synthesizing cognitive offloading theory and metamemory monitoring theory, it introduces memory efficacy as a critical cognitive construct within consumer decision-making, thereby extending information processing and cognitive decision theories in technology-mediated contexts. Second, it advances the literature on the double-edged sword effect by incorporating a temporal dimension, revealing the dynamic tension between immediate benefits (e.g., increased decision confidence) and cumulative costs (e.g., diminished future self-continuity) of generative AI usage. Moving beyond the fragmented treatment of positive and negative effects in prior studies, the framework provides a more coherent account of the interplay between technological dependence and cognitive autonomy. Third, the study extends metamemory theory into real-world consumption settings through field experiments and longitudinal tracking, offering new insights into how consumers form judgment confidence, calibrate memory accuracy, and make behavioral choices in technology-augmented environments. From a practical standpoint, the findings will inform the design and development of generative AI products by helping firms balance efficiency gains with potential cognitive risks. The research proposes actionable intervention strategies, such as framing AI systems as collaborative assistants and implementing “cyclical temporal interfaces,” to reduce long-term cognitive dependency and its associated negative consequences. Additionally, these insights carry implications for consumer cognitive protection and policy-making, contributing to the responsible development and deployment of generative AI technologies and, ultimately, promoting long-term societal welfare.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://journal.psych.ac.cn/xlkxjz/CN/article/downloadArticleFile.do?attachType=PDF&id=7918",
+      "url": "https://doi.org/10.3724/sp.j.1042.2026.2219"
+    },
+    {
+      "id": "openalex-W7239415359",
+      "doi": "10.1017/psa.2026.10309",
+      "title": "What AI translation projects can and cannot know about animal communication",
+      "title_zh": "",
+      "authors": [
+        "Miguel Borrajo"
+      ],
+      "year": 2026,
+      "venue": "Philosophy of Science",
+      "field": "社会科学",
+      "topics": [
+        "Cybernetics and Technology in Society",
+        "Animal Vocal Communication and Behavior",
+        "Philosophy of Biology and Scientific Explanation"
+      ],
+      "abstract": "Computational methods derived from natural language processing (NLP) are increasingly applied to animal vocalizations, with the promise that machine learning can reveal organizational principles inaccessible to traditional approaches. This article examines whether these methods transcend historical limitations or reproduce them. Focusing on the Cetacean Translation Initiative (CETI), which combines substantial resources with explicit attention to anthropocentric bias, I argue that structural constraints persist even under these favorable conditions, independently of data quantity or algorithmic refinement. The analysis clarifies what current frameworks can and cannot establish about animal communication, a distinction that matters because computational findings inform conservation and welfare decisions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1017/psa.2026.10309"
+    },
+    {
+      "id": "openalex-W7241656547",
+      "doi": "10.1108/jedt-04-2026-0231",
+      "title": "High-rise PPVC structural design based on modular building mechanical behavior model",
+      "title_zh": "",
+      "authors": [
+        "Huanqing Jiang",
+        "王兴佩"
+      ],
+      "year": 2026,
+      "venue": "Journal of Engineering Design and Technology",
+      "field": "工程学",
+      "topics": [
+        "BIM and Construction Integration",
+        "Seismic and Structural Analysis of Tall Buildings",
+        "Architecture and Computational Design"
+      ],
+      "abstract": "Purpose The purpose of this study is to address the challenges posed by complex mechanical behavior, multiobjective optimization, and high computational costs in the structural design of high-rise prefabricated prefinished volumetric construction (PPVC) buildings through the development of a multilayer collaborative intelligent optimization model. Design/methodology/approach First, isometric mapping is used to reduce the dimensionality of the high-dimensional design space via manifold learning. Then, Ant Colony Optimization is applied in the reduced space to efficiently search for a discretized macrostructural skeleton. Next, Bayesian Optimization is introduced to perform continuous fine-tuning of skeleton parameters. Finally, deep reinforcement learning is used as a meta-policy coordinator to generate structural design schemes. Findings On a high-rise modular building simulation data set and a multimodal data set of building information modeling for PPVC, it is found that the proposed model performs better in terms of overall structure stability, design time and node fatigue pass rate compared to other methods. The cost variation rates for regular and irregular buildings are −31.89% and −33.65%, respectively, and the adaptation rate for different regions and buildings is as high as 98.69%. Originality/value The results demonstrate that the deep modular building intelligence architecture model effectively improves optimization quality, computational efficiency and engineering adaptability in high-rise PPVC structural design, providing reliable technical support for intelligent design and safety assessment of modular buildings.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/jedt-04-2026-0231"
+    },
+    {
+      "id": "openalex-W4412074505",
+      "doi": "10.1186/s12888-026-08918-w",
+      "title": "A deep learning framework for depression severity estimation across multiple psychiatric scales using physiological signals",
+      "title_zh": "",
+      "authors": [
+        "M. Sami Zitouni",
+        "Ahsan Habib Khandoker"
+      ],
+      "year": 2026,
+      "venue": "BMC Psychiatry",
+      "field": "计算机科学",
+      "topics": [
+        "Emotion and Mood Recognition",
+        "Non-Invasive Vital Sign Monitoring",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "Objective methods for assessing depression-related clinical burden could complement questionnaire- and interview-based evaluations. This study evaluated a multimodal deep learning framework using non-invasive cardiovascular and respiratory signals and demographic information for severity classification and exploratory burden estimation. The dataset comprised 44 unmedicated patients with major depressive disorder and 45 healthy controls. Electrocardiogram, photoplethysmogram, and respiratory signals were resampled to 50 Hz and divided into non-overlapping 30-second segments. A dual-branch architecture combined a one-dimensional convolutional neural network–bidirectional long short-term memory branch for physiological time series with a fully connected demographic branch. Separate three-class models were constructed using labels reflecting distinct clinical constructs: depressive symptoms measured by the Patient Health Questionnaire-9 and Beck Depression Inventory, anxiety symptoms measured by the Generalized Anxiety Disorder-7, and psychiatrist-rated suicidal ideation. Leave-one-subject-out (LOSO) validation was the primary subject-wise evaluation protocol, and segment-level predictions were additionally aggregated by majority voting to obtain one prediction per participant. A segmented-sample 75/25 holdout split was used only as a complementary analysis. Separate four-class models comprising control, low, moderate, and high categories generated an exploratory burden index from subject-wise out-of-fold outputs, including those of controls. At the segment level under LOSO, the Patient Health Questionnaire-9 model achieved the highest mean accuracy of 80.96% (standard deviation: 22.60%; median: 90.46%). Mean accuracies were 79.80% for suicidal ideation, 79.72% for Generalized Anxiety Disorder-7, and 76.55% for the Beck Depression Inventory. Participant-level accuracies ranged from 86.36% to 95.45%. Suicidal ideation achieved the highest balanced accuracy of 92.67%, followed by Generalized Anxiety Disorder-7 at 82.74%. The low-severity groups for the Patient Health Questionnaire-9 and Beck Depression Inventory had limited recall (0 of 3 and 1 of 4, respectively). The segmented-sample analysis produced higher apparent performance but may reflect within-subject overlap. The burden index showed exploratory internal correlations with the psychiatric measures, ranging from r = 0.36 for suicidal ideation to r = 0.48 for the Patient Health Questionnaire-9. The multimodal framework showed potential for depression-related severity classification on held-out participants within the studied cohort, conditional on the selected model design. The exploratory burden index summarizes model outputs across related psychiatric dimensions and requires evaluation against independent clinical assessments. External, multicentre, and longitudinal validation is required before clinical or wearable application.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s12888-026-08918-w"
+    },
+    {
+      "id": "openalex-W7213773394",
+      "doi": "10.1038/s43856-026-02020-8",
+      "title": "Multimodal machine learning for comprehensive health monitoring in heat stress through digital biomarkers",
+      "title_zh": "",
+      "authors": [
+        "Lea Schuepfer",
+        "Carmela Niederberger",
+        "Vanessa Matos Gonçalves",
+        "Jörg Goldhahn",
+        "Noé Brasier"
+      ],
+      "year": 2026,
+      "venue": "Communications Medicine",
+      "field": "医学",
+      "topics": [
+        "Thermoregulation and physiological responses",
+        "Effects of Environmental Stressors on Livestock",
+        "Non-Invasive Vital Sign Monitoring"
+      ],
+      "abstract": "Background Rising global temperatures make monitoring physiological effects of heat exposure an increasingly critical priority. Population-based indices provide valuable environmental insights but fail to account for individual variability in heat response. Digital biomarkers offer a promising avenue for individualized, continuous, real-time health monitoring. Here, we explored digital biomarker candidates for heat health monitoring. Methods We conduct an observational, exploratory classification study with 20 participants exposed to personalized heat stressors. Vital parameters - including heart rate, core and skin temperature - are assessed using wearable and ingestible sensors. Local sweat rate is measured using technical absorbents. A Random Forest model, benchmarked against a multinomial LASSO baseline, is built to distinguish between ambient temperature, relative humidity, and physical exertion. Results A Random Forest model distinguishes between heat stressors with 96.6% accuracy (macro AUC 0.996); a simpler multinomial LASSO model achieved identical hard classification, providing no evidence of a predictive advantage for RF over LASSO. Key contributing variables differ by stressor type, highlighting the value of multimodal sensing. Distinct patterns emerge: ambient temperature is predicted primarily by environmental measures, exertion by physiological assessments, and relative humidity by a combination of both. Discussion Our findings identify potential digital biomarker candidates to differentiate heat exposure origins, supporting the development of automated, lab-independent, and person-centered health monitoring strategies. Integrating physiological and environmental measures enables more comprehensive health assessment during heat exposure. Further testing in real-life settings is needed.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1038/s43856-026-02020-8"
+    },
+    {
+      "id": "openalex-W7225839065",
+      "doi": "10.3389/fspor.2026.1930971",
+      "title": "Interpretable machine learning for examining elite sport coach stressors and Ill-being: a feasibility study",
+      "title_zh": "",
+      "authors": [
+        "Oliver Rogerson",
+        "Steve Bullough",
+        "Marjory Da Costa Abreu",
+        "Andrew Higham",
+        "Cherry San"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Sports and Active Living",
+      "field": "社会科学",
+      "topics": [
+        "Stress and Burnout Research",
+        "Sport Psychology and Performance",
+        "Workplace Health and Well-being"
+      ],
+      "abstract": "Introduction Sport coaching is a demanding profession characterised by sustained performance, organisational, and interpersonal stressors that may contribute to ill-being. Although previous research has identified key stressors within coaching environments, these relationships have not yet been examined using transparent and interpretable machine learning (ML) approaches designed to support practitioner judgement. Given the limited accessibility of elite coaching populations and the absence of established datasets, feasibility-focused research is required before larger-scale modelling can be meaningfully pursued. Methods Feasibility encompassed recruitment and data collection, model stability, interpretability, and predictive uncertainty. Head and lead sport coaches working with athletes competing at national or international levels (N = 39) completed a survey assessing organisational stressors and psychological states. A composite ill-being score was derived from indicators of burnout, stress, job dissatisfaction, and turnover intentions. Ridge regression with cross-validation examined relationships between stressor variables and ill-being, while permutation feature importance assessed feature contributions. Results The model explained a moderate proportion of variance in ill-being (mean R 2 = .44; 95% empirical range = .25–.58), demonstrating analytical implementation, although model performance varied across resampling. Feature importance analysis indicated that role clarity and work-life balance were the features most strongly associated with model performance, although sensitivity analysis indicated greater stability for work-life balance than role clarity. Predictive precision was limited [Root mean squared error (RMSE) = 2.77], and the small, demographically narrow sample limits interpretation. Discussion Overall, the feasibility assessment produced mixed findings: recruitment and multidimensional data collection were achievable, and the analytical and interpretability procedures could be implemented, but recruitment scalability, model stability, and individual-level predictive precision were not established. The findings support further methodological development, not applied screening or individual-level decision-making. Larger and more diverse datasets, multimodal stressor indicators, and longitudinal designs are needed to further evaluate the stability, generalisability, and applied relevance of such approaches.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1930971/pdf",
+      "url": "https://doi.org/10.3389/fspor.2026.1930971"
+    },
+    {
+      "id": "openalex-W7241941778",
+      "doi": "10.54254/2755-2721/2026.ld39607",
+      "title": "Multi-Modal Fusion Perception Technology for Autonomous Driving",
+      "title_zh": "",
+      "authors": [
+        "Yuchen Jiang"
+      ],
+      "year": 2026,
+      "venue": "Applied and Computational Engineering",
+      "field": "工程学",
+      "topics": [
+        "Autonomous Vehicle Technology and Safety",
+        "Advanced Neural Network Applications",
+        "Advanced Vision and Imaging"
+      ],
+      "abstract": "This environment awareness is the basis of safe and reliable decision-making of auto drive system. With the rapid development of sensor technology and deep learning algorithms, multimodal fusion perception has become the core technology path to break through the performance bottleneck of a single sensor. Focusing on the environment awareness technology for automatic driving, this paper systematically combs the composition of cameras, laser radars, millimeter wave radars and other sensors, as well as the limitations of single mode in depth estimation, bad weather, spatial resolution and other aspects, expounds the evolution of technology from data level, feature level to decision level fusion, and analyzes the trade-offs between information retention, computing efficiency and fault tolerance at all level. This paper focuses on analyzing the deep fusion method based on Transformer architecture and the bird's-eye view (BEV) perception paradigm, revealing the advantages of self attention mechanism in cross modal global modeling, 2D-3D feature alignment, and spatiotemporal consistent modeling. Finally, the challenges faced in cross scenario generalization, interpretability, and real-time deployment were discussed, and future development directions such as physics knowledge driven, generative data augmentation, and edge side efficient deployment were discussed.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.54254/2755-2721/2026.ld39607"
     },
     {
       "id": "arxiv-2403.05530",
