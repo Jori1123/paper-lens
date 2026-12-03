@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-02T17:28:05.217799+00:00",
+    "updated_at": "2026-12-03T21:34:24.073242+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 6995
+    "count": 7062
   },
   "papers": [
     {
@@ -473,6 +473,32 @@
       "url": "https://doi.org/10.1038/s41467-026-78767-4"
     },
     {
+      "id": "openalex-W7163997984",
+      "doi": "10.1145/3801927.3858649",
+      "title": "Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer",
+      "title_zh": "",
+      "authors": [
+        "Sanghoon Lee",
+        "Jiyeong Chae",
+        "Kyung‐Joon Park"
+      ],
+      "year": 2026,
+      "venue": "International Middleware Conference",
+      "field": "机器人学",
+      "topics": [
+        "Robotics and Automated Systems",
+        "Advanced Software Engineering Methodologies",
+        "Real-Time Systems Scheduling"
+      ],
+      "abstract": "Robot middleware faces a new role in the era of Physical AI. Learned policies, planners, and vision-language-action (VLA) models now enter deployed robots as causal participants on the control path, but the layer that integrates them with timing, scheduling, and network guarantees has not been named. Recent language-agent work has begun to name this layer, the harness, the external system that mediates tools, manages state, bounds resources, and records execution. This paper proposes that robot middleware is that harness. A Physical AI harness must mediate at control, computing, and communication simultaneously, because a learned policy's output crosses all three. Its commands shift the controller's trajectory, its inference time shifts the executor's schedule, and its message payload shifts the link bandwidth. Robot middleware is the one robot-stack layer with mediating abstractions over all three at once, so it is best positioned to compose their enforcement. What it lacks is the enforcement mechanism for an AI model. We name this missing enforcement as three functions a Physical AI harness must host. Projection gates each output at emission, Isolation bounds the model's execution and transmission slot, and Transfer falls back to a verified baseline when checks fail. Robot middleware then becomes the layer that holds an AI model to its declared output region, inference budget, and operating regime. We sketch this as a ROS 2 Harness Profile, a deployment artifact that carries the declarations for the middleware to enforce across ROS 2, DDS, and Zenoh. A Nav2 case study over two DDS backends shows a first implementation of the three mechanisms, above the transport, keeping late commands away from the base and handing control to a classical fallback.",
+      "abstract_zh": "",
+      "citations": 11,
+      "popularity": 42,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3801927.3858649"
+    },
+    {
       "id": "openalex-W7219707157",
       "doi": "10.5281/zenodo.23132929",
       "title": "NEOMANITAI: A Faceted Research Framework for Human-AI Interaction",
@@ -681,32 +707,6 @@
       "open_access": true,
       "pdf_url": "https://arxiv.org/pdf/2602.14167",
       "url": "http://arxiv.org/abs/2602.14167"
-    },
-    {
-      "id": "openalex-W7163997984",
-      "doi": "10.1145/3801927.3858649",
-      "title": "Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer",
-      "title_zh": "",
-      "authors": [
-        "Sanghoon Lee",
-        "Jiyeong Chae",
-        "Kyung‐Joon Park"
-      ],
-      "year": 2026,
-      "venue": "International Middleware Conference",
-      "field": "机器人学",
-      "topics": [
-        "Robotics and Automated Systems",
-        "Advanced Software Engineering Methodologies",
-        "Real-Time Systems Scheduling"
-      ],
-      "abstract": "Robot middleware faces a new role in the era of Physical AI. Learned policies, planners, and vision-language-action (VLA) models now enter deployed robots as causal participants on the control path, but the layer that integrates them with timing, scheduling, and network guarantees has not been named. Recent language-agent work has begun to name this layer, the harness, the external system that mediates tools, manages state, bounds resources, and records execution. This paper proposes that robot middleware is that harness. A Physical AI harness must mediate at control, computing, and communication simultaneously, because a learned policy's output crosses all three. Its commands shift the controller's trajectory, its inference time shifts the executor's schedule, and its message payload shifts the link bandwidth. Robot middleware is the one robot-stack layer with mediating abstractions over all three at once, so it is best positioned to compose their enforcement. What it lacks is the enforcement mechanism for an AI model. We name this missing enforcement as three functions a Physical AI harness must host. Projection gates each output at emission, Isolation bounds the model's execution and transmission slot, and Transfer falls back to a verified baseline when checks fail. Robot middleware then becomes the layer that holds an AI model to its declared output region, inference budget, and operating regime. We sketch this as a ROS 2 Harness Profile, a deployment artifact that carries the declarations for the middleware to enforce across ROS 2, DDS, and Zenoh. A Nav2 case study over two DDS backends shows a first implementation of the three mechanisms, above the transport, keeping late commands away from the base and handing control to a classical fallback.",
-      "abstract_zh": "",
-      "citations": 10,
-      "popularity": 41,
-      "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.1145/3801927.3858649"
     },
     {
       "id": "openalex-W7154456519",
@@ -1347,6 +1347,30 @@
       "url": "http://arxiv.org/abs/2512.11350"
     },
     {
+      "id": "openalex-W7164203944",
+      "doi": "10.17613/g7mbr-1s626",
+      "title": "The Role of Generative Artificial Intelligence in Korean Language Learning: Applications, Challenges, and Instructional Strategies",
+      "title_zh": "",
+      "authors": [
+        "Yundong Wu"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "EFL/ESL Teaching and Learning",
+        "Mobile Learning in Education"
+      ],
+      "abstract": "This conceptual narrative review examines the role of generative artificial intelligence (AI) in Korean language learning. The paper synthesizes recent scholarship on AI-assisted language learning, Korean language education, technology acceptance, and educational ethics to develop an analytical framework for responsible classroom use. The review focuses on four dimensions: Korean language skills, Korean-specific linguistic and cultural features, instructional design, and governance risks. The analysis suggests that generative AI can support listening, speaking, reading, and writing when tasks are explicitly designed around Korean phonology, morphology, pragmatics, and learner purposes such as TOPIK preparation, study abroad, employment, and popular-culture engagement. It also identifies challenges in cultural-pragmatic accuracy, hallucinated expressions, assessment validity, data privacy, unequal access, teacher readiness, and learner dependency. The paper concludes that generative AI should function as a mediated learning resource rather than a substitute for teachers, learner judgment, or culturally grounded interaction.",
+      "abstract_zh": "",
+      "citations": 5,
+      "popularity": 35,
+      "open_access": true,
+      "url": "https://pub.respai.de/articles/1-2/5ywu.html",
+      "pdf_url": "https://pub.respai.de/articles/1-2/is2-5.pdf"
+    },
+    {
       "id": "openalex-W7223696553",
       "doi": "10.5281/zenodo.23661380",
       "title": "An independent rebuild, kernel replay and statement audit of the openai/NavierStokesAndEuler breakdown theorems (independently rebuilt and audited; not a claim that a Clay problem is solved)",
@@ -1577,30 +1601,6 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1186/s13073-026-01829-1"
-    },
-    {
-      "id": "openalex-W7164203944",
-      "doi": "10.17613/g7mbr-1s626",
-      "title": "The Role of Generative Artificial Intelligence in Korean Language Learning: Applications, Challenges, and Instructional Strategies",
-      "title_zh": "",
-      "authors": [
-        "Yundong Wu"
-      ],
-      "year": 2026,
-      "venue": "OpenAlex",
-      "field": "人工智能",
-      "topics": [
-        "Artificial Intelligence in Education",
-        "EFL/ESL Teaching and Learning",
-        "Mobile Learning in Education"
-      ],
-      "abstract": "This conceptual narrative review examines the role of generative artificial intelligence (AI) in Korean language learning. The paper synthesizes recent scholarship on AI-assisted language learning, Korean language education, technology acceptance, and educational ethics to develop an analytical framework for responsible classroom use. The review focuses on four dimensions: Korean language skills, Korean-specific linguistic and cultural features, instructional design, and governance risks. The analysis suggests that generative AI can support listening, speaking, reading, and writing when tasks are explicitly designed around Korean phonology, morphology, pragmatics, and learner purposes such as TOPIK preparation, study abroad, employment, and popular-culture engagement. It also identifies challenges in cultural-pragmatic accuracy, hallucinated expressions, assessment validity, data privacy, unequal access, teacher readiness, and learner dependency. The paper concludes that generative AI should function as a mediated learning resource rather than a substitute for teachers, learner judgment, or culturally grounded interaction.",
-      "abstract_zh": "",
-      "citations": 4,
-      "popularity": 33,
-      "open_access": true,
-      "url": "https://pub.respai.de/articles/1-2/5ywu.html",
-      "pdf_url": "https://pub.respai.de/articles/1-2/is2-5.pdf"
     },
     {
       "id": "openalex-W4366303919",
@@ -1994,6 +1994,33 @@
       "open_access": true,
       "pdf_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2029849/pdf",
       "url": "https://doi.org/10.3389/fnins.2026.2029849"
+    },
+    {
+      "id": "openalex-W7164128033",
+      "doi": "10.1145/3801927.3858647",
+      "title": "ros2probe: Non-intrusive, Kernel-selective Observability for Robot Operating System 2 Middleware",
+      "title_zh": "",
+      "authors": [
+        "Jisang Yu",
+        "Sanghoon Lee",
+        "Yeonwoo Choi",
+        "Kyung‐Joon Park"
+      ],
+      "year": 2026,
+      "venue": "International Middleware Conference",
+      "field": "机器人学",
+      "topics": [
+        "Robotics and Automated Systems",
+        "Software System Performance and Reliability",
+        "Parallel Computing and Optimization Techniques"
+      ],
+      "abstract": "Robot Operating System 2 (ROS 2), the de facto standard middleware framework for robots, runs each robot as a graph of nodes communicating over the Data Distribution Service (DDS), a publish/subscribe substrate. Observing this inter-node communication in real time is essential to robot development, yet observing it has a price. A tool can receive data only by joining the DDS domain as a subscriber that discovery has matched to the publisher, so the act of observing folds the tool into the system it measures and perturbs it. We define this protocol-inherent perturbation as the observer's probe effect. It inflates the discovery plane, adds deserialization cost on the observer, makes the loss it reports diverge from what the subscriber actually received, and near saturation displaces the subscriber's own messages. The only existing escape, capturing all wire traffic passively, discards the ROS 2 message semantics and scales with total traffic, not with what is observed. We present ros2probe, a non-intrusive observation framework that removes the probe effect. It reconstructs the full ROS 2 communication state from the domain's discovery packets at no bandwidth cost, then drives an in-kernel filter restricted to the topics the user asks for, lifting only those packets at minimal cost and observing the messages the real subscriber receives. Its interfaces and recordings match the standard ROS 2 tools. Across three hardware platforms (laptop, Jetson, and Raspberry Pi), two DDS implementations, and seven robot-operation workloads, ros2probe holds the discovery graph within 0.5% of an unobserved system, whereas domain-joining tools inflate discovery up to 2.6× and drop 38.5% of the subscriber's messages at saturation while ros2probe drops none. It reports loss with a recall of 1.0, cuts observer CPU and memory by up to 7× and 28×, and stays practical on the embedded robots where existing tools overload the system.",
+      "abstract_zh": "",
+      "citations": 3,
+      "popularity": 31,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3801927.3858647"
     },
     {
       "id": "openalex-W7203974200",
@@ -2602,7 +2629,7 @@
         "Fatma Ezzahra Ben Soltane"
       ],
       "year": 2026,
-      "venue": "OpenAlex",
+      "venue": "PhilPapers (PhilPapers Foundation)",
       "field": "社会科学",
       "topics": [
         "Digital Marketing and Social Media",
@@ -2614,8 +2641,8 @@
       "citations": 2,
       "popularity": 29,
       "open_access": true,
-      "url": "https://works.hcommons.org:snc83-vx894",
-      "pdf_url": ""
+      "url": "https://philpapers.org/rec/LINHCV",
+      "pdf_url": "https://philpapers.org/archive/LINHCV.pdf"
     },
     {
       "id": "openalex-W7160331316",
@@ -2859,33 +2886,6 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3829339.3847851"
-    },
-    {
-      "id": "openalex-W7164128033",
-      "doi": "10.1145/3801927.3858647",
-      "title": "ros2probe: Non-intrusive, Kernel-selective Observability for Robot Operating System 2 Middleware",
-      "title_zh": "",
-      "authors": [
-        "Jisang Yu",
-        "Sanghoon Lee",
-        "Yeonwoo Choi",
-        "Kyung‐Joon Park"
-      ],
-      "year": 2026,
-      "venue": "International Middleware Conference",
-      "field": "机器人学",
-      "topics": [
-        "Robotics and Automated Systems",
-        "Software System Performance and Reliability",
-        "Parallel Computing and Optimization Techniques"
-      ],
-      "abstract": "Robot Operating System 2 (ROS 2), the de facto standard middleware framework for robots, runs each robot as a graph of nodes communicating over the Data Distribution Service (DDS), a publish/subscribe substrate. Observing this inter-node communication in real time is essential to robot development, yet observing it has a price. A tool can receive data only by joining the DDS domain as a subscriber that discovery has matched to the publisher, so the act of observing folds the tool into the system it measures and perturbs it. We define this protocol-inherent perturbation as the observer's probe effect. It inflates the discovery plane, adds deserialization cost on the observer, makes the loss it reports diverge from what the subscriber actually received, and near saturation displaces the subscriber's own messages. The only existing escape, capturing all wire traffic passively, discards the ROS 2 message semantics and scales with total traffic, not with what is observed. We present ros2probe, a non-intrusive observation framework that removes the probe effect. It reconstructs the full ROS 2 communication state from the domain's discovery packets at no bandwidth cost, then drives an in-kernel filter restricted to the topics the user asks for, lifting only those packets at minimal cost and observing the messages the real subscriber receives. Its interfaces and recordings match the standard ROS 2 tools. Across three hardware platforms (laptop, Jetson, and Raspberry Pi), two DDS implementations, and seven robot-operation workloads, ros2probe holds the discovery graph within 0.5% of an unobserved system, whereas domain-joining tools inflate discovery up to 2.6× and drop 38.5% of the subscriber's messages at saturation while ros2probe drops none. It reports loss with a recall of 1.0, cuts observer CPU and memory by up to 7× and 28×, and stays practical on the embedded robots where existing tools overload the system.",
-      "abstract_zh": "",
-      "citations": 2,
-      "popularity": 29,
-      "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.1145/3801927.3858647"
     },
     {
       "id": "openalex-W7161690067",
@@ -5913,6 +5913,61 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.2196/92961"
+    },
+    {
+      "id": "openalex-W7124172959",
+      "doi": "10.1201/9781042046027-31",
+      "title": "An Under-Explored Application for Explainable Multimodal Misogyny Detection in Code-Mixed Hindi-English",
+      "title_zh": "",
+      "authors": [
+        "Sargam Yadav",
+        "Abhishek Kaushik",
+        "Kevin McDaid"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "计算机科学",
+      "topics": [
+        "Hate Speech and Cyberbullying Detection",
+        "Explainable Artificial Intelligence (XAI)",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "abstract": "Digital platforms have an ever-expanding user base, and act as a hub for communication, business, and connectivity. However, this has also allowed for the spread of hate speech and misogyny. Artificial intelligence models have emerged as an effective solution for countering online hate speech but are under explored for low resource and code-mixed languages and suffer from a lack of interpretability. Explainable Artificial Intelligence (XAI) can enhance transparency in the decisions of deep learning models, which is crucial for a sensitive domain such as hate speech detection. In this paper, we present a multi-modal and explainable web application for detecting misogyny in text and memes in code-mixed Hindi and English. The system leverages state-of-the-art transformer-based models that support multilingual and multimodal settings. For text-based misogyny identification, the system utilizes XLM-RoBERTa (XLM-R) and multilingual Bidirectional Encoder Representations from Transformers (mBERT) on a dataset of approximately 4,193 comments. For multimodal misogyny identification from memes, the system utilizes mBERT + EfficientNet, and mBERT + ResNET trained on a dataset of approximately 4,218 memes. It also provides feature importance scores using explainability techniques including Shapley Additive Values (SHAP) and Local Interpretable Model Agnostic Explanations (LIME). The application aims to serve as a tool for both researchers and content moderators, to promote further research in the field, combat gender based digital violence, and ensure a safe digital space. The system has been evaluated using human evaluators who provided their responses on Chatbot Usability Questionnaire (CUQ) and User Experience Questionnaire (UEQ) to determine overall usability.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2601.08457",
+      "url": "http://arxiv.org/abs/2601.08457"
+    },
+    {
+      "id": "openalex-W7242158168",
+      "doi": "10.6084/m9.figshare.33112322",
+      "title": "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support",
+      "title_zh": "",
+      "authors": [
+        "Xinyu Li",
+        "Luzhen Tang",
+        "Mengyu Xia",
+        "Zijian Li",
+        "Dragan Gašević",
+        "Yizhou Fan"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "计算机科学",
+      "topics": [
+        "Online Learning and Analytics",
+        "Innovative Teaching and Learning Methods",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "abstract": "Self-regulated learning (SRL) involves planning, monitoring, and adjusting learning activities, including decisions about seeking and using support. The growing use of generative artificial intelligence (GenAI) in education changes these decisions by allowing learners to delegate aspects of cognitive and metacognitive work to AI. Academic writing provides a setting for examining these changes because students repeatedly evaluate evidence, develop arguments, and revise drafts. Yet essay quality alone cannot reveal how students regulate writing with AI, and digital traces about student interaction alone cannot establish underlying SRL processes. We present a multimodal dataset from 117 university students who completed a common reading-and-writing task and revised essays with GPT-4, a human teacher, writing analytics, or no additional support. The dataset includes 3,820,220 platform trace events, 351 student–AI question–answer pairs, 989 student–teacher messages, initial and revised essays, questionnaires, self-, GPT- and human-assigned rubric scores, three interview waves for 117 participants (two brief reflective interviews after initial writing and revision, respectively, one longer online interview on task experiences after task completion), eye gaze records for 96 participants, and audiovisual recordings capturing participants’ body posture and facial expressions during the tasks. These records support research on SRL, support use, and multimodal validation of trace-based indicators.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.33112322"
     },
     {
       "id": "openalex-W7117973916",
@@ -180238,7 +180293,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/24705362/files/AAEE2026_R_134.PDF",
       "url": "https://doi.org/10.5281/zenodo.24705361"
     },
     {
@@ -180340,7 +180395,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://mail.ajaronline.com/index.php/AJAR/article/download/2406/1037",
       "url": "https://doi.org/10.26437/mjwypt79"
     },
     {
@@ -180841,6 +180896,1705 @@
       "open_access": false,
       "pdf_url": "",
       "url": "https://doi.org/10.54254/2755-2721/2026.ld39607"
+    },
+    {
+      "id": "openalex-W7242225606",
+      "doi": "10.1108/ria-10-2025-0325",
+      "title": "Investigation on a novel intuitive teaching method for collaborative robots",
+      "title_zh": "",
+      "authors": [
+        "Byung Kook Kim",
+        "Dongchan Lee"
+      ],
+      "year": 2026,
+      "venue": "Robotic Intelligence and Automation",
+      "field": "计算机科学",
+      "topics": [
+        "Hand Gesture Recognition Systems",
+        "Robot Manipulation and Learning",
+        "Teleoperation and Haptic Systems"
+      ],
+      "abstract": "Purpose The purpose of this paper is to propose an intuitive gesture-based teaching system for collaborative robots (cobots) that simplifies the demonstration of six degrees of freedom trajectories through natural hand gestures. Design/methodology/approach The proposed system integrates MetaQuest 3 hand-tracking technology with a convolutional neural network (CNN)-based gesture recognition model in a Unity–MuJoCo virtual environment. Users generate free-curve trajectories using a right-hand pointing gesture and control end-effector orientation with a left-hand clenched fist gesture. The RB10_1300e robot arm reproduces these trajectories both virtually and physically. The CNN model was trained for robust real-time gesture classification, and trajectory accuracy was quantitatively evaluated in both simulation and real-world tests. Findings The CNN model achieved over 97% accuracy in gesture recognition. In trajectory-following experiments, the robot achieved an average error of 0.010 m (10 mm) in position and 1.55° in orientation in the virtual environment and 0.017 m (17 mm) in position and 3.73° in orientation in the real world. The results demonstrate that the proposed method provides an intuitive approach for generating precise robot trajectories through gesture-based interaction, outperforming traditional programming-based teaching approaches. Originality/value This research introduces a novel, intuitive cobot teaching paradigm by combining hand-tracking, gesture recognition and physics-based simulation. The method simplifies complex robot teaching processes without requiring programming knowledge, offering strong potential for industrial applications. Although further improvement in real-world orientation accuracy is needed, the proposed system represents a significant step toward natural human–robot interaction in manufacturing environments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/ria-10-2025-0325"
+    },
+    {
+      "id": "openalex-W7242128267",
+      "doi": "10.5281/zenodo.24765190",
+      "title": "THE APOCALYPSE AND ARTIFICIAL INTELLIGENCE",
+      "title_zh": "",
+      "authors": [
+        "Janix Asare"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Biblical Studies and Interpretation",
+        "Media, Religion, Digital Communication",
+        "Pentecostalism and Christianity Studies"
+      ],
+      "abstract": "Central thesis and research position Technological resemblance to biblical imagery reflects a range of interpretive views on prophecy. Biblical prophecy offers perspectives on the ethical, political, economic, and existential questions raised by artificial intelligence. This thesis is an invitation to comparative and interdisciplinary analysis, not a predetermined verdict. The study does not seek to establish that AI fulfils biblical prophecy or to dismiss that possibility. It places biblical texts and theological interpretations alongside scientific evidence, technological optimism, critical risk assessments, and arguments advanced by people working in the AI industry. Readers are invited to assess the evidence and draw their own conclusions about whether contemporary AI fulfils, resembles, or has no direct relationship to biblical prophecy. Abstract Artificial intelligence (AI) has become a consequential technology in communication, education, healthcare, finance, scientific research, security, and public administration. Developments in generative AI, autonomous agents, robotics, digital identity, and brain–computer interfaces have prompted questions about intelligence, consciousness, human agency, political authority, economic participation, surveillance, and the future of civilisation. These questions increasingly intersect with religious discussions of biblical prophecy, particularly the visions of Daniel and Ezekiel and the apocalyptic imagery of Revelation. This study examines those intersections through a qualitative, interdisciplinary comparative approach. It analyses selected prophetic and apocalyptic passages in their historical and literary contexts; surveys major Christian approaches to prophecy; reviews current scientific assessments of AI capabilities and risks; and considers public narratives associated with Elon Musk and other technology leaders. Particular attention is given to Daniel's kingdoms and beasts, Ezekiel's visions and restoration imagery, prophetic themes of justice and peace, and Revelation's Beast, image, mark, number 666, Babylon, and new creation. The study distinguishes historical interpretation, theological interpretation, functional resemblance, empirical evidence, scientific projection, and speculation. It argues that technological similarity to biblical imagery does not settle questions of prophetic fulfilment, while biblical prophecy can still offer important perspectives on the ethical, political, economic, and existential implications of AI. The article concludes without imposing a theological or scientific verdict, identifying instead the questions and interpretive choices that readers must evaluate. Keywords: artificial intelligence; biblical prophecy; apocalyptic literature; Daniel; Ezekiel; Revelation; Elon Musk; AI ethics; digital identity; surveillance; technological eschatology.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24765190"
+    },
+    {
+      "id": "openalex-W7223891954",
+      "doi": "10.21203/rs.3.rs-11751450/v1",
+      "title": "ACSAN: All-Convolutional Self-Attention Network Integrating Convolutional Operations with Vision Transformer",
+      "title_zh": "",
+      "authors": [
+        "Zimian Wei",
+        "Tianqi Zhang",
+        "Hengyue Pan"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Visual Attention and Saliency Detection"
+      ],
+      "abstract": "In the past few years, Vision Transformer (ViT) has achieved competitive performance in the field of computer vision. However, there still remain some problems. For instance, ViTs rely on large-scale training data since they simply contain a large number of trainable parameters, which increase their model sizes and limits their applicability in resource-constrained scenarios. In this paper, we propose a novel deep learning model, namely All-Convolutional Self-Attention Network (ACSAN), which applies convolution operations to replace fully-connected matrices multiplications in the ViT framework. To implement ACSAN, we firstly design Dynamic Convolutional Self-Attention (DCSA) as the basic module, which employs multi-scale dilated convolutions to generate Query, Key, and Value. We define spatial self-attention and channel self-attention to generate attention features respectively. The two attention features are finally merged. Based on DCSA, we construct the basic ACSAN block. Specifically, we use DCSA to replace the regular self-attention operations, and use convolution-based Equivalent Convolutional Fully Connected (EqConvFC) modules to replace MLPs. To evaluate the performance, we train ACSAN on CIFAR-10, CIFAR-100 and ImageNet-1k datasets from scratch. Experimental results show that ACSAN achieves good classification accuracy (the best variants achieve 93.52\\% on CIFAR-10, 73.38\\% on CIFAR-100, and 83.3\\% on ImageNet-1k). Moreover, in comparison with standard ViT and other state-of-the-art methods, ACSAN uses fewer parameters to achieve comparable or better accuracy.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-11751450/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-11751450/v1"
+    },
+    {
+      "id": "openalex-W7241957524",
+      "doi": "10.1017/9781009470469.013",
+      "title": "Computational Emergence of the Phonology–Phonetics Interface",
+      "title_zh": "",
+      "authors": [
+        "Paul Boersma",
+        "Marianne De Heer Kloots"
+      ],
+      "year": 2026,
+      "venue": "Cambridge University Press eBooks",
+      "field": "社会科学",
+      "topics": [
+        "Phonetics and Phonology Research",
+        "Speech Recognition and Synthesis",
+        "Language Development and Disorders"
+      ],
+      "abstract": "Phonological processing partly reflects properties of the human speech (or signing) apparatus and human audition (or vision). Accurately locating this reflection requires a comprehensive theory that takes phonetic (auditory and articulatory) representations as seriously as phonological (underlying and surface) representations and that takes comprehension as seriously as production. The phonology–phonetics interface is then defined as the mapping from auditory representation to phonological surface structure (“phonological perception”) and the reverse (“phonetic implementation”). When we submit such models to computer simulations, we see the emergence of auditory dispersion (probably not via some teleological “minimal distance”), licensing by cue (probably not via some innate “markedness”), and sound change across the generations. Recent developments in automatic speech processing enable us to train and test models on naturalistic, large-scale speech data. Current research investigates to what extent such deep language networks develop humanlike phonological representations and to what extent human behavior emerges in speech comprehension, production, acquisition, and change.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1017/9781009470469.013"
+    },
+    {
+      "id": "openalex-W7242075207",
+      "doi": "10.21275/sr261127200810",
+      "title": "An Enhanced Deep Learning Framework for Multilingual Scene Text Recognition: Experimental Evaluation and Hyperparameter Optimization of CNN-BiLSTM-CTC Architectures",
+      "title_zh": "",
+      "authors": [
+        "Mohammed Firdos Alam Sheikh",
+        "Raj Kumar Choudhary",
+        "Rajesh Kanja"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Science and Research (IJSR)",
+      "field": "计算机科学",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Vehicle License Plate Recognition",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Scene text recognition is an important research topic in computer vision and optical character recognition (OCR). Text in natural images is subject to problems caused by variations in orientation, illumination, background, font and image quality. The problems become more difficult when the recognition systems have to deal with multiple languages and scripts. We conduct experimental evaluation and optimisation of deep learning architectures for multilingual scene text recognition with a CNN-BiLSTM-CTC framework. We performed a set of experiments (E1-E15) to investigate the impact of model architecture, batch size, BiLSTM units, dropout rate, learning rate, optimiser choice and random initialisation on the recognition performance. The proposed approach also consisted of YOLOv8n based text detection with a deeper CNN feature extractor, BiLSTM sequence modelling and Connectionist Temporal Classification (CTC) decoding. Experimental evaluation considered English accuracy, Hindi accuracy, combined accuracy, Character Error Rate (CER) and Word Error Rate (WER). The highest combined accuracy of 98.33% was attained by E1-B, E3, E5 and E9 among the reported experiments. E1-B and E9 achieved the lowest CER of 0.00295, and E1-B, E3, E5 and E9 achieved the lowest WER of 0.01292. The results show that the model configuration and hyperparameter selection have a significant impact on the performance of multilingual scene text recognition. The study also emphasises the importance of balancing recognition accuracy and transcription error rates to choose an effective architecture.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.ijsr.net/archive/v15i12/SR261127200810.pdf",
+      "url": "https://doi.org/10.21275/sr261127200810"
+    },
+    {
+      "id": "openalex-W7242076178",
+      "doi": "10.1201/9781042046027-20",
+      "title": "Multimodal Detection of Unsafe Practices on Construction Sites Using CNN and Social Models",
+      "title_zh": "",
+      "authors": [
+        "Namra Ravani",
+        "Devan Bhensdadiya",
+        "M. Hamid M. Ali",
+        "Tapan Nahar",
+        "Chirag Joshi",
+        "Vijay Dubey",
+        "Chandrasinh Parmar"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "社会科学",
+      "topics": [
+        "Occupational Health and Safety Research",
+        "Advanced Neural Network Applications",
+        "Infrastructure Maintenance and Monitoring"
+      ],
+      "abstract": "The manufacturing industries are most of the risky profession because of high rate of sudden fatalities and risky characteristics which creates harmful threats to safety of workers and manufacturing efficacy. Advance technologies like computer vision and deep learning provides automated surveillance which reduces the chances of accidents. This paper reviews the recent works and methods for detecting, classifying and predicting the accidents in building factories with major emphasis on Convolutional Neural Networks (CNNs) and its variants like R-CNN, mixed approaches like R-CNN-LSTM frameworks. Further advantages of machine learning based Association Rule Mining (ARM) for finding underlying correlations and associations in security-oriented information in comparison to physical inspection. Some conceptual frameworks like Grounded Theory and the Behavioural Psychological Strategy also investigated to provide details of smart security surveillance and management systems. Secure AI enabled system can be developed by integrating these techniques with reduced necessities of human investigation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781042046027-20"
+    },
+    {
+      "id": "openalex-W7242081073",
+      "doi": "10.1117/12.3132663",
+      "title": "Student behavior detection and analysis in higher education based on Faster R-CNN models",
+      "title_zh": "",
+      "authors": [
+        "Yanan Fan"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Advanced Neural Network Applications",
+        "Educational Technology and Pedagogy"
+      ],
+      "abstract": "The development of artificial intelligence technology provides a new path for the application of computer vision in educational scenarios, especially in student classroom behavior recognition shows great potential. Aiming at the problems of low recognition accuracy, weak behavioral differentiation, and poor real-time performance of existing behavioral detection methods in complex teaching environments, this study constructed an improved Faster Region Convolutional Neural Network (Faster R-CNN) student behavior detection model that integrates feature fusion and a squeeze-and-excite network channel attention mechanism.. Based on Faster R-CNN, the model introduces multi-scale semantic fusion and channel response enhancement module, which significantly improves the characterization and recognition ability of fine-grained student behavior. The experimental results show that the method reaches 0.45 mean Average Precision at 150 iterations, with the highest accuracy rate of 98.56% and the harmonic mean precision-recall ratio of 98.9%, which are better than the comparison detection methods. In terms of inference efficiency, the average inference time for a single image is only 12ms, and the overall average behavior recognition accuracy is 98.25%, reflecting good real-time performance and stability. The above results show that the proposed improved model has excellent detection performance and engineering adaptability in higher education classroom scenarios, and can provide technical support for smart teaching behavior monitoring and management.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3132663"
+    },
+    {
+      "id": "openalex-W7242081382",
+      "doi": "10.5281/zenodo.24750938",
+      "title": "SPORTCHILARNING JISMONIY TAYYORGARLIGI VA NATIJALARINI RAQAMLI TEXNOLOGIYALAR YORDAMIDA BAHOLASH",
+      "title_zh": "",
+      "authors": [
+        "Mamatillayev Munavvar Ubaydulla o'g'li",
+        "Tojimurodov Rasul Rashid o'g'li"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Health Professions",
+      "topics": [
+        "Physical Education and Training Studies",
+        "Sports Science and Education",
+        "Educational Technology and Pedagogy"
+      ],
+      "abstract": "Mazkur tezisda yuqori malakali sportchilarning jismoniy tayyorgarlik darajasi hamda musobaqa natijalarini zamonaviy raqamli texnologiyalar va intellektual tahlil vositalari yordamida baholashning nazariy-metodologik asoslari yoritilgan. Tadqiqot jarayonida harakat traektoriyasini o'lchovchi optik tizimlar, maxsus datchiklar, kompyuter ko'rishi (computer vision) hamda katta hajmdagi ma'lumotlarni qayta ishlash texnologiyalarining o'quv-mashg'ulot jarayonidagi o'rni tahlil qilingan. Tadqiqot natijalari sport ta'limi va mashg'ulot jarayonini ilmiy asosda boshqarish samaradorligini oshirishga xizmat qiladi.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24750938"
+    },
+    {
+      "id": "openalex-W7242090016",
+      "doi": "10.1007/s10791-026-10883-7",
+      "title": "Copyright protection of folk sports cultural resources based on computer vision and Fabric blockchain",
+      "title_zh": "",
+      "authors": [
+        "Jiabao Cui",
+        "Binhong Chen",
+        "Weishan Mai",
+        "Xiaorong Chen"
+      ],
+      "year": 2026,
+      "venue": "Discover Computing",
+      "field": "计算机科学",
+      "topics": [
+        "Video Analysis and Summarization",
+        "Advanced Steganography and Watermarking Techniques",
+        "Digital Rights Management and Security"
+      ],
+      "abstract": "Aiming at the problem of content recognition of folk sports videos under the conditions of fast action, complex background, multi-person occlusion and inconsistent shooting conditions, this study constructs a copyright protection framework combining computer vision with Fabric blockchain. In the visual processing stage, Deep Convolutional Neural Network (DCNN) is used to extract video semantic features. Key frames are no longer screened by fixed thresholds, but the extraction thresholds are dynamically adjusted according to the mean and standard deviation of local frame differences. Multi-scale feature fusion and channel-space attention are added to DCNN to enhance the expression of action subjects, moving objects and local significant areas. Perceptual Hash (pHash) is used to generate key-frame fingerprints, and multiple key-frame hashes are weighted and aggregated according to the significance of inter-frame motion to form video-level digital fingerprints. At the blockchain level, a license chain network is built based on Hyperledger Fabric. Copyright registration, authorization and infringement verification are performed by smart contracts. The chain code adds a segmented Hamming candidate index, which reduces the comparison of the whole account book item by item under the condition of maintaining the accurate judgment of the final Hamming distance. Author’s identity, work fingerprint, authorization status, time stamp and the summary of Secure Hash Algorithm 256 (SHA-256) are written into the chain. The experimental results show that the average Accuracy of video recognition reaches 99.18%, and the average HD under common video transformation is 3.8. The average TPS of Fabric network is 562, and the consistency of data on the chain reaches 99.84%. These results show that the framework can complete the content identification, copyright registration, authorization verification and infringement detection of folk sports videos in the current data set and test environment.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1007/s10791-026-10883-7"
+    },
+    {
+      "id": "openalex-W7242093262",
+      "doi": "10.1038/s41598-026-80846-x",
+      "title": "Region-aware lossy compression and high-fidelity reconstruction of orthopaedic diagnostic images using object detection-guided autoencoder",
+      "title_zh": "",
+      "authors": [
+        "Prasanna Kumar K. S.",
+        "Aravindh K.",
+        "Jayaram G.",
+        "Ragul Raj V. P.",
+        "Arumuga Arun R",
+        "Rajkumar Soundrapandiyan"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Data Compression Techniques",
+        "Medical Imaging and Analysis",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Medical radiographs are crucial for diagnosing fractures and providing the right treatment. Hospitals experience challenges when storing radiographs safely due to the overwhelming amount of information they generate every day. Current compression methods are suboptimal; standard lossy techniques risk diagnostic quality, while lossless methods offer poor compression ratios. This study aims to develop and evaluate a Region of Interest (ROI)-based selective compression framework coupled with a deep learning model pipeline with an object detection model and autoencoder models for high-fidelity reconstruction. This proposed pipeline specifically targets fracture regions to apply low compression and high compression to non-fractured regions. We utilized two datasets, namely FractAtlas and Bone Fracture Detection: Computer Vision Project, comprising fracture and non-fracture X-ray images. To identify such fractured regions, we have built and trained four variant YOLO models. To apply ROI-based selective compression, FractDetect-AE-OIC (Fracture Detector-guided Autoencoder for OrthoScan Image Compression) is proposed in this work. This is a modified autoencoder that has been trained to reconstruct the compressed version of the original image, focusing on maintaining lossless fidelity within the ROI. The YOLOv12m + FractDetect-AE-OIC pipeline outperformed others with a compression ratio of ~ 1.98x, as YOLOv12m achieved a mAP of 63%, while FractDetect-AE-OIC achieved PSNR, SSIM, and MS-SSIM of 36.81 dB, 95.19%, and 99.2%, respectively. With the efficient architectural design, the computational complexity of the proposed model decreased to ~ 5 MB and 2 s. Further, FractDetect-AE-OIC is divided into an encoder and decoder, where YOLOv12m + FractDetect-AE-OIC_Encoder stores the image in compact latent representations that are not directly interpretable as conventional images, and FractDetect-AE-OIC_Decoder regenerates the original image from this cipher image.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1038/s41598-026-80846-x"
+    },
+    {
+      "id": "openalex-W7242094513",
+      "doi": "10.70609/jusifor.v5i2.11539",
+      "title": "Perancangan Sistem Informasi Produksi Telur Harian Berbasis HDP pada Ayam Petelur",
+      "title_zh": "",
+      "authors": [
+        "Erwin Erwin",
+        "Apriyaldi Lukman"
+      ],
+      "year": 2026,
+      "venue": "JUSIFOR Jurnal Sistem Informasi dan Informatika",
+      "field": "社会科学",
+      "topics": [
+        "Decision Support System Applications",
+        "Engineering and Information Technology",
+        "Livestock Farming and Management"
+      ],
+      "abstract": "Pencatatan produksi telur secara manual dapat membatasi ketersediaan dan konsistensi informasi yang diperlukan untuk pemantauan produksi harian. Pencatatan produksi, pakan, vaksinasi, dan pemeliharaan yang belum terintegrasi juga dapat menghambat pemanfaatan data untuk evaluasi produksi. Tujuan: Penelitian ini bertujuan mengembangkan sistem informasi terintegrasi untuk memantau produksi telur harian dan mendukung pengelolaan produksi ayam petelur berbasis data. Metode: Penelitian menggunakan pendekatan pengembangan sistem berbasis prototipe yang mencakup identifikasi kebutuhan pengguna, perancangan fungsi sistem, pengembangan prototipe, dan evaluasi kesesuaian sistem dengan kebutuhan pengelolaan peternakan. Sistem mengintegrasikan data produksi, pemeliharaan, pakan, dan vaksinasi serta menyediakan perhitungan Hen Day Production (HDP) secara otomatis. Hasil: Sistem yang dikembangkan mampu mengintegrasikan pencatatan, penyimpanan, pengolahan, dan penyajian data dalam satu platform. Sistem memungkinkan pengguna mengelola data produksi telur harian dan informasi pendukung peternakan serta menghitung HDP tanpa melakukan perhitungan manual secara terpisah. Kesimpulan: Sistem informasi yang dikembangkan menyediakan dasar yang praktis untuk digitalisasi pengelolaan produksi telur harian melalui integrasi data operasional dan perhitungan HDP dalam satu platform. Pengembangan selanjutnya dapat diarahkan pada integrasi sensor IoT, computer vision, dan analitik prediktif untuk mendukung pengelolaan peternakan yang lebih otomatis dan berbasis data.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.70609/jusifor.v5i2.11539"
+    },
+    {
+      "id": "openalex-W7242102537",
+      "doi": "10.17632/v2srybjfsd",
+      "title": "SUGARCANE LEAF AND STALK DATASET",
+      "title_zh": "",
+      "authors": [
+        "KUMAR K",
+        "SUNIL T D"
+      ],
+      "year": 2026,
+      "venue": "Mendeley Data",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Industrial Vision Systems and Defect Detection",
+        "Plant Virus Research Studies"
+      ],
+      "abstract": "This repository contains a field-image dataset developed for research on disease classification of sugarcane (Saccharum officinarum). The dataset comprises images of healthy leaf, diseased leaf, and its stalk collected from multiple sugarcane field plantations in Panadavapura Taluk, Mandya district, Karnataka, India. The dataset is intended to support research in computer vision, machine learning, deep learning, and automated plant disease detection.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17632/v2srybjfsd"
+    },
+    {
+      "id": "openalex-W7242109919",
+      "doi": "10.65322/j.srd.05192026.158",
+      "title": "Arduino UNO R3 va YOLO11 asosida mobil robotni gibrid intellektual boshqarishning apparat-dasturiy arxitekturasini loyihalash",
+      "title_zh": "",
+      "authors": [
+        "Husan Arziqulov"
+      ],
+      "year": 2026,
+      "venue": "Science Research and Development",
+      "field": "工程学",
+      "topics": [
+        "Control and Dynamics of Mobile Robots",
+        "Arduino and IoT Applications",
+        "Robotics and Automated Systems"
+      ],
+      "abstract": "The paper proposes a hardware-software architecture for hybrid intelligent control of a four-wheel mobile robot based on Arduino UNO R3 and the YOLO11 computer vision model. High-level visual perception is assigned to a laptop, while deterministic motor control, ultrasonic safety sensing and actuator commands are handled by the Arduino controller. The computational separation is justified by the limited memory and processing resources of the ATmega328P. A hierarchical control concept, differential/skid-steer kinematics, communication protocol, latency budget and motor-driver selection criteria are presented. The hardware basis is documented using photographs of the actual starter kit and mobile chassis provided for the study",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ittjournal.uz/index.php/itt/article/download/453/447",
+      "url": "https://doi.org/10.65322/j.srd.05192026.158"
+    },
+    {
+      "id": "openalex-W7242127738",
+      "doi": "10.1117/12.3123282",
+      "title": "Computer vision and machine learning-driven real-time tracking and phenotyping of cell dynamic behavior",
+      "title_zh": "",
+      "authors": [
+        "Ruolin Song"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "生物学",
+      "topics": [
+        "Cell Image Analysis Techniques",
+        "Advanced Neural Network Applications",
+        "Digital Imaging for Blood Diseases"
+      ],
+      "abstract": "Bioenergy cells are the basic units of life of energy producers, and real-time and high-throughput observation of cell behavior helps to reveal the internal mechanism of bioenergy cell activity. Traditional manual interpretation methods rely too much on microscope images, and are time-consuming, labor-intensive, low throughput, and subjective bias. Therefore, this paper uses computer vision (CV) and machine learning (ML) as methods. In this paper, image, cell segmentation, tracking, and event data are collected, focusing on calculating the accuracy of bioenergy cell image segmentation and tracking. Finally, the quantification results are validated. The results show that in the bioenergy cell segmentation task, the Dice coefficient of the computer vision and machine learning method reaches 0.941 and the IoU reaches 0.889, which is significantly better than that of the traditional manual interpretation method of 0.731 and 0.587. At the same time, the single-frame segmentation consumption of the proposed analysis method is 45 ms, and the energy region recognition rate is 45 ms 94.6%, MOTA reached 91.7%, the average position error was only 0.48 μm, and the electron transport recognition rate reached 93.4%, which significantly improved the microbiota trajectory recognition ability. Therefore, computer vision and machine learning can track the dynamic behavior of cells throughout the process, provide technical reference for bioenergy development, and accelerate the understanding of complex bioenergy generation processes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3123282"
+    },
+    {
+      "id": "openalex-W7242133368",
+      "doi": "10.1201/9781003795858-16",
+      "title": "Farming for the future",
+      "title_zh": "",
+      "authors": [
+        "Agantika Gupta",
+        "Amrit Warshini",
+        "Aman Verma"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Agricultural Extension and Farmer Empowerment",
+        "Climate change impacts on agriculture"
+      ],
+      "abstract": "Agriculture worldwide is under growing pressure from climate change, rising food demand, declining natural resources, and ongoing hunger and malnutrition. Farmers today are expected to produce more food with fewer resources while also protecting the environment and ensuring nutritional security. In this situation, artificial intelligence (AI) is emerging as an important tool for transforming agriculture into a more sustainable, efficient, and climate-resilient system. This chapter discusses how AI can support the future of agriculture and nutrition by improving decision-making, resource management, and food system efficiency. This chapter explains the role of modern technologies, including machine learning (ML), deep learning (DL), computer vision (CV), the Internet of Things (IoT), drones, remote sensing, and big data analytics, in agriculture. These technologies are helping farmers monitor crops, manage irrigation, detect pests and diseases, predict yields, and reduce the excessive use of fertilizers, pesticides, and water. AI is also improving postharvest management, food storage, transportation, supply-chain operations, and food traceability, thereby reducing losses and improving food safety. Particular emphasis is placed on India’s growing digital agriculture ecosystem, including initiatives such as AgriStack, the Digital Agriculture Mission, and the contributions of agri-tech startups, universities, and research institutions to promoting AI-based agricultural development. This chapter further highlights the need to move beyond productivity-centered farming toward nutrition-sensitive, inclusive food systems that enhance dietary diversity, food quality, and long-term sustainability. At the same time, this chapter recognizes several barriers to AI adoption, especially among smallholder farmers. Poor digital infrastructure, limited affordability, low digital literacy, data privacy concerns, and gender inequalities continue to restrict access to advanced technologies. This chapter concludes that the future of agriculture will depend not only on technological progress but also on inclusive policies, ethical governance, farmer training, and sustainable development strategies that ensure AI benefits all sections of society.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781003795858-16"
+    },
+    {
+      "id": "openalex-W7242133990",
+      "doi": "10.1186/s13104-026-08158-x",
+      "title": "FloraBD: a field-collected multi-category smartphone image dataset of ornamental, medicinal, and wild flowering plants from Bangladesh for computer vision and biodiversity research",
+      "title_zh": "",
+      "authors": [
+        "Mohammad Mehedi Hasan Munna",
+        "Toriqul Islam",
+        "Mossamod Kabira kalam",
+        "Tausina kasfe Roja",
+        "Kazi Ome Ahammed",
+        "Md Towfiq Bin Towhid",
+        "Iqbal Hossain Safy",
+        "Sabiha Nusrat",
+        "Saiful Bari",
+        "S Humayoon Kabir",
+        "Tania Sultana",
+        "Nahid Hossain Antu"
+      ],
+      "year": 2026,
+      "venue": "BMC Research Notes",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Smart Agriculture and AI",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "abstract": "Bangladesh harbors remarkable botanical diversity, with hundreds of flowering plant species distributed across urban gardens, agricultural landscapes, and natural ecosystems. Among these, ornamental, medicinal, and wild flowering plants hold considerable ecological, economic, and cultural significance. Despite this diversity, automated identification and classification of Bangladeshi flowering plant species remains under-explored, a gap that may limit progress in botanical AI, biodiversity monitoring, and precision horticulture. Existing publicly available flower datasets are often sourced from controlled environments or web-scraped imagery, which may limit their applicability to tropical and subtropical growing conditions. This data note presents FloraBD — a nursery-collected, multi-category smartphone image dataset of 45 flowering plant classes (ornamental, medicinal, and wild) photographed outdoors from commercial urban nurseries in Dhaka, Bangladesh. FloraBD comprises 22,511 RGB images distributed across 45 classes encompassing ornamental, medicinal, and wild flowering plant species. All images were captured using a CMF Phone 2 Pro smartphone under natural daylight conditions from commercial nurseries in Aftabnagar and Staff Quarter, Dhaka, Bangladesh. Images were standardized to 1024×1024 pixels using center-crop resizing, which avoids padding and geometric distortion but removes image margins. The dataset underwent manual quality review to remove blurred and low-quality frames. Image-quality statistics are reported (mean sharpness score 94.06, colorfulness index 55.84, intra-class diversity coefficient 0.14). A near-duplicate analysis showed that 26.5% of images have at least one near-identical counterpart within their class. No model training or benchmarking was performed in this work. FloraBD is publicly available on Mendeley Data under a CC BY 4.0 license and may support research on plant recognition and biodiversity documentation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s13104-026-08158-x"
+    },
+    {
+      "id": "openalex-W7242138772",
+      "doi": "10.21203/rs.3.rs-10784892/v1",
+      "title": "RHCMNet: Retinal Hierarchical Collaborative Modeling Network for Retinal Image Classification",
+      "title_zh": "",
+      "authors": [
+        "Yinghui Meng",
+        "Shuqi Meng",
+        "Danyang Sun"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "医学",
+      "topics": [
+        "Retinal Imaging and Analysis",
+        "Advanced Neural Network Applications",
+        "Ophthalmology and Visual Health Research"
+      ],
+      "abstract": "Retinal diseases are among the leading causes of irreversible vision impairment worldwide. With the development of optical coherence tomography and fundus imaging, retinal image classification has become an important approach for computer-aided ophthalmic diagnosis. However, accurate classification remains challenging due to subtle pathological patterns, small lesion regions, and high visual similarity among different diseases. Existing hybrid convolution-state space models mainly focus on local and global feature extraction and fusion, while the further refinement and optimization of fused visual representations remain insufficiently explored. In this work, we propose a Retinal Hierarchical Collaborative Modeling Network (RHCMNet) for retinal image classification, which aims to enhance the discriminative capability of fused visual representations in hybrid convolution-state space architectures. The proposed framework establishes a progressive representation refinement strategy that optimizes fused visual representations through complementary feature modeling, local structure refinement, and lesion-aware feature selection. Specifically, the framework first constructs complementary local-global representations through the integration of convolutional operations and state space modeling, while the Local Feature Enhancement module refines fused representations by restoring local structural continuity and enhancing discriminative details. Subsequently, the Spatial Attention module adaptively selects lesion-related regions before classification. Extensive experiments on multiple retinal image classification datasets demonstrate the effectiveness of RHCMNet. On the OCT C8 dataset, RHCMNet achieves an accuracy of 96.89\\% and an AUC of 99.80\\% , while obtaining an accuracy of 99.80\\% and an AUC of 100\\% on the OCT 2017 dataset. Moreover, competitive performance is achieved on fundus image datasets, demonstrating the robustness and generalization capability of the proposed strategy. These results demonstrate that explicit refinement of fused visual representations provides an effective direction for improving retinal image classification beyond solely relying on increasingly complex backbone architectures. The source code is available at \\url{https://github.com/77MSQ/RHCMNet}.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-10784892/v1"
+    },
+    {
+      "id": "openalex-W7242138967",
+      "doi": "10.21203/rs.3.rs-9672123/v1",
+      "title": "Comparative Evaluation of Five Deep Learning Architectures for 3D Hand Pose Estimation from a Single RGB Camera on FreiHAND, HanCo and RHD Datasets",
+      "title_zh": "",
+      "authors": [
+        "Cemil Yaralı",
+        "Erdal Kılıç",
+        "İbrahim Çelik"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "计算机科学",
+      "topics": [
+        "Hand Gesture Recognition Systems",
+        "Human Pose and Action Recognition",
+        "Robot Manipulation and Learning"
+      ],
+      "abstract": "Three-dimensional hand pose estimation from a single RGB camera is a fundamental yet challenging problem in computer vision, with direct implications for robotic grasping and human-machine interaction. Existing benchmarks predominantly evaluate individual architectures on a single dataset, leaving the question of cross-dataset generalizability underexplored. This study presents a controlled comparative evaluation of five representative deep learning architectures — Convolutional Neural Network (CNN), Graph Convolutional Network (GCN), Transformer, Weakly-Supervised model, and Diffusion model — trained under identical conditions and assessed on three datasets that span distinct visual regimes: FreiHAND (controlled studio), HanCo (real-world hand-object interaction), and RHD (synthetic rendered). Performance is measured using Mean Per Joint Position Error (MPJPE) and 2D projection error, supplemented by qualitative skeleton visualization. The Transformer achieves the lowest MPJPE across all three datasets (0.0409 / 0.0069 / 0.0089, respectively). Notably, GCN surpasses CNN on HanCo and RHD despite ranking lower on FreiHAND, demonstrating that anatomical constraints embedded in the graph topology confer a meaningful advantage under occlusion. The Diffusion model exhibits a 2D projection error of 162.4 pixels on FreiHAND, underscoring the limitations of generative architectures for deterministic regression. These findings establish that single-dataset evaluations can produce misleading architectural rankings and advocate for cross-dataset benchmarking as a prerequisite for architecture selection in real-world robotic systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-9672123/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-9672123/v1"
+    },
+    {
+      "id": "openalex-W7242140939",
+      "doi": "10.21203/rs.3.rs-9807662/v1",
+      "title": "Multi-Dataset Benchmarking, Novel DefenseMechanisms, and Mechanistic Analysis ofAttention Collapse in Vision Transformers UnderAdversarial Stress",
+      "title_zh": "",
+      "authors": [
+        "Omprakash Yadav",
+        "Meera Narvekar",
+        "Kiran Bhowmick"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "计算机科学",
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Digital Media Forensic Detection",
+        "Security and Verification in Computing"
+      ],
+      "abstract": "Vision Transformers (ViTs) have set a new standard of performance across arange of computer-vision benchmarks. However, as these models move towarddeployment in critical settings such as autonomous driving, medical diagnostics,and traffic-sign recognition, their vulnerability to adversarial attacks must beevaluated systematically and holistically. This paper presents an extensive empir-ical study of the adversarial robustness of ViT-Base (ViT-B/16), fine-tuned andevaluated across seven diverse datasets: CIFAR-10, CIFAR-100, Tiny-ImageNet,SVHN, GTSRB, MedMNIST-Path, and ImageNet-1K. We systematically bench-mark thirteen adversarial attack strategies spanning white-box gradient-basedmethods (FGSM, PGD-ℓ∞/ ℓ2/ ℓ1, C&W, AutoAttack, DiffPGD), score-basedblack-box attacks (Square Attack, NES, SPSA), transfer attacks using CNNsurrogates, and physically realizable patch attacks. Our results confirm a catas-trophic norm-dependent vulnerability: while ViTs exhibit natural resilience toℓ1/ℓ2-bounded and corruption-based perturbations—attributable to global self-attention acting as a distributed noise filter—they collapse to near-zero accuracyunder dense ℓ∞ white-box attacks. We provide a mechanistic explanation ofthis failure by analyzing attention entropy, query-key rank collapse, and CLS1token similarity degradation across attack types. To counter these vulnerabilities,we propose three defense strategies: (1) a PGD adversarial training frame-work augmented with patch masking and token dropout; (2) LeCam-regularizedadversarial training (LeCam-AT), a novel approach that enforces distributionalsmoothness in feature space; and (3) an Adaptive Ensemble Defense that dynam-ically routes inputs through specialized subnetworks. The proposed LeCam-AT+ Mask + Dropout defense achieves the best trade-off, recovering 34.2% accu-racy under PGD-ℓ∞ white-box attack compared with 0.04% in the undefendedbaseline, while retaining 92.8% clean accuracy. Full ablation studies, per-classrobustness analyses, extended metrics (F1, AUC, ECE, Brier score, AUROC,certified accuracy), and attention-map visualizations are provided.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-9807662/v1"
+    },
+    {
+      "id": "openalex-W7242147412",
+      "doi": "10.1201/9781003728436-11",
+      "title": "Instrumental Sensory Analysis",
+      "title_zh": "",
+      "authors": [
+        "Dakshayani Rajendran",
+        "Karthika Rangarajan",
+        "Kamalapreetha Baskaran",
+        "Mahendran Radhakrishnan",
+        "Jagan Mohan Rangarajan"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Sensory Analysis and Statistical Methods",
+        "Spectroscopy and Chemometric Analyses",
+        "Food Nutrient Composition and Product Development"
+      ],
+      "abstract": "Sensory evaluation is a critical determinant of consumer perception, acceptance, and marketability of food products. Human sensory analysis by panelists provides direct insight into perception, perseverance, variability, and logistical constraints that impose the integration of instrumental techniques. This chapter comprehensively examines the role of instrumental/objective sensory evaluation methods in assessing food appearance, aroma, flavor, and texture, with an emphasis on their principles, working mechanisms, applications, and relevance to sensory science. Color measurement techniques, such as colorimeters, HunterLab systems, spectrophotometers, and computer-based machine vision systems, are used to quantify visual attributes, including color and appearance. The volatile/flavor description methods of instrumentation, such as gas chromatography-mass spectrometry (GC-MS), gas chromatography-olfactometry (GC-O), comprehensive two-dimensional gas chromatography (GC × GC-TOF-MS), and electronic nose systems, are projected to correlate chemical data with sensory responses. The chapter also presents the pros and cons of each technique and compares their performance. Overall, this chapter could provide a structured, practical overview of instrumental sensory evaluation techniques, serving as a valuable reference for researchers and food industry professionals seeking to bridge the gap between sensory perception and objective measurement.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781003728436-11"
+    },
+    {
+      "id": "openalex-W7242157536",
+      "doi": "10.1117/12.3137156",
+      "title": "Research and application of real-time rockfall detection technology for highway embankment slopes based on YOLO",
+      "title_zh": "",
+      "authors": [
+        "Xin Yan",
+        "Zhi Hu",
+        "Yiqiang Yu",
+        "Jianjun Wu",
+        "Wei Zhan"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Intelligent Traffic Systems and Smart City (ITSSC)",
+      "field": "环境科学",
+      "topics": [
+        "Landslides and related hazards",
+        "Infrastructure Maintenance and Monitoring",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Rockfall is the most common form of shallow damage to rock slopes and one of the precursors of collapse disasters. It is highly accidental and sudden, posing a great threat to the safety of pedestrians and vehicles on highways. This project is based on the YOLO algorithm to conduct research on real-time detection technology for rockfalls on highway rock slopes. It turns the passive into the active, and uses computer vision to detect rockfalls on the road surface in real time. The accuracy rate of rockfall detection on the road surface exceeds 80%, and it can accurately detect rockfalls of 20cm in size about 50 meters away from the camera, achieving all-weather real-time monitoring and hidden danger prevention of dangerous rocks/collapse bodies. It can effectively enhance the preventive maintenance level of highway rock slopes, providing data support and technical support for ensuring the operational safety of highway rock slopes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3137156"
+    },
+    {
+      "id": "openalex-W7242161518",
+      "doi": "10.1201/9781003728436-1",
+      "title": "Evolution of Sensory Science in Food",
+      "title_zh": "",
+      "authors": [
+        "Ashwini Gengatharan"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Sensory Analysis and Statistical Methods",
+        "Food Nutrient Composition and Product Development",
+        "Postharvest Quality and Shelf Life Management"
+      ],
+      "abstract": "Sensory science plays a fundamental role in food research by providing structured approaches for evaluating how products are perceived through the human senses. Through sensory evaluation, insights can be gained into how consumers perceive food, evaluate acceptance or rejection, and emotionally engage with food products. This chapter presents an overview of the evolution of sensory evaluation, beginning with its historical development and conceptual foundations and extending to modern analytical and digital approaches. Key sensory terminologies, including flavor, taste, aroma, texture, color, and mouthfeel, are discussed. Major sensory methodologies are outlined, including descriptive, discriminative, hedonic, and temporal techniques, and their applications in product characterization, consumer research, and quality evaluation are highlighted. The integration of statistical analysis and experimental design is a fundamental component of sensory evaluation, ensuring the reliability and reproducibility of sensory data. In addition, the chapter examines recent developments in instrumental and digital sensory technologies, including electronic noses (E-nose), electronic tongues (E-tongue), computer vision systems, and immersive environments, which complement traditional human panel assessments. The growing influence of artificial intelligence and machine learning in sensory science is also explored, particularly in predictive modeling, data integration, and the objective evaluation of food attributes. These emerging approaches support more efficient product development while addressing challenges associated with variability in human perception. Overall, this chapter provides a comprehensive overview of sensory evaluation from foundational concepts to contemporary innovations, demonstrating its continued importance in advancing food science, product development, and consumer understanding.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781003728436-1"
+    },
+    {
+      "id": "openalex-W7242163197",
+      "doi": "10.17632/vgg9fhknwg",
+      "title": "Pineapple Disease Image Dataset with Manually Annotated Segmentation Masks",
+      "title_zh": "",
+      "authors": [
+        "Syed Sifat Ahmed",
+        "Saeid Miladi Gorji"
+      ],
+      "year": 2026,
+      "venue": "Mendeley Data",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "This dataset was prepared for the research project titled \"WaveletViT-SAM: A Hybrid Vision Transformer and Wavelet-Based Framework for Joint Classification and Segmentation of Pineapple Diseases.\" The dataset focuses on pineapple disease identification and pixel-level disease-region segmentation using computer vision and deep learning techniques. It covers four categories: Fruit Rot, Mealybug Wilt, Root Rot, and No Disease (Healthy). The classification dataset contains 4,000 images, divided into 2,800 training images, 600 validation images, and 600 testing images. The segmentation dataset contains 4,199 images, comprising 2,939 training images, 630 validation images, and 630 testing images. The segmentation annotations were prepared by our research team to provide pixel-level supervision for disease-region localization. The dataset was used to investigate a hybrid deep learning framework integrating Vision Transformer features, Haar Wavelet-based feature extraction, cross-attention fusion, and a Segment Anything Model (SAM)-based segmentation decoder. This repository is intended to support research reproducibility and further investigation into pineapple disease classification, image segmentation, and agricultural computer vision.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17632/vgg9fhknwg"
+    },
+    {
+      "id": "openalex-W7242164771",
+      "doi": "10.32689/2523-4536/83-7",
+      "title": "ЕКОНОМІЧНЕ ОБҐРУНТУВАННЯ ІННОВАЦІЙНОЇ СТРАТЕГІЇ МЕРЧАНДАЙЗИНГУ ТА ЦИФРОВІЗАЦІЇ ПРОСТОРУ В УМОВАХ ФРАНЧАЙЗИНГОВОЇ МЕРЕЖІ",
+      "title_zh": "",
+      "authors": [
+        "Я.Я. Левандовська",
+        "Наталія Буга"
+      ],
+      "year": 2026,
+      "venue": "Наукові праці Міжрегіональної Академії управління персоналом Економічні науки",
+      "field": "社会科学",
+      "topics": [
+        "Consumer Retail Behavior Studies",
+        "Franchising Strategies and Performance",
+        "Consumer Market Behavior and Pricing"
+      ],
+      "abstract": "Стаття присвячена обґрунтуванню інноваційної стратегії мерчандайзингу та цифровізації управління торговим простором у децентралізованих франчайзингових мережах кондитерської галузі. Визначено, що в умовах макроекономічної турбулентності екстенсивні моделі масштабування ритейлу вичерпують себе, призводячи до зростання витрат і зниження прибутковості. Запропоновано концептуальну стратегію «Візуальної синергії та еко-позиціонування», яка інтегрує інструменти агресивного крос-мерчандайзингу та просторового виділення функціональних лінійок (еко-продукції) для стимулювання імп ульсивного попиту. Представлено модель переходу до дата-орієнтованого менеджменту на базі автоматизованих хмарних систем Retail Space Management. Описано її інструментарій, зокрема технології комп'ютерного зору (Computer Vision) для віддаленого аудиту вітрин, що дозволяє централізувати контроль за дотриманням планограм незалежними франчайзі. Обґрунтовано економічну доцільність цифровізації простору: завдяки інтенсифікації продажів, збільшенню середнього чека та оптимізації операційних витрат забезпечується висока рентабельність інвестицій (OPEX-модель) та швидка окупність проєктів без масштабних капіталовкладень. Визначено ключові умови впровадження рішень на практиці, серед яких наявність ERP-системи та адаптація системи мотивації персоналу шляхом прив'язки бонусів до індексу відповідності стандартам бренду.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.32689/2523-4536/83-7"
+    },
+    {
+      "id": "openalex-W7242170005",
+      "doi": "10.1117/12.3135384",
+      "title": "Computer-vision-assisted multimodal student network behaviour risk perception and closed-loop collaborative management platform",
+      "title_zh": "",
+      "authors": [
+        "Shiming Yang"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Online Learning and Analytics",
+        "Educational Technology and Pedagogy",
+        "Human Pose and Action Recognition"
+      ],
+      "abstract": "Fragmented online-behaviour records, weak links to offline learning environments, unstable optical acquisition under uneven light or occlusion, and dispersed follow-up workflows all compromise the continuity of student behaviour management. Develop a computer-vision-assisted multimodal platform for student network-behaviour risk perception and closed-loop collaborative management in this paper. At the sensing front-end, classroom cameras and optical acquisition nodes evaluate brightness uniformity, local contrast and sharpness before person detection and pose estimation and privacy masking; low-quality frames are either filtered out or down-weighted to prevent the propagation of unreliable visual cues in subsequent fusion. Then, the edge-cloud architecture normalises network, learning-platform and spatial events, aligns them in bounded time windows, and applies temporal graph attention, risk scoring and role-based case workflows in the cloud. Evaluation will be carried out on a reproducible scenario dataset built from de-identified event templates and controlled system replays, not on directly identifiable operational records. The platform has a Macro-F1 of 0.92 and an AUC of 0.96, both 0.03 higher than those of Rule+GCN. The closed-loop processing rate is 91.2%, which is 3.6 percentage points higher than that of Rule+GCN and 14.6 percentage points higher than that of the pre-platform distributed-rule workflow. The above results show that optical-quality-aware visual perception can be combined with cross-source event reasoning and auditable collaborative management.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3135384"
+    },
+    {
+      "id": "openalex-W7242176710",
+      "doi": "10.5525/gla.researchdata.2461",
+      "title": "Data for the Development of Planetary Descent Imaging Techniques",
+      "title_zh": "",
+      "authors": [
+        "George Brydon",
+        "Divya M. Persaud"
+      ],
+      "year": 2026,
+      "venue": "University of Glasgow",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Vision and Imaging",
+        "Robotics and Sensor-Based Localization",
+        "Satellite Image Processing and Photogrammetry"
+      ],
+      "abstract": "Data relating to descent imaging over planetary surfaces, suitable for testing computer vision and/or science analysis techniques on high-quality synthetic, ground-truthed wide-angle planetary descent images, and for generating synthetic planetary surface images. The dataset comprises the following data: (1) a triangle mesh (~20 million vertices) surface model of lunar-like topography (.obj); (2) ~700 simulated wide-angle fisheye images of planetary descents to lunar topography under a variety of illumination and trajectory conditions (.jpg), accompanied by camera pose data (.npy); (3) 40 simulated wide-angle fisheye images of a planetary descent to Mars' Gale crater (.jpg), accompanied by camera pose data (.npy).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5525/gla.researchdata.2461"
+    },
+    {
+      "id": "openalex-W7242177018",
+      "doi": "10.1201/9781042046027-3",
+      "title": "An Integrated Approach to Social Media Content Optimization Using NLP and Computer Vision",
+      "title_zh": "",
+      "authors": [
+        "Aditya Ningule",
+        "Manav Padwal",
+        "Nitesh Rathod",
+        "Dhananjay R. Kalbande"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "计算机科学",
+      "topics": [
+        "Topic Modeling",
+        "Hate Speech and Cyberbullying Detection",
+        "Computational and Text Analysis Methods"
+      ],
+      "abstract": "This paper demonstrates the development of a social media system that utilizes machine learning, deep learning to automatically generate captions, descriptions, and hashtags for social media content. Different Machine learning and deep learning techniques are used to address multiple factors of content processing, including Topic Modelling, Top keywords, noise reduction, speech extraction, Natural Language Processing (NLP), and audio-to-text conversion. Additionally, two new features, like Google Trends analysis for YouTube channel owners and detailed channel insights to help creators track and enhance their growth. Computer vision and NLP are utilized to produce engaging captions and optimized hashtags, streamlining content creation and enhancing user engagement. Also, it includes a nudity detection feature for videos, ensuring adherence to community guidelines and enhancing content optimization.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781042046027-3"
+    },
+    {
+      "id": "openalex-W7236188413",
+      "doi": "10.4239/wjd.125342",
+      "title": "Electronic medical records and artificial intelligence for diabetes and depression care: A narrative minireview",
+      "title_zh": "",
+      "authors": [
+        "Site Xu",
+        "Mu Sun",
+        "Yu Xiang"
+      ],
+      "year": 2026,
+      "venue": "World Journal of Diabetes",
+      "field": "医学",
+      "topics": [
+        "Diabetes Management and Education",
+        "Machine Learning in Healthcare",
+        "Electronic Health Records Systems"
+      ],
+      "abstract": "Diabetes and depression interact through behavioural, biological, therapeutic, and health-system pathways. Depression is associated with poorer self-management, treatment nonadherence, and complications; diabetes complications, hypoglycaemia fear, pain, financial strain, and treatment burden can in turn sustain depressive symptoms and diabetes distress. This narrative minireview examines how electronic medical records (EMRs) and artificial intelligence (AI) could support integrated care for adults with diabetes in longitudinal clinical-record systems. A targeted evidence-mapping approach integrates clinical studies with methodological standards for phenotyping, natural language processing, prediction, causal inference, and clinical evaluation. The central argument is that depression, diabetes distress, treatment burden, social vulnerability, and disengagement are related but non-equivalent constructs. Current evidence supports psychosocial screening and integrated person-centred care. Retrospective EMR-AI studies establish feasibility, but declining external-validation performance and limited prospective outcome evidence constrain clinical use. Proposed phenotype-action pathways require temporal anchoring, subgroup calibration, mandatory review of safety-critical signals, and accessible follow-up services. Their value should be tested against combined metabolic and mental-health outcomes, equity, workload, cost, and patient experience, rather than discrimination alone.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=125342&filepath=8E31D0401EB18CD6271A9142AB7E05E36B24F6BD9CDE86F8BC2A4023BE2E157CCAF3AFEBECF8FDD9",
+      "url": "https://doi.org/10.4239/wjd.125342"
+    },
+    {
+      "id": "openalex-W7170364032",
+      "doi": "10.1016/j.resourpol.2026.106106",
+      "title": "Can natural language processing tools help to overcome transparency bottlenecks in mining governance?",
+      "title_zh": "",
+      "authors": [
+        "Bulgan Batdorj",
+        "Philippe Le Billon",
+        "Raymond T. Ng",
+        "Nadja C. Kunz"
+      ],
+      "year": 2026,
+      "venue": "Resources Policy",
+      "field": "环境科学",
+      "topics": [
+        "Mining and Resource Management",
+        "E-Government and Public Services",
+        "Regulation and Compliance Studies"
+      ],
+      "abstract": "Transparency is widely promoted in mining governance as a pathway to accountability, improved environmental performance, and public trust, yet disclosure does not automatically produce these outcomes. Drawing on four transparency frameworks, expert interviews, and a structured survey, we propose a six-stage generic mechanism linking disclosure quality to governance outcomes. The evidence suggests that transparency failures are cumulative but analytically distinct, arising variously from information-processing constraints, intermediary capacity gaps, and political or systemic constraints. We then examine how natural language processing (NLP) could be responsibly integrated into this mechanism. Experts expected NLP to be most useful at information-dependent stages, where extraction, classification, retrieval, summarization, and question-answering tools can improve the usability, accessibility, and traceability of disclosed information. It should not, however, be positioned as a substitute for engagement, accountability, or institutional response: it cannot replace relationship-building, Indigenous authority over data and interpretation, regulatory mandates, enforcement, or political accountability. We illustrate how specific NLP interventions could be designed to support disclosure system design and evaluation, and call for case-based studies of NLP in mining governance. Future NLP interventions should be evaluated not only on efficiency and accuracy but also on their conformance with the principles of Indigenous data sovereignty, confidentiality, and consent.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0301420726002783/pdf",
+      "url": "https://doi.org/10.1016/j.resourpol.2026.106106"
+    },
+    {
+      "id": "openalex-W7220683876",
+      "doi": "10.3390/joma3020035",
+      "title": "Phantom Fairness: A Reproducible Audit of How Automatically Extracted Labels Can Conceal Demographic Disparities in Chest Radiograph Classifiers",
+      "title_zh": "",
+      "authors": [
+        "Krutarth Patel",
+        "Phanindra Beedala",
+        "Darshit Vora",
+        "Harshil Mehta"
+      ],
+      "year": 2026,
+      "venue": "Journal of the Oman Medical Association",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Ethics and Social Impacts of AI",
+        "Explainable Artificial Intelligence (XAI)"
+      ],
+      "abstract": "Chest radiograph classifiers are usually audited for fairness against labels extracted from radiology reports by natural language processing (NLP). We tested whether these labels could make a model appear fairer than it is. We scored the same 4376 NIH ChestX-ray14 images from 1695 patients against NLP and radiologist-adjudicated labels, with four backbones and patient-level inference. NLP labels missed 42% to 76% of adjudicated positives, at subgroup-dependent rates. Missed positives were those the classifiers found hardest, scoring lower than caught positives in all 12 tests with NLP-trained classifiers (rank-biserial r 0.10 to 0.24) and in 14 of 15 tests with NLP-independent scores, including a backbone trained only on CheXpert. Subgroup gaps were larger on adjudicated labels in 16 of 24 comparisons, none significantly after correction. For pneumothorax in women older than 60 years, the true-positive-rate gap was 0.184 on adjudicated but 0.064 on NLP labels (difference 0.120; 95% CI −0.074 to 0.235); noise injection showed that noise of this size can conceal such a gap. Detecting a difference of 0.10 with 80% power needs a median of 2437 adjudicated patients. Fairness audits based on report-derived labels should be treated as provisional until checked against an adequately sized adjudicated reference.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/joma3020035"
+    },
+    {
+      "id": "openalex-W7222853016",
+      "doi": "10.17034/35159938",
+      "title": "Developing and analysing deep learning and natural language processing systems in the context of business information processing",
+      "title_zh": "",
+      "authors": [
+        "Ethan Bradley"
+      ],
+      "year": 2026,
+      "venue": "Research Portal (Queen's University Belfast)",
+      "field": "计算机科学",
+      "topics": [
+        "Topic Modeling",
+        "Handwritten Text Recognition Techniques",
+        "Natural Language Processing Techniques"
+      ],
+      "abstract": "The automated processing of business documents remains a significant challenge in natural language processing. Undertaken in collaboration with a major industrial partner, this research targets specific bottlenecks identified within document processing workflows. While recent advances in large language models have revolutionised text processing, critical business information often remains locked within semi-structured and unstructured formats, such as financial tables and multi-page invoices. Furthermore, the development of specialised models for this domain is hindered by a scarcity of high-quality, privacy-compliant training data. Business documents, such as invoices, are often considered sensitive and, therefore, kept private due to the information they contain about people and confidential company details. This thesis addresses these challenges by developing methodologies for synthetic data generation and analysing the utility of the resulting datasets in real-world business information processing workflows. We examine the effectiveness of these methods in adapting specialised models for table question answering (QA), table structure recognition, information extraction, and retrieval-augmented generation (RAG). First, we address the lack of training data for financial tables. We introduce SynFinTabs, a novel dataset of synthetic financial tables designed to approximate the structural properties of tables found in real-world financial documents. Using this dataset, we fine-tune a table QA model, FinTabQA, and evaluate it on a newly created and released small-scale dataset of real-world financial tables. Our fine-tuned model demonstrates performance approaching that of a state-of-the-art proprietary model on this dataset, providing evidence for the utility of synthetic data for the task of table QA, albeit on a limited real-world sample. Building on this foundation, we expand into token classification and structural analysis. We introduce a task termed semantic table cell labelling and fine-tune a token classification model alongside a table structure recognition model, FinTabSR, both utilising SynFinTabs. We evaluate these methods against an existing off-the-shelf, state-of-the-art table structure recognition model. Our proposed methods achieve better results on the synthetic test set for both structure and content extraction, which supports the view that models trained on high-quality synthetic data can outperform general-domain models in domain-specific tasks, at least within the distribution represented by our synthetic evaluation data. Moving from isolated tasks to end-to-end applications, we investigate the integration of tabular data into RAG pipelines. To address our partner's requirement for accurate data ingestion and grounded responses at query time, we propose a financial table–sensitive RAG pipeline that treats tables as first-class citizens. To facilitate the preprocessing required for this pipeline, we create a table detection dataset derived from real-world financial documents using an automated annotation technique that involves visual manipulation of the document source code. We find that our table-sensitive approach improves QA performance over a baseline RAG system on a newly created and released dataset of financial question–answer pairs. Finally, we address the challenge of semantic coherence in complex, multi-page financial documents. Guided by the need to handle long, complex business documents in a manner consistent with industry standards, we generate a large-scale dataset of synthetic invoices, SynFinDocs, comprising both PDF and image formats. Unlike previous datasets, these documents are characterised by semantic coherence—in which line items, totals, logos, and business entities are logically consistent—and include multi-page layouts. This ensures that while the invoices are synthetic, their characteristics approximate those of private documents in the real world, within the limits of the generation pipeline. We utilise SynFinDocs to fine-tune open-source models for information extraction and compare them against proprietary, closed-source models. We evaluate these models on a real-world invoice dataset that is manually annotated for this work. In summary, this research contributes multiple open-source datasets, novel synthetic data generation methodologies, and domain-specific models. By combining academic rigour with industrial validation, this thesis works towards bridging the gap between the need for privacy-preserving data and the demand for high-accuracy extractions in the business domain.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17034/35159938"
+    },
+    {
+      "id": "openalex-W7224130425",
+      "doi": "10.2196/98901",
+      "title": "Identifying Diagnostic Breakdowns in Patient Experience Survey Comments Using Natural Language Processing: Evaluation Study",
+      "title_zh": "",
+      "authors": [
+        "Yiyang Qu",
+        "Mary Ann Hill",
+        "Azade Tabaie",
+        "Kewei Ni",
+        "Sharifa Kazi",
+        "Traber Davis Giardina",
+        "Helen W. Haskell",
+        "Kristen Miller",
+        "Kelly Michelle Smith"
+      ],
+      "year": 2026,
+      "venue": "JMIR AI",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Machine Learning in Healthcare",
+        "Pharmacovigilance and Adverse Drug Reactions"
+      ],
+      "abstract": "BACKGROUND: Patient experience surveys may contain signals of diagnostic breakdowns that are difficult to identify through conventional safety surveillance. Natural language processing (NLP) may enable these narratives to be analyzed at scale. OBJECTIVE: To develop and evaluate three increasingly context-sensitive NLP approaches for identifying patient-perceived diagnostic breakdowns in ambulatory patient experience survey comments and to explore the potential of prompt-engineered large language models (LLMs) for this task. METHODS: We analyzed 523 free-text comments from a 2023 ambulatory patient experience survey at a Canadian academic community hospital. Comments were manually coded using a structured framework to establish a finalized reference standard. Three sequential approaches were developed: a TF-IDF-based XGBoost classifier (Phase I), a fine-tuned Twitter-RoBERTa model (Phase II), and a locally deployed LLaMA 3.3 70B model refined through iterative expert-guided prompt development (Phase III). Phases I and II were evaluated using 5×5 nested stratified cross-validation. Phase III was refined and evaluated on the full dataset and therefore represents development-set rather than independent held-out performance. RESULTS: Following expert review, 51 of 523 comments (9.8%) were classified as diagnostic breakdowns. Compared with Phase I, Phase II showed higher recall (0.767 vs 0.626), F1 score (0.620 vs 0.548), AUROC (0.921 vs 0.810), and AUPRC (0.564 vs 0.490). In Phase III, iterative prompt refinement reduced over-classification of general experiential complaints. The final prompt achieved recall of 0.961, precision of 0.803, specificity of 0.975, and an F1 score of 0.875 on the development dataset. CONCLUSIONS: Patient-authored survey narratives are an underused source of information for diagnostic safety and quality improvement. Context-sensitive NLP approaches may improve detection of subtle diagnostic concerns, and the strong development-set performance of the prompt-engineered LLM supports further study. External validation and prospective evaluation within diagnostic-safety workflows are needed before broader implementation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/98901"
+    },
+    {
+      "id": "openalex-W7242079134",
+      "doi": "10.5281/zenodo.24197526",
+      "title": "WebLingDiv",
+      "title_zh": "",
+      "authors": [
+        "Hannes Essfors"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Linguistic and Sociocultural Studies",
+        "Digital Humanities and Scholarship",
+        "Linguistics and Language Studies"
+      ],
+      "abstract": "This dataset is a resource developed to support research on digital linguistic diversity. Quantitative research in the field is limited by a lack of openly available data to quantify digital language use. While there are multiple dimensions of digital linguistic diversity, this dataset focuses specifically on web presence, here measured as the number of words in the Common Crawl. The dataset is a derivative of the openly available Corpus of Global Language Use (CGLU) (Dunn, 2020). For details on the corpus, we refer to the original publication, but in short, the corpus utilizes the Common Crawl, i.e., a dump of the visible web, and infers the geographical locations of websites using country-code top-level domains, e.g., .de implies that the webpage is associated with Germany. The result is a cross-sectional, language-country-indicized corpus encompassing the years 2014 to 2019. We used the word counts from CGLU 5.2 (Dunn, 2024) to represent the relative abundance of languages in each country. Based on these relative abundance distributions, we computed three commonly used naive measures of diversity: Richness, Exponent-Shannon, and Inverse-Simpson for each country, yielding diversity_measures.csv. In addition, we computed non-naive versions of the above-mentioned measures in the Leinster-Cobbold Framework (Leinster & Cobbold, 2012) according to Essfors (2025). For this purpose, we applied lexical similarity measures based on wordlists from the ASJP (Wichmann et al., 2025). For details regarding the measures, please see Essfors (2025). In short, all measures denote the effective number of completely dissimilar and evenly distributed languages given different levels of sensitivity to the presence of rare languages. Richness, Exponent-Shannon and Inverse-Simpson assume a priori that all languages have a similarity of 0, i.e., they are modeled as completely distinct. To make the dataset interoperable, we removed macrolanguage ISO6393 identifiers and replaced them with proxies to allow for integration with cross-linguistic datasets. We added Glottocodes and language metadata from Glottolog 5.2.1. (Hammarström et al., 2025) together with ISO 3166 country codes (alpha-2 and alpha-3). For a more detailed overview of the data processing, see the documentation in the accompanying GitHub repository. All in all, the dataset spans 146 languages in 184 countries, representing web presence between 2014 and 2019. As Dunn noted in his original publication, inferring geolocation from a top-level domain is susceptible to bias through domain hacking, e.g., webpages intended to serve a Swedish audience being hosted on .nu (Niue) due to the word \"nu\" translating to \"now\" in Swedish. While Dunn decided to remove such instances from the corpus, we keep those we have found since we consider this information potentially useful in some downstream analyses. A list of potential domain-hacks can be found in the accompanying GitHub repository. The code for creating the dataset and a Shiny app for exploring the data, together with further documentation and data dictionaries, can be found at: https://github.com/Eszettfors/WebLingDiv country_data - .csv containing all countries in the dataset together with metadata from Natural Earth. language_data - .csv containing all languages in the dataset with ISO639-3 and glottocodes + metadata from glottolog. country_language_n_words - .csv containing the word count distribution across all countries and languages from CGLU 5.2. diversity_measures - .csv containing the total number of words and the linguistic diversity measures for each country. ----------- Citations: Dunn, J. Mapping languages: the Corpus of Global Language Use. Lang Resources & Evaluation 54, 999–1018 (2020). https://doi.org/10.1007/s10579-020-09489-2 Dunn, J. 2024. Validating and Exploring Large Geographic Corpora. In Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024), pages 17348–17358, Torino, Italia. ELRA and ICCL. Supplementary data: https://doi.org/10.17605/OSF.IO/A26RH Essfors, H. (2025). Global Linguistic Diversity—Adapting the Leinster-Cobbold Framework from Ecology for Humanities Research. Anthology of Computers and the Humanities, 3, 653–669. https://doi.org/10.63744/srhQaCwGo5mj Wichmann, Søren, Eric W. Holman, Cecil H. Brown, Matthew S. Dryer, and Qibin Ran (eds.). 2025. The ASJP Database (version 21). Harald Hammarström, Robert Forkel, Martin Haspelmath, & Sebastian Bank. (2025). glottolog/glottolog: Glottolog database 5.2.1 (Version v5.2.1) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.15640155 Leinster, T., & Cobbold, C. A. (2012). Measuring diversity: The importance of species similarity. Ecology, 93(3), 477–489. https://doi.org/10.1890/10-2402.1 ---------- If you use the dataset, please cite both WebLingDiv and the underlying CGLU corpus. - Essfors, H. (2026). WebLingDiv [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24197527- Dunn, J. (2020). Mapping languages: the Corpus of Global Language Use. Language Resources and Evaluation, 54, 999–1018. https://doi.org/10.1007/s10579-020-09489-2- Dunn, J. (2024). Validating and Exploring Large Geographic Corpora. In Proceedings of LREC-COLING 2024, pp. 17348–17358. ---------- This research was funded by WWTF (grant number ICT23-012). It is a part of the DIGILINGDIV-project.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24197526"
+    },
+    {
+      "id": "openalex-W7242079185",
+      "doi": "10.21203/rs.3.rs-10873121/v1",
+      "title": "FD-mCLIP: A Novel Few-Shot Model for Fundus Disease Image Classification Based On modified CLIP with Frequency Domain",
+      "title_zh": "",
+      "authors": [
+        "Ying Shi",
+        "Wenlong Gao",
+        "Huiqin Lu",
+        "Yuanyuan Du",
+        "Yali Sun",
+        "Xuechen Zhao"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "医学",
+      "topics": [
+        "Retinal Imaging and Analysis",
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Artificial intelligence significantly reduces healthcare costs and enhances the accessibility of fundus image classification. The Contrastive Language-Image Pre-training (CLIP) framework has emerged as a promising language-supervised visual pre-training approach. However, directly applying a pre-trained CLIP model to fundus image classification tasks leads to substantial performance degradation compared to its application on natural images. In this study, a few-shot fundus image diagnosis decision making model named FD-mCLIP is proposed. It is a mixed model with the CLIP-Adapter and the CoOp whose logits are modified by frequency domain; meanwhile data augment is also used to reduce the overfitting and upgrade the robustness in fundus image classification. For n-way k-shot learning tasks, FD-mCLIP learns internal features using only $n \\times k$ samples from the training dataset over several epoches; during this process, the pre-trained CLIP parameters remain frozen while the adapter modules are updated, after this the model is evaluated on the testing dataset. Experiments on multiple public datasets and extensive ablation studies demonstrate that FD-mCLIP consistently outperforms CLIP-based derivatives by 2.65\\% to 48.91\\% accuracy across all evaluation metrics when $k \\geq 2$. Code is available at https://github.com/topologyshy/FD-mCLIP.git.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-10873121/v1"
+    },
+    {
+      "id": "openalex-W7242091055",
+      "doi": "10.5281/zenodo.24752398",
+      "title": "DEVELOPING STUDENTS' ANALYTICAL REASONING SKILLS THROUGH INTEGRATIVE TECHNOLOGIES",
+      "title_zh": "",
+      "authors": [
+        "Yusupbayeva Shohista"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Educational methodologies and cognitive development",
+        "Education and Critical Thinking Development",
+        "Education, Innovation and Language Studies"
+      ],
+      "abstract": "This article examines the pedagogical and methodological foundations of developing analytical reasoning skills among students in grades 5–11 of general secondary schools through integrative educational technologies. In the context of modern education, it is essential not only for students to acquire knowledge but also to develop the ability to analyze information from different academic disciplines, identify relationships between concepts, independently solve problem-based situations, and draw evidence-based conclusions. The study analyzes the concept of interdisciplinary integration, the structural components of analytical reasoning skills, pedagogical technologies that contribute to their development, and mechanisms for their implementation in the educational process. Particular attention is paid to the integration of subjects such as native language, mathematics, natural sciences, geography, history, and information technology. Methodological recommendations are proposed to enhance students’ independent thinking, comparison of evidence, identification of cause-and-effect relationships, and problem-solving abilities.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24752398"
+    },
+    {
+      "id": "openalex-W7242106168",
+      "doi": "10.5281/zenodo.24746445",
+      "title": "Meaning in Human-Computer Interaction the Union of Human Reasoning and Automated Reasoning",
+      "title_zh": "",
+      "authors": [
+        "Meaning in Human-Computer Interaction the Union of Human Reasoning and Automated Reasoning"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Cybernetics and Technology in Society",
+        "Language, Discourse, Communication Strategies",
+        "Syntax, Semantics, Linguistic Variation"
+      ],
+      "abstract": "Human-Computer Interaction (HCI) has transformed human communication by integrating human reasoning with automated reasoning. However, these two forms of reasoning differ in how they process information and interpret meaning. This paper examines their relationship through a theoretical analysis of information theory, formal logic, semantics, and pragmatics. Drawing on Shannon's mathematical theory of communication, Grice's cooperative principle, and Sperber and Wilson's relevance theory, it explores the distinction between the technical transmission of information and the interpretation of communicative intentions. The discussion also considers contemporary developments in natural language processing and artificial intelligence, which demonstrate that automated systems can process contextual and semantic information, although successful interpretation cannot be guaranteed by technical accuracy alone. This paper proposes a four-level framework consisting of transmission fidelity, semantic adequacy, pragmatic alignment, and interactional repair to clarify the conditions necessary for meaningful humancomputer communication. It argues that successful HCI requires not merely the accurate transmission and processing of information but also the appropriate interpretation of meaning within communicative contexts.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24746445"
+    },
+    {
+      "id": "openalex-W7242112712",
+      "doi": "10.4018/979-8-3373-9240-0.ch003",
+      "title": "AI-Driven Medical Education Using Adaptive Learning, Virtual Simulation, and Human-Centered Design",
+      "title_zh": "",
+      "authors": [
+        "Krishna Kumar Ravichandran",
+        "Aarthiga Lakshmi Sivambiga Jagatheswaran",
+        "Amirthavarshini Velliangiri"
+      ],
+      "year": 2026,
+      "venue": "IGI Global eBooks",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Artificial Intelligence in Education",
+        "Innovations in Medical Education"
+      ],
+      "abstract": "Artificial intelligence (AI) is transforming healthcare and has strong potential to improve medical education. Traditional teaching methods are often insufficient for modern clinical environments. This chapter explores an AI-driven framework based on adaptive intelligence, immersive simulation, and human-centered design (HCD). AI systems can personalize learning, provide real-time feedback, and support student performance through machine learning and natural language processing. Virtual, augmented, and mixed reality simulations create realistic clinical experiences for safe skill development. HCD ensures these technologies remain ethical, accessible, empathetic, and trustworthy. The chapter also discusses challenges such as algorithmic bias, privacy, and automated evaluation while emphasizing AI's role in developing compassionate, competent, and adaptive healthcare professionals",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.4018/979-8-3373-9240-0.ch003"
+    },
+    {
+      "id": "openalex-W7242113128",
+      "doi": "10.17148/ijarcce.2026.151204",
+      "title": "FixMyCity: A Smart GIS-Based Municipal Complaint Management System Using Artificial Intelligence Review",
+      "title_zh": "",
+      "authors": [
+        "Valmik Dubile",
+        "Omkar S. Gaikwad",
+        "Ganesh S. Sable",
+        "Rajratna Chatse",
+        "A. V. Kshirsagar"
+      ],
+      "year": 2026,
+      "venue": "IJARCCE",
+      "field": "社会科学",
+      "topics": [
+        "Smart Cities and Technologies",
+        "Infrastructure Maintenance and Monitoring",
+        "Geographic Information Systems Studies"
+      ],
+      "abstract": "Rapid urbanization has placed unprecedented operational pressure on municipal authorities responsible for maintaining public infrastructure such as roads, streetlights, drainage networks, water supply lines, and solid waste collection systems. Conventional civic grievance portals rely heavily on manual text entry, static web forms, and human triage, resulting in duplicate tickets, inaccurate spatial localization, delayed routing, and low citizen trust. This review paper examines the foundational technologies and existing scholarly approaches underpinning FixMyCity, a proposed smart Geographic Information System (GIS)-based municipal complaint management system powered by Artificial Intelligence (AI). Since the FixMyCity platform is currently under active development, this study focuses on conceptual synthesis, architectural formulation, and comparative analysis of prior literature rather than empirical deployment metrics. Key enabling paradigms-including geotagged crowdsourcing, deep learning-based visual defect classification, spatial clustering for deduplication, natural language processing, and automated service-level routing-are systematically reviewed alongside notable research works in automated civic infrastructure monitoring.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.17148/ijarcce.2026.151204",
+      "url": "https://doi.org/10.17148/ijarcce.2026.151204"
+    },
+    {
+      "id": "openalex-W7242123271",
+      "doi": "10.21275/sr261130172619",
+      "title": "Code-Switching as a Resource in Multilingual Social Media Posts: Platform Vernaculars, Multimodal Affordances, and the Rejection of the Deficit Model",
+      "title_zh": "",
+      "authors": [
+        "Ashok Jahgirdar"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Science and Research (IJSR)",
+      "field": "社会科学",
+      "topics": [
+        "Linguistic and Sociocultural Studies",
+        "Multilingual Education and Policy",
+        "Digital Communication and Language"
+      ],
+      "abstract": "Code-switching- the alternation between languages within a single communicative event?was long treated in public discourse as a symptom of linguistic confusion or insufficient proficiency. Social media has decisively disrupted that assumption. This paper synthesizes recent sociolinguistic and discourse-analytic research on code-switching in multilingual social media posts, arguing that digital platforms have transformed the practice into a visible, deliberate, and resourceful semiotic strategy. Drawing on the framework of networked multilingualism and recent empirical studies across Instagram, TikTok, Twitter/X, Telegram, and Weibo, the paper identifies three interrelated functions that code-switching performs in digital posts: 1) Identity performance and in-group signaling 2) Affective intensification and pragmatic qualification 3) Audience design and platform accommodation. It further examines how code-switching operates multimodally, in concert with emojis, hashtags, and visual content, and how platform affordances- character limits, audience composition, and interface design- shape its frequency and form. The paper concludes by addressing the persistence of linguistic stigmatization and the implications of code-switched social media data for natural language processing, arguing that the deficit model is not only empirically untenable but also increasingly technologically costly.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.ijsr.net/archive/v15i12/SR261130172619.pdf",
+      "url": "https://doi.org/10.21275/sr261130172619"
+    },
+    {
+      "id": "openalex-W7242130362",
+      "doi": "10.5281/zenodo.24750133",
+      "title": "Virtual Digital Assistant (VDA) Market: Global Industry Analysis, Artificial Intelligence Trends, and Strategic Business Opportunities",
+      "title_zh": "",
+      "authors": [
+        "Sanyukta Deb"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "AI in Service Interactions",
+        "Artificial Intelligence Applications",
+        "Digital Innovation in Industries"
+      ],
+      "abstract": "This publication provides an overview of the global Virtual Digital Assistant (VDA) Market, covering industry trends, market growth drivers, technological advancements, competitive landscape, and future opportunities. Virtual digital assistants use artificial intelligence, natural language processing, machine learning, and speech recognition to interact with users, automate tasks, and provide personalized support. Growing adoption of AI-powered customer service, increasing demand for business process automation, and the expansion of voice-enabled devices and digital platforms are driving market growth. The publication also examines advancements in conversational AI, integration with enterprise applications, regional market developments, data privacy challenges, and emerging opportunities for technology providers and businesses across industries.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24750133"
+    },
+    {
+      "id": "openalex-W7242149842",
+      "doi": "10.5281/zenodo.24760132",
+      "title": "QGPT–QMPU: Model–Hardware Co-Design for Quantum-Native Artificial Intelligence on Resource-Constrained Devices",
+      "title_zh": "",
+      "authors": [
+        "Emil Shirokikh"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "物理学",
+      "topics": [
+        "Quantum Computing Algorithms and Architecture",
+        "Advanced Memory and Neural Computing",
+        "Quantum Information and Cryptography"
+      ],
+      "abstract": "This report records the first round of a project that asked whether a language model designed together with a quantum processor could run on a small device with an advantage that grows with the number of qubits. The benchmark asks that every added qubit double the size of the classical model that does the same work, on natural text and on a synthetic task. It is met on neither. Of seven design directions put through adversarial review, one mechanism survives: a register that answers questions of matching recall, a known protocol. There the smallest classical memory found in a registered search grows by a factor of 1.50 per added qubit from 2 to 7 qubits, a doubling with every two qubits, and under a vendor's noise snapshot even that law is not shown. On natural text a table-driven register of 2 to 4 qubits is about three times less efficient than classical models of its size, and no design has a stated reason why text should follow such a law. A second target, a recurrent model for fixed optical weights with detecting pixels and a rewritable store, is examined in simulation only. As one model with its noise it is 0.025 bits per byte behind a GRU of equal size at one million trained numbers on a public benchmark, and 0.139 behind at ten million. No device is designed. Every number is generated from saved runs, the lines that judge them were written down before the runs with the exceptions stated, and failed attempts are reported.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24760132"
+    },
+    {
+      "id": "openalex-W7242152962",
+      "doi": "10.1117/12.3135753",
+      "title": "Multiplatform UGC mining framework based on LDA, semantic networks, and RoBERTa",
+      "title_zh": "",
+      "authors": [
+        "Lining Kong"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Topic Modeling",
+        "Computational and Text Analysis Methods"
+      ],
+      "abstract": "Large-scale user-generated content (UGC) provides a low-cost and continuously updated data source for computational text mining, but online comments are often noisy, short, imbalanced, and scattered across heterogeneous platforms. To address these technical problems, this study develops a multi-stage natural language processing (NLP) framework for extracting perception and sentiment patterns from multi-platform Chinese UGC. The framework combines Python-based data acquisition, rule-based and dictionary-enhanced preprocessing, latent Dirichlet allocation (LDA) topic modeling, semantic co-occurrence network analysis, and a RoBERTa-based multi-granularity dynamic class-weighted attention (MG-DCA) sentiment classifier. A total of 14,616 comments were collected from Ctrip, Tongcheng, and Weibo from January 2023 to December 2025, and 11,475 valid records were retained after deduplication, noise filtering, privacy removal, and minimum-information screening. The results show that the optimal LDA solution contains four perception dimensions: service, core attraction, facilities, and environment. The semantic network contains 48 nodes and 207 edges, with a density of 0.183, indicating a moderately connected but dimensionally differentiated perception structure. The MGDCA classifier achieved 0.901 accuracy, 0.893 Macro-F1, and 0.899 Weighted-F1, and identified 73.60% positive, 4.82% neutral, and 21.58% negative comments. The study demonstrates that multi-model fusion can improve the reliability and interpretability of UGC mining and provides a reproducible computational workflow for digital content management and data-driven service optimization.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3135753"
+    },
+    {
+      "id": "openalex-W7242155068",
+      "doi": "10.6084/m9.figshare.35180725",
+      "title": "AI-Driven ESG Integration, Fintech Greenwashing Detection, and Regulatory Stringency: A Comparative Analysis of SDG Investment Performance Across OECD Economies",
+      "title_zh": "",
+      "authors": [
+        "Yulius Eka Agung Seputra",
+        "Yulius Eka Agung SAk ST MSI CAP"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "社会科学",
+      "topics": [
+        "Sustainable Finance and Green Bonds",
+        "Corporate Social Responsibility Reporting",
+        "Environmental Sustainability in Business"
+      ],
+      "abstract": "Greenwashing has practically metastasized. It is no longer just a trend; it has evolved into a systemic disease tearing through modern financial markets. Can artificial intelligence serve as the ultimate cure? We certainly think it might, but not in the way most assume. This study investigates a profound paradigm shift in sustainable finance. Specifically, we examine how AI-Driven ESG Integration, Fintech Greenwashing Detection Capabilities, and Regulatory Stringency dictate SDG Investment Performance across major OECD economies. The reality of corporate sustainability reporting is complex, messy, and frankly, full of lies. Worse? The true risk of greenwashing is persistently, sometimes willfully, underestimated. This stark, somewhat grim reality motivated us to adopt an unconventional methodological framework. We fused Bibliometric Analysis with Natural Language Processing (NLP)-based Sentiment Analysis. By scrutinizing corporate sustainability reports both qualitatively and quantitatively, we systematically measure just how effective these so-called greenwashing detection mechanisms truly are. Three distinctly regulated OECD environments—the European Union, the United States, and Japan—anchor our comparative analysis. The results? Completely unambiguous. Regions governed by high regulatory stringency, especially when weaponized with advanced NLP-driven fintech capabilities, exhibit vastly superior SDG investment performance. Simultaneously, they record markedly lower incidences of greenwashing. Ultimately, this study proves a critical, perhaps unpopular point: AI-driven integration is utterly useless in isolation. Robust regulatory frameworks and sophisticated detection algorithms are not optional. They are indispensable. Together, these elements demand nothing less than a fundamental, structural reorientation in how global sustainable finance is both audited and governed. Diterbitkan pada JurnalNusa. Halaman artikel: https://jurnalyes.base44.app/view/6ad1cbd8dff4fb2cb61fb076 DOI artikel: https://doi.org/10.5281/zenodo.24655931",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35180725"
+    },
+    {
+      "id": "openalex-W7242157995",
+      "doi": "10.1186/s12883-026-05665-z",
+      "title": "Clinician documented widespread pain or a fibromyalgia like phenotype among patients with CSF leak related disorders referred to a tertiary pain clinic",
+      "title_zh": "",
+      "authors": [
+        "Shachar Zion Shemesh",
+        "Yotam Hadari",
+        "Itay Goor‐Aryeh",
+        "Lior Ungar"
+      ],
+      "year": 2026,
+      "venue": "BMC Neurology",
+      "field": "医学",
+      "topics": [
+        "Fibromyalgia and Chronic Fatigue Syndrome Research",
+        "Neurosurgical Procedures and Complications",
+        "Musculoskeletal pain and rehabilitation"
+      ],
+      "abstract": "Widespread pain and fibromyalgia-like symptoms have been described in selected patients with cerebrospinal fluid (CSF) leak-related conditions, but their documentation in tertiary pain-clinic records is incompletely characterized. We aimed to describe the frequency and clinical contexts of clinician-documented widespread pain or a fibromyalgia-like phenotype in this setting. We conducted a retrospective descriptive study of Sheba Pain Clinic records from 2009 through January 2026. Eligible patients had clinical documentation of a cerebrospinal fluid leak-related or low-pressure condition; radiological confirmation was not required. Natural language processing screening was followed by senior-physician manual review of 500 randomly selected records to assess the screening output. Analyses used aggregate cohort counts, with Wilson 95% confidence intervals and exploratory, unadjusted subgroup comparisons. Among 1,059 patients, 165 (15.6%; 95% confidence interval, 13.5%–17.9%) were classified as having clinician-documented widespread pain or a fibromyalgia-like phenotype. A separate chronic leak-type symptom category contained 58 patients (5.5%), and 836 (78.9%) had neither category documented in the final classification. The primary outcome was documented in 104 of 697 puncture-related cases (14.9%), 24 of 111 postoperative cases (21.6%), and 37 of 251 other cases combined (14.7%). The reported median documentation interval was 110 days (interquartile range, 0–864). Widespread pain or a fibromyalgia-like phenotype was documented in approximately one in six patients in this selected tertiary pain-clinic cohort. This documentation frequency does not establish population incidence, new symptom onset after CSF leakage or causality. The aggregate design and limitations of ascertainment restrict diagnostic and individual-level interpretation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s12883-026-05665-z"
+    },
+    {
+      "id": "openalex-W7242161141",
+      "doi": "10.1201/9781042046027-13",
+      "title": "A Survey on Brain Tumor Diagnosis System with a Personalized Medical Assistance Chatbot",
+      "title_zh": "",
+      "authors": [
+        "Pooja Panapana",
+        "Balajee Maram"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "计算机科学",
+      "topics": [
+        "Brain Tumor Detection and Classification",
+        "AI in cancer detection",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "Identification of brain tumors is a complex diagnostic problem that requires accurate and rapid analysis to enable effective clinical intervention and improve patient outcomes. Timely diagnosis is important for increasing patient survival and requires the implantation of advanced techniques to improve diagnosis accuracy. This study examines the use of machine learning (ML) and deep learning (DL) methods to identify and classify brain tumor and highlight recent progress and their ability to improve medical diagnosis. Additionally, this study will conduct a systematic review of existing methods for diagnosing brain tumors and examine advances in chatbot technology supporting health care systems. It is integrated into a diagnostic system to create conversation that provide personalized medical support from large-scale models (LLM) and natural language processing (NLP), respond to patient investigation, and provide coordinated medical information to suggest local hospitals and qualified physicians. Ongoing advances in ML and provide innovative outlook to improve brain tumor identification, improve diagnosis accuracy, and clinical decisions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781042046027-13"
+    },
+    {
+      "id": "openalex-W7242176807",
+      "doi": "10.17632/5bntynf6f6",
+      "title": "BanglaSenTri: A Multi-Speaker Three-Class Bangla Text–Speech Multimodal Sentiment Dataset",
+      "title_zh": "",
+      "authors": [
+        "Momin Ali Rifat"
+      ],
+      "year": 2026,
+      "venue": "Mendeley Data",
+      "field": "计算机科学",
+      "topics": [
+        "Emotion and Mood Recognition",
+        "Sentiment Analysis and Opinion Mining",
+        "Speech Recognition and Synthesis"
+      ],
+      "abstract": "BanglaSenTri-25K (or BanglaSenTri) is a large-scale, balanced, multi-speaker three-class Bangla text–speech multimodal sentiment dataset developed to advance research in speech sentiment analysis, affective computing, multimodal representation fusion, and natural language processing for low-resource languages. The corpus comprises 2,100 unique, human-curated Bangla sentences evenly distributed across three sentiment classes—Positive (700), Negative (700), and Neutral (700). Each sentence is naturally voiced by 12 native Bangla speakers (7 male and 5 female), resulting in 25,200 paired speech–text recordings (2,100 utterances per speaker; 8,400 recordings per sentiment class) with strict one-to-one alignment between audio files, speaker folders, and UTF-8 Bangla transcripts. Because every speaker voices the exact same balanced set of 2,100 sentences, the dataset uniquely supports leakage-free sentence-disjoint evaluation (testing generalization to unseen linguistic prompts), speaker-disjoint evaluation (testing generalization to unseen voices), unimodal text/speech benchmarking, and cross-speaker prosodic analysis. Key Highlights: Total Samples: 25,200 paired Bangla speech recordings and transcripts (12 speakers × 2,100 sentences) Balanced Class Distribution: 8,400 Positive, 8,400 Negative, and 8,400 Neutral samples (700 scripts per class) Speaker Diversity: 12 native Bangla speakers (7 male, 5 female) capturing natural variations in pitch, tone, prosody, and speaking rate Alignment & Reproducibility: Standardized sentence identifiers (Pos_si_0001–0700, Neg_si_0001–0700, Neu_si_0001–0700) mapped directly to the master prompt table, enabling strict, leakage-free train/validation/test splits Applications: Multimodal text–audio sentiment classification, Bangla speech emotion/sentiment recognition, cross-modal fusion benchmarking, and low-resource speech representation learning",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17632/5bntynf6f6"
+    },
+    {
+      "id": "openalex-W7242231012",
+      "doi": "10.1108/qea-09-2026-0372",
+      "title": "Multimodality, memetic communication and the paradox of educational access: a mixed-methods study of digital education for all",
+      "title_zh": "",
+      "authors": [
+        "Abirlal Mukherjee",
+        "Sweta Mukherjee"
+      ],
+      "year": 2026,
+      "venue": "Quality Education for All",
+      "field": "社会科学",
+      "topics": [
+        "Educational Technology in Learning",
+        "Literacy, Media, and Education",
+        "Visual and Cognitive Learning Processes"
+      ],
+      "abstract": "Purpose This study aims to examine how multimodal and memetic communication may facilitate and constrain access to digital education. It proposes the multimodal–memetic accessibility paradox (MMAP), a provisional framework linking representational accessibility, cultural intelligibility, participatory circulation and algorithmic visibility. Design/methodology/approach A cross-sectional convergent mixed-methods survey yielded 105 usable responses (95.5%) from 110 IC-DEA 2026 presenters, speakers, volunteers and committee members. Participation was voluntary; duplicate submissions were technically restricted. Data were collected from April 4 to 27, 2026. UDEI granted ethical approval on April 3. Analyses comprised descriptive statistics, exploratory Spearman correlations, Mann–Whitney U tests and hybrid thematic coding. Holm adjustment covered 55 correlations and five group comparisons separately. Findings were integrated through convergence, complementarity and divergence. Findings Multimodal content was rated important or very important by 93.3%; 92.4% rated visual grammar highly important, and 84.8% perceived visual content as more accessible than text alone. Meme perceptions were less uniform: 62.9% endorsed knowledge dissemination and 52.4% democratization, while 77.1% perceived audience exclusion and 86.7% reliance on shared cultural knowledge. Dissemination and democratization were positively associated (ρ = 0.645, Holm-adjusted p < 0.001). Meme creators/sharers reported higher scores for dissemination, democratization and academic ideas becoming memetic. Qualitative responses highlighted tensions between reuse and intellectual dependence, compression and context and multimodality and academic rigor. Outcomes were perceptions, not measured learning or accessibility. Originality/value MMAP is a provisional ecological heuristic, not a validated theory or scale. It connects four conditions and foregrounds the coexistence of perceived circulation and exclusion.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.emerald.com/qea/article-pdf/doi/10.1108/QEA-09-2026-0372/12016884/qea-09-2026-0372en.pdf",
+      "url": "https://doi.org/10.1108/qea-09-2026-0372"
+    },
+    {
+      "id": "openalex-W7151799573",
+      "doi": "10.1186/s40814-026-01978-5",
+      "title": "Piloting the Depression Digital Forecasting Tool (DEDICAT): feasibility and acceptability in an at-risk population",
+      "title_zh": "",
+      "authors": [
+        "Matthias Maerevoet",
+        "Tina Coenen",
+        "Yannick Vander Zwalmen",
+        "Stephanie Chen",
+        "Cédric Bruylandt",
+        "Mathias De Brouwer",
+        "Kristof Hoorelbeke",
+        "Rudi De Raedt",
+        "Klaas Bombeke",
+        "Marie–Anne Vanderhasselt",
+        "Sofie Van Hoecke",
+        "Ernst H. W. Koster"
+      ],
+      "year": 2026,
+      "venue": "Pilot and Feasibility Studies",
+      "field": "社会科学",
+      "topics": [
+        "Digital Mental Health Interventions",
+        "Mental Health Research Topics",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "Background Digital tools that combine passive smartphone and wearable sensing with ecological momentary assessment (EMA) may enable just-in-time predictions of depression relapse, but such intensive protocols are demanding for participants and technically complex. Before evaluating the Depression Digital Forecasting Tool (DEDICAT) in larger trials, this pilot study examined the feasibility, acceptability, and data quality of its first functional iteration in an at-risk population characterized by moderate to high rumination. Methods Twenty‑one adults participated in a three-week observational study across two waves during which smartphone and smartwatch data (heart rate, activity index, social media use) were collected. Participants installed the DEDICAT app, wore a Samsung Galaxy Watch 5, completed daily ecological momentary assessments (EMA), and provided feedback on stress predictions generated via an unsupervised machine learning algorithm. Recruitment, retention, adherence, passive data availability, and patterns of missingness were analysed using descriptive statistics and generalized linear mixed-effects models. Optional outtake interviews explored participants’ experiences. Results Of 45 registered individuals, 24 were enrolled and 21 completed the study (retention 87.5%). EMA adherence averaged 58.0% (SD = 21.2%) of scheduled prompts and did not differ between waves. Participants evaluated on average 2.62 (SD = 1.81) predicted stress events per day (18.0% of predictions). Smartwatch wear time averaged 11.8 h per day, and 36.5% (SD = 19.6%) of scheduled EMA prompts were completed with all three passive data streams available. Missingness in EMA and passive data increased over study days. Interviewed participants (n = 8) described the app as easy to use and reported little emotional burden, but mentioned practical burden related to smartwatch battery life, connectivity, and the retrospective evaluation of stress events. Conclusions Intensive multimodal monitoring with DEDICAT was partially feasible in an at-risk sample: retention was high, but EMA adherence and passive data completeness were moderate and varied considerably between participants. Reducing the EMA burden, improving technical stability, and presenting stress evaluations closer in time to the predicted events are needed before DEDICAT is evaluated in larger and clinical samples.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s40814-026-01978-5"
+    },
+    {
+      "id": "openalex-W7214594039",
+      "doi": "10.1186/s12909-026-10984-3",
+      "title": "Interprofessional collaboration through self-assessment and structured feedback: an exploratory mixed-methods study",
+      "title_zh": "",
+      "authors": [
+        "Yvonne van Zaalen",
+        "Karel Matthys",
+        "Caroelien Schuurman",
+        "Tsjitske M. Haanstra",
+        "M. De Van Der Schueren",
+        "Philip Van der Wees",
+        "Martin van der Esch"
+      ],
+      "year": 2026,
+      "venue": "BMC Medical Education",
+      "field": "Health Professions",
+      "topics": [
+        "Interprofessional Education and Collaboration",
+        "Innovations in Medical Education",
+        "Simulation-Based Education in Healthcare"
+      ],
+      "abstract": "Increasing healthcare complexity requires healthcare professionals to collaborate effectively across disciplines. Although interprofessional education (IPE) aims to strengthen interprofessional collaboration (IPC), measuring competence remains challenging because it encompasses knowledge, skills, attitudes, and context-dependent behaviors. Consequently, evidence on whether educational interventions improve both perceived competence and observable collaborative performance remains limited. To explore the effects of a Collaborative Online International Learning (COIL) program on medical and allied health students’ self-perceived interprofessional competence and observed collaborative behavior during an online simulated case discussion, and to examine changes in collaborative behavior following structured tutor feedback. An exploratory mixed-methods study was conducted using pre- and post-intervention self-assessments alongside structured tutor observations. Students from medical and allied health programs participated in an online simulation-based interprofessional learning activity. Self-perceived IPC competence was measured before and after the program using a 10-point Likert scale, while tutors assessed collaborative behaviors across five IPC competency domains using a structured observation protocol. Students reported high levels of perceived IPC competence at baseline (range) item scores (7.70–9.09), which increased significantly following the intervention (8.39–9.59; all p < 0.05). In contrast, initial tutor observations identified important deficiencies in collaborative performance: 44% of 114 observations were rated negative, 37% positive, and 19% mixed. Following structured tutor feedback, 85% of 26 subsequent observations demonstrated improvement across all five IPC competency domains, particularly in communication, role clarification, and shared decision-making. While students self-assessed their interprofessional competencies rather high, structured observations identified behavioral gaps that were not captured by the self-assessment. Targeted feedback was associated with improvements in collaborative performance. These findings support the use of multimodal assessment strategies in interprofessional education and suggest that online simulation combined with guided feedback may facilitate the development of collaborative competencies. Further research with controlled study designs is warranted to determine the durability and transferability of these behavioral changes to clinical practice.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s12909-026-10984-3"
+    },
+    {
+      "id": "openalex-W7214612083",
+      "doi": "10.2196/112865",
+      "title": "Correction: Predicting Pediatric Urological Surgery Duration Through Multimodal Patient-Physician Feature Fusion: Deep Learning Framework Incorporating Clinical Text Embedding",
+      "title_zh": "",
+      "authors": [
+        "Yonggen Zhao",
+        "Ruoge Lin",
+        "Yiying Sun",
+        "Lingdong Chen",
+        "Jian Huang",
+        "Guangjie Chen",
+        "Zhu Zhu",
+        "Gang Yu"
+      ],
+      "year": 2026,
+      "venue": "JMIR Medical Informatics",
+      "field": "计算机科学",
+      "topics": [
+        "Machine Learning in Healthcare",
+        "Artificial Intelligence in Healthcare",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "INTERNATIONAL REGISTERED REPORT RR2-10.2196/82329",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/112865"
+    },
+    {
+      "id": "openalex-W7241967358",
+      "doi": "10.1186/s12909-026-10681-1",
+      "title": "Multimodal blended learning affords flexible course delivery: evaluation of nursing students’ health assessment skills and academic engagement",
+      "title_zh": "",
+      "authors": [
+        "Zohour Ibrahim Rashwan",
+        "Leena Mohammad Khonji",
+        "Gayathripriya Narayanan",
+        "Girija Kumari Stalin",
+        "Nirmala Gangadurai",
+        "Toqa Jameel Busebaia",
+        "Seham A. S. Mohamed",
+        "Esraa Mohammed Abd El-Samie Ismail",
+        "Magda Bayoumi"
+      ],
+      "year": 2026,
+      "venue": "BMC Medical Education",
+      "field": "社会科学",
+      "topics": [
+        "Online and Blended Learning",
+        "Innovations in Medical Education",
+        "Simulation-Based Education in Healthcare"
+      ],
+      "abstract": "Digital learning has become an indispensable new normal in nursing education. The multimodal blended learning approach (MMBL) utilizes the advantages of both opt-in and opt-out teaching strategies and allows students to use multiple senses and modes. This study aimed to evaluate nursing students’ health assessment skills and academic engagement when employing the MMBL approach. This study employed a pre-experimental one-group pretest-posttest design. Academic engagement was measured before and after the intervention with a 13-week interval, while health assessment skills were evaluated only after the intervention during a practical final exam with standardized checklists. The study involved 123 nursing students from the College of Health and Sport Sciences, University of Bahrain. The MMBL was executed in two phases: a virtual phase utilizing a mixture of multimodal resources and interactive activities. A practical phase featured supervised skill lab sessions and open lab practice. Statistical differences were identified using the Wilcoxon Signed Rank Test. Most students exhibited a high level of health assessment skills, showcasing proficiency in both history taking (87.01 ± 6.37) and physical examinations (88.76 ± 5.98) across various body systems including Respiratory (90.01 ± 4.12), Cardiovascular (88.75 ± 6.45), Abdomen (87.54 ± 3.59), Musculoskeletal (89.07 ± 6.30), and Nervous (87.45 ± 5.41). Additionally, students reported significant improvements in their academic engagement, particularly in critical thinking, adaptability, problem-solving, interpersonal skills, group collaboration, and active learning ( p < 0.001 for each), as well as communication skills ( p = 0.03). The findings indicate that students exposed to MMBL demonstrated competency in both history-taking and physical examinations across various body systems. Integrating diverse learning modes with hands-on instruction was also associated with students’ academic engagement. However, these findings should be interpreted with caution, as the absence of a control group limits the ability to establish causal relationships between MMBL and students’ clinical competency or academic outcomes. Not applicable.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s12909-026-10681-1"
+    },
+    {
+      "id": "openalex-W7242083061",
+      "doi": "10.3390/bioengineering13121474",
+      "title": "Artificial Intelligence in Multimodal Diagnosis and Treatment Planning of Dental Malocclusion: A Scoping Review of Current Challenges and Future Directions",
+      "title_zh": "",
+      "authors": [
+        "Hieu Le Ngoc",
+        "Thuy Anh Vu Pham"
+      ],
+      "year": 2026,
+      "venue": "Bioengineering",
+      "field": "Dentistry",
+      "topics": [
+        "Orthodontics and Dentofacial Orthopedics",
+        "Dental Radiography and Imaging",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "Malocclusion diagnosis requires integrating clinical, photographic, radiographic and three-dimensional data. This scoping review maps applications of artificial intelligence (AI) to malocclusion diagnosis and treatment planning and identifies the gaps limiting clinical translation. Following PRISMA-ScR (no registered protocol), PubMed/MEDLINE and OpenAlex were searched (January 2010–March 2026); supplementary searches, IEEE Xplore and citation searching were added during peer review. Records were screened and charted by a single reviewer assisted by a large language model, with independent re-screening of a 20% sample. Screening 1965 database records yielded 870 eligible studies. Citation searching added seven, bringing the total to 877 studies, of which 68.9% were published from 2023 onwards. Deep learning was the principal approach in 66.0% of studies, landmark detection the most frequent task (31.8%) and lateral cephalograms the most frequent input (34.0%). As reported mainly in titles and abstracts, and therefore as lower bounds, only 3.3% of studies combined data modalities, 6.8% reported an explainability analysis, 2.6% reported external validation and 1.7% were prospective; authors from China, South Korea and the United States contributed 49.8% of the studies. Six gaps were identified: data silos, absent clinical reasoning, limited biomechanical and longitudinal modelling, insufficient explainability, dataset bias with privacy barriers, and scarce clinical validation. We propose a conceptual framework for a clinician-supervised multimodal AI agent.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.mdpi.com/2306-5354/13/12/1474/pdf",
+      "url": "https://doi.org/10.3390/bioengineering13121474"
+    },
+    {
+      "id": "openalex-W7242090321",
+      "doi": "10.1117/12.3137874",
+      "title": "An anomaly detection method for IoT device network access based on multimodal feature fusion",
+      "title_zh": "",
+      "authors": [
+        "Peiyuan Li"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Network Security and Intrusion Detection",
+        "Internet Traffic Analysis and Secure E-voting",
+        "Anomaly Detection Techniques and Applications"
+      ],
+      "abstract": "With the rapid growth of Internet of Things (IoT) systems, a large number of heterogeneous devices frequently request access to network infrastructures, which increases the risk of unauthorized access, device spoofing, and abnormal communication behavior. Existing anomaly detection methods usually rely on single-source traffic features and cannot fully represent complex device access patterns. To address this problem, this paper proposes a multimodal feature fusion-based anomaly detection method for IoT device network access. The proposed method extracts device identity features, traffic statistical features, protocol interaction features, temporal access sequences, and log-based behavioral information through modality-specific encoders, and then integrates them using an adaptive fusion mechanism. Experimental results show that the proposed method outperforms single-modality methods, conventional fusion methods, and mainstream deep learning baselines in detection accuracy, F1-score, AUC, abnormal behavior recognition, and edge deployment efficiency. Future work will focus on larger-scale distributed IoT environments and online adaptive detection.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3137874"
+    },
+    {
+      "id": "openalex-W7242090895",
+      "doi": "10.37406/2521-6449/2026-2-1",
+      "title": "ENGLISH-LANGUAGE WRITTEN AND ORAL PROFESSIONAL COMMUNICATION OF ACCOUNTANTS AND AUDITORS: A COMPETENCY MODEL FOR MASTER’S TRAINING",
+      "title_zh": "",
+      "authors": [
+        "Вікторія Гринь"
+      ],
+      "year": 2026,
+      "venue": "Професійно-прикладні дидактики",
+      "field": "社会科学",
+      "topics": [
+        "Accounting Education and Careers",
+        "EFL/ESL Teaching and Learning",
+        "Second Language Learning and Teaching"
+      ],
+      "abstract": "The article develops and empirically substantiates a competency model for English-language written and oral professional communication in the master’s training of future accountants and auditors. The problem is considered not as a generic language-skills deficit but as a mismatch between conventional foreign-language instruction and the communicative architecture of contemporary accounting work, where technical correctness, professional judgement, audience adaptation and genre conformity operate simultaneously. The empirical basis is a quantitative documentary content analysis of 90 competency and occupational task units drawn from four authoritative sources: the 2026 International Education Standard 3 of the International Federation of Accountants, the Next Generation ACA professional-skills framework of ICAEW, the ACCA professional-skills framework and the 2026 O*NET profile for Accountants and Auditors. Six non-exclusive coding categories were applied: terminological accuracy, professional correctness, argumentative judgement, linguistic accuracy, genre conventions and communicative effectiveness. Descriptive analysis showed that argumentative judgement was represented in 33.3% of coded units, terminological accuracy in 31.1%, communicative effectiveness in 28.9%, professional correctness in 23.3%, genre conventions in 16.7% and explicit linguistic accuracy in 11.1%. O*NET work-context indicators additionally confirm the multimodal nature of the occupation: e-mail, telephone conversations and face-to-face interaction have the highest communication-context scores. On this basis, an eight-situation authentic task architecture and a six-component Professional Accounting Communication Competency Model are proposed for master’s-level training. The model covers responses to audit queries, accounting memoranda, financial explanations for banks, business e-mails, analytical notes, disclosure explanations, oral briefings and professionally justified disagreement. A non-compensatory assessment principle is introduced: linguistic fluency cannot offset materially incorrect accounting content or terminological distortion. The model aligns foreign-language learning with professional accounting standards and provides an operational basis for course design, authentic assessment and accreditation evidence in Accounting and Taxation programmes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://journals.pdu.khmelnitskiy.ua/index.php/pad/article/download/752/691",
+      "url": "https://doi.org/10.37406/2521-6449/2026-2-1"
+    },
+    {
+      "id": "openalex-W7242092184",
+      "doi": "10.1117/12.3137389",
+      "title": "Deep learning-based Gleason scoring of prostate cancer ultrasound images",
+      "title_zh": "",
+      "authors": [
+        "Huitong Liao",
+        "Lili Chen"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "AI in cancer detection",
+        "Radiomics and Machine Learning in Medical Imaging",
+        "Medical Image Segmentation Techniques"
+      ],
+      "abstract": "Deep learning has shown promise in medical image analysis, yet Gleason scoring of prostate cancer from transrectal ultrasound (TRUS) remains subjective. This study compares Vision Transformer (ViT) and Xception for three-class Gleason risk stratification (low ≤6, intermediate =7, high ≥8) using 2,161 TRUS images from 119 patients (840 malignant). Three radiologists annotated prostate boundaries; the dataset was split 6:2:2 into training, validation, and test sets. Two preprocessing pipelines were tested: raw image classification and Mask R-CNN-based ROI extraction with CLAHE enhancement. ViT consistently outperformed Xception in both settings. On raw images, ViT achieved F1 scores of 0.88, 0.80, and 0.89 for low-, intermediate-, and high-risk groups, versus Xception’s 0.76, 0.69, and 0.85. After ROI enhancement, ViT’s F1 scores rose to 0.91, 0.82, and 0.90, with a low-risk recall of 0.95 and high-risk precision of 0.91. ViT’s AUCs were 0.96, 0.88, and 0.95 (macro-average 0.94), significantly surpassing Xception (0.93, 0.84, 0.92; macro-average 0.91). Both models struggled with the intermediate-risk group, likely due to overlapping ultrasound features between Gleason 3+4 and 4+3 subtypes. ViT demonstrates superior robustness and accuracy in TRUS-based Gleason grading, particularly at the extremes, offering potential as a non-invasive clinical decision aid. Future integration of multimodal data is needed to resolve intermediate-risk ambiguity.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3137389"
+    },
+    {
+      "id": "openalex-W7242098519",
+      "doi": "10.1117/12.3137836",
+      "title": "Design and application of an intelligent early warning system for abnormal behavior among college students based on deep learning",
+      "title_zh": "",
+      "authors": [
+        "Jianzheng Tan"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Anomaly Detection Techniques and Applications",
+        "Human Pose and Action Recognition",
+        "Video Surveillance and Tracking Methods"
+      ],
+      "abstract": "Multimodal perception, temporal representation learning, and edge inference have become key computational techniques for intelligent campus safety systems. In complex campus scenarios, abnormal student behavior is not an isolated visual event, but a time-evolving state formed by video motion, access-control records, classroom activity, dormitory entry and exit logs, and trajectory sequences. Static rule-based warning models and single-frame detectors are difficult to use for modeling cross-modal dependence and continuous risk accumulation, which leads to false alarms and delayed responses. To improve abnormal behavior recognition and online warning capability, an intelligent early-warning system for abnormal behavior among college students based on deep learning is designed. The system constructs a unified behavioral state tensor through multimodal synchronization and sliding-window encoding, and integrates convolutional feature extraction, bidirectional Long Short-Term Memory temporal reasoning, and attention aggregation to capture local motion mutations and long-range behavioral dependencies. A dynamic risk updating mechanism is further introduced to jointly estimate risk intensity, behavior duration, and propagation probability, enabling real-time warning at edge nodes. Experimental results on campus monitoring data show that the proposed method achieves 96.2% accuracy, reduces warning latency to 2.1 s, and maintains stable risk boundary tracking under continuous behavioral state changes. The results indicate that deep temporal modeling and multimodal state fusion can enhance abnormal behavior recognition and dynamic warning in smart campus security scenarios.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3137836"
+    },
+    {
+      "id": "openalex-W7242107140",
+      "doi": "10.37406/2521-6449/2026-2-15",
+      "title": "DESIGNING PROFESSIONALLY ORIENTED BUSINESS ENGLISH TASKS WITH MICROSOFT COPILOT",
+      "title_zh": "",
+      "authors": [
+        "Olha Chaikovska",
+        "Tetiana Mitrousova"
+      ],
+      "year": 2026,
+      "venue": "Професійно-прикладні дидактики",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "English Language Learning and Teaching",
+        "EFL/ESL Teaching and Learning"
+      ],
+      "abstract": "The article examines the theoretical and methodological foundations, as well as the practical experience of using generative artificial intelligence (Microsoft Copilot) in the language training of master’s-level students specialising in Agronomy, Agricultural Engineering, Livestock Production and Processing Technology, and Food Technologies. It substantiates prompt engineering as a key component of the digital and communicative competencies required of modern professionals, integrating domain-specific skills, query algorithmization techniques, and metacognitive reflection. The study highlights the instrumental advantages of the Microsoft Copilot ecosystem for simulating authentic professional scenarios during business foreign language instruction. A unified five-component prompt development framework, such as C-R-C-T-O (Context, Role, Constraints, Task, Output format), is proposed and tested, enabling users to overcome the formulaic nature of language model responses and produce precise, professional-grade content. A set of tasks is presented, focusing on simulating communication at scientific conferences (drafting abstracts, preparing poster presentations, and conducting Q&A simulations) and analysing practical agribusiness case studies. An assessment matrix based on specific criteria has been developed, shifting the focus from the final text product to the analysis of the student’s interaction process with the AI, facilitated by the mandatory maintenance of a “Prompt Log” (Prompt Iteration Report). Ethical guidelines for the use of generative models in higher education have been formulated based on the “human-in-the-loop” principle, mandatory fact-checking, and disclosure of AI use. The study demonstrates that the systematic integration of Microsoft Copilot and the C-R-C-T-O framework into the educational process for master’s students in agricultural and food-related fields significantly optimises language training. Shifting the assessment focus to the interim analysis of the “Prompt Log” ensures learning transparency, minimises the risk of academic dishonesty, and fosters critical thinking among students as they verify AI-generated data. Practical implementation of the model confirmed its effectiveness in preparing future professionals for high-tech foreign language communication. Future research will focus on expanding the developed methodological toolkit by integrating multimodal generative AI functions (such as the real-time analysis of images, graphs, and laboratory data). Promising avenues for further study include long-term monitoring of the impact of prompt engineering on graduates’ retention of professional language skills, as well as the development of a specialised AI course for higher education faculty.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://journals.pdu.khmelnitskiy.ua/index.php/pad/article/download/768/705",
+      "url": "https://doi.org/10.37406/2521-6449/2026-2-15"
+    },
+    {
+      "id": "openalex-W7242111839",
+      "doi": "10.1007/s43926-026-00537-x",
+      "title": "An IoT and reinforcement learning-based model for optimizing live acoustic environments in musical performances",
+      "title_zh": "",
+      "authors": [
+        "Yuhuan Su"
+      ],
+      "year": 2026,
+      "venue": "Discover Internet of Things",
+      "field": "计算机科学",
+      "topics": [
+        "Speech and Audio Processing",
+        "Music Technology and Sound Studies",
+        "Music and Audio Processing"
+      ],
+      "abstract": "Acoustic conditions are of great importance to live musical performances because it affects their quality in terms of clarity of sound, synchronization of the performers and perception of the audience. Unlike the conventional intelligent audio systems that are statically configured for a specific space and less adaptable to changing acoustical environments, the dynamic venue environments present an unpredictable acoustic scenario generated by the movement of people and objects, ambient noise, and spatial reflections. An Internet of Things (IoT) and reinforcement learning (RL) based framework is suggested to optimize live acoustic environments in a simulated multi-zone environment. Multimodal acoustic data, such as sound pressure levels and interference patterns in performance spaces are captured continuously with distributed IoT microphones and environmental sensors. The wavelet thresholding, statistical filtering, normalization, Mel-frequency cepstral coefficients, and spectral centroid analysis were combined in adaptive preprocessing for temporal–spectral feature representation. The proposed framework integrates sensing, feature analytics, and autonomous decision-making block to dynamically manage the equalization, spatial diffusion and amplification balance. To enhance the efficiency of optimization and cooperative acoustic control, a Turbulent Flow of Water Optimization-enriched Multi-Agent Reinforcement Learning (TFWO-MARL) model is introduced. TFWO facilitates the exploration and parameter tuning in global space and avoids premature convergence, while MARL allows multiple acoustic agents to learn coordinately in different spatial regions. Experimental results validate improved convergence speed, acoustic distortion reduction, uniform sound, stable reward generation and low response latency in comparison to the conventional optimization methods. The proposed model introduces a novel IoT-based acoustic sensing and adaptive control framework that integrates the multimodal acoustic feature processing with TFWO-enriched MARL for cooperative optimization across distributed acoustic zones with 98.6% convergence rate, 97.4% distortion reduction, 97.9% sound uniformity, 98.1% reward stability, and 18 ms response latency.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s43926-026-00537-x.pdf",
+      "url": "https://doi.org/10.1007/s43926-026-00537-x"
+    },
+    {
+      "id": "openalex-W7242113248",
+      "doi": "10.1038/s41598-026-83061-w",
+      "title": "Structured information extraction and anomaly detection of financial vouchers based on a multimodal attention mechanism",
+      "title_zh": "",
+      "authors": [
+        "Huan Wang"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "计算机科学",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Robotic Process Automation Applications",
+        "Anomaly Detection Techniques and Applications"
+      ],
+      "abstract": "Automated processing of financial vouchers such as VAT invoices, reimbursement forms, and receipts remains hindered by diverse layouts, seal and handwriting interference, weak coupling between textual and visual evidence, and the scarcity of abnormal samples. This paper treats structured field extraction and anomaly detection as a single problem built on shared representations. We encode text, visual appearance, and two-dimensional layout in a common space and bind them through cross-modal attention with layout gating, then extract key–value records via joint sequence labeling and biaffine pairing that resolves nested field hierarchies. A reconstruction-based detector reuses the fused features to score amount-logic faults, missing fields, and layout tampering, learning normality from abundant clean vouchers to counter label scarcity. On 6,000 pooled documents from six publicly released, permissively licensed invoice and receipt collections in Chinese, English and Indonesian, split 70/15/15 at the document level, the model attains 0.932 field-level F1, exceeding unimodal, late-fusion, table-structure and pretrained document-understanding baselines and holding at 0.921 and 0.914 when templates or suppliers are disjoint between training and test. At the adopted operating point (k = 2.0, ω = 0.5) the detector reaches 0.920 recall at a false-positive rate of 0.062, with an area under the ROC curve of 0.974 that is unchanged by the threshold multiplier, and it adds only 12.6 ms per document. Ablation confirms that attention-based fusion, rather than extra modalities alone, drives the extraction gain, and that sharing the fused representation with the detector raises anomaly F1 from 0.871 to 0.901 over a decoupled two-stage pipeline. The framework offers a reproducible, low-overhead foundation for financial document automation, with residual limits on low-quality scans, unseen scripts and disguised tampering.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41598-026-83061-w_reference.pdf",
+      "url": "https://doi.org/10.1038/s41598-026-83061-w"
+    },
+    {
+      "id": "openalex-W7242119351",
+      "doi": "10.1117/12.3137986",
+      "title": "The algorithm of finger gesture recognition based on VLM + ZSL",
+      "title_zh": "",
+      "authors": [
+        "Ruimin Zhang"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Hand Gesture Recognition Systems",
+        "Multimodal Machine Learning Applications",
+        "Human Pose and Action Recognition"
+      ],
+      "abstract": "To address the problems of having to predefine finger actions and limited generalization capability in deep learning–based finger action recognition, this paper proposes a finger action recognition algorithm that integrates a vision‑language model (VLM) with zero‑shot learning (ZSL). First, a semantic space for finger actions is constructed, and a pre‑trained code book is employed to quantize continuous coordinates into discrete action tokens. Then, for multimodal fusion alignment, heterogeneous features are mapped into a shared semantic space via a learnable projection matrix, and a cross‑modal attention mechanism is used to achieve fine‑grained soft alignment between text tokens and image patches. In the experiments, the VLM backbone is fine‑tuned for 80K steps, and Hand VQA is adopted as the evaluation benchmark. The results show that the proposed method achieves a recognition/error of 9.0/6.9 and a user rating of 1.86 in finger action recognition.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3137986"
+    },
+    {
+      "id": "openalex-W7242119848",
+      "doi": "10.1117/12.3138025",
+      "title": "Deep learning-driven precise e-commerce user profiling",
+      "title_zh": "",
+      "authors": [
+        "Ning Zhang"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Customer churn and segmentation",
+        "Information Retrieval and Search Behavior"
+      ],
+      "abstract": "This paper addresses the challenge of precipitous decline in user profile accuracy caused by high-dimensional sparsity and long-tail dynamic variations in data within the current e-commerce ecosystem. It presents a systematic study of spatiotemporal multimodal collaborative evolution based on a deep learning architecture. Traditional behavioral sequence models generally exhibit systemic defects such as parameter collapse and cross-domain semantic gaps when mapping and coupling heterogeneous features. This study, by embedding a multi-head gating attention mechanism with an adaptive time-penalty decay factor into the encoding base, achieves for the first time a strict decoupling of the nonlinearity between consumers' impulsive instantaneous intention mutations and the smooth long-term evolution of purchasing preferences. At the cross-domain collaborative update level, a pioneering continuous temporal reinforcement learning closed loop monitored by a global soft value network is constructed. This maps the complex feature weight correction and dimensionality reduction to a Markov evolution process, significantly reducing the distribution divergence of visual and textual manifolds through triple alignment constraints. Multiple rounds of rigorous benchmarking and nonparametric pairing significance testing on industrial datasets with tens of millions of records demonstrate that, under the stringent red line of ensuring a core response latency of less than 20 milliseconds, the model in this paper achieves a substantial leap in panoramic prediction performance. Its core accuracy metric, AUC, soars to 93.04%, and the absolute hit rate of recall increases to 0.214. From the underlying algorithm logic to engineering implementation, it provides a highly forwardlooking core solution for intelligent precision marketing systems under high concurrency.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3138025"
+    },
+    {
+      "id": "openalex-W7242125894",
+      "doi": "10.3390/asi9120262",
+      "title": "Temporal Degradation Learning for Bearing Condition Assessment in Induction Motors Using Multimodal Measurements",
+      "title_zh": "",
+      "authors": [
+        "Michaela Katerina M. Ziaka",
+        "Vasileios I. Vlachou",
+        "Karolina Kudelina",
+        "Dimitrios Tsiamitros",
+        "Ioannis Kansizoglou",
+        "Stavros D. Vologiannidis",
+        "Theoklitos S. Karakatsanis"
+      ],
+      "year": 2026,
+      "venue": "Applied System Innovation",
+      "field": "工程学",
+      "topics": [
+        "Machine Fault Diagnosis Techniques",
+        "Reliability and Maintenance Optimization",
+        "Fault Detection and Control Systems"
+      ],
+      "abstract": "Reliable bearing condition assessment is essential for induction motor maintenance, but variations in operating conditions and the limited use of temporal information can hinder fault diagnosis. This paper proposes a Temporal Degradation Learning (TDL) framework that integrates multimodal bearing-condition classification with a semi-empirical, physics-inspired temporal consistency constraint. The framework learns a latent degradation-related representation using spectral Shannon entropy and operating-condition information, without requiring ground-truth degradation labels or run-to-failure data. The auxiliary degradation-related branch is used only during training, while inference relies on the classification branch. Evaluation across five random seeds shows that TDL achieves mean test accuracy and F1-score of 87.51% and 87.48%, respectively. Compared with a dual-head CNN without temporal consistency, TDL improves accuracy by 0.96 percentage points and F1-score by 0.92 percentage points. Relative to a single-task CNN, the improvements are 1.64 and 1.34 percentage points, respectively. These results indicate that temporal consistency can improve bearing-condition classification under the investigated experimental conditions, while further validation across machines and operating conditions is needed to establish generalizability. By integrating multimodal measurements with temporal and operating-condition information, TDL offers a practical approach for enhancing data-driven bearing condition monitoring and provides a foundation for future industrial predictive maintenance applications.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/asi9120262"
+    },
+    {
+      "id": "openalex-W7242150883",
+      "doi": "10.3390/ani16233843",
+      "title": "From Sensing to Intelligent Decision Support: The Evolution of Precision Livestock Farming in Pig Production",
+      "title_zh": "",
+      "authors": [
+        "Giovanna Salvatore",
+        "Foozhan KHERADMAND",
+        "Meng Peng",
+        "Siria Tavaniello",
+        "Antonio Cianfrani",
+        "Rocco Oliveto",
+        "Giuseppe Maiorano"
+      ],
+      "year": 2026,
+      "venue": "Animals",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Animal Behavior and Welfare Studies",
+        "Effects of Environmental Stressors on Livestock"
+      ],
+      "abstract": "This review highlights the ongoing evolution of Precision Livestock Farming (PLF) from isolated sensing technologies toward integrated, AI-driven, and welfare-oriented monitoring systems in pig production. Building on reviews of PLF applications and welfare-related technology validation in pigs and multimodal fusion across livestock species, this review synthesizes pig-specific sensing technologies, multimodal applications, data fusion strategies, and their implications for farm management and animal welfare assessment. It examines the evolution of current applications of sensing modalities used in pig farming, including environmental sensors, acoustic monitoring, cameras, and wearable technologies. Particular attention is given to multimodal data fusion, which offers complementary information and has shown performance gains in specific pig-monitoring applications. The review discusses how advances in machine learning, deep learning, IoT (Internet of Things) architectures, edge–cloud computing, and explainable AI are transforming heterogeneous sensor outputs into actionable information for precision management. Key technological, economic, infrastructural, and organizational barriers to commercial adoption are also discussed. Finally, emerging technologies, including digital twins and Large Language Models (LLMs), are discussed in relation to their potential roles within next-generation decision-support systems. Together, these developments have the potential to support the transition toward more intelligent, predictive, and adaptive PLF systems for sustainable pig production.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/ani16233843"
+    },
+    {
+      "id": "openalex-W7242153093",
+      "doi": "10.1201/9781042046027-52",
+      "title": "Multimodal Visual Sentiment Analysis: Integrating Image and Text Features through Deep Fusion and Classifier Ensemble",
+      "title_zh": "",
+      "authors": [
+        "Atul Kachare",
+        "Chandrashekhar Goswami",
+        "Ashutosh Gupta",
+        "D.S. Chouhan"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Multimodal Machine Learning Applications",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "Visual Sentiment Analysis (VSA) is invaluable to tapping into emotional signals hidden within visual media, yet usually fails to cope with ambiguity based on image features alone. This paper presents a two-phase sentiment classification framework that overcomes both visual and contextual limitations. The first phase exploits the pre-trained VGG19 model to extract deep image features that are then assessed with traditional ensemble classifiers such as SVM with different kernels, Decision Tree, and Gradient Boosted Tree. Experimental results on the OAHEGA dataset confirmed that the highest precision of 81.45% was attained by the polynomial-kernel SVM, particularly with the aid of feature selection strategies such as impurity-based filter. In order to cope with the contextual limitations of image features alone, the second phase of this project presents a new multimodal learning framework that combines image embeddings learned from VGG19 with textual semantics obtained with BERT. This late-fusion paradigm enables the model to benefit from both visual as well as linguistic sentiment signals contemporaneously. Assessments on the MVSA dataset based on image-caption couples provided significant improvement, with the new model achieving 85.20% classification accuracy. They suggest the potential of multimodal integration towards stronger as well as context-aware sentiment analysis. Such technologies hold tangible value for social media monitoring, consumer behavioral analysis, as well as digital storytelling applications, wherein fine-grained sentiments must be precisely understood.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781042046027-52"
+    },
+    {
+      "id": "openalex-W7242154534",
+      "doi": "10.1117/12.3135349",
+      "title": "Knowledge association algorithms for BIM-based smart construction using graph neural networks and optical sensing",
+      "title_zh": "",
+      "authors": [
+        "Dalong Yang"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Communication, Information, and Digital Technologies (CIDT)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Graph Neural Networks",
+        "BIM and Construction Integration",
+        "Recommender Systems and Techniques"
+      ],
+      "abstract": "Graph Neural Network (GNN) technology provides an effective computational framework for modelling complex, non-Euclidean structured data. With the aim of addressing the multimodal resource association problem in Building Information Modelling (BIM)-based smart construction education, this paper proposes a heterogeneous graph association algorithm that integrates optical image data, optical technology, and laser scanning sensing information. The model creates a unified, heterogeneous graph comprising courses, knowledge points, practical training projects, instructional videos, BIM models, and optical sensing (OS) data. It also designs a relationship-aware message passing and multi-head attention aggregation mechanism to achieve cross-modal feature fusion. Laser scanning point cloud data, optical tracking images, and fibre-optic sensing time series data are encoded using deep neural networks and mapped into a shared embedding space. Through the joint optimisation of contrastive learning loss and auxiliary tasks such as link prediction, the model effectively captures implicit semantic associations. Experimental results show that the proposed method outperforms Relational Graph Convolutional Network (R-GCN) by 8.3% in P@10, achieving a Precision at 10 (P@10) of 0.762, a Normalized Discounted Cumulative Gain at 10 (NDCG@10) of 0.781, and an Area Under the Curve (AUC) of 0.893. The results verify that integrating optical images and laser scanning data significantly improves the accuracy of associations and the quality of rankings, providing technical support for the intelligent organisation and personalised recommendation of multimodal teaching resources.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3135349"
     },
     {
       "id": "arxiv-2403.05530",
