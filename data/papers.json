@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-10T10:26:51.029125+00:00",
+    "updated_at": "2026-12-11T11:35:24.975503+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7444
+    "count": 7500
   },
   "papers": [
     {
@@ -538,6 +538,38 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3801927.3858649"
+    },
+    {
+      "id": "openalex-W7154380691",
+      "doi": "10.1145/3857757",
+      "title": "PLOP: Cost-Based Placement of Semantic Operators in Hybrid Query Plans",
+      "title_zh": "",
+      "authors": [
+        "Qiuyang Mang",
+        "Yufan Xiang",
+        "Hangrui Zhou",
+        "Runyuan He",
+        "Jiaxiang Yu",
+        "Hanchen Li",
+        "Huanchen Zhang",
+        "Aditya Parameswaran",
+        "Alvin Cheung"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of the ACM on Management of Data",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Database Systems and Queries",
+        "Data Management and Algorithms",
+        "Natural Language Processing Techniques"
+      ],
+      "abstract": "Recent database systems have introduced semantic operators that leverage large language models (LLMs) to filter, join, and project over structured data using natural language predicates. These operators are often combined with traditional relational operators to produce hybrid query plans whose execution cost depends on both expensive LLM calls and conventional database processing. A key optimization question is where to place each semantic operator relative to the relational operators in the plan: placing them early reduces the data that subsequent operators process, but requires more LLM calls; placing them late reduces LLM calls through deduplication, but forces relational operators to process larger intermediate data. Existing systems either ignore this placement question or apply simple heuristics without considering the full cost trade-off. We present PLOP, a plan-level optimizer for hybrid semantic-relational queries. PLOP performs post-optimization placement of semantic operators over a fixed relational plan. PLOP reduces hybrid query planning to semantic filter placement via two equivalence-preserving rewrites. We prove that deferring all semantic filters to the latest possible position minimizes LLM invocations under function caching, but this heuristic can cause relational processing cost to dominate on complex multi-table queries. To balance LLM cost against relational cost, PLOP uses a dynamic-programming-based cost model that finds the placement of semantic operators minimizing their weighted sum. On 44 semantic SQL queries across five schemas and two benchmarks, PLOP-Cost achieves a 1.5x average speedup and PLOP-Pullup achieves a 4.29x average cost reduction while maintaining an average F1 of 0.85 against an unoptimized baseline and 0.84 against human-annotated ground truth. Overall, PLOP achieves significant cost reduction while preserving the highest accuracy among six publicly available systems for semantic query processing.",
+      "abstract_zh": "",
+      "citations": 11,
+      "popularity": 42,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3857757"
     },
     {
       "id": "openalex-W7219707157",
@@ -3246,6 +3278,32 @@
       "open_access": true,
       "pdf_url": "https://ijettjournal.org/Volume-74/Issue-11/IJETT-V74I11P124.pdf",
       "url": "https://doi.org/10.14445/22315381/ijett-v74i11p124"
+    },
+    {
+      "id": "openalex-W4412960313",
+      "doi": "10.1016/j.aei.2026.105583",
+      "title": "From silhouette to structure: ProjectionGAN with dual-projection adversarial learning for 3D particle morphology under single-view supervision",
+      "title_zh": "",
+      "authors": [
+        "Kostas Giannis",
+        "Jiqian Guo",
+        "Carsten Schilde"
+      ],
+      "year": 2026,
+      "venue": "Advanced Engineering Informatics",
+      "field": "计算机科学",
+      "topics": [
+        "Generative Adversarial Networks and Image Synthesis",
+        "3D Shape Modeling and Analysis",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "A single snapshot of a particle, be it a grain of space regolith or a limestone microgranule in a pharmaceutical powder, yields only a flat silhouette, a mere shadow of its true three-dimensional form. Recovering that hidden form from one image, remains a fundamental challenge, traditionally requiring multi-view imaging or time-consuming and costly tomography. Here, we present a generative adversarial network (GAN) that reconstructs 3D shapes from single 2D silhouettes by inferring occluded surfaces. We established ground-truth morphological parameters (aspect ratio, elongation, convexity, flatness, sphericity) for validation, using dynamic and static image analysis of actual 3D volumes and their 2D projections. Crucially, the 3D volumes were excluded from training and reserved exclusively for validation. ProjectionGAN was rigorously validated against ground-truth micro-CT scans and online particle database. Remarkably, training on minimal data, as few as 2,000 images, proved sufficient to capture the full statistical distribution of particle populations exceeding 120,000 grains. To evaluate generative diversity, we synthesized 1 million particles. Each synthetic particle was tagged with a digital fingerprint, and nearest-neighbor analysis confirmed zero duplicates, underscoring the model’s ability to generate genuinely unique, non-repetitive shapes. This fusion of computer vision and materials science enables rapid, single-image 3D characterization, representing a significant advance for particle analysis.",
+      "abstract_zh": "",
+      "citations": 2,
+      "popularity": 29,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1016/j.aei.2026.105583"
     },
     {
       "id": "openalex-W7154965075",
@@ -172672,7 +172730,7 @@
         "Fakroul Ridzuan Hashim",
         "Muhamad Izzuddin Abd Rahman",
         "Kamsani Kamal",
-        "Mohd Fauzy Mohd  Nor",
+        "Mohd Fauzy Mohd Nor",
         "Mohammed Alias Yusof",
         "Suwimol Jungjit"
       ],
@@ -190778,8 +190836,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25016762"
+      "pdf_url": "https://zenodo.org/records/25016763/files/9.%20Rishabh%20Rajeshkumar%20Raval.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25016763"
     },
     {
       "id": "openalex-W7249528001",
@@ -192683,6 +192741,1419 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.5281/zenodo.25014431"
+    },
+    {
+      "id": "openalex-W7250223288",
+      "doi": "10.35633/inmateh-80-02",
+      "title": "RESEARCH ON CLEANING PERFORMANCE OF A STALL-BASED PIG HOUSE CLEANING ROBOT BASED ON THE DISCRETE ELEMENT METHOD",
+      "title_zh": "",
+      "authors": [
+        "Yan Yang",
+        "Jie Liao",
+        "Shiqing Lu",
+        "Shengfei YANG",
+        "Hao WANG",
+        "Renli Qi",
+        "Weiqiang Lyu"
+      ],
+      "year": 2026,
+      "venue": "INMATEH Agricultural Engineering",
+      "field": "工程学",
+      "topics": [
+        "Agricultural Engineering and Mechanization",
+        "Smart Agriculture and AI",
+        "Soil Mechanics and Vehicle Dynamics"
+      ],
+      "abstract": "The spatial constraints of stall-based pig houses and the strong cohesive and adhesive properties of high-moisture pig manure present challenges for automated cleaning operations. In this study, a manure-cleaning robot integrating lateral gathering, mechanical conveying, and enclosed collection was developed for stall-based pig houses. A kinematic model of the differential-drive platform was established, and the drive-wheel arrangement was optimized, yielding a maximum chassis swept radius of 793.8 mm during in-place rotation. A discrete element method (DEM) model incorporating the Hertz–Mindlin contact model with Johnson–Kendall–Roberts (JKR) cohesion was developed to investigate interactions between manure particles and cleaning components. Three equivalent moisture-related conditions and three clump sizes were introduced to construct a heterogeneous manure particle bed. Brush materials were first compared, followed by a two-factor full-factorial simulation study of disc-brush and roller-brush rotational speeds. Among the investigated operating conditions, a disc-brush speed of 75 r/min and a roller-brush speed of 250 r/min produced the highest simulated collection rate of 85.80%. Prototype tests conducted in a commercial swine facility yielded a collection rate of 96.78% at the same speed combination. The simulation and prototype tests identified the same highest-performing tested speed combination, although their collection rates differed by 10.98 %. This difference may be associated with the simplified particle morphology, equivalent contact parameters, and differences between the numerical and experimental material conditions. The results provide a basis for evaluating cleaning performance and selecting operating parameters for cleaning robots in stall-based pig houses.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.35633/inmateh-80-02",
+      "url": "https://doi.org/10.35633/inmateh-80-02"
+    },
+    {
+      "id": "openalex-W7250235442",
+      "doi": "10.22214/ijraset.2026.86190",
+      "title": "Solar-Powered IoT-Based Multi-Purpose Agricultural Robot",
+      "title_zh": "",
+      "authors": [
+        "Somashekhar Javooru",
+        "Krutika S K",
+        "Laxmi S P",
+        "Sanmatikumar P Bhosage",
+        "Mrs. Radhika Priya Y R"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Arduino and IoT Applications",
+        "Robotics and Automated Systems"
+      ],
+      "abstract": "The increasing demand for automation in agriculture, coupled with labor shortages and the need for precision farming, has created a ignificant opportunity for intelligent agricultural machinery. This project presents an IoT-based multifunction agricultural robot controlled through Firebase Realtime Database using an ESP8266 microcontroller. The proposed system uniquely combines seeding, spraying, and grass cutting into a single IoT-enabled solar-powered robotic platform. The robot features cloud-based directional control, relaycontrolled agricultural implements, a servo-assisted seeding mechanism, and ultrasonic obstacle detection for safety. By leveraging Firebase’s real-time communication capabilities, the system enables remote monitoring and control of agricultural operations, reducing manual intervention while improving operational efficiency. This research demonstrates a cost-effective and scalable solution for small- to medium-scale farming operations while maintaining precision and safety standards.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86190",
+      "url": "https://doi.org/10.22214/ijraset.2026.86190"
+    },
+    {
+      "id": "openalex-W7250275688",
+      "doi": "10.22214/ijraset.2026.86011",
+      "title": "Adaptive Quadruped Robot for Multi-Terrain Operation",
+      "title_zh": "",
+      "authors": [
+        "Manasa .",
+        "Mansi .",
+        "Sakshi Y",
+        "Sakshi R"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Robotic Locomotion and Control",
+        "Control and Dynamics of Mobile Robots"
+      ],
+      "abstract": "Agricultural field management requires repeated observation of soil conditions, environmental parameters and crop threats. This paper presents an integrated mobile robotic platform intended to support these activities, with a particular emphasis on operation in agricultural environments. The proposed system combines a four-legged robot concept with a Raspberry Pifamily controller, soil-moisture sensing, DHT11 temperature and humidity measurement, ultrasonic obstacle sensing, camerabased field observation, Bluetooth command communication and a pump-based spraying unit. The controller acquires sensor information, receives operator commands and coordinates the drive and spraying outputs through motor-driver circuitry. A camera provides remote visual observation, while a mobile interface supports directional control and access to monitoring information. The project report documents the prototype, circuit architecture, software functions and demonstration of monitoring and spraying features. Quantitative terrain-performance, sensing-accuracy and spraying-efficiency measurements are not provided; therefore, the work is presented as an integrated prototype and functional design rather than a validated autonomous field robot. The platform can be extended through image-based crop analysis, GPS navigation, smart irrigation and mapping.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86011",
+      "url": "https://doi.org/10.22214/ijraset.2026.86011"
+    },
+    {
+      "id": "openalex-W7143299377",
+      "doi": "10.1108/ftsys-01-2026-0040",
+      "title": "A geometric approach to structure-preserving integrators for mechanical systems",
+      "title_zh": "",
+      "authors": [
+        "V. Vivek",
+        "David Martín de Diego",
+        "Ravi N. Banavar"
+      ],
+      "year": 2026,
+      "venue": "Foundations and Trends® in Systems and Control",
+      "field": "数学",
+      "topics": [
+        "Numerical Solvers for Ordinary Differential Equations",
+        "Control and Stability of Dynamical Systems",
+        "Dynamics and Control of Mechanical Systems"
+      ],
+      "abstract": "We develop a geometric framework for the numerical integration of mechanical systems evolving on manifolds. After briefly reviewing classical numerical methods and highlighting their limitations in non-Euclidean settings, we introduce retraction maps as intrinsic generalizations of the Riemannian exponential map. These maps induce discretization maps tailored to manifold-valued dynamics, providing a systematic construction of numerical integrators on manifolds. The resulting approach subsumes several existing techniques and offers a unified geometric perspective on their underlying principles. Adopting the Tulczyjew viewpoint, we formulate mechanical systems in terms of Lagrangian submanifolds, providing a natural and coordinate-free foundation for the construction of structure-preserving integrators for both Hamiltonian and Lagrangian systems. We then specialize the framework to Lie groups, where parallelizability enables the global trivialization of tangent and cotangent bundles and facilitates the systematic derivation of integrators for Euler–Poincaré and Lie–Poisson equations. The framework is illustrated through applications to the rigid body and heavy top, and is further extended to an underactuated mechanical system, namely, a quadrotor. These examples demonstrate the applicability of the framework beyond fully symmetric systems and its potential for problems arising in robotics and control.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2603.25756",
+      "url": "http://arxiv.org/abs/2603.25756"
+    },
+    {
+      "id": "openalex-W7250203874",
+      "doi": "10.1186/s12893-026-04418-6",
+      "title": "Surgical site infections following robotic Natural Orifice Intracorporeal Anastomosis and Extraction (NICE) for diverticulitis: protocol for a prospective multicenter cohort study",
+      "title_zh": "",
+      "authors": [
+        "Muhammed K. Elhadi",
+        "Jean-Paul J. LeFave",
+        "Joshua Coursey",
+        "Diego Arellano",
+        "Nawar A. Alkhamesi",
+        "Laila Rashidi",
+        "Daniel A. Popowich",
+        "Patricia A. Sylla",
+        "Elisabeth C. McLemore",
+        "Eric M. Haas"
+      ],
+      "year": 2026,
+      "venue": "BMC Surgery",
+      "field": "医学",
+      "topics": [
+        "Surgical site infection prevention",
+        "Minimally Invasive Surgical Techniques",
+        "Diverticular Disease and Complications"
+      ],
+      "abstract": "Background Intracorporeal anastomosis and natural orifice specimen extraction represent important advances in minimally invasive colorectal surgery. Intracorporeal anastomosis is also established in left-sided and rectal surgery; the infectious question addressed here concerns the combined NICE procedure, particularly intracorporeal bowel opening and transrectal specimen extraction. The robotic Natural Orifice Intracorporeal Anastomosis and Extraction (NICE) procedure has demonstrated favorable surgical site infection (SSI) outcomes in expert centers; however, robust prospective multicenter data assessing infection risk and generalizability are lacking. This study aims to prospectively evaluate 30-day SSI rates following robotic left-sided colectomy using the NICE technique for benign disease across multiple centers. Methods This is a prospective, multicenter observational cohort study enrolling adult patients undergoing elective robotic NICE for diverticulitis. The primary outcome is any SSI within 30 days, classified according to Centers for Disease Control and Prevention criteria. Secondary outcomes include intraoperative contamination, anastomotic integrity, postoperative morbidity, length of stay, readmission, and patient-reported outcomes assessing bowel function, continence, and quality of life. Surgeons are required to have prior NICE experience, with protocol adherence ensured through standardized operative steps, video review, and centralized quality assurance. Discussion This study will provide the first large-scale prospective multicenter evaluation of SSI outcomes following robotic NICE for left-sided colectomy. The results will characterize SSI incidence and multicenter reproducibility against a prespecified performance goal and inform subsequent comparative evaluation. Trial registration ClinicalTrials.gov: NCT06957236.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s12893-026-04418-6"
+    },
+    {
+      "id": "openalex-W7250209914",
+      "doi": "10.36074/grail-of-science.11.12.2026.030",
+      "title": "MICRO-CREDENTIALS AS A TOOL FOR ACQUIRING NEW PROFESSIONAL KNOWLEDGE AND SKILLS",
+      "title_zh": "",
+      "authors": [
+        "Liudmyla Dybkova"
+      ],
+      "year": 2026,
+      "venue": "ГРААЛЬ НАУКИ",
+      "field": "社会科学",
+      "topics": [
+        "Higher Education Learning Practices",
+        "E-Learning and COVID-19",
+        "Innovations in Education and Learning Technologies"
+      ],
+      "abstract": "The development of information technologies and the rapid introduction of artificial intelligence models and robotics into professional and social spheres are creating new challenges regarding the relevance of existing professional knowledge, skills and competencies. Technological transformation, widespread digitalisation and the dramatic expansion of the information landscape are becoming driving forces behind changes in the fundamental infrastructure of professional activities, contributing to the emergence of new occupations and the transformation of existing ones. Under these circumstances, continuous professional development aimed at updating knowledge, improving practical skills and developing new competencies is becoming particularly important. Therefore, the development and implementation of micro-credentials as a tool for professional development and continuing professional education is an increasingly relevant issue. The digital transformation of the economy is fundamentally reshaping the nature and content of professional activities.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.36074/grail-of-science.11.12.2026.030"
+    },
+    {
+      "id": "openalex-W7250211635",
+      "doi": "10.21203/rs.3.rs-11973953/v1",
+      "title": "Clinical Outcomes of Single-Port Multichannel Transvesical Robot-Assisted Single-Stage Surgery for Benign Prostatic Hyperplasia with Bladder Diverticulum",
+      "title_zh": "",
+      "authors": [
+        "Jiayi Ma",
+        "Kai Ni",
+        "Yang Ranxing",
+        "Jiasheng Chen",
+        "Kaile Zhang",
+        "黄建文",
+        "Qiang Fu",
+        "胡晓勇"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "医学",
+      "topics": [
+        "Urinary Bladder and Prostate Research",
+        "Minimally Invasive Surgical Techniques",
+        "Prostate Cancer Diagnosis and Treatment"
+      ],
+      "abstract": "Purpose To compare perioperative outcomes, safety, and six-month urinary function between single-stage transvesical robotic surgery and staged treatment in men with benign prostatic hyperplasia and bladder diverticula. Methods This single-centre retrospective cohort included 67 men treated between January 2018 and January 2026. Thirty-two underwent robotic prostate enucleation and bladder diverticulectomy through a single multichannel transvesical port using the da Vinci Xi system. Thirty-five underwent transurethral resection of the prostate followed by laparoscopic diverticulectomy. Perioperative outcomes, 30-day complications, and six-month functional outcomes were compared. Results Single-stage surgery was associated with shorter mean cumulative operative time (115.6 vs 225.5 min), lower cumulative estimated blood loss (79.69 vs 198.6 mL), shorter cumulative postoperative hospital stay (5.94 vs 13.91 days), and shorter total catheterisation duration (13.50 vs 27.78 days) (all P < 0.001). Thirty-day complication rates were 12.5% and 20.0%, respectively (P = 0.517). At six months, the single-stage group had lower International Prostate Symptom Scores (3.72 vs 8.14) and quality-of-life scores (1.09 vs 2.89), and higher maximum urinary flow rates (22.58 vs 18.31 mL/s) (all P < 0.001). Postvoid residual volume did not differ significantly (28.78 vs 33.82 mL). Conclusion Single-stage transvesical robotic surgery was associated with a lower cumulative perioperative burden and better urinary symptoms, symptom-related quality of life, and urinary flow at six months. These findings support its feasibility as an integrated treatment option for selected patients.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-11973953/v1"
+    },
+    {
+      "id": "openalex-W7250212674",
+      "doi": "10.5281/zenodo.25074996",
+      "title": "QYU TARSIER - Falcon Eye Electric SUV Concept from Indonesia",
+      "title_zh": "",
+      "authors": [
+        "Entang Nurwana"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Digital Media and Visual Art",
+        "Color perception and design",
+        "Design Education and Practice"
+      ],
+      "abstract": "QYU TARSIER is an original electric SUV concept from Indonesia. Inspired by Tarsier, a small primate from Sulawesi, Indonesia. Shy logo, tongue out. But eyes like Falcon. Small animal, sharp vision. Design: QYU TARSIER Colors: Dark Forest Green + Black + Gold Views: Front / Side / Rear / Top This portfolio is part of QYU series. See also my robot project. License: CC BY-NC-ND 4.0 No commercial use, no modification without permission. For licensing, contact owner.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25074996"
+    },
+    {
+      "id": "openalex-W7250213994",
+      "doi": "10.5281/zenodo.25059444",
+      "title": "Reproducibility Archive and Blinded Clinical Validation Dataset: Prospective Databases Versus Prospective Trials Across Two Decades of Robotic Surgery Research (2005–2026)",
+      "title_zh": "",
+      "authors": [
+        "Hyun Ho Han",
+        "Jin Hyeok Choi",
+        "Jeong Hyun Lee",
+        "Haeseok Oh",
+        "Dahye Lee",
+        "Sang‐Wook Kang",
+        "Won Sik Ham"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Meta-analysis and systematic reviews",
+        "scientometrics and bibliometrics research",
+        "Academic Publishing and Open Access"
+      ],
+      "abstract": "Reproducibility archive and mutually blinded 150-article dual-clinician validation dataset accompanying the 21-year institutional meta-research audit of robotic surgery publications at Severance Hospital, Sinchon campus, Yonsei University College of Medicine, Seoul, Republic of Korea (n = 743 total, n = 470 eligible 2005-2025). Includes study-level classification records, cohort-overlap links, shared-error simulation outputs, Firth trend and sensitivity scripts/models, standalone verifier (verify_final_results.py), and SHA-256 manifest. Copyrighted full-text publisher articles and private validation keys are excluded.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25059444"
+    },
+    {
+      "id": "openalex-W7250214687",
+      "doi": "10.70428/kze33q52",
+      "title": "Penerapan Robotic Process Automation Berbasis N8n Pada Sistem Pengingat Pembayaran Sewa Rusunawa Politeknik Negeri Bengkalis",
+      "title_zh": "",
+      "authors": [
+        "Muhammad Firdaus",
+        "Depandi Enda"
+      ],
+      "year": 2026,
+      "venue": "Journal of Informatics and Electronics Engineering",
+      "field": "社会科学",
+      "topics": [
+        "Robotic Process Automation Applications",
+        "Engineering and Information Technology",
+        "Business Process Modeling and Analysis"
+      ],
+      "abstract": "The administration of rental payments at the student housing (Rusunawa) of Bengkalis State Polytechnic is currently executed manually, where staff must record data and send individual reminder messages directly via the WhatsApp application. This operational condition is not only significantly time-consuming but also severely increases the overall administrative workload, creating a high potential for delays and inconsistencies in the information received by the residents. To overcome these issues, this study aims to implement a Robotic Process Automation (RPA) solution utilizing the n8n platform, which is fully integrated with a WhatsApp chatbot and a web admin dashboard. Through this integrated system, the processes of monitoring payments, dispatching billing notifications, and generating monthly reports can run completely automatically. This research employs a single-case AB design methodology to compare the operational conditions before the implementation (Phase A) and after the deployment of the automated system (Phase B). The evaluation was conducted by distributing structured questionnaires to both admins and residents. The evaluation results demonstrated a highly significant surge in system effectiveness. From the admin's perspective, the effectiveness score increased massively from 65.45% (Effective category) in the baseline phase to a perfect 100% (Very Effective category) during the intervention phase. Meanwhile, the satisfaction level from the residents' side also experienced a notable increase from 78.40% (Effective category) to 87.70% (Very Effective category). In conclusion, this n8n-based RPA system is proven to be highly effective in ensuring the strict timeliness of reminders, maintaining message consistency, and ultimately streamlining the entire rental payment administration process.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.70428/kze33q52"
+    },
+    {
+      "id": "openalex-W7250230115",
+      "doi": "10.1007/978-3-032-43539-2_24",
+      "title": "The Collaboration Between PRL and the ARCADE Lab at The Johns Hopkins University",
+      "title_zh": "",
+      "authors": [
+        "Mathias Unberath",
+        "Farid Tasharofi",
+        "Andreas Maier"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Medical Image Segmentation Techniques",
+        "Interdisciplinary Research and Collaboration"
+      ],
+      "abstract": "The collaboration between Pattern Recognition Lab (PRL) at Friedrich-Alexander Universität Erlangen-Nürnberg and the Advanced Robotics and Computationally AugmenteD Environments (ARCADE) Lab at Johns Hopkins University has become a productive partnership with strong scientific and educational outcomes. Initiated by PRL alumnus Mathias Unberath, now director of ARCADE, the collaboration is anchored by a visiting student program that has hosted more than ten FAU students since 2017, many in co-supervision with Andreas Maier. These exchanges have advanced research and fostered academic growth. Joint work has addressed trauma management, including automated deep learning for pelvic fracture grading, hemorrhage segmentation, and injury severity assessment in trauma CT angiography. Another major contribution is DeepDRR, an open-source tool for physics-based simulation of X-ray images, which provides synthetic data for AI training and has supported tasks such as anatomical landmark detection, C-arm optimization, robotic imaging, and device development. In addition, mixed reality methods have been explored for surgical guidance, enhancing intraoperative visualization and navigation. Now in its eighth year, the PRL-ARCADE partnership exemplifies how sustained collaboration and exchange can drive innovation in medical imaging.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_24.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_24"
+    },
+    {
+      "id": "openalex-W7250237623",
+      "doi": "10.1051/0004-6361/202664024",
+      "title": "One companion too many? Reassessing Albireo Ad and the radial-velocity-inferred mass of Ac",
+      "title_zh": "",
+      "authors": [
+        "Byeong-Cheol Lee",
+        "Myeong-Gu Park",
+        "Artie P. Hatzes",
+        "Huan-Yu Teng",
+        "Shenghong Gu",
+        "Yeon-Ho Choi",
+        "Beomdu Lim",
+        "Gazinur A. Galazutdinov",
+        "Jae‐Rim Koo",
+        "Tae-Yang Bang",
+        "Hyeong-Ill Oh",
+        "Sanghee Kim"
+      ],
+      "year": 2026,
+      "venue": "Astronomy and Astrophysics",
+      "field": "物理学",
+      "topics": [
+        "Stellar, planetary, and galactic studies",
+        "Astronomy and Astrophysical Research",
+        "History and Developments in Astronomy"
+      ],
+      "abstract": "Albireo Ad has been proposed as the origin of a 371-day radial velocity (RV) signal with a semi-amplitude of 341 in Albireo Aa. We reassessed this signal using independent observations from the Bohyunsan Observatory Echelle Spectrograph and the Network of Robotic Echelle Spectrographs spanning 2003--2026. After subtraction of the Aa--Ac orbital contribution, no significant periodicity is recovered near 371 d, and the residual rms is 33.7 . Line-bisector, Na,I D_1, and Hα diagnostics show no corresponding periodicity. These results cast serious doubt on the persistence of the reported Keplerian signal. Combining our observations with historical RVs spanning 1898--2026 yields -1 -1 +3.59 _ -3.44 yr, K_ ̊m Aa =2.080^ +0.286 _ -0.279 -1 , and e=0.203^ +0.043 _ -0.042 . The semi-amplitude is approximately 29% smaller than the published joint RV--astrometric value. For a fixed M_ Aa =5.2,M_⊙ and i=156.15^̧irc, the RV mass function gives a conditional estimate of M_ Ac =3.55^ +0.76 _ -0.67 ,M_⊙. This value is closer to the evolutionary estimate of 2.7,M_⊙ than to the earlier dynamical value of 5.23,M_⊙. This conditional estimate reduces the RV-inferred mass excess under the adopted assumptions; however, astrometric evidence of an additional unseen companion to Ac must be reassessed through a new joint RV–astrometric analysis.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1051/0004-6361/202664024"
+    },
+    {
+      "id": "openalex-W7250219511",
+      "doi": "10.13703/j.0255-2930.20250825-k0003",
+      "title": "From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture",
+      "title_zh": "",
+      "authors": [
+        "Yijun Hu",
+        "Yongjun Chen"
+      ],
+      "year": 2026,
+      "venue": "PubMed",
+      "field": "医学",
+      "topics": [
+        "Acupuncture Treatment Research Studies",
+        "Traditional Chinese Medicine Studies",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "This article focuses on research on artificial intelligence (AI)-driven acupuncture therapy in the fields of acupoint optimization and quantification of acupuncture manipulation, and systematically elaborates on an intelligent acupoint selection system based on multi-source data fusion. Through the construction of knowledge graphs from ancient medical texts, association rule mining of clinical databases, and syndrome reasoning using large models of traditional Chinese medicine, the transition from experience-based acupoint selection to data-driven precision is summarized. The applications of computer vision, sensor technology, and machine learning algorithms in the quantification of acupuncture manipulation and monitoring of safe operations are also analyzed. Furthermore, the article proposes how iterative learning of AI algorithms could enable intelligent upgrading of the entire process of acupuncture diagnosis and treatment in the future, and how to construct a closed-loop system covering \"intelligent acupoint selection, quantified operation, multidimensional efficacy evaluation-dynamic optimization and feedback\", with the aim of promoting the transformation of acupuncture therapy from experience-based medicine to data-driven precision science.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162197"
+    },
+    {
+      "id": "openalex-W7250199038",
+      "doi": "10.1007/978-3-032-43539-2_29",
+      "title": "The DFG Research Training Group on Three-Dimensional Image Analysis and Synthesis",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Julian Oelhaf"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Medical Image Segmentation Techniques",
+        "Advanced Vision and Imaging",
+        "3D Shape Modeling and Analysis"
+      ],
+      "abstract": "The DFG Research Training Group Three-Dimensional Image Analysis and Synthesis (1996–2005) was coordinated by the Pattern Recognition Lab at the University of Erlangen-Nürnberg. Its mission was to establish a methodological foundation for analyzing, reconstructing, and synthesizing three-dimensional structures across vision, engineering, and medicine. Early work on resource-adaptive vision systems and statistical localization without explicit segmentation laid the groundwork for probabilistic 3D modeling. Over successive funding periods, doctoral researchers advanced appearance-based recognition, Spin Glass–Markov Random Field Models, and hybrid approaches combining geometric reasoning with statistical learning. Strong collaborations with clinical and industrial partners ensured that algorithms were validated on real data, particularly in orthopedics and neurosurgery. The program produced not only a substantial body of dissertations and publications but also a generation of scientists trained in interdisciplinary collaboration. Its legacy lies in pioneering contributions to probabilistic 3D recognition and the integration of medical imaging into core computer vision research.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_29.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_29"
+    },
+    {
+      "id": "openalex-W7250206186",
+      "doi": "10.1007/978-3-032-43539-2_49",
+      "title": "When Cognitive Vision Made National News: The VAMPIRE Project",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Manuela Goldmann"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Video Surveillance and Tracking Methods",
+        "Advanced Vision and Imaging",
+        "History of Computing Technologies"
+      ],
+      "abstract": "The EU-funded project Visual Active Memory Processes and Interactive REtrieval ( VAMPIRE ) set out to advance cognitive vision by equipping computer-vision systems with an active, long-term memory. What began in 2002 as a technical effort to integrate multi-hypothesis Kalman tracking, view-based appearance learning, and probabilistic retrieval briefly became national news when a truncated press headline proclaimed “Universität Erlangen erforscht Vampire.” This paper revisits that story to illustrate how research communication can shape public perception. We summarize the project’s contributions to visual memory architectures, augmented-reality object retrieval, and early few-shot continual learning, while reflecting on the humorous media response.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_49.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_49"
+    },
+    {
+      "id": "openalex-W7250219883",
+      "doi": "10.1007/978-3-032-43539-2_33",
+      "title": "From Optic Disc Segmentation to AI-Driven Ophthalmology: Two Decades of Passion for Glaucoma and Fundus Imaging",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Aline Sindel",
+        "Joachim Hornegger"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "医学",
+      "topics": [
+        "Retinal Imaging and Analysis",
+        "Ophthalmology and Visual Health Research",
+        "Medical Image Segmentation Techniques"
+      ],
+      "abstract": "The Pattern Recognition Lab (PRL) has played a pioneering role in integrating computer vision and machine learning into ophthalmology. Emerging from the Collaborative Research Center (SFB 539) on glaucoma, PRL began with landmark work on automated vessel and optic disc segmentation in retinal fundus images, progressing from individual algorithms to complete diagnostic systems such as the Glaucoma Risk Index. As new modalities arose, the lab introduced optical coherence tomography (OCT)–based nerve fiber layer analysis and applied diffusion tensor imaging (DTI) to reveal neurodegenerative effects of glaucoma. Subsequent research addressed image quality assessment, vessel segmentation in low-quality teleophthalmology data, and multi-frame super-resolution for fundus and fluorescein angiography. In the deep learning era, PRL developed explainable CNNs for vessel segmentation, GAN-based retinal image synthesis, and deep feature–driven multimodal image registration. Recent work spans glaucoma detection in OCT angiography (OCTA), transformer-based electroretinogram analysis, and adaptive optics cone photoreceptor segmentation. These contributions demonstrate how sustained interdisciplinary collaboration and methodological innovation at PRL have advanced the state of the art in AI-driven ophthalmic diagnostics and facilitated their translation into clinically relevant applications.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_33.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_33"
+    },
+    {
+      "id": "openalex-W7250220794",
+      "doi": "10.1007/978-3-032-43539-2_7",
+      "title": "From Munich 1982 to Erlangen 2025: PRL and the Organization of International Conferences",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Sheethal Bhat"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "社会科学",
+      "topics": [
+        "Historical Studies and Socio-cultural Analysis",
+        "Conferences and Exhibitions Management",
+        "History of Computing Technologies"
+      ],
+      "abstract": "For five decades, the Pattern Recognition Lab (PRL) at Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU) has advanced speech, vision, and medical imaging research while shaping international scientific communities through conference leadership. This article highlights milestone events that illustrate this role. In 1982, PRL founder Heinrich Niemann brought the International Conference on Pattern Recognition (ICPR) to Germany, marking a turning point for the field. A decade later, he chaired a track at ICPR 1992 in The Hague, reflecting the lab’s growing influence in computer vision, followed by his leadership at ICASSP 1997 in Munich, the flagship IEEE signal and speech event. In 2015, PRL was central to two landmark meetings: Interspeech in Dresden, chaired by Elmar Nöth, which expanded speech research toward paralinguistics and multimodality; and MICCAI in Munich, co-chaired by Joachim Hornegger, remembered for introducing the U-net model that revolutionized biomedical image segmentation. The tradition continues with TSD 2025 in Erlangen, organized by a new generation of PRL researchers alongside senior faculty. These conferences demonstrate how PRL’s commitment to service and leadership has elevated FAU’s visibility while creating platforms where transformative ideas, from early OCR to deep learning, emerged and shaped global research directions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_7.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_7"
+    },
+    {
+      "id": "openalex-W7250225842",
+      "doi": "10.1007/978-3-032-43539-2_32",
+      "title": "SmartKom and SmartWeb: Multimodal Vision Ahead of Its Time",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Julian Oelhaf",
+        "Anton M. Batliner"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Speech and dialogue systems",
+        "Emotion and Mood Recognition",
+        "Speech and Audio Processing"
+      ],
+      "abstract": "SmartKom (1999–2003) and SmartWeb (2004–2007) were large-scale German research projects that advanced multimodal human–computer interaction. SmartKom integrated speech, prosody, gesture, facial expression, and emotion into a unified dialogue framework, while SmartWeb extended these capabilities to mobile devices and access to the Semantic Web. The Pattern Recognition Lab at Friedrich-Alexander-Universität Erlangen-Nürnberg contributed modules for prosody, facial expression, and gesture analysis, as well as corpora for paralinguistic research. The projects demonstrated real-time multimodal integration, open vocabulary recognition, and multimodal attention detection, anticipating developments later realized in commercial conversational assistants. Their scientific contributions include methods and resources that continue to influence research in multimodality, paralinguistics, and dialogue systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_32.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_32"
+    },
+    {
+      "id": "openalex-W7250228410",
+      "doi": "10.1007/978-3-032-43539-2_25",
+      "title": "Long-Term FAU–Ewha Collaboration in Medical Imaging Research",
+      "title_zh": "",
+      "authors": [
+        "Jang-Hwan Choi",
+        "Linda-Sophie Schneider",
+        "Andreas Maier"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "医学",
+      "topics": [
+        "Medical Imaging Techniques and Applications",
+        "Advanced X-ray and CT Imaging",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "The collaboration between the FAU Pattern Recognition Lab and Ewha Womans University’s Medical AI & Computer Vision Lab has evolved over more than a decade into a sustained and productive partnership. Originating from joint work at Stanford Medicine in 2010, the exchange has fostered advances in tomographic reconstruction, motion-robust imaging, spectral CT, self-supervised learning, and physics-guided networks. Representative contributions include methods for addressing detector saturation, motion artifacts, and noise in cone-beam CT, as well as approaches for spectral decomposition, segmentation, and quantitative musculoskeletal analysis. Beyond methodological innovation, the collaboration has played a leading role in the organization of international challenges, the creation of open datasets, and the dissemination of tools to the broader research community. Regular workshops, student exchange, and joint funding have provided continuity and impact, enabling the partnership to shape key directions in medical image analysis. This paper reviews highlights from 2010 to 2025 and outlines future research perspectives at the intersection of machine learning, physics-based modeling, and clinical translation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_25.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_25"
+    },
+    {
+      "id": "openalex-W7250229654",
+      "doi": "10.1007/978-3-032-43539-2_1",
+      "title": "From Signals to Knowledge: A Personal Essay on Pattern Recognition at FAU",
+      "title_zh": "",
+      "authors": [
+        "Joachim Hornegger"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "社会科学",
+      "topics": [
+        "Historical Studies and Socio-cultural Analysis",
+        "Artificial Intelligence Applications",
+        "History of Computing Technologies"
+      ],
+      "abstract": "This invited essay offers a first-hand account of the emergence and maturation of pattern recognition at FAU, from the establishment of Germany’s first dedicated chair in 1975 to its present role as a strategic engine for AI across the university. It traces core methodological advances—Bayesian decision theory, Hidden Markov Models, statistical learning, and modern computer vision—together with translational breakthroughs in speech technology and medical imaging, enabled by long-standing clinical and industrial partnerships. Beyond technical progress, the essay reflects on a distinctive academic culture of rigor, trust, and service that has formed generations of researchers and leaders and seeded new units in machine learning, data science, and AI in biomedicine. Framed by five decades of continuity and renewal, the narrative illustrates how a research tradition can shape institutional identity, broaden societal impact, and inform leadership at the highest level.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_1.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_1"
+    },
+    {
+      "id": "openalex-W7250231061",
+      "doi": "10.1007/978-3-032-43539-2_6",
+      "title": "Virtuelle Hochschule Bayern: A Long Tradition at the Pattern Recognition Lab",
+      "title_zh": "",
+      "authors": [
+        "Jochen Schmidt",
+        "Luis Carlos Rivera Monroy",
+        "Andreas Maier"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "社会科学",
+      "topics": [
+        "Online and Blended Learning",
+        "Educational Technology and E-Learning",
+        "Online Learning and Analytics"
+      ],
+      "abstract": "The Pattern Recognition Lab at the Friedrich Alexander Universität Erlangen-Nürnberg has maintained a long and successful partnership with the Virtuelle Hochschule Bayern (vhb), developing and delivering high-quality online courses since 2003. This abstract summarizes key courses that exemplify this collaboration. The foundational course “Computer Vision with Applications to Augmented Reality and Image-based Rendering,” funded for two years starting in 2002, was offered continuously until 2020 and featured interactive materials and integrated audio. To preserve essential knowledge, the lab virtualized its core FAU lectures, creating “Medical Image Processing for Diagnostic Applications” (MIPDA) and “Medical Image Processing for Interventional Applications” (MIPIA), both of which remained available on the vhb platform until 2023 after their on-site counterparts were discontinued. Recognizing the need for accessible AI education, the lab developed “Deep Learning for Beginners,” which uniquely integrates signal processing fundamentals with modern neural network concepts, and “Fundamentals of Speech Processing,” which bridges classical statistical models with contemporary deep learning techniques. Looking ahead, the lab is developing a pioneering course, “Machine Learning Based Programming: Software Engineering in the Age of LLMs and Vibe Coding,” to prepare students for the future of AI-assisted software development. This portfolio demonstrates the lab’s commitment to combining foundational theoretical knowledge with cutting-edge technological advancements through the vhb platform.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_6.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_6"
+    },
+    {
+      "id": "openalex-W7250233458",
+      "doi": "10.1007/978-3-032-43539-2_8",
+      "title": "The Glorious Computer Vision Group: From Early Interfaces to Deep Learning",
+      "title_zh": "",
+      "authors": [
+        "Christian Rieß",
+        "Thomas Gorges",
+        "Nora Gourmelon",
+        "Marcel Dreier",
+        "Fei Wu",
+        "Vincent Christlein"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Vision and Imaging",
+        "Historical Studies and Socio-cultural Analysis",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Computer vision has been a fundamental pillar of research at the Pattern Recognition Lab (PRL) for over four decades. Beginning in 1986 with human–machine interfaces, research expanded to segmentation and camera calibration, then to stereo vision and gesture recognition, medical endoscopy, and, most recently, deep learning for documents, artworks, and environmental monitoring. Over this period, the Computer Vision (CV) group has thrived for more than 15 years. Now, it serves a diverse set of research fields – from deciphering papyri and exploring historical smells to modeling glacier dynamics. This article offers a historical overview and shows the evolution of the CV group, and highlights recurring methodological themes, impactful applications, and an open, collaborative culture that continues to drive innovation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_8.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_8"
+    },
+    {
+      "id": "openalex-W7250245796",
+      "doi": "10.1007/978-3-032-43539-2_44",
+      "title": "Microscopy and Histology Processing at the Pattern Recognition Lab: From Algorithms to Clinical Integration",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Sheethal Bhat",
+        "Marc Aubreville"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "AI in cancer detection",
+        "Cell Image Analysis Techniques",
+        "Digital Imaging for Blood Diseases"
+      ],
+      "abstract": "Microscopy and histology have long been central to research at the Pattern Recognition Lab, evolving from algorithmic foundations to clinically validated deep learning systems. Early contributions established computational methods for fluorescence and bright-field microscopy, advancing cell segmentation, detection, and image quality assessment. Parallel efforts in histology introduced landmark-based and reference-free 3-D reconstruction, virtual staining, and GPU-accelerated multiphoton imaging, extending pathology into volumetric and intraoperative domains. Confocal laser endomicroscopy (CLE) research spanned gastrointestinal disease, oral cancer, and vocal fold carcinoma, demonstrating the clinical impact of automated image analysis for “optical biopsies.” With the advent of deep learning, the lab pioneered spatial transformer networks, transfer learning for histology, and robust CLE classifiers, while addressing motion artifacts and domain shift challenges. Transitioning to whole slide images, the group developed efficient annotation tools and large-scale mitosis detection datasets, achieving expert-level performance and catalyzing community-wide advances through the MIDOG challenges. These initiatives set new standards for generalization in computational pathology, with broad participation from academia and industry. Alongside methodological innovation, the lab emphasized education and clinical integration, ensuring translation from pixels to patients. This trajectory reflects a philosophy of building on algorithmic rigor, embracing emerging imaging modalities, and uniting computer vision with medicine to enable next-generation diagnostic workflows.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_44.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_44"
+    },
+    {
+      "id": "openalex-W7250246071",
+      "doi": "10.1007/978-3-032-43539-2_40",
+      "title": "When Cameras Learned Depth: Time-of-Flight Imaging at the Pattern Recognition Lab",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Sheethal Bhat",
+        "Jakob Wasza"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "物理学",
+      "topics": [
+        "Advanced Optical Sensing Technologies",
+        "Advanced Vision and Imaging",
+        "Image Processing Techniques and Applications"
+      ],
+      "abstract": "Time-of-Flight (ToF) imaging marked a paradigm shift in computer vision and medical imaging by enabling the direct acquisition of dense depth maps in real time. At the Pattern Recognition Lab (PRL) in Erlangen, ToF cameras inspired extensive research spanning 2011–2015, with applications ranging from surgical navigation to computer vision. The lab pioneered the world’s first hybrid 2-D/3-D endoscope, integrating color and depth for laparoscopic procedures in collaboration with clinical and industrial partners. Despite challenges such as noise, low resolution, and specular artifacts, innovative algorithms—including patch-based reflection removal, temporal non-local means filtering, and GPU-accelerated upsampling—improved data quality and feasibility in surgical workflows. ToF depth data were also fused with structure-from-motion techniques for organ surface reconstruction, and satellite ToF cameras enabled comprehensive 3-D models of surgical fields. Beyond applications, the lab released the Range Imaging Toolkit (RITK), an open-source framework that accelerated global adoption of ToF research. Further advances in registration and motion compensation demonstrated the potential of ToF for aligning preoperative and intraoperative data, as well as tracking respiratory motion during therapy. In parallel, the team explored broader computer vision tasks such as face recognition and RGB-D mapping, highlighting the versatility of the technology. Overall, the pioneering contributions at Erlangen established ToF imaging as both a scientific and clinical tool, laying groundwork for its widespread use in modern consumer devices and medical systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_40.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_40"
+    },
+    {
+      "id": "openalex-W7250248082",
+      "doi": "10.1007/978-3-032-43539-2_15",
+      "title": "Whale Hello There! The Pattern Recognition Lab Journeys Into the Deep to Investigate the Charismatic Killer Whale",
+      "title_zh": "",
+      "authors": [
+        "Elmar Nöth",
+        "Christian Bergler",
+        "Alexander Barnhill"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "环境科学",
+      "topics": [
+        "Marine animal studies overview",
+        "Animal Vocal Communication and Behavior",
+        "Music and Audio Processing"
+      ],
+      "abstract": "Research on animal linguistics at the Pattern Recognition Lab (PRL) began in the mid— 2010s by adapting clinical speech technology to marine mammals. Our objective was to analyse the complex vocal behaviour of killer whales ( Orcinus orca ) and to explore how modern machine learning could improve our understanding of their communication and social structure. Over time, our work expanded beyond bioacoustics to include large— scale photo— identification and the development of collaborative platforms for data curation and sharing. Early collaborations with OrcaLab in British Columbia and the broader Vancouver Island research community provided the long— term field recordings necessary for training and evaluation; later, computer— vision pipelines and global data infrastructure broadened the scope. Methodologically, the lab advanced a sequence of open toolkits for detection, denoising, semi— supervised classification, source separation, and integrated end— to— end analysis. These approaches generalised from killer whales to other taxa (bats, birds, primates, fish), and culminated in Finwave, a cloud— based platform that places robust models and workflows in the hands of researchers and citizen scientists. We summarise this trajectory, highlight lessons learned about data quality, transferability, and community engagement, and outline opportunities for multi— modal integration and ecological metadata to further reveal social and spatial structure in animal populations.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_15.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_15"
+    },
+    {
+      "id": "openalex-W7250270763",
+      "doi": "10.1007/978-3-032-43539-2_5",
+      "title": "From Mustererkennung to 1,000-Student Lectures: Teaching Pattern Recognition at FAU, 1975-Today",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Badhan Kumar Das"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "History of Computing Technologies",
+        "Teaching and Learning Programming",
+        "Historical Studies and Socio-cultural Analysis"
+      ],
+      "abstract": "In 1975, the University of Erlangen-Nürnberg established Germany’s first chair in pattern recognition under Heinrich Niemann, launching a teaching tradition that would grow from pioneering beginnings to one of the largest computer science lecture programs in Europe. Early courses such as Mustererkennung I & II and Niemann’s seminal textbooks provided a rigorous foundation at a time when teaching resources were scarce and the field itself was still emerging. Subsequent decades saw important shifts: the algorithmic emphasis of AMER I & II , Hornegger’s overhaul introducing convex optimization and a modern mathematical framework, and the diversification into medical image processing, speech understanding, and computer vision. With the rise of deep learning, course enrolments surged from dozens to thousands, transforming the Pattern Recognition Lab (PRL) into a global hub for AI education. Today, more than 2,000 students per semester attend PRL lectures, which are widely distributed through YouTube and complemented by open-access textbooks and digital courses via the Virtuelle Hochschule Bayern. This article retraces five decades of pedagogical innovation at FAU, highlighting the interplay of institutional reform, technological change, and open dissemination. It illustrates how the PRL scaled teaching from a niche subject into a global classroom, shaping generations of engineers and computer scientists.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_5.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_5"
+    },
+    {
+      "id": "openalex-W7250272146",
+      "doi": "10.1007/978-3-032-43539-2_43",
+      "title": "Consistency Conditions in Computed Tomography: From Theory to Epipolar Consistency and Beyond",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Linda-Sophie Schneider",
+        "Tobias Würfl"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "工程学",
+      "topics": [
+        "Advanced X-ray and CT Imaging",
+        "Medical Imaging Techniques and Applications",
+        "Radiation Dose and Imaging"
+      ],
+      "abstract": "Consistency conditions in computed tomography (CT) have developed from abstract mathematical principles into a versatile set of tools with direct clinical impact. Originally introduced to characterize redundancy in projection data, these conditions provided a way to identify inconsistencies caused by motion, scatter, or truncation. With the advent of flat-panel detector based cone-beam CT, their importance grew as new acquisition geometries introduced unavoidable sources of error. Among the many approaches, epipolar consistency emerged as particularly powerful, offering a geometric framework in which integrals along epipolar planes must coincide for consistent data. This paper traces the scientific trajectory of consistency conditions from their early demonstrations to their current role in interventional imaging. Early work established their potential not only to verify but also to restore missing data. Subsequent advances made them computationally efficient and extended their scope to motion estimation, artifact reduction, and data completion. More recent developments integrated statistical frameworks, anatomical priors, and links to computer vision, illustrating their versatility across diverse applications. Today, epipolar consistency in particular exemplifies the successful union of mathematical rigor and clinical relevance, forming a cornerstone of modern interventional CT.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_43.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_43"
+    },
+    {
+      "id": "openalex-W7250274486",
+      "doi": "10.1007/978-3-032-43539-2_34",
+      "title": "CRC 603: Model-Based Analysis and Visualization of Complex Scenes and Sensor Data",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Joachim Hornegger",
+        "Julian Oelhaf",
+        "Joachim Denzler"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Vision and Imaging",
+        "Computer Graphics and Visualization Techniques",
+        "Medical Image Segmentation Techniques"
+      ],
+      "abstract": "The Collaborative Research Centre (CRC) 603, funded by the Deutsche Forschungsgemeinschaft from 1998 to 2007, focused on model-based analysis and visualization of complex scenes and sensor data. Coordinated at Friedrich-Alexander-Universität Erlangen-Nürnberg and Friedrich-Schiller-Universität Jena, it integrated computer vision, image processing, and computer graphics into a unified framework. The Pattern Recognition Lab contributed to projects on camera-based classification, rehabilitation of facial paralysis, computer-assisted endoscopy, and light-field analysis, later complemented by multimodal image registration. These efforts advanced probabilistic modeling, optimization, and clinical translation, with applications in robotics, surgery, and medical diagnostics. CRC 603 trained a generation of researchers and set methodological foundations that continue to shape computer vision and medical imaging.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_34.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_34"
+    },
+    {
+      "id": "openalex-W7220189767",
+      "doi": "10.13140/rg.2.2.17074.64962",
+      "title": "Journal of Kyzylorda Scholarly Review ARTIFICIAL INTELLIGENCE IN QUALITY CONTROL: A REVIEW OF METHODS, APPLICATIONS, AND EMERGING DIRECTIONS Journal of Kyzylorda Scholarly Review",
+      "title_zh": "",
+      "authors": [
+        "Mohammed Abbas Abdullah",
+        "Ammar Jawad Taher",
+        "Talib Hussein Abdullah"
+      ],
+      "year": 2026,
+      "venue": "Kyzylorda Scholarly Review",
+      "field": "工程学",
+      "topics": [
+        "Industrial Vision Systems and Defect Detection",
+        "Fault Detection and Control Systems",
+        "Advanced Statistical Process Monitoring"
+      ],
+      "abstract": "Today, Statistical Process Control (SPC) and manual inspection methods (classical SPC) employed in quality control (QC) can't manage the volume, velocity, and variety of the data generated by production systems. Artificial Intelligence (AI), which encompasses classical machine learning (ML), deep learning (DL), computer vision, generative modeling, and explainable AI (XAI), has become the key factor for automating the quality assurance process in both manufacturing and process industries, making it adaptive and predictive. This review categorizes the application of AI across the lifecycle of the QC process, including the examination of visual defects, prediction of maintenance issues and statistical process control, as well as anomaly detection and document/compliance management. The literature is classified based on the class of the technique and based on industrial sector, that is automotive and general manufacturing, electronics and semiconductors, pharmaceuticals, food processing, construction, with typical benchmark datasets used, performance results, and current issues like lack of data, class imbalance, explanation, and integration. The conclusion of this review states that transformer and convolutional vision models are predominant in defect detection; classical ensemble methods compete well in tabular sensor-based predictive maintenance and SPC; generative models are becoming more popular in tackling the problem of insufficient defects to train models for defect detection, and the need for interpretability is increasing for critical or regulated applications. Future work areas identified are federated and edge learning, human-in-the-loop inspection, and cross-sector benchmarking.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://bulletin.ouk.kz/index.php/bulletin/article/download/74/52",
+      "url": "https://bulletin.ouk.kz/index.php/bulletin/article/view/74"
+    },
+    {
+      "id": "openalex-W7250198111",
+      "doi": "10.5281/zenodo.25037458",
+      "title": "Artificial Intelligence in Space Exploration: Applications, Technical Approaches, and Challenges",
+      "title_zh": "",
+      "authors": [
+        "Manan Sharma"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Space Technology and Applications",
+        "Space exploration and regulation"
+      ],
+      "abstract": "Space missions operate under conditions that differ sharply from most terrestrial computing environments: communication delays can prevent immediate human intervention, sensors produce large data volumes, spacecraft have limited power and computing capacity, and radiation can affect electronic hardware. Artificial intelligence (AI), machine learning (ML), computer vision, and software autonomy can help address selected parts of these problems. This review examines documented applications in planetary rover navigation and science targeting, exoplanet-candidate validation, autonomous Earth-observation scheduling, onboard data handling, and orbital conjunction assessment. Four case studies receive particular attention: NASA/JPL's AEGIS system, the ExoMiner deep-learning classifier, the Autonomous Sciencecraft Experiment flown on Earth Observing-1 (EO-1), and NASA's operational conjunction-assessment process. The review uses a transparent, source-based narrative method rather than claiming a new experiment or systematic meta- analysis. It compares the tasks, inputs, decision processes, outputs, operational benefits, and limitations of the selected systems. The evidence indicates that autonomy can improve timeliness and scientific return when the task is bounded, sensor inputs are suitable, and decisions remain subject to engineering safeguards. However, AI does not remove the need for validated orbital mechanics, fault management, human oversight, radiation- aware design, and uncertainty assessment. The paper concludes that dependable space AI is best understood as a component of a larger safety-critical mission architecture, not as a replacement for conventional engineering or mission operators.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25037458"
+    },
+    {
+      "id": "openalex-W7250206154",
+      "doi": "10.6084/m9.figshare.35277241",
+      "title": "International Journal of Research in Machine Learning and Deep Learning",
+      "title_zh": "",
+      "authors": [
+        "Lendale Venkateswarlu",
+        "venkateswarlu lendale"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "跨学科",
+      "topics": [],
+      "abstract": "reviewed, open access journal focused on research related to machine learning and Deeplearning. The journal encompasses all aspects of research and development in ML,DL includingbut not limited to data mining, computer vision, natural language processing (NLP),The scopeof the journal is research in the field of Artificial Intelligence machine learning in health care &science, artificial intelligence, and advances, artificial intelligence in blockchain technology,artificial intelligence in healthcare, business, artificial neural networks, big data algorithms, bigdata analysis, cloud computing, computer vision, computer vision and perception, cyberdefense, cyber security, data mining, data mining with big data, data science, decisionmanagement, deep learning, fleet management in Artificial Intelligence automation machinelearning, humanoid robotics, image processing, perception internet of things, machine learning,machine learning, and computing, machines, and minds, mechatronics & nonlinear controlsystems (nolcos), multimedia technologies, natural language processing (NIP), neural system,robotic process automation (RPA), robotics, robots in security and surveillance, speechrecognition, virtual intelligence, etc. We welcome articles from Professors, Clinicians,Scientists, Research Scholars, and Medical Practitioners. We will publish all types of articleslike Research Articles, Reviews, Short Communication, Commentary, Image Articles, PPTs,Letters to the Editor, and Editorials.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35277241"
+    },
+    {
+      "id": "openalex-W7250211020",
+      "doi": "10.5281/zenodo.25058773",
+      "title": "Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation",
+      "title_zh": "",
+      "authors": [
+        "Muhammad Saim"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Topic Modeling"
+      ],
+      "abstract": "Weight-tied Looped Mixture-of-Experts (MoE) architectures achieve deep effective reasoning depth from compact physical parameter counts, yet remain bottlenecked by expert memory capacity on consumer GPUs: in Thinking Machines Lab's 26.4B Inkling-2-Mini (24 physical layers with a 3× looped core spanning layers L6–L17 for 48 logical layers; 128 routed experts, top-8 active), 92.6% of weights reside in 3,072 routed experts. Standard 4-bit checkpoints (16.6–17.6 GB) overflow 12 GB VRAM, forcing CPU offloading that thrashes 16 GB host-RAM desktops and turns speculative decoding (DSpark) into a net slowdown. Through pass-stratified profiling and tensor forensics, we uncover two structural properties unique to looped MoEs: (i) strong cross-pass expert specialization at loop boundaries—at Loop Core exit L17, Pass 0 and Pass 2 share only 16.4% Top-32 Jaccard overlap (cos = 0.431)—and (ii) an 80× monotonic climb in layer activation energy across the loop (L6: 22.7 → L17: 1805.2) paired with extreme Coda ffn_down outlier ratios (L18: 78.4×). Guided by these findings, we develop and systematically compare two open-source, loop-aware compression methodologies: LA-REAP (Loop-Aware Expert Pruning): Pass-stratified geometric-hybrid saliency with a Prelude vision-floor quota, lossless direct NVFP4/MXFP8 slicing, and strictly 1-epoch anti-overfit router/cross-pass KL healing. At 50% sparsity (64 experts), LA-REAP reduces held-out forward KLD by 51.1% over frequency pruning and 29.2% over standard pooled REAP (76.3% lower Vision UI KLD). Mapping the full 128E→96E→80E→64E curve reveals an immediate 25%-sparsity knowledge cliff on mid-training-pruned MoEs and establishes the exact prune-vs-quantize crossover at 7.7–8.5 GB. LA-Quant (Loop-Aware Quantization & Differentiable GGUF Block-Scale Distillation): Keeps all 128 experts intact via (a) an imatrix-weighted signed 4-level optimal Q2_0 solver fixing mainline llama-quantize b12818's unsigned-ternary collapse (cos: 0.685 → 0.936, −9.2% to −20.9% weighted MSE vs. peers), (b) Empirical-Bayes 3D MoE imatrix regularization paired with exact autograd Loop-Jacobian Multiple-Choice Knapsack (MCKP) bit allocation, and (c) a bit-exact differentiable GGML engine (17 formats, 0.000e+00 max parity vs. ggml-base.dll, 40.7× Triton speedup) performing L2-anchored forward-KL distillation over 208.8M–272.5M super-block scales with exact binary GGUF write-back. On a consumer RTX 3060 12 GB + 16 GB RAM workstation with zero runtime patches, LA-Quant-2.4bpw (7.74 GB, 3.60× smaller than the 27.82 GB Q8_0 ceiling) retains 98.0% mean capability across HumanEval-164 (85.4%), MBPP-100 (82.0%), Tool-100 (100%), and GSM8K-60 (93.3%), leads 10-way MMLU-Pro (41.5% vs. Ora 16.5–21.5%), achieves 12/12 paired Vision UI KLD wins over Ora (−42.8%) with 5/5 Playwright GUI grounding (2.62 s/step SoM; 4.95 s/step raw pixels), holds 64K context in 10.15 GiB VRAM (≤ 2.67 GiB host RAM), and unlocks DSpark speculative decoding at 61.8 tok/s mean (72.6 tok/s code editing at 81.9% acceptance, 10.91 GiB VRAM)—+22.5% faster with 811 MiB lower VRAM than Unsloth UD-IQ2_XXS. Code (Apache-2.0): https://github.com/saim-x/inkling-prune · Weights (LA-Quant v2.0): https://huggingface.co/saimcodes/Inkling-2-Mini-LA-Quant-GGUF · Weights (LA-REAP v1.x): https://huggingface.co/saimcodes · Author: Muhammad Saim (@saimcodes, National University of Computer and Emerging Sciences, k230708@nu.edu.pk, https://x.com/saimcodes, ORCID: 0009-0002-0077-6012).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25058773"
+    },
+    {
+      "id": "openalex-W7250212662",
+      "doi": "10.55041/ijcope.ngtdac.045",
+      "title": "Role of Mathematics in Next Generation Artificial Intelligence",
+      "title_zh": "",
+      "authors": [
+        "Gita Balasaheb Nawale"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Creative and Open Research in Engineering and Management",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Machine Learning and Algorithms",
+        "Neural Networks and Applications"
+      ],
+      "abstract": "Mathematics plays an important role in the development and advancement of Next Generation Artificial Intelligence (AI). Modern AI technologies, such as machine learning, deep learning, natural language processing, computer vision, and generative AI, depend heavily on mathematical concepts and algorithms. Mathematical techniques help AI systems learn from data, identify patterns, make predictions, optimize performance, and solve complex problems. This paper focuses on the role of mathematics in developing intelligent systems and improving their accuracy, efficiency, reliability, and decision-making capabilities. Important mathematical areas such as linear algebra, calculus, probability, statistics, optimization, graph theory, and discrete mathematics are discussed in relation to modern AI applications. The paper also highlights how mathematical models support emerging technologies such as large language models, autonomous systems, robotics, and explainable artificial intelligence. Keywords: Artificial Intelligence, Mathematics, Machine Learning, Deep Learning, Linear Algebra, Probability, Statistics, Optimization, Generative AI.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijcope.org/wp-content/uploads/2026/12/45_Gita-Nawale.pdf",
+      "url": "https://doi.org/10.55041/ijcope.ngtdac.045"
+    },
+    {
+      "id": "openalex-W7250230703",
+      "doi": "10.1108/ijebr-02-2026-0178",
+      "title": "Vibe coding in entrepreneurship: AI-assisted software development, opportunities, challenges, and research agenda",
+      "title_zh": "",
+      "authors": [
+        "Mohamed Youssef Ibrahim Helal",
+        "Ibrahim A. Elgendy",
+        "Mohamed Hosny",
+        "Inyoung Chae",
+        "Yogesh Kumar Dwivedi"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Entrepreneurial Behaviour & Research",
+      "field": "社会科学",
+      "topics": [
+        "Entrepreneurship Studies and Influences",
+        "Artificial Intelligence Applications",
+        "Software Engineering Techniques and Practices"
+      ],
+      "abstract": "Purpose This paper defines vibe coding as artificial intelligence (AI)-assisted software development in which founders describe goals and constraints in natural language, and an AI agent generates and improves code through conversation. Design/methodology/approach This paper adopts an integrative conceptual review and theory-synthesis approach. It connects research on digital entrepreneurship, AI-enabled entrepreneurship, low-code/no-code development, software engineering, human–AI collaboration, and entrepreneurial resource processes to examine vibe coding as an emerging venture-creation workflow. Findings The conceptual synthesis suggests that vibe coding may accelerate movement from ideas to prototypes and broaden experimentation for resource-constrained ventures. It may shift entrepreneurial work toward problem framing, AI orchestration, verification, and governance, while weakening traditional investor signals. These benefits remain conditional on security, maintainability, platform dependence, skill erosion, verification debt, and accountability for AI-generated components. Research limitations/implications Since the paper is programmatic, future work should test these claims through longitudinal studies, mixed-methods designs, and analyses of conversational development traces linked to venture outcomes. Practical implications Founders and ecosystem actors should pair vibe coding with automated tests, expert reviews, prompt documentation, and security practices to ensure that speed does not compromise maintainability. Social implications Vibe coding may broaden participation among non-technical founders, yet unequal access to tools and training may deepen gaps and increase harms in sensitive domains. Originality/value This paper develops an entrepreneurship-specific view of vibe coding, showing AI-mediated development may reshape opportunity enactment, resource mobilization, governance, signaling, and defensibility, while extending theory through a prioritized research agenda.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/ijebr-02-2026-0178"
+    },
+    {
+      "id": "openalex-W7250211781",
+      "doi": "10.1007/978-3-032-43539-2_28",
+      "title": "FORWISS - A Bavarian Vision in Knowledge-Based Systems and Its Legacy at Erlangen",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Sheethal Bhat"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Historical Studies and Socio-cultural Analysis",
+        "History of Computing Technologies"
+      ],
+      "abstract": "The Bavarian Research Center for Knowledge-Based Systems (FORWISS), founded in 1988, marked a visionary investment by the Free State of Bavaria into artificial intelligence, knowledge-based systems, and pattern recognition. The Erlangen division, led by Prof. Heinrich Niemann, quickly emerged as a central hub, combining rigorous mathematical research with the drive to build real systems. Under the umbrella of FORWISS, collaborations with industry and academia spanned diverse fields, including autonomous driving, speech and language understanding, and medical image analysis. Projects such as MOVIE and Wissensbasierte Messdatenverarbeitung pioneered real-time traffic scene interpretation and sensor data processing, laying early foundations for autonomous driving. The ErBOB project advanced temporal tracking of moving objects, while SYSLID integrated syntax and semantics into dialogue systems, pushing the boundaries of natural language interaction. In medicine, the AUDIGON series and later projects extended pattern recognition into clinical support, demonstrating societal benefits beyond technical progress. Industrial collaborations with Siemens and BMW showcased practical applications ranging from mail sorting to public transport safety. Toward the late 1990s, Erlangen became a leader in multimodal interaction through projects like INSERVUM and EMBASSI, integrating speech, gesture, and vision into intelligent environments. The SFB 539 project on glaucoma screening underscored the humanitarian potential of this research. Although FORWISS Erlangen closed in 2003, its contributions endured in scientific innovation, industry partnerships, and the careers it launched. More than a research division, it embodied a spirit of curiosity, collaboration, and commitment, leaving a lasting impact on the evolution of pattern recognition and intelligent systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_28.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_28"
+    },
+    {
+      "id": "openalex-W7250234072",
+      "doi": "10.1007/978-3-032-43539-2_16",
+      "title": "Neural Networks, Language, Brainwaves, and AI: The Cognitive Computational Neuroscience Group",
+      "title_zh": "",
+      "authors": [
+        "Patrick Krauß",
+        "Sheethal Bhat"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "Neuroscience",
+      "topics": [
+        "Neural dynamics and brain function",
+        "Neurobiology of Language and Bilingualism",
+        "Cognitive Science and Education Research"
+      ],
+      "abstract": "The Cognitive Computational Neuroscience (CCN) Group bridges neuroscience and artificial intelligence by investigating how natural and artificial systems process language, images, and cognition. Central to their research is language: aligning naturalistic speech with EEG, MEG, and intracranial recordings reveals fine-grained neural dynamics, while recurrent language models spontaneously develop grammatical categories, mirroring human acquisition. The group also studies cognitive maps through successor representations, enabling models to link visual and semantic information and infer missing context. Another focus is the role of noise in computation. Their concept of recurrence resonance shows that carefully calibrated fluctuations can enhance neural information flow, suggesting parallels with flexible brain states. In addition, the group challenges traditional averaging approaches by demonstrating that single-trial brain responses during rest and stimulation share common structures, highlighting the brain’s predictive nature. Beyond neuroscience, the CCN Group probes the inner workings of large language models (LLMs), analyzing grammar, narrative comprehension, and even artificial consciousness. These studies advance both explainable AI and theoretical neuroscience. At FAU’s Pattern Recognition Lab, the CCN Group continues its interdisciplinary mission: building brain-inspired AI while using AI to better understand the brain, a dialogue between neurons and networks that defines the future of NeuroAI.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_16.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_16"
+    },
+    {
+      "id": "openalex-W7250264182",
+      "doi": "10.1007/978-3-032-43539-2_47",
+      "title": "Listening to the Brain Listening to Speech: From Continuous Auditory Stimuli to Predictive Coding and Large Language Models",
+      "title_zh": "",
+      "authors": [
+        "Patrick Krauß",
+        "Nikola Koelbl",
+        "Sheethal Bhat",
+        "Achim Schilling"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "生物学",
+      "topics": [
+        "Neurobiology of Language and Bilingualism",
+        "Neuroscience and Music Perception",
+        "Reading and Literacy Development"
+      ],
+      "abstract": "Traditional neurolinguistic experiments often rely on isolated words or highly controlled sentences, yet natural language unfolds as a continuous stream. To bridge this gap, the Cognitive Computational Neuroscience Group developed a naturalistic paradigm in which participants listened to audiobooks while their brain activity was recorded with EEG and MEG. This approach enabled the study of real-time language processing under valid conditions, while also introducing new challenges of noise and analysis. A key methodological advance was an adaptive ICA-based pipeline that robustly removed speech-related artifacts from EEG recordings, allowing precise examination of subtle event-related potentials. Comparative studies of active EEG, passive EEG, and MEG further demonstrated modality-specific strengths, with EEG offering higher sensor-space reliability and MEG excelling in source-space localization. Building on these methods, combined EEG-MEG experiments revealed distinct spatio-temporal patterns for different word classes, and MEG localized temporally and hemispherically specialized processing stages for tones, phonemes, and words. More recently, predictive coding accounts of language have been tested directly: word predictability estimates from BERT aligned with EEG/MEG responses, showing reduced N400 amplitudes and anticipatory activity for highly predictable words, particularly nouns. In parallel, artificial neural networks provided a complementary testbed. Using GPT-4 and BERT, the group demonstrated that model representations cluster semantic and syntactic information in ways that mirror neural dynamics. Together, these findings establish a comprehensive research program integrating signal processing, neurolinguistics, predictive coding, and brain–AI comparisons, advancing our understanding of how the brain processes language as a continuous, anticipatory stream.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_47.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_47"
+    },
+    {
+      "id": "openalex-W7250274747",
+      "doi": "10.66727/wap.9788116290584",
+      "title": "Artificial Intelligence: Concepts, Methods and Practices",
+      "title_zh": "",
+      "authors": [
+        "Dharmeswar Tarang"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "AI-based Problem Solving and Planning",
+        "Logic, Reasoning, and Knowledge"
+      ],
+      "abstract": "Artificial Intelligence: Concepts, Methods and Practices introduces undergraduate computer science students to the foundations of classical AI through clear explanations, everyday examples and practical exercises. The textbook covers intelligent agents, problem solving through search, knowledge representation, reasoning, uncertainty and natural language processing. Step-by-step traces and tables explain search algorithms, unification, resolution, alpha-beta pruning and parsing, helping readers understand how each method works. Diagrams support conceptual learning, while unit summaries, short-answer questions, long-answer questions and problems encourage practice and examination preparation. A laboratory manual presents seventeen tested Prolog programs with their outputs, connecting theoretical concepts with programming practice. Selected numerical answers and references provide additional support. Suitable for classroom teaching, independent study and revision, the book helps learners develop confidence in understanding and applying fundamental AI methods",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.66727/wap.9788116290584"
+    },
+    {
+      "id": "openalex-W7250198269",
+      "doi": "10.55041/ijcope.ngtdac.056",
+      "title": "Intelligent Code Review Systems Based on Machine Learning for Enhancing Software Reliability and Maintainability",
+      "title_zh": "",
+      "authors": [
+        "Puja Satu Sodnar"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Creative and Open Research in Engineering and Management",
+      "field": "计算机科学",
+      "topics": [
+        "Software Engineering Research",
+        "Software Engineering Techniques and Practices",
+        "Software Testing and Debugging Techniques"
+      ],
+      "abstract": "The rapid growth of software development projects, coupled with increasing system complexity, has highlighted the critical need for efficient code review processes to ensure software reliability and maintainability. Traditional manual code reviews are time-consuming, prone to human error, and often inconsistent, which can lead to undetected bugs, technical debt, and reduced software quality. This project explores the development of Intelligent Code Review Systems (ICRS) based on Machine Learning (ML) to automate and enhance the code review process. By leveraging supervised and unsupervised learning algorithms, the system can analyze source code to detect defects, enforce coding standards, and provide actionable suggestions for improvements. The approach integrates natural language processing (NLP) to understand code comments and documentation, while static and dynamic code analysis techniques identify potential performance bottlenecks and maintainability issues. The intelligent system not only reduces the burden on human reviewers but also improves the accuracy, consistency, and speed of reviews, leading to more reliable and maintainable software. Experimental results demonstrate that machine learning-based code review can significantly lower the number of post-deployment defects, improve code quality metrics, and optimize development workflows. This research contributes to the growing field of AI-driven software engineering by providing a scalable and adaptive solution that supports continuous integration and delivery in modern software development practices. Keywords- Machine Learning, Code Review, Software Reliability, Maintainability, Automated Code Analysis",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijcope.org/wp-content/uploads/2026/12/56_Puja-Sodnar.pdf",
+      "url": "https://doi.org/10.55041/ijcope.ngtdac.056"
+    },
+    {
+      "id": "openalex-W7250204062",
+      "doi": "10.51244/ijrsi.2026.1311000198",
+      "title": "The Impact of AI on Automated Records Classification and Retention Scheduling in Public Sector Institutions in Zimbabwe",
+      "title_zh": "",
+      "authors": [
+        "Reason Gobvu",
+        "Edmore Mashungu",
+        "Nothando Tutani"
+      ],
+      "year": 2026,
+      "venue": "International journal of research and scientific innovation",
+      "field": "社会科学",
+      "topics": [
+        "Digital and Traditional Archives Management",
+        "Information Systems and Technology Applications",
+        "Artificial Intelligence in Law"
+      ],
+      "abstract": "This empirical study investigated the impact of Artificial Intelligence (AI) on automated records classification and retention scheduling in Zimbabwe’s public sector, with particular attention to efficiency, compliance, accountability, and trust. The study adopted a pragmatic convergent parallel mixed-methods design, integrating quantitative evaluation of AI performance with qualitative inquiry into organisational, legal, ethical, and institutional factors. The study involved seven public sector institutions comprising five ministries and two parastatals. Human participants comprised 20 records managers and archivists, 10 IT officers, and 5 legal officers, while the technical evaluation involved a 35,000-record digital corpus. An open-source machine-learning classifier based on natural language processing was configured using function-based classification schemes and retention schedules and evaluated against manual classification and semi-automated Digital Records Management System outputs. Quantitative performance was assessed using accuracy, precision, recall, F1-score, processing time, and retention-rule consistency, while qualitative data were analysed thematically and documentary evidence was assessed for standards and legal compliance. The AI prototype achieved a mean classification accuracy of 87.3%, compared with 64.2% inter-coder agreement for manual classification and 58.9% accuracy for user-assigned Digital Records Management System classifications. AI processing averaged 0.8 seconds per record, compared with 3.6 minutes for manual classification and 2.1 minutes for Digital Records Management System data entry. Retention-rule application achieved 96.4% consistency for AI, compared with 47.3% for manual processes and 51.8% for Digital Records Management Systems. However, performance declined to 71.2% for records containing Shona/Ndebele terminology and handwritten annotations. Qualitative findings identified legal uncertainty, limited infrastructure, skills shortages, inadequate auditability, lack of explainability, and concerns about algorithmic bias as important barriers to responsible adoption. The study therefore proposed an evidence-based implementation framework centred on human-in-the-loop governance, explainable AI, audit trails, legal and standards alignment, infrastructure development, and capacity building. The findings indicated that AI can strengthen the efficiency and consistency of records management, but responsible implementation requires technological innovation to be accompanied by appropriate governance, legal safeguards, and professional oversight.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss11-pg2602-2622-202612_pdf.pdf",
+      "url": "https://doi.org/10.51244/ijrsi.2026.1311000198"
+    },
+    {
+      "id": "openalex-W7250205472",
+      "doi": "10.5281/zenodo.25030119",
+      "title": "Exact zero-indicator complexity for cyclic repeat-and-append substitutions",
+      "title_zh": "",
+      "authors": [
+        "Zixuan He"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "semigroups and automata theory",
+        "Mathematical Dynamics and Fractals",
+        "Algorithms and Data Compression"
+      ],
+      "abstract": "Exact zero-indicator complexity for cyclic repeat-and-append substitutions Let \\(\\sigma(a)=a^r(a+1)\\) on \\(A=\\mathbb Z/m\\mathbb Z\\), with \\(r,m\\ge1\\), and let \\(s=\\sigma^\\infty(0)\\). The observable is the binary sequence \\(b_i=1_{\\{s_i=0\\}}\\). Its abelian complexity \\(\\rho(n)\\) counts the distinct numbers of ones in length-\\(n\\) factors, with \\(\\rho(0)=1\\). It is not the number of distinct \\(m\\)-letter Parikh vectors. For \\(q=r+1\\), every value can be computed exactly in \\[O\\!\\left(qm^2\\log_q(n+1)\\right) \\] integer operations. At substitution-block lengths, for \\(m\\ge2\\), \\[\\rho(q^k)=2+r\\sum_{j<k}\\left(\\max_{a\\in A}N_j(a)-\\min_{a\\in A}N_j(a)\\right), \\qquad N_j(a)=\\sum_{\\substack{0\\le i\\le j\\\\i\\equiv a\\pmod m}}\\binom ji r^{j-i}. \\] For \\(m=1\\), the sequence is constant and \\(\\rho(n)=1\\). The natural-base regularity classification is complete for \\(r\\ge2\\): \\[\\rho\\text{ is }q\\text{-regular} \\quad\\Longleftrightarrow\\quad m\\le2\\ \\text{or}\\ (r,m)=(2,3). \\] Here regular means that the sequences \\((\\rho(q^e n+a))_{n\\ge0}\\), for \\(e\\ge0\\) and \\(0\\le a<q^e\\), span a finitely generated \\(\\mathbb Z\\)-module. On the printed family \\(m=r\\), regularity holds exactly for \\(r=1,2\\). The named Thue–Morse endpoint instead uses \\((r,m)=(1,2)\\), where the known values are two at odd lengths and three at positive even lengths. The independent-alphabet case \\((1,4)\\) is also \\(2\\)-regular. For \\(r=1,m=3\\) or \\(m\\ge5\\), the formulas still give every exact value, but regularity is not classified here. The point-query algorithm preserves actual factor realizability. Cyclic translation preserves the factor language, and substituting an occurring pair decreases its letter difference by one at a block boundary. Hence every ordered pair of letters occurs. For a weight \\(w:A\\to\\mathbb Z\\), define the block sum \\[W_0=w,\\qquad W_{i+1}(a)=rW_i(a)+W_i(a+1). \\] A length-\\(n<q^k\\) window begins in one level-\\(k\\) block and crosses at most one boundary. Its start and exclusive endpoint have offsets \\(x,y\\), satisfying \\(x+n=y+c_kq^k\\). With no crossing the two labels agree; with a crossing they are an arbitrary realizable pair, and the initial value includes the first whole-block weight. Processing digits from high to low, retain the carry and the two current labels. For each input digit \\(n_i\\), choose the start digit \\(x_i\\) and incoming carry \\(c_i\\), and set \\[y_i=x_i+n_i+c_i-qc_{i+1}. \\] Legal digits update the labels by whether their digit equals \\(r\\), and add \\(y_iW_i(\\beta)-x_iW_i(\\alpha)\\). Maximizing and minimizing separately over identical states is exact because their remaining choices coincide. Only final carry zero is accepted. There are at most \\(2m^2\\) states and \\(2q\\) choices per state. Indicator weights and intermediate values have \\(O(\\log(qn))\\) bits; the operation bound is not a constant-cost bit-complexity assertion. Sliding a binary window changes its count by at most one, so every integer between the two extrema occurs. The simpler power formula requires an attainment argument, not merely a spectral estimate. Cyclic unimodality is preserved by \\(X(a)\\mapsto rX(a)+X(a+1)\\), and a maximizing label moves by zero or minus one at each level. If \\(H_j\\) is the maximal signed block-length sum, deleting the \\(r\\) interior blocks gives \\(H_{j+1}\\le H_j+r\\max_aW_j(a)\\). A suffix–prefix window inside \\[\\sigma^{j+1}(c-1)\\sigma^{j+1}(c) =U_{c-1}^{\\,r}U_c^{\\,r+1}U_{c+1} \\] attains the bound while maintaining the permitted maximizing-label pair. Apply this to both signs of the indicator. The block-count spectrum is the coefficient list of \\((r+z)^j\\) modulo \\(z^m-1\\), giving the displayed formula. For nonregularity, put \\(\\zeta=e^{2\\pi i/m}\\) and \\(r+\\zeta=\\eta e^{i\\theta}\\). When \\(r\\ge2,m\\ge3\\), the conjugate pair has strictly largest nonconstant modulus, and \\[\\eta^{-j}(\\max N_j-\\min N_j) =\\frac2m f(j\\theta)+O(\\delta^j),\\qquad f(x)=\\max_a\\cos(x-2\\pi a/m)-\\min_a\\cos(x-2\\pi a/m), \\] with \\(0<\\delta<1\\). The function \\(f\\) has an uncancelled derivative jump and therefore infinitely many nonzero Fourier coefficients. An irrational \\(\\theta/\\pi\\) would force any putative constant-coefficient recurrence to vanish at infinitely many distinct \\(\\eta e^{it\\theta}\\). Such a recurrence is necessary for a regular sequence sampled at powers. A root-of-unity calculation leaves \\((2,3)\\) as the sole rational-angle exception in this range. Positive cases use exact digit representations. In the \\((2,3)\\) case, the twelfth substitution power multiplies centred weights by \\(3^6\\); in \\((1,4)\\), the eighth power multiplies the surviving centred modes by \\(16\\) and kills the alternating mode. Bounded signed-digit comparisons yield finite synchronous relations for all attainable counts and their extrema. The remaining \\((2,2)\\) case has centred eigenvalue one and needs a separate symbolic finite quotient of its max-plus recurrence. Its two unbounded parameter rows have parameter-independent transitions and increments, proving \\(3\\)-regularity. The test \\(\\rho(3^k)=2+2k\\) shows that this regular sequence is unbounded. Allouche and collaborators, Remark 4, pose the problem. They already prove the \\((3,3)\\) case and cite the Thue–Morse endpoint. Blanchet–Sadri, Seita and Wise give a pure-binary all-values-through-\\(n\\) method and regularity results excluding the relevant difference-one case. The additional scope here is the independent cyclic-alphabet point query, the general power formula, the irrational-rotation obstruction and the exact exceptional constructions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25030119"
+    },
+    {
+      "id": "openalex-W7250207494",
+      "doi": "10.4324/9781003392637-12",
+      "title": "Multispecies Negotiations",
+      "title_zh": "",
+      "authors": [
+        "Elin Tanding Sørensen",
+        "Cecilie Sachs Olsen"
+      ],
+      "year": 2026,
+      "venue": "Routledge eBooks",
+      "field": "社会科学",
+      "topics": [
+        "Geographies of human-animal interactions",
+        "Posthumanist Ethics and Activism",
+        "Urban Planning and Landscape Design"
+      ],
+      "abstract": "Imagine planning processes that go beyond human-centeredness. Imagine placemaking that considers diversity in the broadest sense. This means adopting new approaches to create viable living conditions for all beings who use, live, and have lived in the landscape for generations. This is where artistic methods come into play. Artistic practices create a space where different points of view can inform and coexist with each other, helping us tune into worlds different from our own. With this as a backdrop, this chapter presents “The Parliament of Species”: an experimental workshop on how multispecies negotiations can become a practical tool for nature-inclusive placemaking. A key question is how we—humans—can represent nature? Can this be done without falling into the trap of romanticizing the natural world through simplistic notions of participation, voice, and language? Can it be done without imposing human-based conceptualizations, norms, and ways of life on non-humans? We propose that multispecies negotiations extend traditional user surveys in urban development. As a multispecies diplomat—considering more-than-human beings on their own terms and encouraging embodied engagement with nature—this practice fosters new attitudes toward including nature in urban development, design, and architecture. What is at stake are multispecies negotiations within placemaking.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.4324/9781003392637-12"
+    },
+    {
+      "id": "openalex-W7250275781",
+      "doi": "10.58233/ics.fclpt121",
+      "title": "A review of artificial intelligence and deep learning applications for wine classification",
+      "title_zh": "",
+      "authors": [
+        "Jiajia Pan",
+        "David Bassir"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "化学",
+      "topics": [
+        "Spectroscopy and Chemometric Analyses",
+        "Advanced Chemical Sensor Technologies",
+        "Fermentation and Sensory Analysis"
+      ],
+      "abstract": "Wine classification is increasingly important for authenticity verification, quality assessment, traceability, and fraud prevention. Conventional approaches rely on sensory evaluation by trained oenologists and on physicochemical, chromatographic, spectroscopic, and other analytical measurements that may be time-consuming, costly, and dependent on expert interpretation. Recent advances in artificial intelligence (AI), machine learning (ML), and deep learning (DL) provide powerful tools for extracting discriminative information from complex wine datasets. This review examines AI- and DL-based approaches for classifying wine according to grape variety, geographical origin, vintage, quality, and authenticity. Conventional ML algorithms, including support vector machines (SVM), random forests (RF), decision trees (DT), k-nearest neighbours (KNN), and artificial neural networks (ANN), have achieved strong predictive performance with chemical, spectral, sensor, and image-based data. DL architectures, particularly convolutional neural networks (CNNs), recurrent neural networks (RNNs), and residual networks (ResNets), can learn informative representations from high-dimensional and structured data. Particular attention is given to the integration of AI with electronic noses and tongues, UV-Vis, NIR/MIR and Raman spectroscopy, fluorescence, NMR, mass spectrometry, and multisensor systems. Although many studies report high classification accuracies, direct comparison remains difficult because of differences in sample size, class balance, replication, preprocessing, and validation strategy. Key challenges include limited independent datasets, measurement leakage, sensor and instrument drift, model interpretability, and transferability. Future progress will depend on robust external validation, explainable AI, multimodal data fusion, calibration transfer, standardized reference databases, and portable intelligent systems for wine monitoring and decision support.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.58233/ics.fclpt121"
+    },
+    {
+      "id": "openalex-W7250208095",
+      "doi": "10.1007/978-3-032-43539-2_36",
+      "title": "Pathological Speech Processing at the Pattern Recognition Lab: From Stuttering Recognition To Parkinson’s Disease and Beyond",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Sheethal Bhat",
+        "Korbinian Riedhammer"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "Health Professions",
+      "topics": [
+        "Voice and Speech Disorders",
+        "Speech Recognition and Synthesis",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "Research on pathological speech has been a defining theme at the Pattern Recognition Lab (PRL) for nearly three decades. Building on its expertise in automatic speech recognition, PRL systematically transferred statistical and machine learning methods to clinical contexts, aiming to provide objective, reliable, and scalable tools for analyzing disordered speech. Early work in the late 1990s pioneered automatic stuttering recognition and voice onset analysis using hidden Markov models, establishing computational pathology of speech as a research field. This foundation was extended in the 2000s to clinical oncology, with studies on tracheoesophageal substitute voices, chronic hoarseness, and intelligibility assessment in laryngeal cancer. Parallel efforts addressed prosody, voice quality, and psychological disorders, linking acoustic and linguistic features to both oncological and psychiatric outcomes. From the late 2000s onward, the focus expanded to intelligibility assessment, dysarthria, and neurological disorders, particularly Parkinson’s disease. International collaborations with partners in Colombia and Spain broadened the scope to cross-linguistic corpora and enabled large-scale studies on dysarthria severity and spontaneous discourse analysis. PRL also gained international visibility through leadership in the ComParE challenges, covering a wide spectrum of paralinguistic and clinical phenomena. With the advent of deep learning and foundation models, PRL embraced modern architectures such as x-vectors and Wav2Vec, applying them to stuttering, cleft lip and palate, Alzheimer’s disease, and Parkinson’s detection. Today, ongoing work integrates acoustic and textual foundation models for multimodal analysis. These efforts position PRL as a pioneer in pathological speech processing, bridging engineering innovation with clinical translation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_36.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_36"
+    },
+    {
+      "id": "openalex-W7250221806",
+      "doi": "10.1007/978-3-032-43539-2_11",
+      "title": "Learning Algorithms for Medical Big Data Analysis at the Pattern Recognition Lab",
+      "title_zh": "",
+      "authors": [
+        "Annette Schwarz",
+        "Lukas Buess",
+        "Leonhard Rist",
+        "Andreas Maier"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Medical Image Segmentation Techniques",
+        "Artificial Intelligence in Healthcare and Education",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Over the past decade, the Learning Algorithms for Medical Big Data Analysis (LAMBDA) group at the Pattern Recognition Lab has advanced machine learning research for large and heterogeneous medical datasets. Founded with a focus on segmentation and motion analysis, the group pioneered methods that integrate prior medical knowledge with deep learning, ensuring both interpretability and clinical relevance. Early work addressed breast MRI, neurosurgical brain shift, and vascular image analysis, while subsequent studies expanded into dermatology, cardiology, rheumatology, orthopedics, and cerebrovascular imaging. Landmark contributions include robust segmentation architectures, domain adaptation for cross-dataset generalization, real-time landmark detection, and ethical research on privacy in chest radiography through synthetic data generation. More recently, LAMBDA has embraced multimodal and generative AI, combining imaging, clinical metadata, and text to build scalable and generalizable solutions. This paper reviews LAMBDA’s trajectory, highlighting methodological innovations, translational applications, and future directions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_11.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_11"
+    },
+    {
+      "id": "openalex-W7250241808",
+      "doi": "10.58421/gehu.v5i6.2212",
+      "title": "Analysis of Teacher and Student Needs in the Development of Reading Comprehension Learning Models in Elementary School",
+      "title_zh": "",
+      "authors": [
+        "Aenor Rofek",
+        "Maman Suryaman",
+        "Kastam Syamsi"
+      ],
+      "year": 2026,
+      "venue": "Journal of General Education and Humanities",
+      "field": "社会科学",
+      "topics": [
+        "Reading and Literacy Development",
+        "Educational Methods and Media Use",
+        "Language Acquisition and Education"
+      ],
+      "abstract": "Reading comprehension instruction at the elementary school level continues to face challenges related to students’ comprehension abilities, limited contextual reading materials, conventional instructional practices, and inadequate instructional support. This study aims to analyze the learning needs and instructional challenges of fourth-grade students and teachers to inform the development of a Predict-Observe-Explain–Sustained Silent Reading (POESSR) learning model integrated with Madurese ethnic background picture books. A mixed-method needs analysis was conducted involving 44 fourth-grade students and two elementary school teachers in Situbondo Regency, Indonesia. Data were collected through classroom observations, teacher interviews, and teacher and student questionnaires. Quantitative data were analyzed using descriptive statistics and percentage calculations, while qualitative data were analyzed descriptively to identify recurring instructional needs and challenges. The findings revealed that teachers needed support to achieve reading comprehension targets, improve current instructional conditions, create more interactive learning situations, and provide appropriate instructional facilities and media. Students demonstrated strong needs for reading materials relevant to their experiences, opportunities for active meaning-making and interpretation, guidance for developing reading comprehension skills, and contextual and multimodal learning media. The findings also indicated limited access to culturally relevant reading materials, particularly picture books featuring Madurese cultural contexts, as well as limited teacher familiarity with their use. These findings provide an empirical basis for integrating POE, SSR, and culturally based picture books into the proposed POESSR model. The model is expected to provide a more contextual, interactive, and student-centered approach to reading comprehension instruction at the elementary school level.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.58421/gehu.v5i6.2212"
+    },
+    {
+      "id": "openalex-W7250245074",
+      "doi": "10.1007/978-3-032-43539-2_9",
+      "title": "The SAGI Group at PRL: Five Decades of Speech Research and a New Era Ahead",
+      "title_zh": "",
+      "authors": [
+        "Paula Andrea Pérez-Toro",
+        "Andreas Maier",
+        "Elmar Nöth"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "计算机科学",
+      "topics": [
+        "Speech Recognition and Synthesis",
+        "Speech and Audio Processing",
+        "Speech and dialogue systems"
+      ],
+      "abstract": "Speech and language research has been a defining theme of the Pattern Recognition Lab since its founding in 1975. From early work on phonetic transcription of continuous German speech in the late 1970s, the lab evolved into an internationally recognized center for prosody, multimodal interaction, pathological speech, and, most recently, multimodal generative AI. This retrospective outlines the trajectory of the Speech Processing and Language Understanding (SAGI) group: from symbolic and knowledge-based approaches in the 1980s, through prosody-driven translation in VERBMOBIL in the 1990s, to multimodal dialogue systems such as SmartKom and paralinguistic resources like the FAU Aibo corpus in the 2000s. The 2010s marked the clinical turn with intelligibility analysis and speech-based assessment of pathological conditions, while the 2020s introduced deep learning, multimodal bioacoustics, and large language models as unifying paradigms. Across five decades, SAGI’s contributions reflect a consistent ambition: advancing methods, resources, and applications that shape both the science of speech and its clinical and technological impact.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_9.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_9"
+    },
+    {
+      "id": "openalex-W7250255951",
+      "doi": "10.1007/978-3-032-43539-2_51",
+      "title": "From X-Rays to AI: The Century-Long Innovation Journey of FAU and Siemens Healthineers",
+      "title_zh": "",
+      "authors": [
+        "Andreas Maier",
+        "Florian Goldmann",
+        "Joachim Hornegger"
+      ],
+      "year": 2026,
+      "venue": "Lecture notes in computer science",
+      "field": "医学",
+      "topics": [
+        "Medical Imaging Techniques and Applications",
+        "Artificial Intelligence in Healthcare and Education",
+        "Medical Image Segmentation Techniques"
+      ],
+      "abstract": "This success story traces a unique, century-spanning partnership between Friedrich-Alexander-Universität Erlangen–Nürnberg (FAU) and Siemens Healthineers that has repeatedly transformed medical imaging from foundational physics to AI-enabled clinical practice. We highlight representative milestones jointly shaped by PRL and Siemens Healthineers: the world’s first integrated PET/MR scanner; angiographic guidance via multimodal registration and fusion; and a wave of AI advances ranging from agent-based anatomical landmark detection to physics-informed deep learning that embeds known operators into neural networks. Enabling methods such as metal artifact reduction, epipolar consistency, and motion compensation illustrate how seemingly “invisible” algorithmic components materially improve reliability and safety in clinical workflows.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_51.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_51"
+    },
+    {
+      "id": "openalex-W7223126230",
+      "doi": "10.3390/make8120440",
+      "title": "The Role of Environmental Information and the Limitations of Predictability with Transformer-Based Time-Series Models for Complex Astrocyte Trajectories",
+      "title_zh": "",
+      "authors": [
+        "Koya Takahashi",
+        "Kaito Zama",
+        "Yohei Shibata",
+        "Sora Endo",
+        "Hidenori Tabata",
+        "Kazunori Nakajima",
+        "Noriko F. Hiroi"
+      ],
+      "year": 2026,
+      "venue": "Machine Learning and Knowledge Extraction",
+      "field": "生物学",
+      "topics": [
+        "Cell Image Analysis Techniques",
+        "Cellular Mechanics and Interactions",
+        "Neurogenesis and neuroplasticity mechanisms"
+      ],
+      "abstract": "Morphogenesis is the process by which an organism develops from a single cell into a complex living being; one of the factors contributing to this complexity is the interaction between cells and their environment. As cells move through their environment, their interactions also change moment by moment. This phenomenon occurs in heterogeneous environments comprising different cell types and macromolecular structures; that means the observed complexity can be infinite, and elucidating its mechanisms has been challenging until today. However, advances in imaging technology and deep learning for image analysis in recent years have made it possible to extract meaning from large volumes of images containing complex information at a realistic computational cost. In this paper, we used a Transformer-based model to predict the migration trajectories of astrocytes during mouse brain development, aiming to quantitatively elucidate (i) what makes prediction difficult, i.e., the structure of predictability and its limit, and (ii) to what extent environmental information (vascular structure) and multimodal modeling of the predictive distribution, i.e., the probability distribution of the cell’s displacement at each future time point output by the model, can improve prediction. Based on a bivariate Gaussian distribution (μ,σ,ρ) at each time point, we predicted future positions while accounting for uncertainty and evaluated the quality of the predictive distribution. We report three main findings. First, the growth of point-prediction error was described with high accuracy by the root-mean-squared-displacement law of a persistent random walk, consistent with the low predictability of the movement direction. Second, extending the predictive distribution from a single bivariate Gaussian to a continuous mixture (mixture density network, MDN) captured the run/rest bimodality without discretization and substantially improved the quality of the predictive distribution (negative log-likelihood, NLL). Third, when the vessel mask at each time point was given (environment-conditioned prediction), integrating vascular environmental information into this multimodal model slightly improved both the predictive distribution and the point-prediction accuracy over the trajectory-only multimodal model, consistently across three training seeds. In contrast, it gave no improvement with a single Gaussian or with the mask fixed at the forecasting origin. Thus, in the environment-conditioned setting, environmental information should be provided as the mask at each time point; then it contributes to the predictive distribution in combination with multimodal output. This study presents both an improvement of the predictive distribution for complex cell migration and a framework for quantifying the limit of predictability based on movement statistics.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/make8120440"
+    },
+    {
+      "id": "openalex-W7225315899",
+      "doi": "10.2196/106479",
+      "title": "Multimodal AI-Supported Simulation for Empathic Communication Training in Undergraduate Nursing Students: Mixed Methods Quasi-Experimental Study",
+      "title_zh": "",
+      "authors": [
+        "Sang-Hee Kim"
+      ],
+      "year": 2026,
+      "venue": "JMIR Medical Education",
+      "field": "社会科学",
+      "topics": [
+        "Simulation-Based Education in Healthcare",
+        "Empathy and Medical Education",
+        "Innovations in Medical Education"
+      ],
+      "abstract": "Background Empathic communication is essential in nursing, yet opportunities for practicing emotionally challenging interactions and receiving individualized feedback remain limited. Multimodal AI may complement simulation-based education by incorporating verbal, nonverbal, and physiological information into the feedback. Objective This study evaluated the educational outcomes of a multimodal AI-supported simulation compared with conventional role-play among undergraduate nursing students and explored participants’ learning experiences. Physiological responses and selected technical outputs of the feedback system were examined as supplementary findings. Methods A mixed methods, quasi-experimental study with a pretest–posttest nonequivalent control group design included 134 nursing students (experimental group, n=68; control group, n=66). Both groups completed 3 clinical scenarios. The experimental group received AI-supported virtual-patient interactions, individualized multimodal feedback, and structured reflection, whereas the control group received conventional role-play and faculty-led debriefing. Questionnaire outcomes were analyzed using baseline-adjusted analysis of covariance. Heart rate variability was summarized descriptively across 4 simulation phases. A preliminary technical assessment examined 42 recorded scenario encounters, and semistructured interviews with 12 students were analyzed thematically. Results All participants completed the intervention. Compared with the control group, the experimental group had higher baseline-adjusted postintervention empathy (F 1,131 =31.84, P <.001, partial η²=0.196) and communication self-efficacy (F 1,131 =24.91, P <.001, partial η²=0.160). Group effects were also significant for emotional, behavioral, and cognitive engagement (all P <.001; partial η²=0.133-0.163). The technical assessment reported facial-expression classification accuracy of 81.0% and verbal-expression classification accuracy of 84.5%. Heart rate variability showed greater descriptive variation across simulation phases in the experimental group. Qualitative themes concerned empathy awareness, emotional immersion, communication confidence, feedback-guided reflection, and adaptation to AI-mediated interaction. Conclusions Multimodal AI-supported simulation was associated with higher self-reported empathy, communication self-efficacy, and learning engagement than conventional role-play. The qualitative findings provided context for interpreting these outcomes. Physiological findings described autonomic responses during simulation, while the preliminary technical assessment characterized selected outputs of the feedback system.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/106479"
+    },
+    {
+      "id": "openalex-W7234161887",
+      "doi": "10.25258/ijddt.16.79s.10",
+      "title": "Artificial Intelligence for Blood–Brain Barrier Permeability Prediction: Recent Advances and Future Directions",
+      "title_zh": "",
+      "authors": [
+        "Battula Balnarsaiah",
+        "Ganta Raghotham Reddy",
+        "B. Jyothi",
+        "G. Rajitha",
+        "Nithesh Gaikwad",
+        "K. Ashok Kumar"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Drug Delivery Technology",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Barrier Structure and Function Studies",
+        "Drug Transport and Resistance Mechanisms"
+      ],
+      "abstract": "The blood–brain barrier (BBB) is a highly specialized biological barrier that controls the transport of substances from the bloodstream to the central nervous system (CNS) to maintain neural homeostasis and protect brain tissues from harmful agents. Although the BBB is protective, it is also a large hurdle in the development of therapeutics to treat neurological disorders, with many promising drugs failing to achieve therapeutic levels in the brain. Traditional experimental methods to evaluate BBB permeability are costly, time-consuming and less scalable, which hinders drug discovery. Over the past few years, Artificial Intelligence (AI) has been emerging as an effective alternative approach to predict BBB permeability, which allows for quick computational screening of molecular compounds. From basic machine learning algorithms to sophisticated deep learning models and architectures, graph-based neural networks, and transformer-based molecular representations, the advancements in AI methods have enhanced the accuracy of predictions and minimized the reliance on extensive laboratory testing. The development of AI techniques, from the use of traditional machine learning algorithms to more recent deep learning architectures, graph-based neural models, and the construction of molecule representations using transformer networks, has resulted in improved predictive power and reduced need for extensive laboratory validationThis survey provides an overview of some of the latest developments in the use of artificial Intelligence (AI) methods to predict BBB permeability with respect to the computational process, the molecular datasets used, benchmark datasets and the interpretability of the models. Moreover, the research identifies current technical challenges such as data imbalance, generalization constraints, the complexity of biological systems and new avenues for future research and innovation, such as multimodal approaches to learning, foundation models, and integrated neuropharmacological prediction systems. This survey is designed to give an overview of the status quo and future potential of the intelligent BBB permeability modelling to facilitate next generation CNS drug development.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.25258/ijddt.16.79s.10",
+      "url": "https://doi.org/10.25258/ijddt.16.79s.10"
+    },
+    {
+      "id": "openalex-W7245921648",
+      "doi": "10.15126/surreydata.902377",
+      "title": "WAVES-4K: A 6th-Order Ambisonic and Synchronised 4K Video Dataset of Natural Inland and Coastal Waterside Soundscapes",
+      "title_zh": "",
+      "authors": [
+        "Craig Cieciura",
+        "Philip Jackson"
+      ],
+      "year": 2026,
+      "venue": "University of Surrey Open Research repository",
+      "field": "计算机科学",
+      "topics": [
+        "Speech and Audio Processing",
+        "Music and Audio Processing",
+        "Music Technology and Sound Studies"
+      ],
+      "abstract": "Natural soundscapes present unique challenges for spatial audio capture, rendering, and machine-learning applications due to the interplay of spatially extended stochastic textures and highly directional transients. Humans are sensitive to the spatial fidelity of these environments; yet, existing datasets typically offer lower-order Ambisonic or monophonic audio paired with video. This paper introduces the Waterside Audio-Visual Environments (WAVES-4K) dataset, a multimodal dataset comprising two hours and forty-two minutes of synchronised 6th-order Ambisonic audio and 4K video. Utilising a 64-channel spherical microphone array (Eigenmike EM64) and a Lumix GH5 or iPhone 15 Pro, we captured 17 audio-visual perspectives at 14 sites across three distinct UK topographies, each with natural water sources: the Lake District (characterised by rivers, lakes, and avian woodland calls), the Cornwall coastline (broadband sea, beach and river mouth textures), and the University of Surrey lakeside during the dawn transition. While the captures prioritised natural environments, the inclusion of intermittent human-origin sounds provides further data for research into robust sound event detection (SED) and source separation. The dataset is highly suited for benchmarking immersive rendering techniques, conducting psychoacoustic studies of nature-based presence, and developing multimodal machine learning models. We detail the field-recording method and provide an inventory of the captured scenes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12245214780002346/13245214770002346",
+      "url": "https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/WAVES-4K-A-6th-Order-Ambisonic-and-Synchronised/991207943702346"
+    },
+    {
+      "id": "openalex-W7249443362",
+      "doi": "10.1017/9781009875325.006",
+      "title": "Technological Principles",
+      "title_zh": "",
+      "authors": [
+        "Oksana Vorobel",
+        "Ruslan Suvorov"
+      ],
+      "year": 2026,
+      "venue": "Cambridge University Press eBooks",
+      "field": "社会科学",
+      "topics": [
+        "English Language Learning and Teaching",
+        "Foreign Language Teaching Methods",
+        "Online and Blended Learning"
+      ],
+      "abstract": "Chapter 6 outlines the key technological principles that are imperative for effective online language courses. Informed by a comprehensive review of relevant literature, these fifteen principles, grouped into two categories, provide a robust heuristic for evaluating technology-related aspects of online language courses. The first category, focussing on educational considerations, encompasses principles that ensure technology integration aligns with current theoretical perspectives and instructional approaches to L2 teaching and learning. These principles emphasise, for instance, the importance of integrating technology to support language use through interaction, personalised multimodal learning, assessment and feedback, and the development of twenty-first century skills and higher-order thinking skills. The second category of principles addresses the technical aspects of technology integration in online language courses. Specifically, these principles highlight the necessity of institutional support and infrastructure, sustainability, digital safety, and device-agnostic technologies.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1017/9781009875325.006"
+    },
+    {
+      "id": "openalex-W7249542700",
+      "doi": "10.1017/9781009875325.008",
+      "title": "Conducting the Evaluation",
+      "title_zh": "",
+      "authors": [
+        "Oksana Vorobel",
+        "Ruslan Suvorov"
+      ],
+      "year": 2026,
+      "venue": "Cambridge University Press eBooks",
+      "field": "社会科学",
+      "topics": [
+        "Online and Blended Learning",
+        "Educational Research and Methods",
+        "English Language Learning and Teaching"
+      ],
+      "abstract": "Chapter 8 presents the process of conducting the evaluation using the OLCEF. The first part of the chapter focusses on the data collection stage. The use of such key data collection sources as surveys/questionnaires, interviews, class observations, artefacts, and learning analytics is discussed as relevant to the evaluation of online language courses and as yielding various types of data, including numerical, verbal, digital, and multimodal. The data analysis part of the chapter is divided into sections based on the type of data evaluators collect. These sections include quantitative data analysis with the use of descriptive statistics and quantitative data analysis with the use of inferential statistics, followed by the qualitative and mixed methods data analyses. Each section provides a guide with the necessary steps evaluators should take to prepare and analyse collected data, offers suggestions on data analysis software, and includes additional resources on data analysis techniques and procedures, when necessary. The chapter concludes with the explanation of data interpretation processes within quantitative, qualitative, and mixed methods approaches.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1017/9781009875325.008"
     },
     {
       "id": "arxiv-2403.05530",
