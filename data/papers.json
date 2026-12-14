@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T11:52:16.395255+00:00",
+    "updated_at": "2026-12-14T10:00:01.356941+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7530
+    "count": 7581
   },
   "papers": [
     {
@@ -512,6 +512,38 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1038/s41467-026-78767-4"
+    },
+    {
+      "id": "openalex-W7169854570",
+      "doi": "10.1145/3822594",
+      "title": "P4Q: Learning to Prompt for Quantization in Low-Bit CLIP",
+      "title_zh": "",
+      "authors": [
+        "Huixin Sun",
+        "Runqi Wang",
+        "Yanjing Li",
+        "Chang Gao",
+        "Liping Jing",
+        "Xiaolong Jiang",
+        "Yao Hu",
+        "Baochang Zhang",
+        "Xianbin Cao"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "Large-scale pre-trained Vision-Language Models (VLMs) have demonstrated remarkable performance across various visual and multimodal tasks. However, deploying these models on downstream application platforms remains challenging due to their computational demands and domain gaps. Quantization offers a promising solution by significantly reducing these costs, making VLMs more feasible for deployment in such environments. There are two prevailing paradigms: Quantization-Aware Training (QAT), which preserves model performance but incurs substantial training costs; and Post-Training Quantization (PTQ), which offers greater efficiency but introduces multimodal gaps and leads to performance degradation on downstream tasks. To reduce computational costs and bridge domain gaps, we propose the “Prompt for Quantization” (P4Q) by integrating PTQ with Parameter-Efficient Fine-Tuning (PEFT) techniques. P4Q compresses model parameters and activations via PTQ, introducing learnable prompts and low-bit adapters to enhance performance on downstream tasks. The learnable prompts embed downstream knowledge to mitigate domain gaps, while the low-bit adapters realign the distributions of image and text features, thereby mitigating multimodal gaps. We also introduce a distillation loss based on cosine similarity predictions to distill the quantized model using a full-precision teacher model. Extensive experiments on 13 datasets demonstrate that P4Q significantly enhances the performance of low-bit CLIP while reducing deployment costs. For instance, an 8-bit P4Q compressed CLIP-ViT/B-32 achieves 66.94% Top-1 accuracy on ImageNet, surpassing the prompt fine-tuned full-precision counterpart by 2.24% while reducing model size by 4 \\(\\times\\). The source code is publicly available at https://github.com/HuixinSun/P4Q_official.",
+      "abstract_zh": "",
+      "citations": 12,
+      "popularity": 43,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3822594"
     },
     {
       "id": "openalex-W7163997984",
@@ -6718,6 +6750,38 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.3389/fncom.2026.1975699"
+    },
+    {
+      "id": "openalex-W7134187794",
+      "doi": "10.1145/3787857",
+      "title": "A Discriminative Correlation Platform for Feature Representation Learning in Multimodal Information Computing",
+      "title_zh": "",
+      "authors": [
+        "Lei Gao",
+        "Kai Liu",
+        "Thanh Hong-Phuoc",
+        "Chakkrit Termritthikun",
+        "Kanin Luangsawang",
+        "Rabian Wangkeeree",
+        "Paisarn Muneesawang",
+        "Narit Hnoohom",
+        "Ling Guan"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Neural Networks and Applications",
+        "Advanced Neural Network Applications",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "The advancement of intelligent multimedia computing, particularly through Deep Neural Networks (DNNs), has gained remarkable attention across a wide array of research domains and practical applications, such as audio-visual joint processing, image classification, video computing, computer vision, and so on. However, the concern for sustainability and inherent black-box characteristics of DNNs have emerged as significant challenges, especially when dealing with multiple data sources. To tackle these challenges, alternative learning models have been actively explored in recent years, with green learning and interpretable learning standing out as two key directions. In this article, a Discriminative Correlation Perceptron-Style Neural Network (DC-PNN) is proposed for feature representation learning with application to multimodal information computing. By leveraging the joint strength of Statistics Machine Learning (SML) principles and the cascade architecture of a Perceptron-Style Neural Network (PNN), the DC-PNN model is green in nature with interpretable properties. To evaluate its effectiveness and generalizability, we conduct experiments on six benchmark databases with different scales and then apply to a real-world problem, Glaucoma image classification. The results demonstrate that the DC-PNN model outperforms State-of-the-Art (SOTA) methods. In addition, the parameters and FLOP analysis are implemented, validating the advantage of the model in terms of efficiency and resource requirements.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3787857"
     },
     {
       "id": "openalex-W7117973916",
@@ -194955,6 +195019,1302 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1186/s41077-026-00521-z"
+    },
+    {
+      "id": "openalex-W7250743713",
+      "doi": "10.58346/jowua.2026.i4.302",
+      "title": "Adversarially Robust Domain Adaptive Object Detection for Secure Intelligent Vision Services in Edge Computing Networks",
+      "title_zh": "",
+      "authors": [
+        "Parves Mohammed",
+        "D. David Neels Ponkumar",
+        "Martin Margala",
+        "Prąsun Chakrabarti",
+        "L. Ramalingam",
+        "Kishore Kumar M"
+      ],
+      "year": 2026,
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "abstract": "Language-guided object detection enables object localization in images using language descriptors. It is important for tasks like image retrieval, human-computer interaction, and robotics. Although significant advances have been achieved in this field recently, current solutions usually involve the use of synthetic data synthesis and complex compositional learning methods, which lead to high computational expenses and domain differences. In this work, propose language-guided object detection solution using GroundingDINO, which is a transformer-based visual-language grounding framework capable of linking textual phrases directly to visual regions in actual images. To improve GroundingDINO's grounding ability by introducing structured data preprocessing, optimized multimodal input construction, and a confidence-oriented object localization approach. The framework is built on PyTorch and uses the COCO image-caption dataset with bounding box annotations. Experimental results show that the proposed approach achieves an Intersection-over-Union (IoU) of 82.4% at 0.50 and 68.7% at 0.75, with a mean grounding accuracy of 79.6%, an improvement of approximately 7–12% over strong baselines, including GLIP, GLIPv2, and LED. Qualitative evaluations further show robust grounding under attribute-based and spatially complex captions. Overall, the study demonstrates that leveraging GroundingDINO for direct vision–language grounding offers a scalable, accurate approach.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.58346/jowua.2026.i4.302",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.302"
+    },
+    {
+      "id": "openalex-W7250826838",
+      "doi": "",
+      "title": "CLINICAL, FUNCTIONAL, AND RADIOGRAPHIC EVALUATION OF ROBOTIC-ASSISTED TOTAL KNEE ARTHROPLASTY: AN OBSERVATIONAL STUDY OF PATIENTS WITH KNEE OSTEOARTHRITIS",
+      "title_zh": "",
+      "authors": [
+        "L. Camarda",
+        "F. Toia",
+        "F. Bosco"
+      ],
+      "year": 2026,
+      "venue": "IRIS UniPA (University of Palermo)",
+      "field": "医学",
+      "topics": [
+        "Total Knee Arthroplasty Outcomes",
+        "Knee injuries and reconstruction techniques",
+        "Prosthetics and Rehabilitation Robotics"
+      ],
+      "abstract": "Background: Robotic-assisted total knee arthroplasty (RA-TKA) has emerged as a promising approach to improving surgical accuracy, component positioning, and soft-tissue balancing. However, the relationship between technological precision, anatomical reconstruction, and postoperative clinical outcomes remains incompletely understood. Objective: This doctoral research aimed to evaluate the accuracy, reproducibility, learning curves, and clinical implications of robotic-assisted TKA, integrating complementary investigations of augmented reality navigation, personalized alignment strategies, and implant biomechanics. Methods: The research programme included independent observational studies and evidence synthesis. Imageless robotic-assisted TKA using NAVIO was investigated to assess alignment accuracy, compartmental gap balancing, and surgical learning curves. Image-based MAKO assisted TKA was evaluated through cumulative sum analysis of operative efficiency. Additional investigations examined component-positioning accuracy using NextAR navigation, anatomical joint-line restoration, the association between posterior tibial slope and postoperative knee mechanics, clinical outcomes of medial pivot prosthetic designs, and postoperative complications. Results: In the NAVIO cohort (101 patients), mean alignment error was 1.18° ± 1.21°, with 95% of procedures achieving the predefined 3° tolerance. Mean compartmental gap discrepancy was 0.37 ± 0.46 mm. Both NAVIO and MAKO investigations identified initial learning-curve transitions after approximately 11 procedures, while the MAKO cohort (92 patients) demonstrated further improvements in operative efficiency beyond 50 cases. The NextAR investigation (41 patients) demonstrated high accuracy of distal femoral coronal positioning, with a mean lateral distal femoral angle deviation of 0.05° ± 0.76° and significant improvements in early functional outcomes. Additional investigations demonstrated greater reproducibility of distal joint-line restoration following residual cartilage removal and an association between achieved posterior tibial slope and terminal knee extension, without significant differences in global patient-reported outcomes after correction for multiple comparisons. Studies involving 6 medial pivot prosthetic designs reported favorable clinical outcomes in selected primary and revision TKA populations. In a multicenter NAVIO cohort, no confirmed periprosthetic joint infections were identified among 118 patients assessed for early infection or among the 68 patients completing delayed infection follow-up. Conclusions: Robotic-assisted TKA demonstrated high reproducibility of planned surgical parameters, with progressive improvements in operative efficiency during technological implementation. Complementary findings highlighted the importance of anatomical variability, sagittal alignment, and prosthetic design in personalized knee reconstruction. Nevertheless, improved technical accuracy does not independently establish superior clinical outcomes or long-term implant survivorship. Further prospective comparative studies are required to clarify the clinical benefits of robotic-assisted TKA.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://iris.unipa.it/bitstream/10447/723448/2/TESI%20BOSCO%20AGG.pdf",
+      "url": "https://hdl.handle.net/10447/723448"
+    },
+    {
+      "id": "openalex-W7225058604",
+      "doi": "10.1007/s11701-026-04343-z",
+      "title": "Technical nuances and step-by-step approach of Robotic Assisted Breast Axillo Insufflation Neck Dissection (RABIND): A technique from tertiary cancer centre",
+      "title_zh": "",
+      "authors": [
+        "Surender Dabas",
+        "Sukirti Tiwari",
+        "Reetesh Ranjan",
+        "Himanshu Shukla",
+        "Bikas Gurung",
+        "Nandini N. Menon",
+        "Bharat Bhushan Bassan",
+        "Daksh Goel"
+      ],
+      "year": 2026,
+      "venue": "Journal of Robotic Surgery",
+      "field": "医学",
+      "topics": [
+        "Thyroid and Parathyroid Surgery",
+        "Head and Neck Cancer Studies",
+        "Minimally Invasive Surgical Techniques"
+      ],
+      "abstract": "Minimally invasive surgery in head and neck oncology has significantly advanced the approach to neck dissection, offering improved cosmetic and functional outcomes. We introduce a novel technique termed Robotic-Assisted Breast Axillo-Insufflation Neck Dissection (RABIND). This article provides a comprehensive and detailed description of the technique, along with a step-by-step procedural approach to facilitate its ease and reproducibility in clinical practice. Our experience includes over 150 cases performed using this method, during which continuous refinements and technical modifications were implemented to optimize surgical efficiency and outcomes. RABIND has better functional and oncological outcome when compared to the conventional neck dissection.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-11281884/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-11281884/v1"
+    },
+    {
+      "id": "openalex-W7238859814",
+      "doi": "10.1007/s11701-026-04289-2",
+      "title": "Body-tumor ratio as a predictor of intraoperative complications after robot-assisted laparoscopic pediatric renal tumor resection",
+      "title_zh": "",
+      "authors": [
+        "Yang Zhao",
+        "Ce Han",
+        "Lifei Ma",
+        "Tian Tao",
+        "Yuandong Tao",
+        "Pin Li",
+        "Xiaoguang Zhou",
+        "Huixia Zhou"
+      ],
+      "year": 2026,
+      "venue": "Journal of Robotic Surgery",
+      "field": "医学",
+      "topics": [
+        "Renal and related cancers",
+        "Renal cell carcinoma treatment",
+        "Pediatric Urology and Nephrology Studies"
+      ],
+      "abstract": "Objective To identify risk factors for intraoperative complications during robot-assisted laparoscopic nephrectomy (RALN) for pediatric renal tumors, and to evaluate whether body size-adjusted tumor ratios predict these complications better than absolute tumor diameter alone. We also sought to determine optimal cutoff values for these ratios. Methods We retrospectively reviewed 128 children with renal tumors who underwent RALN at a single center between January 2016 and December 2024. There were 75 boys and 53 girls, with a median age of 46 months (range 6 to 95 months). We recorded age, height, weight, and abdominal circumference, together with maximum tumor diameter (MTD). From these we calculated the height-to-tumor diameter ratio (HTD), abdominal circumference-to-tumor diameter ratio (ACD), weight-to-tumor diameter ratio (WTD), and tumor-to-abdominal cavity volume ratio (TAVR). The primary outcome was intraoperative complication, defined as major hemorrhage, tumor rupture, renal pedicle or major vessel injury, injury to adjacent organs, or conversion to open surgery. Receiver operating characteristic (ROC) analysis determined cutoff values, and multivariable logistic regression identified independent predictors. Results Intraoperative complications occurred in 25 of 128 patients (19.5%). The complication group had a significantly larger MTD (8.7 cm vs 6.4 cm) and significantly lower HTD (10.8 vs 15.5) and ACD (5.2 vs 7.3) than the group without complications (all P < 0.05). ACD had the largest area under the curve (AUC 0.771; cutoff 5.57, sensitivity 60.0%, specificity 84.5%), followed by HTD (AUC 0.761; cutoff 11.99, sensitivity 64.0%, specificity 79.6%); both outperformed MTD (AUC 0.752) and age (AUC 0.609). In multivariable analysis, ln(HTD) (OR 0.052, 95% CI 0.010 to 0.358, P = 0.003) and ln(ACD) (OR 0.042, 95% CI 0.010 to 0.310, P = 0.002) were independent protective factors. Conclusion Body size-adjusted tumor ratios predict intraoperative complications during RALN more accurately than MTD alone. We suggest HTD of 12.0 and ACD of 5.6 as general cutoff values for preoperative risk assessment, with an HTD cutoff of 10.3 for infants 24 months of age or younger.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-11602042/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-11602042/v1"
+    },
+    {
+      "id": "openalex-W7239756835",
+      "doi": "10.1007/s11701-026-04340-2",
+      "title": "Quality, guideline concordance, and readability of large language model responses to patient questions on robotic surgery in gynecology and gynecologic oncology: a bilingual Turkish–English cross-sectional study",
+      "title_zh": "",
+      "authors": [
+        "Zınar Serhanoğlu",
+        "Sema Karakaş",
+        "Burcu Akay Serhanoğlu",
+        "Fulya G. Sagir",
+        "Özgür Aslan",
+        "Basri Çakıroğlu"
+      ],
+      "year": 2026,
+      "venue": "Journal of Robotic Surgery",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Health Literacy and Information Accessibility",
+        "Clinical practice guidelines implementation"
+      ],
+      "abstract": "Background: How well chatbots answer surgical questions outside English is unclear. We compared the quality, guideline concordance and readability of Turkish and English answers to patient questions about robot-assisted gynecologic surgery. Methods: In this preregistered cross-sectional study, we submitted 42 benign and oncologic questions in each language to the free versions of ChatGPT, Gemini and Claude (252 responses). Two chatbot-blinded clinicians independently scored each response with the Quality Analysis of Medical Artificial Intelligence (QAMAI) tool (range 6–30) and rated potential harm, guideline concordance and adapted JAMA criteria. Equivalence was prespecified as ±1.5 points. Results: Mean QAMAI was 24.72 in Turkish and 25.66 in English (difference −0.94; 95% confidence interval [CI] −1.28 to −0.61; p < 0.001). The 90% CI (−1.22 to −0.67) lay within the equivalence margin, but the language effect differed by chatbot (interaction p < 0.001): +0.15 for ChatGPT, −1.51 for Gemini and −1.48 for Claude. The gap came mainly from the Sources (−0.71) and Completeness (−0.37) items. Separately rated accuracy did not differ, but rater agreement on it was poor (intraclass correlation 0.433). Both raters flagged one potentially harmful and two guideline-discordant responses, all from Gemini in Turkish. No English response met a sixth-grade reading level. Single-rater QAMAI reliability (0.728) was below the prespecified 0.75. Conclusions: The Turkish–English gap depended on the chatbot and reflected source reporting and completeness rather than accuracy, although accuracy was rated unreliably. Pooled equivalence does not make chatbots interchangeable across languages; source transparency, readability and occasional guideline-discordant answers remain concerns.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-11749929/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-11749929/v1"
+    },
+    {
+      "id": "openalex-W7250722996",
+      "doi": "10.35429/jid.2026.10.20.1.1.7",
+      "title": "Development of a SmartMirror: A Mechatronic Architecture for Non-Invasive Biometric and Emotional Monitoring",
+      "title_zh": "",
+      "authors": [
+        "José Luis Ortiz-Simón",
+        "Diego Alessandro Escamilla-Paz",
+        "Karen Bo Lozano-Buentello",
+        "Gerardo Ramirez"
+      ],
+      "year": 2026,
+      "venue": "Revista del Diseño Innovativo",
+      "field": "工程学",
+      "topics": [
+        "Non-Invasive Vital Sign Monitoring",
+        "Context-Aware Activity Recognition Systems",
+        "Innovative Human-Technology Interaction"
+      ],
+      "abstract": "This paper presents the development of a SmartMirror, a mechatronic architecture functioning as a non-invasive preventative health station based on Ambient Computing. The system integrates an Arduino GIGA R1 microcontroller to process real-time data from an MLX90614 infrared sensor and a MAX30102 optical module, capturing body temperature, heart rate, and blood oxygen saturation. Concurrently, a central processing unit executes a computer vision algorithm via MediaPipe and a Convolutional Neural Network (CNN) to track the user's face and classify emotional states. The graphical interface is projected through a two-way mirror, offering zero-friction monitoring during daily routines. Results demonstrate a functional hardware-software integration inside a custom wooden enclosure. While the biometric sensors exhibit a marginal ±2% error rate and the AI operates at a baseline 40% confidence threshold, the prototype successfully validates the feasibility of reducing technological friction compared to traditional wearables, establishing a foundational Ambient Computing triage station.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.35429/jid.2026.10.20.1.1.7",
+      "url": "https://doi.org/10.35429/jid.2026.10.20.1.1.7"
+    },
+    {
+      "id": "openalex-W7204853244",
+      "doi": "10.1145/3832322",
+      "title": "Global-local Temporal Modeling Enhanced 2DCNN with Category-supervised Contrastive Learning for Action Recognition",
+      "title_zh": "",
+      "authors": [
+        "Jiayu Liu",
+        "Yujuan Luo",
+        "Jun Li",
+        "Wenfeng Hu",
+        "Zhiping Shi",
+        "Jinlin Guo",
+        "Xianglong Liu"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Hand Gesture Recognition Systems",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "abstract": "Action recognition is a core fundamental task in computer vision, with broad applications in critical scenarios such as security monitoring and autonomous driving. However, previous 2DCNN action recognition approaches usually suffer from the following problems: insufficient temporal modeling capability as well as unclear demarcation of semantic boundaries for confusable categories. To tackle these issues, we devise a novel Global-local Temporal Modeling Enhanced 2DCNN with Category-supervised Contrastive Learning (GCNet), consisting of a Global-local Temporal Model module (GTM) and a Category-supervised Contrastive Learning (CCL). Specifically, the Global-local Temporal module constructs an overall semantic model of the action by analyzing the trend of feature changes over time. The Category-supervised Contrastive Learning module, on the other hand, makes the semantic boundaries of actions clearer by comparing positive and negative samples. Extensive experiments conducted on the widely used action recognition datasets (UCF-101, HMDB-51, Something Something-v1), have demonstrated that our proposed GCNet can achieve the best performance compared to other state-of-the-art approaches. We release the code at https://github.com/luoyujuan123/GCNet.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3832322"
+    },
+    {
+      "id": "openalex-W7250883894",
+      "doi": "10.5281/zenodo.25140318",
+      "title": "NEXT-GEN TRAFFIC SIGNAL SYSTEM USING COMPUTER VISION (YOLO) AND GENETIC ALGORITHMS",
+      "title_zh": "",
+      "authors": [
+        "DHULIPALLA POOJITHA SAI",
+        "ROYYALA SHWETHA",
+        "CHEERLA MURALI KRISHNA",
+        "G KARTHIK REDDY",
+        "M. SREELAXMI",
+        "BIKSHAPATHI"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "Traffic control and management",
+        "Traffic Prediction and Management Techniques",
+        "Road Transport and Highway Systems"
+      ],
+      "abstract": "Traffic congestion at signalized intersections greatly affects transportation efficiency. It leads to longer vehicle delays and poor use of available road capacity. Fixed-time traffic signal systems cannot adjust to changes in vehicle density, which causes green time to be used inefficiently. This project introduces an AI-Based Traffic Management System that uses a Genetic Algorithm (GA) to find the best green signal durations at a four-way intersection. The backend module uses a delay-minimization model that takes vehicle counts from four directions—North, South, West, and East—as input. Each direction has a road capacity of 20 vehicles. Congestion levels are calculated by comparing road capacity to the number of vehicles. A mathematical fitness function determines total delay for each direction based on cycle time, green signal duration, congestion levels, and road capacity. The overall intersection delay is found by adding the individual delays from each direction. The goal of the optimization is to reduce this total delay while keeping the combined green signal durations within a cycle time limit of 148 seconds. The Genetic Algorithm starts with a population of 400 possible candidate solutions. Each individual represents a potential set of green signal timings, ranging from 10 to 60 seconds for each direction. Only candidates that meet the total cycle time limit are considered valid. The process runs for 25 iterations, where roulette wheel selection is used to choose parent solutions based on delay values. Single-point crossover generates offspring solutions, and a Mutation rate of 0.02 adds some variability in green time allocation. An inversion operator is also used to increase population diversity and avoid early convergence. In each generation, solutions are evaluated with the fitness function and sorted by total delay, with the best configuration kept. The algorithm updates the population by replacing high-delay solutions with better offspring. The final optimized solution provides integer green signal durations for all four directions, representing the configuration with the least delay under the set constraints. The model shows how evolutionary optimization techniques can distribute limited signal cycle time among competing traffic flows. By adjusting green durations based on vehicle density input, the system enhances intersection efficiency and cuts down overall waiting time. It offers a practical and flexible method for optimizing traffic signals.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25140318"
+    },
+    {
+      "id": "openalex-W7250901256",
+      "doi": "10.5281/zenodo.25144971",
+      "title": "CNNs, Object Detection & Segmentation: From ResNet to YOLO and SAM",
+      "title_zh": "",
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Visual Attention and Saliency Detection"
+      ],
+      "abstract": "An open educational resource (Computer Vision, Module 2) on convolutional neural networks and the core tasks of computer vision. It explains convolution, padding, stride, pooling and receptive fields, and how to calculate layer output sizes, parameters and computation. It traces landmark architectures from LeNet and AlexNet to VGG, ResNet and ConvNeXt, including residual connections and transfer learning. It distinguishes classification, object detection, semantic segmentation and instance segmentation. It covers detection with Intersection over Union, precision, recall, mean average precision and non-maximum suppression, and compares two-stage, one-stage (YOLO) and transformer (DETR) detectors. It explains segmentation with U-Net, Mask R-CNN and Meta's Segment Anything family (SAM, SAM 2 and SAM 3). A dated December 2026 snapshot records the state of the field. The page includes an interactive convolutional-layer calculator, an IoU simulator, worked examples, a quiz, exercises with full solutions, a glossary, an FAQ and references.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25144971"
+    },
+    {
+      "id": "openalex-W7251121070",
+      "doi": "10.5281/zenodo.25144993",
+      "title": "Computer Vision in the Real World: Applications, Evaluation, Bias & Privacy",
+      "title_zh": "",
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Advanced Neural Network Applications",
+        "Face recognition and analysis"
+      ],
+      "abstract": "The final module of the Prep4Uni Computer Vision series looks at how vision systems perform outside the laboratory. It covers applications in healthcare, driving, manufacturing, retail, agriculture and accessibility, and how to evaluate them with confusion matrices, precision, recall, F1 and positive predictive value. It also explains domain shift, shortcut learning and adversarial examples, and how bias arises, with the Gender Shades and NIST face recognition findings. Privacy safeguards and the legal rules in GDPR and the EU AI Act are covered as of December 2026. Interactive screening and subgroup-audit calculators, worked examples, exercises with full solutions and a glossary support self-study.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25144993"
+    },
+    {
+      "id": "openalex-W7251194421",
+      "doi": "10.5281/zenodo.25143411",
+      "title": "Research of Methods for Converting Digital Images to Grayscale Format",
+      "title_zh": "",
+      "authors": [
+        "Nishonova Muattar",
+        "Mamadaliyev Khusniddin"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Image Enhancement Techniques",
+        "Image and Video Quality Assessment",
+        "Color Science and Applications"
+      ],
+      "abstract": "In digital image processing, computer graphics, and computer vision systems, converting three-channel color (RGB) images into single-channel grayscale format represents a fundamental preprocessing stage. The elimination of chromatic information during grayscale conversion frequently induces a reduction in local contrast, blurring of object boundaries, and loss of fine visual details. This study aims to conduct a comparative evaluation of the primary mathematical and perceptual grayscale conversion methods, specifically the Average, Lightness, ITU-R BT.601, ITU-R BT.709 standards, and the CIE Lab (L* channel) model. Within the experimental framework, 120 high-resolution (Full HD and 4K) digital images of diverse genres selected from the open Kodak and LIVE datasets were analyzed. Evaluation metrics included the Color-to-Gray Structural Similarity Index (C2G-SSIM), Shannon information entropy (H), root-mean-square (RMS) contrast, and computational execution time (ms). Comparative analysis demonstrated that while the Average method achieved the highest processing speed (1.4 ± 0.3 ms), it yielded the lowest perceptual fidelity (C2G-SSIM = 0.784). The ITU-R BT.709 algorithm provided the optimal balance between computational efficiency (2.1 ± 0.4 ms) and alignment with the Human Visual System (C2G-SSIM = 0.892). Conversion via the CIE Lab L* channel exhibited the highest structural fidelity (C2G-SSIM = 0.938) and information entropy (7.48 bits) in high-dynamic-range and complex graphic compositions. These findings establish an objective basis for selecting optimal grayscale conversion algorithms in computer graphics, television broadcasting, and automated image analysis pipelines.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25143411"
+    },
+    {
+      "id": "openalex-W7251267126",
+      "doi": "10.5281/zenodo.25141733",
+      "title": "2027 EB-1A, O-1A & EB-2 NIW Citation Percentile Benchmarks: Computer Vision and Pattern Recognition (Frontier Q1 2027)",
+      "title_zh": "",
+      "authors": [
+        "Frontier Research Index"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "scientometrics and bibliometrics research",
+        "Immigration Law and Human Rights",
+        "Web visibility and informetrics"
+      ],
+      "abstract": "Frontier Q1 2027 USCIS EB-1A, O-1A, and EB-2 NIW Citation Percentile Benchmark Brief (house-styled PDF) and structured CSV/JSON dataset for Computer Vision and Pattern Recognition (345,087 measured researchers in OpenAlex CC0 across 10-19, 20-39, and 40-79 published works bands). Free live researcher & h-index checker: https://frontierresearch.co/check/researcher?utm_source=archive&utm_medium=dataset&utm_campaign=benchmarks-2027&field=computer-vision-and-pattern-recognition Complete USCIS Citation Evidence Bundle ($149, Exhibits A-K with co-author exclusion & judging proof pack): https://frontierresearch.co/eb1a-niw-citations?utm_source=archive&utm_medium=dataset&utm_campaign=benchmarks-2027&field=computer-vision-and-pattern-recognition Immigration law firm & university citation packs ($199 / $499): https://frontierresearch.co/for-attorneys?utm_source=archive&utm_medium=dataset&utm_campaign=benchmarks-2027#buy",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25141733"
+    },
+    {
+      "id": "openalex-W7251268012",
+      "doi": "10.5281/zenodo.25145029",
+      "title": "Video Understanding & Action Recognition: Optical Flow, 3D CNNs, Video Transformers and Tracking",
+      "title_zh": "",
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Advanced Neural Network Applications",
+        "Video Surveillance and Tracking Methods"
+      ],
+      "abstract": "Module 4 of the Prep4Uni Computer Vision series extends computer vision from images to video. It covers video as a space–time tensor, the optical flow constraint and the aperture problem, and Lucas–Kanade, dense and deep flow methods. It then traces deep action recognition from two-stream networks, 3D convolutions, I3D inflation and SlowFast to video transformers with tubelets and divided space–time attention. Multi-object tracking with Kalman filters, the Hungarian algorithm, SORT, DeepSORT and ByteTrack is covered, along with key datasets, the background shortcut problem and video foundation models such as V-JEPA 2, as of December 2026. An optical flow lab, a clip sampling calculator, worked examples, exercises with full solutions and a glossary support self-study.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25145029"
+    },
+    {
+      "id": "openalex-W7251346929",
+      "doi": "10.5281/zenodo.25148379",
+      "title": "Design and Simulation of Optimized Traffic Light Control System Using YOLOv8",
+      "title_zh": "",
+      "authors": [
+        "Jan Eliel Bualoy"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "Traffic control and management",
+        "Advanced Neural Network Applications",
+        "Autonomous Vehicle Technology and Safety"
+      ],
+      "abstract": "Design and Simulation of Optimized Traffic Light Control System Using YOLOv8 This paper presents a low-cost, computer-vision-based traffic light optimization system that repurposes existing CCTV video streams to reduce wasted green-light intervals at signalized intersections. To overcome the nighttime accuracy degradation of standalone object detectors, the system combines two YOLOv8 nano models—YOLOv8n for multi-class vehicle and pedestrian detection and YOLOv8n-cls for scene-level classification (sparse traffic, dense traffic, fire, and accident)—into a real-time hybrid inference pipeline running at 1.6–5.1 ms per 1080p frame. Validated through an electrically isolated hardware-in-the-loop miniature prototype (BeagleBone Black, Arduino Uno, and ESP32-CAM) using observed non-peak traffic data from Santa Rosa, Laguna, the system achieves 38.6% mAP50–95 for detection, >98.7% top-1 classification accuracy across simulated daylight, nighttime, fog, and rain conditions, and reduces mean percentage extra green time from 38.28% to 10.81% at the LTI–Paseo test intersection. Adaptation Note: This manuscript is a concise adaptation of the undergraduate thesis \"Design and Simulation of Optimized Traffic Light Control System Using YOLOv8\" by Jan Eliel Bualoy (main contributor and corresponding author), Golden Dhan Domingo, and Ivan Floyd Erer, submitted to the Department of Electronics Engineering, College of Science and Technology, Adventist University of the Philippines (May 2024), in partial fulfillment of the requirements for the degree of Bachelor of Science in Electronics Engineering.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25148379"
+    },
+    {
+      "id": "openalex-W7251353383",
+      "doi": "10.5281/zenodo.25155376",
+      "title": "Artificial Intelligence and Smart Aquaculture: Emerging Technologies for Sustainable Fish Production",
+      "title_zh": "",
+      "authors": [
+        "D Amit S. Patil1, Sachin S Chinchorkar2*, Dr. Abhishek Kumar3 and Dr. M. Ramasamy4"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "环境科学",
+      "topics": [
+        "Water Quality Monitoring Technologies",
+        "Smart Agriculture and AI",
+        "Fisheries and Aquaculture Studies"
+      ],
+      "abstract": "Aquaculture is an important part of global fish and aquatic product production, to help satisfy the growing global demand. The traditional aquaculture system, however, is not without its difficulties such as disease outbreaks, low water quality, ineffective feeding system and environmental degradation. Artificial Intelligence (AI) and other digital means are becoming proven solutions to these issues. The advent of machine learning, deep learning, Internet of Things (IoT), computer vision and robotics is revolutionizing conventional aquaculture to smart and automated aquaculture. Water quality monitoring, early disease detection, automated feeding, fish growth estimation and efficient resource utilization are among the water technologies that allow for real-time monitoring. Smart aquaculture can help to optimize the production process, minimize production costs and environmental impacts. The article emphasizes the significance of AI in sustainable fish production, key applications, technological advancements, and future prospects.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25155376"
+    },
+    {
+      "id": "openalex-W7251353744",
+      "doi": "10.5281/zenodo.25154951",
+      "title": "Natyasastra Stances Dataset : A Benchmark Dataset of 10,000 Images for Classical Dances Posture Recognition",
+      "title_zh": "",
+      "authors": [
+        "Aquamol Tony",
+        "Gayathri V",
+        "Bhuvanya V S",
+        "Fathima Alzahra V A",
+        "Nived Krishna P"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Hand Gesture Recognition Systems",
+        "Diversity and Impact of Dance"
+      ],
+      "abstract": "Natyasastra Sthana (Stances) Image Dataset This dataset contains 10,000 images representing 10 foundational Natyasastra Sthanas, developed to support research in classical Indian dance posture recognition, human pose estimation, and machine learning. The dataset was created using images of five subjects performing different Sthanas. It includes six masculine and four feminine stance classes, with 1,000 images per class. Dataset Details: Total Images: 10,000 Total Classes: 10 Total Subjects: 5 Images per Class: 1,000 Image Format: JPG Annotation Type: Image-level class labels Stance Classes: Vaishnavam Samapadam Vaishakham Mandalam Aleedam Pratyaleedam Ayatham Avahitham Ashwakrantham Swasthikam The dataset is organized into masculine and feminine categories, with class-wise and subject-wise folders. An annotations.csv file provides image paths, class identifiers, stance names, and subject information. The dataset is intended to support the development and evaluation of computer vision systems for recognizing classical dance postures, including approaches based on human pose estimation and geometric feature extraction. Limitations: Traditional costumes may obscure knee, ankle, and foot landmarks. Images extracted from recordings may contain similar or closely spaced poses. Usage: The dataset is intended for academic, educational, and non-commercial research purposes, subject to the restrictions specified in LICENSE.txt.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25154951"
+    },
+    {
+      "id": "openalex-W7251360642",
+      "doi": "10.5281/zenodo.25165376",
+      "title": "Virtual Dressing Room Survey Paper",
+      "title_zh": "",
+      "authors": [
+        "1. Pooja Vispute 2. Sanika Sawale 3. Rugved Malvadkar 4. Pushpak Shewale Collegue"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Augmented Reality Applications",
+        "3D Shape Modeling and Analysis",
+        "Generative Adversarial Networks and Image Synthesis"
+      ],
+      "abstract": "This survey explores virtual dressing room technologies using augmented reality, computer vision, pose estimation, and generative AI. It compares existing virtual try-on techniques, identifies research challenges, and proposes a low-cost, webcam-based architecture for real-time garment visualization. The study focuses on visual accuracy, computational efficiency, accessibility, and user privacy to support future developments in online fashion retail.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25165376"
+    },
+    {
+      "id": "openalex-W7251377541",
+      "doi": "10.51401/fjn9rz53",
+      "title": "IMPLEMENTASI YOLOv8 UNTUK DETEKSI DAN LOKALISASI PENYAKIT DAUN MULTIKOMODITAS BERBASIS DEEP LEARNING",
+      "title_zh": "",
+      "authors": [
+        "Kayla Difi Meivia Putri",
+        "Arief Hermawan"
+      ],
+      "year": 2026,
+      "venue": "Jurnal Informatika Teknologi dan Sains (Jinteks)",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "Penyakit pada daun dapat menurunkan kualitas dan produktivitas tanaman sehingga diperlukan metode deteksi yang mampu mengidentifikasi area penyakit secara cepat dan tepat. Perkembangan deep learning, khususnya computer vision, memungkinkan identifikasi penyakit dilakukan secara otomatis melalui analisis citra. Penelitian ini menerapkan algoritma YOLOv8 untuk mendeteksi dan melokalisasi area penyakit pada daun lima komoditas tanaman, yaitu pisang, jambu biji, nangka, mangga, dan mimba. Dataset berasal dari sumber publik dan melalui tahap preprocessing, pembentukan pseudo-label berbasis segmentasi warna HSV, pembagian dataset, serta augmentasi sebelum pelatihan. Model dievaluasi menggunakan precision, recall, mAP50, dan mAP50–95. Hasil pengujian menunjukkan nilai mAP50 setiap kelas berada pada rentang 85,30%–94,80%, dengan performa tertinggi pada kelas jambu biji sebesar 94,80%, precision 93,20%, dan recall 91,00%. Model mampu menghasilkan bounding box, label deteksi, dan confidence score pada citra masukan. Model kemudian diimplementasikan ke dalam sistem deteksi dengan dua bentuk masukan, yaitu unggah gambar dan kamera real-time, yang dilengkapi fungsi capture untuk mengambil citra yang selanjutnya dianalisis oleh model. Hasil tersebut menunjukkan bahwa YOLOv8 dapat digunakan sebagai pendekatan deep learning untuk mendukung deteksi area penyakit daun secara otomatis.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.51401/fjn9rz53"
+    },
+    {
+      "id": "openalex-W7251395729",
+      "doi": "10.5281/zenodo.25144849",
+      "title": "3D Vision & Gaussian Splatting: Camera Geometry, NeRF and Real-Time Rendering",
+      "title_zh": "",
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "3D Shape Modeling and Analysis",
+        "Advanced Vision and Imaging",
+        "Computer Graphics and Visualization Techniques"
+      ],
+      "abstract": "An open educational resource (Computer Vision, Module 5) on 3D computer vision. It explains the pinhole camera model with intrinsic and extrinsic parameters, stereo depth from disparity, epipolar geometry, and classical 3D representations: depth maps, point clouds, voxel grids and meshes. It covers Structure-from-Motion and Neural Radiance Fields (NeRF), including volume rendering, transmittance and positional encoding. It then explains 3D Gaussian Splatting: Gaussian parameters, covariance factorisation, projection, tile-based rasterisation, alpha blending and adaptive density control. The page compares classical methods, NeRF and 3DGS, discusses applications and challenges, and gives a dated December 2026 snapshot covering feed-forward reconstruction (VGGT), generative world models and the glTF Gaussian splatting standard. It includes interactive alpha-blending and scene-storage calculators, worked examples, a quiz, twelve exercises with full solutions, a glossary, an FAQ and references.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25144849"
+    },
+    {
+      "id": "openalex-W7251399749",
+      "doi": "10.5281/zenodo.25145042",
+      "title": "Vision Transformers & Foundation Models: ViT, Self-Supervised Learning, CLIP and DINOv3",
+      "title_zh": "",
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "Module 3 of the Prep4Uni Computer Vision series explains how transformers process images and how vision foundation models are built. It covers patch embedding, class and position tokens, scaled dot-product and multi-head self-attention, and the quadratic cost of attention. It compares ViT, DeiT, Swin and ConvNeXt, then explains self-supervised learning with masked autoencoders and the DINO family up to DINOv3. Further topics are contrastive image–text learning with CLIP and SigLIP, zero-shot classification, DETR, Segment Anything and vision–language assistants, as of December 2026. A token and attention calculator, a zero-shot classification demo, worked examples, exercises with full solutions and a glossary support self-study.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25145042"
+    },
+    {
+      "id": "openalex-W7251413883",
+      "doi": "10.5281/zenodo.25145010",
+      "title": "Digital Image Processing & 2D Analysis: Pixels, Filters, Edges and Biometrics",
+      "title_zh": "",
+      "authors": [
+        "Prep4Uni.Online"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Computer Science and Engineering",
+        "Digital Image Processing Techniques",
+        "Image Processing Techniques and Applications"
+      ],
+      "abstract": "The first module of the Prep4Uni Computer Vision series introduces the classical foundations of image processing. Topics include sampling, quantisation, colour spaces and storage, lossless and lossy compression including the JPEG pipeline, contrast stretching, histogram equalisation and CLAHE, convolution with mean, Gaussian, median and Sobel filters, and the 2D Fourier transform and Gabor filters. It also covers Canny edge detection, Otsu thresholding, mathematical morphology and shape descriptors, as well as fingerprint minutiae and iris recognition. An image storage calculator, a 3×3 filter lab, worked examples, exercises with full solutions and a glossary support self-study.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25145010"
+    },
+    {
+      "id": "openalex-W7251429276",
+      "doi": "10.1007/s44192-026-00728-6",
+      "title": "Improving screening accuracy for autism spectrum disorder using hybrid eye forehead feature fusion with vision transformers",
+      "title_zh": "",
+      "authors": [
+        "Narendra Sanam",
+        "Kola Narasimha Raju",
+        "N. Ramakrishnaiah"
+      ],
+      "year": 2026,
+      "venue": "Discover Mental Health",
+      "field": "Neuroscience",
+      "topics": [
+        "Autism Spectrum Disorder Research",
+        "Face recognition and analysis",
+        "Face Recognition and Perception"
+      ],
+      "abstract": "Early screening for autism spectrum disorder (ASD) is crucial for prompt intervention; however, current diagnostic methods frequently prove to be time-consuming, subjective, and resource-intensive. Recent advances in computer-aided screening via facial analysis demonstrate potential; however, most methodologies rely on comprehensive facial traits that may mask complex, localized signs associated with ASD. This paper introduces a Hybrid Eye-Forehead Feature Fusion architecture, utilizing Vision Transformers (HE-FFF-ViTs), to enhance screening accuracy by focusing on facial areas of significant behavioral and neurodevelopmental importance. The suggested method starts by separating the eye and forehead regions from facial images. This is based on earlier research showing a link between abnormal gaze behavior, periocular features, and upper-face morphology with ASD traits. Dedicated ViT encoders learn discriminative representations from each region on their own. It uses self-attention mechanisms to capture both fine-grained spatial features and long-range contextual linkages. An attention-based fusion technique is subsequently utilized to combine the retrieved characteristics. This strategy adaptively highlights useful regional information while hiding redundant or irrelevant information. Subsequently, the fused representation is used to classify ASD. Evaluations on benchmark ASD facial image datasets show that the proposed hybrid fusion model consistently outperforms full-face and single-region baselines in accuracy, sensitivity, specificity, and F1-score. The results show that selectively merging features from the eyes and forehead substantially improves individual-level discrimination while simultaneously reducing noise in facial features. It shows that region-focused Vision Transformer designs provide a strong, scalable, and non-invasive method to assist with early ASD detection and improve intelligent healthcare systems. The proposed HE-FFF-ViTs achieves 92% specificity, 88% sensitivity, 90% accuracy, and 85% F1-score, demonstrating superior robustness and reliable region-aware autism screening performance across evaluated datasets. Clinical trial number Not applicable.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1007/s44192-026-00728-6"
+    },
+    {
+      "id": "openalex-W7251455129",
+      "doi": "10.5281/zenodo.25162975",
+      "title": "Folith",
+      "title_zh": "",
+      "authors": [
+        "X Y Yang"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Translation Studies and Practices",
+        "Topic Modeling"
+      ],
+      "abstract": "Folith is a desktop computer-assisted translation workbench for long documents and professional localization on macOS and Windows. It imports PDF (including scanned pages via a vision model), DOCX, DRM-free EPUB, plain text, and Markdown. It uses a document profile, surrounding text, and project terminology to guide model-assisted translation, and reuses reviewed segment pairs through project-level translation memory. A separate model reviews translated segments, and users can edit translations and decide which suggestions to accept. After completeness and quality checks, Folith freezes a delivery version from which users can export translated and bilingual documents, terminology, and translation memory, with a manifest for traceability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25162975"
+    },
+    {
+      "id": "openalex-W7251494830",
+      "doi": "10.5281/zenodo.25156752",
+      "title": "AI Based Helmet Detection System",
+      "title_zh": "",
+      "authors": [
+        "Aditya Ubhe",
+        "Siddhesh Pansare",
+        "Kiran Shirke",
+        "Tejas Bhargude",
+        "P. M. Shinde",
+        "S. S. Bandal"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "IoT and GPS-based Vehicle Safety Systems",
+        "Video Surveillance and Tracking Methods"
+      ],
+      "abstract": "Road accidents are one of the major causes of injuries and fatalities worldwide, particularly among two-wheeler riders who do not wear helmets. Wearing a helmet significantly reduces the risk of severe head injuries, but manual monitoring of helmet usage by traffic authorities is time-consuming, labour-intensive and difficult to implement on a large scale. Artificial Intelligence (AI), combined with Computer Vision and Deep Learning, provides an effective approach to automate helmet detection and improve road safety. This paper presents a study of AI-based helmet detection systems using advanced object detection techniques. It reviews computer vision technologies, image processing methods and deep learning algorithms, including Convolutional Neural Networks (CNN), YOLO (You Only Look Once), Faster R-CNN and Single Shot MultiBox Detector (SSD), for identifying motorcycle riders and detecting helmet usage. The paper also discusses dataset collection, image annotation, model training, performance evaluation and real-time deployment using cameras and edge computing devices. Different approaches are compared in terms of their strengths, limitations and computational requirements, and the common evaluation metrics are described. Challenges such as poor lighting conditions, occlusion, different helmet shapes, multiple riders, motion blur and complex traffic environments are also identified. Finally, an AI-based helmet detection framework is proposed that uses real-time video input, object detection and automated violation identification to detect riders who are not wearing helmets. The system can be further integrated with traffic monitoring infrastructure to generate alerts and support automated traffic rule enforcement. This approach is proposed as a cost-effective design for helmet detection; its accuracy and reliability will be evaluated after implementation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25156752"
+    },
+    {
+      "id": "openalex-W7251513268",
+      "doi": "10.5281/zenodo.25151543",
+      "title": "AUTONOMOUS MOBILE ROBOTICS IN SMART ENVIRONMENTS: INTERACTIONS IN ADAPTIVE VISUAL PERCEPTION, INTELLECTUAL NAVIGATION, AND COLLABORATION",
+      "title_zh": "",
+      "authors": [
+        "Mirziyod Davranov",
+        "Nematullayev Ruslan Jasurovich",
+        "Abdurakhmonov Toshtemir",
+        "Qarshiboyev Bekzod",
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "year": 2026,
+      "venue": "HSR (London)",
+      "field": "计算机科学",
+      "topics": [
+        "Robotics and Sensor-Based Localization",
+        "Robotics and Automated Systems",
+        "Robotic Path Planning Algorithms"
+      ],
+      "abstract": "Modern autonomous mobile robots must provide reliable visual perception, safe navigation, and context-aware interaction in dynamic and human-centered environments with limited computing power and hardware resources. In existing scientific solutions, computer vision, localization and mapping, motion planning, and human-robot communication are often developed as separate subsystems, causing latency and performance issues at their junction points. This paper presents a vision-centric framework that integrates adaptive visual perception, intelligent navigation, resource-efficient edge computing, and collaborative interaction into a single system architecture. In the proposed system, the autonomous mobile robot is defined as the main decision-making platform, and humanoid robots and smart home infrastructure act as additional context and service components. The reliability-based perception mechanism controls the computational intensity according to the scene complexity and processor load, while the multi-objective navigation function optimizes the path length, safe distance from obstacles, smoothness of movement, and visual uncertainty together.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://houghtonstreetreview.com/index.php/hsr/article/view/4232"
+    },
+    {
+      "id": "openalex-W7251516713",
+      "doi": "10.5281/zenodo.25153584",
+      "title": "ORGANIZING SHOOTING TRAINING USING ARTIFICIAL INTELLIGENCE",
+      "title_zh": "",
+      "authors": [
+        "Toshpulatov Bobirkhon Sobirjonovich"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "Simulation and Modeling Applications",
+        "Artificial Intelligence in Education",
+        "Physical Education and Training Studies"
+      ],
+      "abstract": "This article examines the theoretical and practical aspects of organizing shooting sessions based on artificial intelligence technologies within the framework of shooting and combat training. The role of computer vision, sensors, machine learning, and virtual simulators in the educational process is analyzed, along with a step-by-step training organization model, safety and ethical requirements, and recommendations for implementation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25153584"
+    },
+    {
+      "id": "openalex-W7251011825",
+      "doi": "10.64388/ire1726682",
+      "title": "Toward Explainable Contract Analysis: A Survey of Legal NLP Techniques and Integrated Contract Review",
+      "title_zh": "",
+      "authors": [
+        "Era Todkar",
+        "Shravani Dalavi",
+        "Trishala Phatangade",
+        "Aditi Amodkar"
+      ],
+      "year": 2026,
+      "venue": "Iconic Research and Engineering Journals",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Law",
+        "Topic Modeling",
+        "Handwritten Text Recognition Techniques"
+      ],
+      "abstract": "Contracts govern much of everyday business, yet careful review is expensive and hard for individuals and small organizations without legal training. Legal natural language processing (NLP) can help, through benchmarks such as CUAD, ContractNLI and LEDGAR and domain-adapted models such as LEGAL-BERT. This paper surveys seven studies on legal NLP and contract analysis, covering clause classification, information extraction, risk identification, summarization and question answering, and compares their techniques and reported performance. We look most closely at the two studies nearest to our goals: LLM-based clause extraction and high-risk clause detection for small businesses. The review finds that existing work does well on individual tasks but seldom joins them into one workflow, and few studies tie their outputs back to evidence in the contract. Long documents, rare clause types and exceptions lost in simplified summaries remain open problems. Prompted by these gaps, we outline LegalSense, a proposed system that combines clause identification, information extraction, Low/Medium/High risk classification, summarization and contract-grounded question answering, with every output linked to its source passage, together with its planned datasets, preprocessing, baselines and evaluation measures. LegalSense is still at the design stage: nothing has been implemented or validated yet, and its outputs are meant to support legal professionals, not replace them.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.64388/ire1726682"
+    },
+    {
+      "id": "openalex-W7250716147",
+      "doi": "10.48175/ijarsct-41823",
+      "title": "Deep Learning-Based Fake News Detection Using Natural Language Processing",
+      "title_zh": "",
+      "authors": [
+        "Ashmita Ghongade, Shrikant Panchagade",
+        "Ram Deshpande Pawan Bhasme",
+        "Swapnil Kumbhare Sameer Khadse",
+        "Vaibhav Gadkari"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Advanced Research in Science Communication and Technology",
+      "field": "社会科学",
+      "topics": [
+        "Misinformation and Its Impacts",
+        "Spam and Phishing Detection",
+        "Topic Modeling"
+      ],
+      "abstract": "False and misleading text now travels across news portals, messaging services and social platforms faster than manual fact-checking can follow. This paper presents the design of a web-based screening tool that accepts a headline, claim or article body and estimates whether its wording resembles texts labelled as reliable or as misleading in a training corpus. The classifier is a RoBERTa transformer fine-tuned for sequence classification; it is served through a Flask REST interface to a React.js front end, with optional MongoDB persistence and an optional connection to a fact-check search service for supporting references. Alongside the design, we synthesize recent literature on lexical, recurrent, convolutional, transformer and hybrid detectors, and we compare the accuracy figures their authors report. We point out why many of those figures are not directly comparable, because of differences in datasets, label definitions, split procedures and the risk of duplicate or source leakage. We then specify an evaluation protocol based on accuracy, precision, recall, F1-score, a confusion matrix and optional calibration analysis, to be carried out on a held-out test set. The system is positioned as a decision-support aid and not as a verdict on truth. No experimental performance result is claimed in this version of the paper.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.48175/ijarsct-41823",
+      "url": "https://doi.org/10.48175/ijarsct-41823"
+    },
+    {
+      "id": "openalex-W7250735939",
+      "doi": "10.1145/3862739.3863283",
+      "title": "AIR-GUI: Mitigating UI Anomalies in Vision-Based GUI Agents through Interception and Sandbox Recovery",
+      "title_zh": "",
+      "authors": [
+        "Yifan Jiao",
+        "Zeyu Yang",
+        "Bing‐Kun Bao"
+      ],
+      "year": 2026,
+      "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+      "field": "计算机科学",
+      "topics": [
+        "Software Testing and Debugging Techniques",
+        "Robotic Process Automation Applications",
+        "Web Data Mining and Analysis"
+      ],
+      "abstract": "Vision-based Graphical User Interface (GUI) agents translate natural-language instructions into precise screen interactions to automate complex digital tasks. However, these agents remain vulnerable to out-of-distribution (OOD) events in real-world deployment. First, unpredictable UI anomalies abruptly alter the interface state and invalidate pre-planned actions, causing spatiotemporal uncertainty. Second, processing corrupted visual inputs together with the main instruction can introduce contextual interference and visual-grounding failures. To address these challenges, we propose AIR-GUI, a plug-and-play framework based on architectural isolation. A dataset-driven builder first extracts text–visual templates and attaches reusable category-level recovery policies to construct a Structured Prior Library. A Multimodal Anomaly Interceptor then uses optical character recognition (OCR) and perceptual hashing to match incoming observations against these priors and suspend execution when an anomaly is detected. Finally, an isolated Feedback-Grounded Sandbox performs bounded recovery without exposing the main task history to the corrupted state. Before task execution resumes, a dual verifier requires both a sufficient SSIM-based visual change and a negative post-action OCR/pHash anomaly recheck. On EnvDistraction, AIR-GUI improves location accuracy by up to 61.37 absolute percentage points; on Robust, it increases Task SR from 2.14% to 8.85% with CogAgent and from 11.57% to 17.07% with UI-TARS.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3862739.3863283"
+    },
+    {
+      "id": "openalex-W7251043066",
+      "doi": "10.5281/zenodo.25144905",
+      "title": "A Review on ZeroTrust Mail: AI-Powered Phishing Diagnostics and Rapid Response Framework",
+      "title_zh": "",
+      "authors": [
+        "Ayush Kiran Deshmukh",
+        "Pranav Rajendra Wakale",
+        "Mrunal Raju Gaikwad",
+        "Tanishka Mangesh Darade",
+        "Purushottam R. Patil"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Spam and Phishing Detection",
+        "Misinformation and Its Impacts",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "abstract": "This paper reviews AI-powered phishing email detection techniques and proposes a framework called ZeroTrust Mail. It combines URL and email header analysis, natural language processing, and visual brand impersonation detection to identify phishing attacks. The proposed framework uses deep learning models, including CNN and transformer-based models, along with explainable AI techniques such as SHAP and LIME to explain detection results. It also introduces an automated response system that can quarantine suspicious emails, block malicious domains, and protect affected user accounts through identity-based security actions. The paper discusses existing research, proposed system architecture, tools and technologies, evaluation methods, challenges, and future improvements in phishing detection and cybersecurity.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25144905"
+    },
+    {
+      "id": "openalex-W7251072048",
+      "doi": "10.66301/bh16by25",
+      "title": "EVALUATING LARGE LANGUAGE MODELS (LLMS) IN NATURAL LANGUAGE PROCESSING: PRAGMATIC CHALLENGES IN TRANSLATING ENGLISH IDIOMS INTO UZBEK",
+      "title_zh": "",
+      "authors": [
+        "Urolova Rayxona",
+        "Ziynat Oktabrova"
+      ],
+      "year": 2026,
+      "venue": "ACUMEN INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Translation Studies and Practices",
+        "Topic Modeling"
+      ],
+      "abstract": "Natural Language Processing (NLP) and Large Language Models (LLMs) have quickly become common tools for language students and researchers working on text analysis and translation. Even though these systems usually handle grammar andeveryday words well, they still run into trouble with figurative language and culturally specific phrases.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.66301/bh16by25"
+    },
+    {
+      "id": "openalex-W7251123172",
+      "doi": "10.5281/zenodo.25156672",
+      "title": "EVALUATING LARGE LANGUAGE MODELS (LLMS) IN NATURAL LANGUAGE PROCESSING: PRAGMATIC CHALLENGES IN TRANSLATING ENGLISH IDIOMS INTO UZBEK",
+      "title_zh": "",
+      "authors": [
+        "Urolova Rayxona",
+        "Ziynat Oktabrova"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Translation Studies and Practices",
+        "Topic Modeling"
+      ],
+      "abstract": "Natural Language Processing (NLP) and Large Language Models (LLMs) have quickly become common tools for language students and researchers working on text analysis and translation. Even though these systems usually handle grammar and everyday words well, they still run into trouble with figurative language and culturally specific phrases.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25156672"
+    },
+    {
+      "id": "openalex-W7251124672",
+      "doi": "10.5281/zenodo.25140193",
+      "title": "Marketing Campaign Optimization System Using Sentiment Analysis and Machine Learning",
+      "title_zh": "",
+      "authors": [
+        "K. Ramya",
+        "Billakurthi Saikiran",
+        "Bottlapally Gandla Yashwanth",
+        "Narsapuram Raghavendra",
+        "Maryala Vaishnavi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Digital Marketing and Social Media",
+        "Computational and Text Analysis Methods"
+      ],
+      "abstract": "This paper presents a machine learning based approach for analyzing customer sentiments to improve marketing campaign strategies. With the rapid growth of social media and online platforms, businesses receive large amounts of customer feedback in textual form. Analyzing these reviews manually is time-consuming and inefficient. The proposed system uses Natural Language Processing techniques to preprocess customer reviews and perform sentiment classification. Machine learning algorithms are applied to classify the sentiments as positive or negative. The extracted sentiment information helps organizations understand customer opinions and optimize marketing strategies accordingly. The system is implemented using Python with libraries such as Pandas, NumPy, and Scikit-learn. Experimental results demonstrate that the proposed model effectively classifies sentiments and provides useful insights for improving marketing decision-making. It optimize marketing campaign performance by combining structured campaign data with unstructured customer feedback. It uses sentiment analysis to extract insights from customer feedback and applies machine learning to predict Return on Investment (ROI). The goal is to help marketing teams make data-driven decisions and improve future campaigns. With the increasing availability of customer feedback on digital platforms, analyzing public opinion has become essential for modern marketing strategies. This study proposes a machine learning based sentiment analysis framework to analyze customer reviews and identify their sentiment polarity. The system performs text preprocessing, feature extraction, and sentiment classification using supervised machine learning models. The predicted sentiment results help businesses evaluate the effectiveness of their marketing campaigns and improve customer engagement. The system uses Natural Language Processing techniques to process textual feedback obtained from online platforms. Machine learning algorithms are applied to classify customer reviews into positive and negative sentiments. The insights generated from sentiment classification help organizations understand customer preferences and enhance their marketing strategies. The experimental results show that the proposed approach can effectively analyze customer feedback and support data-driven marketing decisions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25140193"
+    },
+    {
+      "id": "openalex-W7251138274",
+      "doi": "10.51401/tken3p16",
+      "title": "PENGEMBANGAN GLOSARIUM TEKNOLOGI INFORMASI BERBASIS MOBILE TERINTEGRASI NATURAL LANGAUGE PROCESSING (NLP)",
+      "title_zh": "",
+      "authors": [
+        "Khairur Rozikin",
+        "Yosi Nur Kholisho",
+        "Muhammad Zamroni Uska",
+        "Heri Kuswanto"
+      ],
+      "year": 2026,
+      "venue": "Jurnal Informatika Teknologi dan Sains (Jinteks)",
+      "field": "计算机科学",
+      "topics": [
+        "Multimedia Learning Systems",
+        "Natural Language Processing Techniques",
+        "Mobile Learning in Education"
+      ],
+      "abstract": "Penelitian ini bertujuan untuk mengembangkan glosarium Teknologi Informasi berbasis mobile Android yang terintegrasi dengan Natural Language Processing (NLP) serta mengetahui tingkat kelayakan dan kepraktisan produk yang dikembangkan. Penelitian ini menggunakan metode penelitian dan pengembangan (Research and Development) dengan tahapan pengembangan yang disesuaikan dengan kebutuhan penelitian. Instrumen penelitian berupa lembar validasi ahli materi, lembar validasi ahli media, dan angket respons peserta didik. Validitas isi instrumen dianalisis menggunakan koefisien Aiken’s V, sedangkan kelayakan produk dianalisis berdasarkan persentase skor hasil penilaian menggunakan skala Likert lima tingkat. Kepraktisan produk dianalisis berdasarkan respons peserta didik menggunakan skala Guttman dengan pilihan jawaban Ya dan Tidak. Hasil penelitian menunjukkan bahwa validitas isi instrumen ahli materi, ahli media, dan angket respons peserta didik masing-masing memperoleh persentase sebesar 100% sehingga seluruh instrumen dinyatakan valid. Hasil validasi produk menunjukkan bahwa penilaian ahli materi memperoleh persentase sebesar 86% dengan kategori sangat layak, sedangkan penilaian ahli media memperoleh persentase sebesar 91% dengan kategori sangat layak. Sementara itu, hasil respons peserta didik memperoleh persentase sebesar 95% dengan kategori sangat praktis. Berdasarkan hasil tersebut, aplikasi glosarium Teknologi Informasi berbasis mobile Android terintegrasi NLP dinyatakan layak dan praktis digunakan sebagai media pendukung pembelajaran dalam membantu peserta didik memahami dan mencari istilah-istilah Teknologi Informasi.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.51401/tken3p16"
+    },
+    {
+      "id": "openalex-W7251138275",
+      "doi": "10.5281/zenodo.25154309",
+      "title": "Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment Across Lightweight Language Models",
+      "title_zh": "",
+      "authors": [
+        "Sachin Pathak"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "abstract": "Most natural language processing benchmarks for Nepali focus on formal Devanagari script. In everyday texting across Nepal, however, people rarely type in Devanagari. Instead, they write in \"Neplish,\" an unstandardized mix of Nepali grammar, phonetic Roman spelling, and English loanwords. This pilot study introduces Neplish-Bench, a 100-sentence diagnostic test set split evenly across Casual Chat, E-Commerce, Customer Support, and Formal Civic feedback, with 25 sentences in each group. Six native Nepali speakers in Kathmandu independently labeled all 100 sentences as Positive, Neutral, or Negative. Overall Fleiss' kappa is 0.4536, with 64.87% observed agreement and 35.70% chance agreement. We tested three local 2B to 3B open-weights models on consumer hardware using zero-shot and three-shot prompts: Meta LLaMA-3.2-3B, Google Gemma-2-2B, and Alibaba Qwen-2.5-3B. Against the six-rater crowd majority (N = 100), Qwen-2.5-3B reaches 70.0% accuracy in zero-shot and 69.0% in three-shot, ahead of Gemma-2-2B three-shot at 68.0% and LLaMA-3.2-3B zero-shot at 55.0%. Against a single-rater pragmatic audit that marks polite retail and civic complaints as negative, Qwen-2.5-3B three-shot reaches 80.0% accuracy (80/100, 95% CI [72%, 88%], Macro F1 = 0.8008), beating LLaMA-3.2-3B zero-shot at 64.0% (McNemar p = 0.0025). Confusion matrices and a three-order example test also show unstable neutral predictions in LLaMA-3.2-3B under three-shot prompting. Repository and code: https://github.com/sachinnpathakk/neplish-benchmark",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25154309"
+    },
+    {
+      "id": "openalex-W7251247461",
+      "doi": "10.5281/zenodo.25157102",
+      "title": "Proactive Health Care Support System Using Sentimental Analysis",
+      "title_zh": "",
+      "authors": [
+        "Rao, K. Ramesh",
+        "Mrs. Ch. Vijaya Lakshmi",
+        "G Bibi",
+        "D Amulya",
+        "K Nikhil Kumar",
+        "B Venkata Ram Asrith"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Digital Mental Health Interventions",
+        "Emotion and Mood Recognition",
+        "Mental Health via Writing"
+      ],
+      "abstract": "Stress, anxiety and depression are some of the mental health issues that are becoming common among students and working professionals because of academic and work-related pressures. Preventive intervention and the early identification of the problem are important to mitigate the risks of the long-term consequences in a psychological way. The current paper suggests a Proactive Health Care Support System that is a mobile based application which is capable of monitoring and controlling the emotional status of the user in real time. This system uses Natural Language Processing and sentiment analysis to an text and voice messages and determine the emotional state and categorise users into Low, Moderate, or High-risk groups. Depending on evaluation, individual guidelines are given including relaxation methods, mindfulness exercises, inspirational material, and light entertainment. An emergency alert mechanism proposes suitable resources in the mental health helpline in high-risk situations. The application combines a python-based backend and pre-trained natural language processors with a Flutter-based mobile interface to provide easy to get and preventative mental health services.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25157102"
+    },
+    {
+      "id": "openalex-W7251332065",
+      "doi": "10.5281/zenodo.25156468",
+      "title": "Price Pilot AI: A Smart Price Comparison and Review Analysis Platform for Online Shopping",
+      "title_zh": "",
+      "authors": [
+        "M. Yadaiah",
+        "Y. Shashidhar Reddy",
+        "V. Sathvik"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Mobile and Web Applications",
+        "Information Retrieval and Search Behavior"
+      ],
+      "abstract": "Price Pilot AI is a web-based price comparison platform that helps online shoppers find the best deal across multiple e-commerce websites. The same product is often listed at different prices, discounts, and availability on different platforms, and comparing them manually is slow and tedious. The system accepts a product name or keyword, collects product data from sources such as Amazon and Flipkart using APIs and web-scraping techniques, filters duplicate and irrelevant entries, and displays the results from lowest to highest price with the best deal highlighted. AI-based logic supports keyword matching of product names, data filtering, and price analysis, while natural language processing is used for review cleaning, sentiment analysis, and smart search. The platform follows a three-tier architecture (presentation, processing, and data layers) and is built with HTML, CSS, and JavaScript. Functional testing with six test cases covering valid, empty, and invalid searches, price comparison, and redirection passed successfully. The paper describes the problem, literature background, system design, implementation, evaluation, and future enhancements.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25156468"
+    },
+    {
+      "id": "openalex-W7251348348",
+      "doi": "10.51601/ijse.v6i4.986",
+      "title": "Evaluation of NLP Models For Email Classification and Information Extraction In Freight Forwarding",
+      "title_zh": "",
+      "authors": [
+        "Handala Hrp",
+        "Anggi Alfin",
+        "Jaelani"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Science and Environment (IJSE)",
+      "field": "计算机科学",
+      "topics": [
+        "Topic Modeling",
+        "Text and Document Classification Technologies",
+        "Handwritten Text Recognition Techniques"
+      ],
+      "abstract": "Import and export activities in the freight forwarding industry rely on email for document exchange, customs clearance, transportation coordination, schedule monitoring, and shipment processing. This study aims to establish a framework for the comparative evaluation of Natural Language Processing (NLP) models for the classification of operational emails and the extraction of shipment information from bilingual Indonesian-English text. The research subjects include email patterns, inbound and outbound Standard Operating Procedures (SOPs), shipment registers, daily shipments, and anonymized historical activity reports. The initial empirical phase identified 46 key shipment fields, 19 container/cargo fields, 18 document checklist fields, 22 document types, and eight source channels. A three-month historical report documented approximately 250 import document verifications, 150 PIB inspections, 110 PIB revision activities, and 93% clearance without significant issues. The experimental design compared TF-IDF and Linear SVM with IndoBERT and multilingual transformers for classification; extraction methods compared rules/regex, token classification, and GLiNER. Evaluation was designed using macro-F1, class-wise F1, entity-level F1, exact match, inference time, and resource usage, with data partitioning based on threads and shipments. Preliminary results highlight the high complexity of the information and the need for privacy controls, but have not yet identified the best model, as annotation and final experiments are still in progress. This study provides a domain taxonomy, a replicable evaluation design, and a roadmap for the downstream implementation of a private NLP pipeline in logistics systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijsenet.com/index.php/IJSE/article/download/986/967",
+      "url": "https://doi.org/10.51601/ijse.v6i4.986"
+    },
+    {
+      "id": "openalex-W7251405255",
+      "doi": "10.25781/kaust-7049f",
+      "title": "On-Device Parking Assistance: Efficient Perception and Language Interaction",
+      "title_zh": "",
+      "authors": [
+        "Xinyu Liu"
+      ],
+      "year": 2026,
+      "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+      "field": "计算机科学",
+      "topics": [
+        "Vehicle License Plate Recognition",
+        "Advanced Neural Network Applications",
+        "Handwritten Text Recognition Techniques"
+      ],
+      "abstract": "Parking inspection requires timely vehicle identification and reliable access to local records. However, motion and changing viewpoints challenge recognition, while limited device resources constrain continuous perception and low-latency language interaction. This thesis presents an on-device parking inspection system that combines vehicle identification with natural-language access to local records. Its visual implementation and evaluation target Saudi Arabian license plates. The visual pipeline integrates plate detection, rectification, text-region localization, and English optical character recognition (OCR) on the glasses, using a neural processing unit to accelerate inference. It confirms plate numbers by combining readings across frames. The modular design separates reusable geometric processing and temporal confirmation from plate-format-specific region localization, OCR, and validation. On 232 annotated test images, target-string recovery reaches 94.0%, compared with 40.1% for a PP-OCRv5 mobile text-detection and recognition baseline using the same plate detections and a restricted plate alphabet. For language interaction, a small command model selects parking operations that application code executes against local records. A question passes our execution tests when its predicted operations and responses satisfy reference checks across 50 synthetic parking database states. Compared with program generation using the same English training questions, command prediction raises the test pass rate from 70.2% to 78.4% and reduces mean output length from 63 to 26 tokens. The quantized application model is trained on English, Arabic, and mixed-language requests and achieves an 87.0% pass rate on a separate 1,299-question multilingual text test. The final TEST correctly identifies 49 of 52 plate tracks (94.2%). During interactive operation, detection and tracking process 13.7 camera frames/s on average. Eleven glasses-initiated requests have a median response latency of 865 ms from microphone closure to receipt of the answer on the glasses.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.25781/kaust-7049f"
+    },
+    {
+      "id": "openalex-W7250721228",
+      "doi": "10.58346/jowua.2026.i4.316",
+      "title": "A Security-Aware Multimodal Deep Learning Framework for Threat-Resilient Healthcare Assessment",
+      "title_zh": "",
+      "authors": [
+        "Seema Sandeep Redekar",
+        "Suvarna Chaure",
+        "Rizwana A.R. Shaikh",
+        "Abhishek A. Vichare",
+        "Kanchan Dabre",
+        "Rina Bora"
+      ],
+      "year": 2026,
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Network Security and Intrusion Detection",
+        "Privacy-Preserving Technologies in Data",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "abstract": "The quick deployment of IoT-based patient monitoring gadgets, electronic health records (EMRs), and diagnostic imaging technologies in hospital networks has broadened the attack surface of contemporary healthcare cyberattacks that pose threats to the safety of patients and the confidentiality of their data. Although existing multimodal and federated intrusion detection approaches outperform unimodal models, they still have limitations in handling attacks in two data streams while having to employ relatively shallow fusion approaches under an attack- and bandwidth-constrained environment. This study develops a security-aware multimodal deep learning framework that utilizes a modality-specific encoder for IoT telemetry, EMR, and clinical imaging/text data using temporal, tabular transformer, and vision-language encoders, respectively, while employing a gated cross-modal fusion head using contrastive and temporal-consistency loss functions. Security is embedded in the model end-to-end through adversarial training, Byzantinerobust federated averaging, differential privacy with secure aggregation, and a blockchain audit trail for client update provenance. The framework was validated on two publicly available healthcare cybersecurity data sets (IoT-ICU and EMR incident detection), along with a synthetic imaging/clinical text data set, employing seven metrics including accuracy, precision, recall, F1- score, AUROC, AUPRC, and Matthew’s correlation coefficient (MCC). Using the combined data set, the proposed framework attained 0.974 accuracy, 0.960 F1-score, 0.981 AUROC, and 0.972 AUPRC, surpassing the best previously achieved secure multimodal pipeline by +0.021 accuracy and +0.028 F1-score, while maintaining an accuracy of 0.909 in the presence of 40% client poisoning attacks (compared with 0.842 for the best alternative) and lowering mean attack detection latency to 4.2-time steps. Ablation study results show that the tri-modal fusion head and adversarial training module contribute the highest individual gains. Thus, the experiments have shown that combining three different healthcare data types under one security-oriented framework outperforms existing dual-modal secure pipelines",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.58346/jowua.2026.i4.316",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.316"
+    },
+    {
+      "id": "openalex-W7250729763",
+      "doi": "10.33650/edureligia.v10i3.16383",
+      "title": "INCLUSIVE ISLAMIC EDUCATION LEARNING MANAGEMENT: REALIZING EDUCATIONAL JUSTICE THROUGH A HUMANISTIC APPROACH IN A UNIVERSITY",
+      "title_zh": "",
+      "authors": [
+        "Ahmad Nabil Atoillah",
+        "Hammad Mutawakil Hibatillah",
+        "Alifa Baiduri Hayatunnufus",
+        "N. Hani Herlina",
+        "Selamet Selamet"
+      ],
+      "year": 2026,
+      "venue": "EDURELIGIA JURNAL PENDIDIKAN AGAMA ISLAM",
+      "field": "社会科学",
+      "topics": [
+        "Education and Islamic Studies",
+        "Inclusive Education and Diversity",
+        "Education and Character Development"
+      ],
+      "abstract": "This study aims to analyze the implementation of inclusive Islamic education learning management through a humanistic approach to promote educational justice in higher education. This research employed a qualitative approach with a field study design at the Faculty of Tarbiyah and Teacher Training, Universitas Islam Darussalam Ciamis. Data were collected through participatory and non-participatory classroom observations, semi-structured in-depth interviews with nine key informants, including faculty leaders, Islamic Education lecturers, and students, and documentation studies involving syllabi, lesson plans, multimodal modules, and assessment rubrics. Data were analyzed using the interactive model of Miles, Huberman, and Saldana, comprising data condensation, data display, and conclusion drawing. Data validity was established through source and technique triangulation and member checking. The findings indicate three strategies for implementing inclusive learning management: (1) curricular flexibility based on Universal Design for Learning (UDL) through multimodal learning materials and adaptive digital media; (2) differentiated assessment grounded in the Islamic values of Ihsān and ‘Adl, allowing students autonomy in selecting assessment methods; and (3) empathetic classroom leadership through servant leadership and peer mentoring to prevent subtle exclusion. This study implies that Islamic higher education institutions need to reform rigid academic regulations and strengthen lecturers’ instructional autonomy to accommodate students’ diverse cognitive and physical needs while ensuring dignity, participation, and educational equity.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ejournal.unuja.ac.id/index.php/edureligia/article/download/16383/pdf",
+      "url": "https://doi.org/10.33650/edureligia.v10i3.16383"
+    },
+    {
+      "id": "openalex-W7251122005",
+      "doi": "10.64388/ire1726661",
+      "title": "AI-Powered Geospatial Decision Support for Disaster Assessment Using Satellite Imagery: A Comprehensive Survey",
+      "title_zh": "",
+      "authors": [
+        "Aashish Chamle",
+        "Piyush Khade",
+        "Rushikesh Lagad",
+        "Vishal Khilari",
+        "Gauri Pandit"
+      ],
+      "year": 2026,
+      "venue": "Iconic Research and Engineering Journals",
+      "field": "计算机科学",
+      "topics": [
+        "Remote-Sensing Image Classification",
+        "Remote Sensing and Land Use",
+        "Flood Risk Assessment and Management"
+      ],
+      "abstract": "Floods, wildfires, tropical cyclones, landslides, and earthquakes inflict severe human and economic losses every year, and satellite Earth observation (EO) remains the fastest synoptic means of assessing their spatial extent. Recent progress in convolutional segmentation networks, vision transformers, EO foundation models, remote-sensing vision-language models (VLMs), and large language model (LLM) agents has advanced individual stages of the disaster-assessment workflow, yet operational integration remains fragmented. Following a structured PRISMA-aligned review protocol across major scientific databases and 2024–2026 literature, this survey examines the end-to-end disaster-assessment pipeline: satellite sensors and benchmark datasets, hazard-specific deep learning architectures (U-Net, Siamese, and transformer models), multimodal EO foundation models, remote-sensing VLMs and tool-using LLM agents, and grounding and verification techniques. We provide a quantitative and architectural comparison of representative models across reported benchmarks, synthesize four recurring research gaps (fragmented tooling, limited spatial quantification, insufficient cross-modal verification, and an absent decision-support layer), and differentiate GEO-TRACE AI—a planned query-driven, evidence-grounded geospatial architecture. Because this work is a literature survey, it reports no new experimental results.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.64388/ire1726661"
+    },
+    {
+      "id": "openalex-W7211969349",
+      "doi": "10.1145/3845614",
+      "title": "Micro-video Scene Classification Method Based on Generative Feature Disentanglement and Multimodal Dynamic Fusion",
+      "title_zh": "",
+      "authors": [
+        "Jie Guo",
+        "Lanting Qiu",
+        "Yu Zhang",
+        "Cuiping Cheng",
+        "Yanhui Zhang",
+        "Yuling Ma",
+        "Yue Liu",
+        "Xiaoming Xi",
+        "Y. Q. Guo"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Video Analysis and Summarization",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "abstract": "Since micro-video is typically captured in complex real-world environments, it often contains a large amount of noise and redundant information. They can weaken the expression of key semantics, thereby affecting the model’s accuracy in scene recognition and classification. Owing to the production, editing, or other influencing factors of micro-video content, the correlations among different modalities exhibit uncertainty, and the semantic strength of each modality is often inconsistent and affected by noise. These issues pose challenges to multimodal fusion, including uncertainties in the fusion weights and noise levels of each modality, as well as semantic differences across different modalities. To address the above problems, this article proposes a Micro-video Scene Classification Method based on Generative Feature Disentanglement and Multimodal Dynamical Fusion (MDF-GFD). In the Generative Feature Disentanglement (GFD) module, we tackle this problem from a data-generation perspective, decomposing each modality’s data into modality-specific, modality-shared, and noise components. By minimizing the generative loss, we disentangle modality-specific and modality-shared representations from raw data and leverage them jointly for discriminative learning within individual modalities. In the Dynamic Multimodal Fusion module, the modality-specific and modality-shared components of each modality are integrated, and multimodal consistency and complementarity are effectively combined through an information-entropy-based dynamic fusion mechanism, which adaptively fuses modalities according to their information contribution. Experimental results demonstrate the effectiveness of the proposed MDF-GFD method in micro-video scene classification.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3845614"
+    },
+    {
+      "id": "openalex-W7250711919",
+      "doi": "10.1145/3862739.3863251",
+      "title": "SOAR: From Object Descriptions to Open-Vocabulary Attribute Detection in Remote Sensing",
+      "title_zh": "",
+      "authors": [
+        "Ruifan Yuan",
+        "Yangyang Liu",
+        "Tianyu Zang",
+        "Liancheng Xu"
+      ],
+      "year": 2026,
+      "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Multimodal Machine Learning Applications",
+        "Remote-Sensing Image Classification"
+      ],
+      "abstract": "Object-level descriptions offer scalable multimodal supervision for remote sensing, but they entangle category, appearance, state, and function, whereas open-vocabulary attribute detection (OVAD) requires an independent decision for each textual property. We study how to turn holistic descriptions into region-level attribute predictors and how to evaluate them exhaustively. We propose Sensing Objects and Attribute Recognition (SOAR), a weakly supervised approach that extracts attribute concepts through schema-guided caption decomposition, enriches their linguistic forms with prompt augmentation, and preserves repeated semantic positives through multi-positive contrastive learning. For reproducible evaluation, we formulate the Remote Sensing Open-Vocabulary Attribute Detection (RS-OVAD) task and construct its benchmark. Complementary box-given and box-free settings separate attribute prediction from localization; the benchmark contains 4,417 images, 27,048 object instances, and 2,028,600 exhaustive binary labels over 75 attributes. Without using the benchmark’s binary labels, SOAR reaches 39.59 APall in box-given evaluation and 33.01 APall in box-free evaluation, outperforming zero-shot RemoteCLIP by 18.05 and 12.50 points, respectively. Ablations confirm the importance of description decomposition, and comparisons with MLLM adaptation show a favorable accuracy–efficiency trade-off.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3862739.3863251"
+    },
+    {
+      "id": "openalex-W7250716525",
+      "doi": "10.1145/3862739.3863284",
+      "title": "VSAFNet: Visual-Guided Fusion of Graph, SMILES, and Multi-View 3D Conformer Renderings for Molecular Property Prediction",
+      "title_zh": "",
+      "authors": [
+        "Yuxin Wen",
+        "Kai Huang"
+      ],
+      "year": 2026,
+      "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Machine Learning in Materials Science",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "Multimodal molecular learning provides a distinctive setting in which structured graphs, symbolic sequences, and rendered views describe the same object from complementary perspectives. Existing models extensively use topological, sequential, and coordinate-based representations, while render-based views offer an additional route for encoding conformer geometry. We present VSAFNet, which combines an atom-level graph, a SMILES sequence, and ten renderings of one optimized 3D conformer. A GIN and a Transformer encode graph and sequence information, while a shared ImageNet-initialized ResNet18 extracts view features for order-invariant mean pooling. A two-stage module first aligns graph and sequence features, then uses the visual representation both to bias cross-modal attention and to gate a feature-wise residual. Under identical preprocessing and five fixed scaffold split/seed pairs, the full model improves the graph–SMILES baseline from 76.90 to 77.73 average ROC-AUC and reduces average RMSE from 0.630 to 0.607. A two-level paired bootstrap estimates a task-family gain of 0.834 ROC-AUC points (95% CI 0.388–1.202) and a relative RMSE reduction of 3.52% (95% CI 0.48–6.45). Factorial, correspondence, 2D, coordinate, rendering-cue, orientation, and conformer controls attribute the gains to molecule-specific visual content and quantify the associated 17.8 × graph–SMILES FLOPs.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3862739.3863284"
+    },
+    {
+      "id": "openalex-W7250727159",
+      "doi": "10.1145/3862739.3863302",
+      "title": "A Semantic Prior-Guided Cross-Modal Fusion Model for Multimodal Knee MRI Classification",
+      "title_zh": "",
+      "authors": [
+        "Lihong Zhang",
+        "Boda Liu",
+        "Qiao Xu",
+        "Zhe Li",
+        "Xian‐Hua Han",
+        "Jian Wang"
+      ],
+      "year": 2026,
+      "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+      "field": "计算机科学",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Knee injuries and reconstruction techniques",
+        "Medical Image Segmentation Techniques"
+      ],
+      "abstract": "Accurate diagnosis of meniscal tears from multi-sequence knee magnetic resonance imaging (MRI) requires effective integration of complementary anatomical and pathological information across different imaging planes. However, substantial variations in spatial appearance and tissue contrast often result in semantic inconsistency, feature redundancy, and modality dominance. To address these challenges, we propose a Semantic Prior-Guided Cross-Modal Fusion framework (SPCMF) for multi-sequence knee MRI classification. The framework introduces a Multi-view Prototypical Query Bank that derives representative anatomical patterns through semantic centroid distillation. A Prototype-guided Cross-Attention module is further developed to fuse multimodality information from each imaging stream while preserving complementary modality-specific characteristics. Experiments on the public MRNet dataset demonstrate that SPCMF outperforms the compared multimodal learning methods. Ablation studies confirm the complementary contributions of prototype-based semantic guidance and cross-modal attention. Additional evaluation on the BraTS 2021 dataset demonstrates competitive cross-domain performance. These results indicate that SPCMF provides an effective and interpretable framework for multimodal MRI classification through prototype-based anatomical alignment and semantic prior-guided feature interaction.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3862739.3863302"
+    },
+    {
+      "id": "openalex-W7250730173",
+      "doi": "10.1145/3862739.3863263",
+      "title": "EDCR: Evidential Data Correction and Refinement for Robust Cross-Modal Retrieval",
+      "title_zh": "",
+      "authors": [
+        "Shan Liu",
+        "Yang Cao"
+      ],
+      "year": 2026,
+      "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+      "field": "计算机科学",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Image Retrieval and Classification Techniques"
+      ],
+      "abstract": "Collecting well-aligned image–text pairs is important for cross-modal retrieval. However, large-scale multimodal data collected from the Internet often contain noisy correspondences. These mismatches are mainly caused by semantic ambiguity and annotation noise, and they may degrade retrieval performance. Existing methods may not fully capture uncertainty in cross-modal correspondences, thereby limiting effective data utilization. To address these limitations, we propose an Evidential Data Correction and Refinement (EDCR) framework, which models cross-modal matching evidence with a Dirichlet distribution to estimate pairwise uncertainty. Based on this estimation, the training data are dynamically partitioned into clean and noisy subsets. Clean pairs are utilized as reliable supervision for cross-modal alignment. For noisy pairs, a complementary contrastive learning strategy is applied to regulate their influence during optimization. Meanwhile, a partial optimal transport module is incorporated to capture global alignment relationships across modalities. Extensive experiments on Flickr30K, MS-COCO, and the real-world CC152K dataset demonstrate that the proposed method achieves improved retrieval performance under noisy correspondence conditions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3862739.3863263"
+    },
+    {
+      "id": "openalex-W7250733646",
+      "doi": "10.5281/zenodo.25139520",
+      "title": "Contextual Memory Formation in the TATARUS Agent System",
+      "title_zh": "",
+      "authors": [
+        "Ralf Krümmel"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Psychiatry, Mental Health, Neuroscience",
+        "Memory and Neural Mechanisms",
+        "Advanced Memory and Neural Computing"
+      ],
+      "abstract": "Persistent learning requires an agent to turn new sensory and action-related experience into durable state without continually destabilizing what it has already learned. This study describes TATARUS as a neurobiologically inspired, stateful agent system that addresses this problem with coupled levels of organization: segmented dendrites, excitatory and inhibitory populations, local synaptic eligibility, neuromodulation, physiological consolidation, structural maintenance, and bounded recall. The implementation analysis identifies a continuous processing chain from multimodal SensorFrame input through interoception and physiological supply, dendritic integration and spike transmission, to assembly state, memory recall, and action-bound spatial memory. Two included C++ integration programs completed successfully. These observations establish software consistency and system integration, not biological validity and not an independent benchmark of continual learning.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://zenodo.org/records/25139521/files/TATARUS_Preprint_Contextual_Memory_Formation_EN.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25139520"
+    },
+    {
+      "id": "openalex-W7250734068",
+      "doi": "10.1145/3862739.3863332",
+      "title": "Multimodal Integrity Prototype Learning for Referring Camouflaged Object Detection",
+      "title_zh": "",
+      "authors": [
+        "Xinyi Zhao",
+        "Qing Zhang",
+        "Yali Dai"
+      ],
+      "year": 2026,
+      "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Visual Attention and Saliency Detection",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "Referring camouflaged object detection (Ref-COD) aims to segment camouflaged targets specified by external references. Existing methods have improved target-specific segmentation by introducing reference-guided interaction, but they often encode reference cues in compact or separate forms before matching them with the query image. Such reference modeling may weaken target integrity and reliability, especially when the camouflaged object is visually assimilated into the background. To address this issue, we propose MIPL, a multimodal integrity prototype learning framework for Ref-COD. MIPL leverages SAM3 to build a unified reference representation from both visual and textual references, providing more complete target evidence than isolated guidance signals. It further distills this representation into integrity-aware prototypes, enabling the model to maintain stable reference guidance during camouflaged feature adaptation. To better transfer the reference evidence to the query image, the Camouflage Reference Adapter (CRA) enhances target-related responses while suppressing background interference. Experiments on the Ref-COD benchmark demonstrate the effectiveness of MIPL against existing state-of-the-art methods.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3862739.3863332"
     },
     {
       "id": "arxiv-2403.05530",
