@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T02:29:30.437516+00:00",
+    "updated_at": "2026-12-18T01:29:55.295524+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7668
+    "count": 7703
   },
   "papers": [
     {
@@ -285,6 +285,33 @@
       "open_access": true,
       "pdf_url": "https://www.nature.com/articles/s44488-026-00028-6.pdf",
       "url": "https://doi.org/10.1038/s44488-026-00028-6"
+    },
+    {
+      "id": "openalex-W7124798618",
+      "doi": "10.1145/3780095",
+      "title": "Multi-Agent AI Framework for Threat Mitigation and Resilience in Machine Learning Systems",
+      "title_zh": "",
+      "authors": [
+        "Armstrong Tita Foundjem",
+        "Lionel Nganyewou Tidjon",
+        "Léuson Da Silva",
+        "Foutse Khomh"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "field": "计算机科学",
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Security and Verification in Computing",
+        "Privacy-Preserving Technologies in Data"
+      ],
+      "abstract": "Machine learning (ML) increasingly underpins foundation models and autonomous pipelines in high-stakes domains such as finance, healthcare, and national infrastructure, rendering these systems prime targets for sophisticated adversarial threats. Attackers now leverage advanced Tactics, Techniques, and Procedures (TTPs) spanning data poisoning, model extraction, prompt injection, automated jailbreaking, training data exfiltration, and—more recently— preference-guided black-box optimization that exploits models’ own comparative judgments to craft successful attacks iteratively. These emerging text-only, query-based methods demonstrate that larger and better-calibrated models can be paradoxically more vulnerable to introspection-driven jailbreaks and cross-modal manipulations. While traditional cybersecurity frameworks offer partial mitigation, they lack ML-specific threat modeling and fail to capture evolving attack vectors across foundation, multimodal, and federated settings. Objective: This research empirically characterizes modern ML security risks by identifying dominant attacker TTPs, exposed vulnerabilities, and lifecycle stages most frequently targeted in foundation-model, multimodal, and retrieval-augmented generation (RAG) pipelines. The study also assesses the scalability of current defenses against generative and introspection-based attacks, highlighting the need for adaptive, ML-aware security mechanisms. Methods: We conduct a large-scale empirical analysis of ML security, extracting 93 distinct threats from multiple sources: real-world incidents in MITRE ATLAS (26), the AI Incident Database (12), and peer-reviewed literature (55), supplemented by 854 ML repositories from GitHub and the Python Advisory database. A multi-agent reasoning system with enhanced RAG—powered by ChatGPT-4o (temperature 0.4)—automatically extracts TTPs, vulnerabilities, and lifecycle stages from over 300 scientific articles using evidence-grounded reasoning. The resulting ontology-driven threat graph supports cross-source validation and lifecycle mapping. Results: Our analysis uncovers multiple unreported threats beyond current ATLAS coverage, including model-stealing attacks against commercial LLM APIs, data leakage through parameter memorization, and preference-guided query optimization enabling text-only jailbreaks and multimodal adversarial examples. Gradient-based obstinate attacks, MASTERKEY automated jailbreaking, federated learning poisoning, diffusion backdoor embedding, and preference-oriented optimization leakage emerge as dominant TTPs, disproportionately impacting pretraining and inference. Graph-based dependency analysis shows that specific ML libraries and model hubs exhibit dense vulnerability clusters lacking effective issue-tracking and patch-propagation mechanisms. Conclusion: This study underscores the urgent need for adaptive, ML-specific security frameworks that address introspection-based and preference-guided attacks alongside classical adversarial vectors. Robust dependency management, automated threat intelligence, and continuous monitoring are essential to mitigate supply-chain and inference-time risks throughout the ML lifecycle. By unifying empirical evidence from incidents, literature, and repositories, this research delivers a comprehensive threat landscape for next-generation AI systems and establishes a foundation for proactive, multi-agent security governance in the era of large-scale and generative AI.",
+      "abstract_zh": "",
+      "citations": 16,
+      "popularity": 45,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3780095"
     },
     {
       "id": "openalex-W4239701864",
@@ -2382,6 +2409,61 @@
       "open_access": true,
       "pdf_url": "https://arxiv.org/pdf/2607.05406",
       "url": "https://arxiv.org/abs/2607.05406"
+    },
+    {
+      "id": "openalex-W4415993205",
+      "doi": "10.21203/rs.3.rs-12134452/v1",
+      "title": "Entropy-Based Non-Invasive Reliability Monitoring of Convolutional Neural Networks",
+      "title_zh": "",
+      "authors": [
+        "Wael Hafez",
+        "Amirhossein Nazeri"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "计算机科学",
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Digital Media Forensic Detection",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Convolutional Neural Networks (CNNs) have become the foundation of modern computer vision, achieving unprecedented accuracy across diverse image recognition tasks. While these networks excel on in-distribution data, they remain vulnerable to adversarial perturbations—imperceptible input modifications that cause misclassification with high confidence. However, existing detection methods either require expensive retraining, modify network architecture, or degrade performance on clean inputs. Here we show that adversarial perturbations create immediate, detectable entropy signatures in CNN activations that can be monitored without any model modification. Using parallel entropy monitoring on VGG-16, we demonstrate that adversarial inputs consistently shift activation entropy by 7% in early convolutional layers, enabling 90% detection accuracy with false positives and false negative rates below 20%. The complete separation between clean and adversarial entropy distributions reveals that CNNs inherently encode distribution shifts in their activation patterns. This work establishes that CNN reliability can be assessed through activation entropy alone, enabling practical deployment of self-diagnostic vision systems that detect adversarial inputs in real-time without compromising original model performance.",
+      "abstract_zh": "",
+      "citations": 3,
+      "popularity": 31,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-12134452/v1"
+    },
+    {
+      "id": "openalex-W7161130919",
+      "doi": "10.1145/3816024",
+      "title": "How Do Large Language Models Perform in Deep Learning Code Generation? An Empirical Study",
+      "title_zh": "",
+      "authors": [
+        "Xiangyue Ma",
+        "Xiaoting Du",
+        "Chenglong Li",
+        "Jiangtao Meng",
+        "Xiaoke Fang",
+        "Wenjie Ding",
+        "Zheng Zheng"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Software Engineering and Methodology",
+      "field": "计算机科学",
+      "topics": [
+        "Software Engineering Research",
+        "Topic Modeling",
+        "Software Testing and Debugging Techniques"
+      ],
+      "abstract": "Deep Learning (DL) has become a cornerstone of modern artificial intelligence, driving significant advances in fields such as computer vision and natural language processing. However, DL programming remains challenging for less-experienced developers due to the inherent complexity of graph-based structures and implicit semantic constraints, which differ significantly from those in general-purpose code. In light of these challenges, Large Language Models (LLMs) have recently demonstrated strong potential in code generation, leading to considerable efforts to evaluate their performance. However, existing studies, such as HumanEval, primarily focus on general code and fail to capture the distinct challenges inherent in DL code generation. As a result, the capabilities of LLMs for DL code generation remain unclear. To fill this gap, we conducted an empirical study to evaluate the performance of eight LLMs under four prompting methods. This study focuses on three critical dimensions: code syntax, semantics, and executability, which correspond to the syntactic quality, semantic accuracy, and run-time executability of the generated code, respectively. To support this study, we constructed DeepEval, a benchmark consisting of 100 DL code generation tasks. Based on the code generated by LLMs on DeepEval, we further taxonomized and analyzed numerous failure cases to uncover common weaknesses of LLMs across these dimensions. Our analysis yielded 14 findings, with representative examples as follows: (i) in syntax, LLMs frequently fail to manage imports and variables due to limited awareness of global context and a tendency to hallucinate the elements of DL APIs; (ii) in semantics, LLMs struggle to organize API calls into corresponding DL model structures, particularly when multiple API call sequences are required; (iii) in executability, LLMs are more prone to inter-layer errors (e.g., tensor shape mismatch) than intra-layer errors. These errors primarily stem from the numerical, type, and structural constraints that are inherently implicit in DL code. Building on these findings, we propose a set of implications and guidelines for DL practitioners and LLM developers to support best practices and uncover potential opportunities.",
+      "abstract_zh": "",
+      "citations": 3,
+      "popularity": 31,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3816024"
     },
     {
       "id": "openalex-W4212768633",
@@ -6288,7 +6370,7 @@
     {
       "id": "openalex-W7116891714",
       "doi": "10.1162/qss.a.525",
-      "title": "Between Policy and Proposal: A Quantitative Analysis of Research Data Management in DFG Individual Grants (2017–2025)",
+      "title": "Between policy and proposal: A quantitative analysis of research data management in DFG individual grants (2017–2025)",
       "title_zh": "",
       "authors": [
         "Richard Heidler",
@@ -6961,6 +7043,31 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1007/s11192-026-05908-3"
+    },
+    {
+      "id": "openalex-W7252626561",
+      "doi": "10.1080/10494820.2026.2763675",
+      "title": "From multimodal representation to evidence-based music analysis: annotation, feedback, and revision in an AI-supported interactive learning environment",
+      "title_zh": "",
+      "authors": [
+        "Chunlin Wu",
+        "Dan Li"
+      ],
+      "year": 2026,
+      "venue": "Interactive Learning Environments",
+      "field": "计算机科学",
+      "topics": [
+        "Intelligent Tutoring Systems and Adaptive Learning",
+        "Diverse Music Education Insights",
+        "Innovative Teaching and Learning Methods"
+      ],
+      "abstract": "Multimodal materials provide resources for music analysis, yet how learners transform resources into evidence-based interpretations remains insufficiently understood. This study examined analytical processes in an AI-supported environment integrating multimodal representations, annotation tasks, AI-generated feedback, and revision. A quasi-experimental mixed-methods design compared two undergraduate classes studying the same materials through either the AI-supported environment or conventional instruction. Data included pre- and post-tests, analytical performance tasks, questionnaires, system logs, revision records, and interviews. After adjustment for baseline scores, the AI-supported class showed higher analytical understanding, evidence-based analytical performance, engagement, and analytical self-efficacy. Within that class, justification-oriented annotation frequency and revision depth showed stronger correlations with analytical performance than annotation frequency. Interviewees described annotation as helping them identify features, feedback as encouraging reconsideration of evidence, and revision as clarifying connections between analytical claims and evidence. These findings suggest how students identified features, annotated evidence, reviewed feedback, and refined their interpretations. Because each condition comprised one intact class, class differences could not be separated from instructional differences, and the combined intervention did not permit conclusions about components. The study contributes an account of how multimodal representation, annotation, feedback, and revision may be coordinated to support evidence-based music analysis.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1080/10494820.2026.2763675"
     },
     {
       "id": "openalex-W7117973916",
@@ -192150,7 +192257,7 @@
       "field": "社会科学",
       "topics": [
         "scientometrics and bibliometrics research",
-        "Optics and Image Analysis",
+        "Grey Literature, Research Information Systems and Repositories",
         "Information Retrieval and Data Mining"
       ],
       "abstract": "Existing systems for scientific research management involve the production of large amounts of diverse data such as publications, researchers' details, projects, citations, funding, and collaborations; however, there is no intelligent analysis capability provided to enable automatic knowledge discovery, performance assessment, and informed decision-making in scientific research management. In this paper, a novel Intelligent Information Analytics Framework (IIAF) is presented, which enhances the effectiveness and reliability of scientific research management in terms of efficient and reliable data processing, analysis using machine learning algorithms, and decision support based on predictions. The proposed framework involves five stages, including research data acquisition, intelligent preprocessing, feature extraction, analytics-based knowledge modeling, and decision recommendation, where natural language processing is applied to identify research trends, and a reliability evaluation module assesses the quality of data and predictions. The experimental evaluation of the proposed framework on a sample database of 50,000 publication records has proven its superiority, as it has yielded 94.6% accuracy of predicting research trends, 92.8% precision of recommendations, 95.1% data reliability evaluation accuracy, and 48.5a 48.5% reduction in information retrieval time in comparison with the traditional systems.",
@@ -192837,7 +192944,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://awej.org/wp-content/uploads/2026/12/7.pdf",
       "url": "https://doi.org/10.24093/awej/vol17no4.7"
     },
     {
@@ -196235,7 +196342,7 @@
         "Selamet Selamet"
       ],
       "year": 2026,
-      "venue": "EDURELIGIA JURNAL PENDIDIKAN AGAMA ISLAM",
+      "venue": "EDURELIGIA: JURNAL PENDIDIKAN AGAMA ISLAM",
       "field": "社会科学",
       "topics": [
         "Education and Islamic Studies",
@@ -197632,7 +197739,7 @@
         "Anas Ahmadi4 Ahmadi"
       ],
       "year": 2026,
-      "venue": "Jejak digital Jurnal Ilmiah Multidisiplin",
+      "venue": "Jejak digital: Jurnal Ilmiah Multidisiplin",
       "field": "社会科学",
       "topics": [
         "Educational Methods and Media Use",
@@ -197878,7 +197985,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://libraetd.lib.virginia.edu/public_view/oid-dcc6isr14biikh62jou0/download?file=Patel_Heer_Prospectus.pdf",
       "url": "https://doi.org/10.18130/az5j-7f20"
     },
     {
@@ -198604,6 +198711,854 @@
       "open_access": true,
       "pdf_url": "https://direct.mit.edu/imag/article-pdf/doi/10.1162/IMAG.a.1457/2637121/imag.a.1457.pdf",
       "url": "https://doi.org/10.1162/imag.a.1457"
+    },
+    {
+      "id": "openalex-W7252585407",
+      "doi": "10.1108/atsip-07-2026-0067",
+      "title": "Designing plush robot avatars for proxy participation: the “Ise Pilgrimage Dog” framework and a case study at Expo 2025",
+      "title_zh": "",
+      "authors": [
+        "Hideyuki Takahashi",
+        "Akitsugu Hasegawa",
+        "Yusuke Myojin",
+        "Moe Sato",
+        "Mayu Omichi",
+        "Ryunosuke Kawashima",
+        "想菜 阪本",
+        "Kanon Chikazawa",
+        "Marin Nishimura",
+        "Chisato Kasahara",
+        "Haruhi Takaoka",
+        "Sumika Sagawa"
+      ],
+      "year": 2026,
+      "venue": "APSIPA Transactions on Signal and Information Processing",
+      "field": "社会科学",
+      "topics": [
+        "Social Robot Interaction and HRI",
+        "Innovative Human-Technology Interaction",
+        "Robotics and Automated Systems"
+      ],
+      "abstract": "Purpose This paper presents a plush robot avatar system in which a child’s own drawn character acts on their behalf at a public event, and articulates the framework guiding it: the Ise Pilgrimage Dog structure, in which a robot carrying a legible narrative goal recruits support from strangers through second-person encounters. Design/methodology/approach A four-degree-of-freedom skeleton robot is dressed in a puppet made from the child’s drawing and given a persona from a nine-item character sheet. Autonomous robots engage bystanders through a multilingual speech front end, while the avatar is teleoperated from hospital through a browser in which a language model proposes utterances and the child selects among them. Findings The narrative recruited voluntary, unpaid contributions across heterogeneous expertise, including from the robot manufacturer’s engineers, who participated as supporters rather than sponsors. Over seven hours of booth operation the avatars mediated encounters producing 52 handwritten postcards delivered to the hospital. Wireless congestion was the principal bottleneck, and the child operators rarely selected the model-generated utterances offered to them. Research limitations/implications The one-day deployment did not implement the relay the framework describes; it is an initial design instantiation rather than a validation. No participant data or interaction logs were collected, so the observations are qualitative. Originality/value This paper introduces the Ise Pilgrimage Dog structure as a community-design framework for socially embedded robots and positions it against the prevailing fan-community structure along six explicit dimensions, contrasting parasocial observation with second-person engagement. It also formulates a reusable evaluation protocol for future deployments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/atsip-07-2026-0067"
+    },
+    {
+      "id": "openalex-W7252597886",
+      "doi": "10.5281/zenodo.25302153",
+      "title": "AI-Driven Agriculture in India: Innovations, Applications and Future Prospects",
+      "title_zh": "",
+      "authors": [
+        "Balasaheb Babanrao Kalhapure"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Remote Sensing in Agriculture",
+        "Internet of Things and AI"
+      ],
+      "abstract": "\"AI-Driven Agriculture in India: Innovations, Applications and Future Prospects.\". Agriculture sector plays a significant role in the economic sector. The automation in agriculture sector is the main concern and the emerging subject across the whole world. The population is continues increasing tremendously and with this increase the demand of food and employment is also increasing. The traditional methods which were used by the farmers in Agriculture sector , were not sufficient enough to fulfill these requirements. Thus, new automated methods were introduced. These new methods satisfied the food requirements and also provided employment opportunities to billions of people in society. Artificial Intelligence (AI)in agriculture sector has brought an agriculture revolution. This technology has protected the crop yield from various factors like the climate changes, population growth, educational ,employment issues and the food security problems. This main concern of this research paper is to audit the various applications of Artificial intelligence (AI) in agriculture sector such as for irrigation, weeding, spraying with the help of sensors and other means embedded in robots and drones. These technologies save the excess use of water, pesticides, herbicides, maintains the fertility of the soil, also helps in the efficient use of man power and elevate the productivity, profitability and improve the quality. This research paper surveys the work of many researchers to get a brief overview about the current implementation of automation in agriculture sector.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25302153"
+    },
+    {
+      "id": "openalex-W7252570016",
+      "doi": "10.22214/ijraset.2026.86325",
+      "title": "Artificial Intelligence (AI) in Pharmacy: Applications and Future Perspectives",
+      "title_zh": "",
+      "authors": [
+        "Shankar Bandu Devkate",
+        "Shubham Dhanaji Kodalkar",
+        "N. S. Patole",
+        "Nagaraju Potnuri"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Artificial Intelligence in Healthcare and Education",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Artificial intelligence (AI) is becoming an important set of tools across pharmaceutical research, development, manufacturing and patient care. Machine learning, deep learning, natural language processing, computer vision and generative models can analyse chemical, biological, manufacturing and clinical information. Potential applications include target identification, virtual screening, molecular design, absorption, distribution, metabolism, excretion and toxicity (ADMET) prediction, formulation optimisation, process monitoring, quality assurance, clinical decision support and pharmacovigilance. These methods may improve the prioritisation of experiments and support data-informed decisions; however, computational predictions do not establish safety or efficacy by themselves. Their reliability depends on data quality, external validation, representativeness, interpretability, cybersecurity and appropriate governance. This narrative review summarises major AI methods and their pharmaceutical applications, evaluates potential benefits and limitations, and discusses future directions for responsible implementation. It emphasises that AI should complement—not replace—the judgement of pharmacists, pharmaceutical scientists and clinicians.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86325",
+      "url": "https://doi.org/10.22214/ijraset.2026.86325"
+    },
+    {
+      "id": "openalex-W7252544189",
+      "doi": "10.5281/zenodo.25302091",
+      "title": "Artificial Intelligence for Detecting Online Wildlife Trafficking in India",
+      "title_zh": "",
+      "authors": [
+        "Rutugandha Bhalekar"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "环境科学",
+      "topics": [
+        "Wildlife Conservation and Criminology Analyses",
+        "Cybercrime and Law Enforcement Studies",
+        "Misinformation and Its Impacts"
+      ],
+      "abstract": "The illegal wildlife trade poses significant threats to biodiversity and online platforms are increasingly being used to advertise and sell wild animals and their products. Social media posts, e-commerce and communication and networking technologies allow traders to extend their market beyond local areas. Wildlife related products are often shared in the form of photographs, short videos, local names, code words, misleading product descriptions. Identifying such activity requires more than locating suspicious posts. India has specific issues to address due to its rich biodiversity, regional variation in species local names, international trade routes and differences in governing authority capacity. Recent studies have shown that wildlife crimes happening through social media. There are also difficulties in investigating and prosecuting such cases. Artificial intelligence (AI), particularly machine learning, deep learning, computer vision and natural language processing, can potentially assist in identifying wildlife species and detecting suspicious online advertisements. This paper analyses how artificial intelligence (AI) can be used for detecting online wildlife trafficking in India. It considers areas such as social media monitoring, zoological identification and wildlife forensic science. The review highlights the need for an integrated approach in which AI is used as an initial assessment and data handling tool. This data should then be analysed and validated by zoologists, wildlife experts and governing authorities. It suggested that effective detection requires cooperation between technology developers, taxonomists, forensic scientists, social media platforms and law governing bodies. Although Artificial intelligence can contribute to such analysis, it cannot replace scientific judgement or legal investigation. This paper proposed a three stage framework which combines AI detection, expert verification and forensic confirmation. There is also a need for India focussed, multi-lingual data as well as collaboration among researchers, forensic laboratories and law governing bodies.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25302091"
+    },
+    {
+      "id": "openalex-W7252570554",
+      "doi": "10.5281/zenodo.25302138",
+      "title": "Challenges, Opportunities, and Future Trends in AI-Driven Research",
+      "title_zh": "",
+      "authors": [
+        "Pooja Thite",
+        "Chetana Jangale"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Ethics and Social Impacts of AI",
+        "Artificial Intelligence in Education"
+      ],
+      "abstract": "Artificial Intelligence (AI) is transforming the way research is planned, conducted, analysed and communicated. Technologies such as machine learning, deep learning, natural language processing, computer vision and generative AI can assist researchers in identifying research gaps, reviewing literature, preparing data, developing hypotheses, designing experiments and presenting findings. These capabilities are particularly valuable when research involves large, complex or diverse datasets that are difficult to examine through manual methods alone. At the same time, the use of AI creates important challenges related to data quality, bias, transparency, reproducibility, privacy, intellectual property, research integrity, computational cost and unequal access to technology. This paper reviews the role of AI across the research lifecycle and discusses its major benefits, limitations and emerging trends.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25302138"
+    },
+    {
+      "id": "openalex-W7151331804",
+      "doi": "10.1371/journal.pdig.0001882",
+      "title": "Authorship and dataset provenance in chest-radiograph computer vision research: A scientometric analysis of the biomedical literature",
+      "title_zh": "",
+      "authors": [
+        "Constanza Vásquez-Venegas",
+        "Api Chewcharat",
+        "Richard Kimera",
+        "Nicholas Kurtzman",
+        "Marianna Gerardo Hidalgo Santos Jorge Leite",
+        "Naira Link Woite",
+        "Ishvica J Muppidi",
+        "Rachel J. Muppidi",
+        "Xiaoli Liu",
+        "Erika P. Ong",
+        "Ridhima Pal",
+        "Christopher G. Myers"
+      ],
+      "year": 2026,
+      "venue": "PLOS Digital Health",
+      "field": "社会科学",
+      "topics": [
+        "scientometrics and bibliometrics research",
+        "Academic Publishing and Open Access",
+        "Academic integrity and plagiarism"
+      ],
+      "abstract": "Computer vision models for chest X-ray interpretation hold significant promise for global healthcare, but their clinical value depends on equitable development across diverse populations. We conducted a scientometric analysis of authorship and dataset provenance to assess disparities that could affect clinical applicability. We systematically reviewed studies on computer vision for chest X-rays published 2017–2025 in three biomedical databases (PubMed, Embase, and SciELO). Using Dimensions API and manual extraction, we analyzed first and senior author affiliations, dataset provenance, and authorship pairing by World Bank income group in 928 studies. High-income institutions accounted for the majority of first and senior authorship (59.8% and 64.4%, respectively), comparable to high-income countries’ share of global scientific output; by contrast, very few first-authors (0.2%) were affiliated with institutions in low-income countries. Institutions in China (16.92%) and the United States (16.70%) accounted for the most first-author affiliations. Dataset provenance was more concentrated: 76.0% of income-classified dataset mentions originated from high-income settings, with the United States the largest contributor (47.6%), and private datasets formed the largest single category (23.5%). First and senior authors were affiliated with institutions in different income groups in only 10.4% of publications, and in most of these the senior-author was affiliated with the higher-income institution. Within the biomedical literature captured by this review, the concentration of authorship in high-income institutions mirrors that of scientific publishing overall, but dataset provenance is markedly more concentrated, and institutions in low-income countries are almost entirely absent as sources of either authorship or data. These patterns raise concerns about the external validity of resulting AI systems across diverse healthcare settings, and the risk of exacerbating healthcare inequities. Addressing these disparities requires coordinated efforts to develop globally representative datasets, establish equitable international collaborations, and implement policies that promote inclusive research practices.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1371/journal.pdig.0001882"
+    },
+    {
+      "id": "openalex-W7221125147",
+      "doi": "10.3389/fmars.2026.1991556",
+      "title": "JEPA-SORT: world-model embeddings improve deep-sea multi-object tracking on visually homogeneous fauna",
+      "title_zh": "",
+      "authors": [
+        "Amory Tillinghast-Raby",
+        "Matt Kravetz",
+        "Jeriyla Kamau-Weng",
+        "Alexis Weinnig",
+        "Yara Rodrigues",
+        "Filippo Varini",
+        "Vincent Pieribone"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Marine Science",
+      "field": "计算机科学",
+      "topics": [
+        "Video Surveillance and Tracking Methods",
+        "Advanced Neural Network Applications",
+        "Water Quality Monitoring Technologies"
+      ],
+      "abstract": "Protecting deep-sea sessile communities as Marine Protected Areas (MPAs) requires accurate estimates of their spatial distribution and abundance. Existing computer-vision detection methods require careful calibration to avoid counting errors; multiobject tracking (MOT) theoretically offers a more robust alternative. In practice, however, poor lighting and turbidity limit the efficacy of purely kinematic MOT algorithms in deep-sea environments. At the same time, the intra-species visual homogeneity typical of deep-sea scenes means traditional per-frame appearance features are often too weak to maintain stable identities in deep-association MOT algorithms. In this paper, we introduce JEPA-SORT (Joint-Embedding Predictive Architecture–Simple Online and Realtime Tracking), an MOT algorithm that injects V-JEPA 2.1 embeddings into detection-to-track association, to show that video world-model embeddings—which capture not only physical appearance but spatiotemporal trajectory across viewpoints—can help maintain stable identities on visually homogeneous specimens. We provide a benchmark of 12 remotely operated vehicle (ROV) transects surveying deep-sea sessile communities and evaluate JEPA-SORT against standard MOT algorithms across a range of simulated detector-performance regimes. Benthic ROV transects from DeepSeaMOT are used to validate JEPA-SORT’s generalizability. We also propose the Biodensity Utility Metric (BDU), which measures tracker performance in the context of downstream ecological modeling. JEPA-SORT outperforms all benchmarked trackers on IDF1, HOTA, and BDU and is competitive on specimen-count accuracy. Ablations indicate its advantage stems in large part from the discriminative power of world-model embeddings on visually homogeneous footage.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2026.1991556/pdf",
+      "url": "https://doi.org/10.3389/fmars.2026.1991556"
+    },
+    {
+      "id": "openalex-W7252537462",
+      "doi": "10.1088/2515-7620/aecfe8",
+      "title": "A physics-informed AI framework for water quality monitoring in agricultural small water bodies",
+      "title_zh": "",
+      "authors": [
+        "Wangzheng Shen",
+        "Qingsong Wang",
+        "Yan Ding",
+        "Haixin Li",
+        "Sisi Li",
+        "Yanhua Zhuang",
+        "Yun Du",
+        "Liang Zhang"
+      ],
+      "year": 2026,
+      "venue": "Environmental Research Communications",
+      "field": "环境科学",
+      "topics": [
+        "Water Quality Monitoring Technologies",
+        "Hydrological Forecasting Using AI",
+        "Water Quality Monitoring and Analysis"
+      ],
+      "abstract": "Agricultural small waterbodies, such as ditches and ponds, play important roles in nutrient retention, pollutant interception, and water quality regulation. However, continuous monitoring of these systems remains challenging because conventional monitoring stations are expensive and difficult to deploy across dense water body networks. Here, we developed a physics-informed artificial intelligence framework for low-cost water-quality monitoring in agricultural small waterbodies by integrating computer vision, turbidity sensing, and physics-informed neural networks (PINNs). Water levels were automatically extracted from images using semantic segmentation and target detection algorithms, while water quality was retrieved using a PINN model constrained by phosphorus kinetic processes. Among the tested semantic segmentation models, DeepLabV3+ achieved the highest performance, with a mean intersection over union of 0.969 and a staff-gauge detection success rate of 97.6%. The PINN model successfully reproduced the temporal dynamics of total phosphorus, accurately capturing rapid concentration fluctuations and peak events while maintaining physically consistent predictions. By incorporating physical knowledge into both model design and training, the proposed framework effectively reduced unrealistic oscillations and improved predictive robustness under limited observational data conditions. Field deployment further demonstrated the feasibility of the system under real-world agricultural settings. Given its low hardware cost, scalability, and strong predictive performance, the proposed framework provides a promising approach for real-time water quality monitoring and intelligent management of agricultural small waterbodies.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1088/2515-7620/aecfe8"
+    },
+    {
+      "id": "openalex-W7252538665",
+      "doi": "10.3389/fpubh.2026.2029292",
+      "title": "From available views to experienced exposure: a scoping review of window view measurement and its implications for health research",
+      "title_zh": "",
+      "authors": [
+        "Liping Zou",
+        "Jiang Xu",
+        "Xi Ren",
+        "Bin He",
+        "Xueying Wu"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Public Health",
+      "field": "社会科学",
+      "topics": [
+        "Urban Green Space and Health",
+        "Health, Environment, Cognitive Aging",
+        "Urban Design and Spatial Analysis"
+      ],
+      "abstract": "Windows provide everyday opportunities for visual contact with outdoor environments, yet the presence of a view does not imply how often occupants look outside or how they perceive what they see. Studies have measured window views using a wide range of methods, often without distinguishing the aspects of exposure captured by each measure. This review systematically searched the Web of Science, Scopus and PubMed, and synthesized 194 empirical studies, organizing window view exposure into three analytically distinct but interconnected levels: potential, actual, and perceived exposure. Results show that research on potential exposure is quite abundant and commonly uses 2D imagery, computer vision, 3D city models, and viewshed analysis to quantify view content and spatial visibility. The actual exposure studies are relatively insufficient, although eye tracking, video, behavioral observation, and ecological momentary assessment are increasingly used to capture viewing position, frequency, duration, and allocation of attention. Perceived exposure is assessed primarily with subjective scales addressing attributes such as naturalness, openness, depth, and dynamism. The findings reveal important methodological and conceptual challenges, particularly the gap between environmental visibility and realized contact, limited representation of temporal and individual variability, and ambiguous boundaries between environmental perception and subjective evaluation. Differences in exposure constructs, study designs, and outcome measures further complicate comparisons of reported health-related associations and the interpretation of underlying mechanisms. Drawing on these findings, we propose an integrative human–window–view framework that conceptualizes exposure through the relationships among observers, window conditions, and external environments. Future research should integrate spatial, behavioral, and perceptual measurements within comparable populations and settings to clarify cross-level relationships and strengthen the interpretation of window view exposure and its health implications.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2029292/pdf",
+      "url": "https://doi.org/10.3389/fpubh.2026.2029292"
+    },
+    {
+      "id": "openalex-W7252539268",
+      "doi": "10.6084/m9.figshare.35341636",
+      "title": "ZnO SEM dataset for data-driven manufacturing quality control",
+      "title_zh": "",
+      "authors": [
+        "Qi Wang",
+        "Fabián Steven Garay Rairán",
+        "Jing Qian",
+        "Krishnan Murugappan",
+        "Artem A. Lenskiy",
+        "Antonio Tricoli",
+        "Hanna Suominen"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "工程学",
+      "topics": [
+        "Gas Sensing Nanomaterials and Sensors",
+        "ZnO doping and properties",
+        "Machine Learning in Materials Science"
+      ],
+      "abstract": "This dataset contains scanning electron microscopy (SEM) images and complementary gas-sensing response measurements of electrodeposited zinc oxide (ZnO) chemiresistive gas sensors. The dataset was generated to investigate the relationships between manufacturing parameters, material morphology, electrical characteristics and functional sensing performance, supporting the development of data-driven manufacturing quality control and process-informed test prioritisation strategies. The reported repository inventory comprises 450 SEM images in TIFF format and four Excel workbooks containing gas-sensing measurements, organised into three experimental subsets:1. Primary SEM dataset: 288 SEM images at a nominal magnification of 500×, corresponding to 72 electrodeposition recipes within a 4 × 6 × 3 full-factorial experimental design. The manufacturing parameters comprise four ZnCl₂ electrolyte concentrations (0.01, 0.05, 0.1 and 0.2 M), six applied cathodic currents (−100, −250, −500, −1000, −3000 and −5000 µA), and three electrodeposition times (10, 30 and 60 s).2. Replicate SEM and gas-sensing dataset: 18 SEM images and four Excel workbooks containing five functional gas-sensing tests of four independently fabricated replicate devices produced in March 2026. This subset supports the investigation of manufacturing reproducibility, device-to-device variability and functional performance under identical nominal electrodeposition conditions.3. High-magnification SEM dataset: 144 SEM images at nominal magnifications of 2,500×, 10,000× and 20,000×, corresponding to 12 electrodeposition recipes. This subset enables additional morphological characterisation across different spatial scales and supports further investigation of process–structure–property relationships. The repository includes device-level metadata (Device_Metadata.csv), image-level metadata (Image_Metadata.csv), gas-sensing response metadata (Response_Metadata.csv), and a README file describing the experimental conditions, directory structure, metadata conventions, analytical inclusion criteria and recommended data reuse practices. This dataset provides a resource for research in electrochemical manufacturing, materials informatics, computer vision, machine learning, semiconductor gas sensors, morphological characterisation, manufacturing quality control and functional test optimisation. Related datasets and analysis code Associated gas-sensing dataset: https://doi.org/10.25910/EB82-NG65Analysis code: https://github.com/aiverson001/SensorOptSEMandCVThe dataset is made available under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) licence.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35341636"
+    },
+    {
+      "id": "openalex-W7252552459",
+      "doi": "10.5281/zenodo.25293870",
+      "title": "Scan-to-EDTs: Automated Generation of Energy Digital Twins from 3D point clouds",
+      "title_zh": "",
+      "authors": [
+        "O. V. Roman"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "3D Modeling in Geospatial Applications",
+        "3D Surveying and Cultural Heritage",
+        "BIM and Construction Integration"
+      ],
+      "abstract": "Oscar Roman is a researcher in the 3DOM unit at the Fondazione Bruno Kessler in Trento, Italy. He earned his PhD in industrial innovation from the University of Trento and the Fondazione Bruno Kessler, specializing in geomatics, digital twins of buildings, and energy systems. His research focuses on developing automated workflows that transform reality capture data—including data from laser scanning, SLAM, photogrammetry, and IoT sensors—into accurate digital twins of buildings and energy systems, ranging from individual buildings to the city scale. By integrating computer vision, computational geometry, geospatial technologies, sensor data, and physics-based simulation, her work bridges the gap between real-world environments and digital models for energy analysis, HVAC system optimization, renovation assessment, facility management, sustainability, and environmental monitoring, with applications in both modern and historic buildings.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25293870"
+    },
+    {
+      "id": "openalex-W7252560109",
+      "doi": "10.17605/osf.io/rkw9j",
+      "title": "A Systematic Review of Advances in AI Multimodal Tools Used for Stereotype Detection in Textbook Illustrations",
+      "title_zh": "",
+      "authors": [
+        "Mithunvisvesh Sureshkumar",
+        "Smita Sail",
+        "Arhat Anil Dahiwale",
+        "Peeta Basa Pati"
+      ],
+      "year": 2026,
+      "venue": "Open Science Framework",
+      "field": "计算机科学",
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Hate Speech and Cyberbullying Detection",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "Protocol for a systematic review of computational methods (computer vision, NLP, multimodal and vision-language models) used to detect, measure or audit stereotypes and representational bias in images, image-text content and educational materials, and of what limits their transfer to textbook illustrations. Searches: Scopus, IEEE Xplore, ACM Digital Library, ERIC, arXiv, with Google Scholar and citation chasing as supplementary sources. Two independent screeners using ASReview LAB with the SAFE procedure; quality appraisal adapted from Kitchenham & Charters; narrative synthesis; reported under PRISMA 2020 and PRISMA-S. The review revises IEEE Access manuscript Access-2026-45732. The full protocol (v1.0) and the search pilot report are attached.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17605/osf.io/rkw9j"
+    },
+    {
+      "id": "openalex-W7252561671",
+      "doi": "10.1184/r1/32578971",
+      "title": "Carbide Precipitation Images in Binder Jet Printed 316 L Stainless Steels",
+      "title_zh": "",
+      "authors": [
+        "Pooja Maurya",
+        "P. Christiaan Pistorius"
+      ],
+      "year": 2026,
+      "venue": "KiltHub Repository",
+      "field": "工程学",
+      "topics": [
+        "Additive Manufacturing Materials and Processes",
+        "Additive Manufacturing and 3D Printing Technologies",
+        "High Temperature Alloys and Creep"
+      ],
+      "abstract": "This dataset is for publication \"Computer Vision Framework for Carbide Segmentation in Binder Jet Additive Manufacturing: Benchmarking Supervised, Semi - Automated and Unsupervised Learning\" (in submission to Advanced Intelligent Systems, Wiley, 2026). The dataset consists of high resolution optical microscopy images of sintered and heat treated binder jet printed 316 L stainless steels samples. The printed samples were debinded at 470 ℃ for 7 hours and sintered at 1380 ℃ for 7 hours. These samples were then heat treated at 1100 ℃ (starting from room temperature), followed by instant quenching with water, and subsequently held at 700 ℃ for various time periods. The samples corresponding to these time periods are cross sectioned, metallographically polished, etched with oxalic acid, and imaged using a high-resolution optical microscope. The subfolders represent the time (in minutes) for which these samples were held at 700 ℃.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1184/r1/32578971"
+    },
+    {
+      "id": "openalex-W7252563593",
+      "doi": "10.1201/9781003657682-8",
+      "title": "Deep Learning for Microscopy Imaging",
+      "title_zh": "",
+      "authors": [
+        "Nikolay Oskolkov"
+      ],
+      "year": 2026,
+      "venue": "CRC Press eBooks",
+      "field": "生物学",
+      "topics": [
+        "Cell Image Analysis Techniques",
+        "Advanced Fluorescence Microscopy Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "In this chapter, the author explains one of the major applications of deep learning in the life sciences, namely computer vision for microscopy image analysis. The author describes how automated fluorescence microscopy has become a cornerstone technique in modern biological research, enabling the rapid acquisition of large volumes of high-resolution cellular images. Large-scale initiatives such as the Human Protein Atlas generate millions of microscopy images that require efficient computational methods for analysis and interpretation. The chapter highlights the challenges associated with manually processing such datasets, including scale, complexity, and variability in cellular morphology. It further outlines how deep learning-based computer vision approaches can assist in tasks such as protein localization, cell segmentation, and feature extraction from complex imaging data. By leveraging these methods, researchers can extract biologically meaningful patterns from large imaging datasets, thereby accelerating discoveries in cell biology and systems biology. Overall, the author emphasizes the transformative potential of automated image analysis pipelines in modern life sciences.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781003657682-8"
+    },
+    {
+      "id": "openalex-W7252566903",
+      "doi": "10.1201/9781003715955-20",
+      "title": "AI for Occupational Ergonomics",
+      "title_zh": "",
+      "authors": [
+        "He Wen"
+      ],
+      "year": 2026,
+      "venue": "Routledge eBooks",
+      "field": "社会科学",
+      "topics": [
+        "Ergonomics and Musculoskeletal Disorders",
+        "Occupational Health and Safety Management",
+        "Ergonomics and Human Factors"
+      ],
+      "abstract": "This chapter examines how artificial intelligence (AI) transforms occupational ergonomics from a reactive discipline into a proactive, adaptive, and predictive safety system. Traditional ergonomic methods, such as rapid upper limb assessment (RULA) and rapid entire body assessment (REBA), provide valuable but static assessments that often fail to capture real-time human behavior and workload variation. AI overcomes these limitations through the integration of computer vision, wearable sensing, machine learning, digital human modeling, and human digital twins. These technologies enable continuous posture recognition, fatigue detection, musculoskeletal disorder risk prediction, and cognitive workload assessment. The chapter further explores AI-driven workstation optimization, adaptive interfaces, and intelligent exoskeletons that dynamically respond to human physiological and biomechanical conditions. Human–AI interaction, shared situational awareness, and human error prevention are discussed as critical frontiers. Finally, ethical concerns regarding privacy, surveillance, transparency, and worker trust are addressed as essential conditions for responsible implementation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781003715955-20"
+    },
+    {
+      "id": "openalex-W7252568022",
+      "doi": "10.1201/9781003715955-7",
+      "title": "AI for Hazard Identification",
+      "title_zh": "",
+      "authors": [
+        "He Wen"
+      ],
+      "year": 2026,
+      "venue": "Routledge eBooks",
+      "field": "社会科学",
+      "topics": [
+        "Occupational Health and Safety Research",
+        "Industrial and Mining Safety",
+        "Occupational Health and Safety Management"
+      ],
+      "abstract": "Hazard identification is the foundation of risk assessment and management. This chapter examines how artificial intelligence (AI) is reshaping hazard identification from a reactive process into a proactive, data-driven system of continuous safety intelligence. Modern AI technologies, spanning computer vision, wearables, industrial sensors, autonomous robots, and natural language processing, enable real-time detection of unsafe behaviors, environmental hazards, and equipment anomalies, complementing human supervision with predictive insight. Thus, AI's role in safety lies not in replacing human judgment but in augmenting vigilance and foresight. When guided by ethical design and human-centered governance, AI enables organizations to anticipate hazards, prevent incidents, and strengthen the collective pursuit of safer and smarter workplaces.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1201/9781003715955-7"
+    },
+    {
+      "id": "openalex-W7252571217",
+      "doi": "10.31223/x50g07",
+      "title": "From Application to Evidence: A Decision Workflow for Deep Learning in Remote Sensing",
+      "title_zh": "",
+      "authors": [
+        "Toon Lambrecht",
+        "Deniz Soysal",
+        "Kato Vanpoucke",
+        "Zhenghang Yuan",
+        "Pallavi Jain",
+        "Muhammad Sohail Danish",
+        "Chenyu Li",
+        "Gencer Sümbül",
+        "Danda Paudel",
+        "Martin Brandt",
+        "Gustau Camps‐Valls",
+        "Jocelyn Chanussot"
+      ],
+      "year": 2026,
+      "venue": "EarthArXiv (California Digital Library)",
+      "field": "计算机科学",
+      "topics": [
+        "Remote-Sensing Image Classification",
+        "Remote Sensing and Land Use",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Deep learning (DL) has become one of the most important methods in remote sensing (RS) analysis, driving major advances in extracting information from Earth observation data. However, most DL methods originate in computer vision, and the assumptions underlying their success often conflict with the heterogeneous nature of RS data. Existing literature largely focuses on methods or specific workflow stages, but provides less guidance on how methodological choices should be driven by application requirements. In this article, we put the entire decision workflow in the spotlight by providing a decision-oriented framework for DL in RS. Rather than asking which model performs best on a benchmark, we focus on which choices are appropriate for a given problem, why they are appropriate, and what conclusions the resulting evaluation can legitimately support. The framework connects application objectives and data characteristics to the decisions that shape the entire workflow, from study design to map production and validation. The resulting guide helps researchers and practitioners from both RS and DL develop solutions that remain reliable under realistic operating conditions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.31223/x50g07"
+    },
+    {
+      "id": "openalex-W7252573123",
+      "doi": "10.7717/peerj-cs.4181",
+      "title": "Efficient computation of maximum weighted clique in dynamic weighted graph",
+      "title_zh": "",
+      "authors": [
+        "Da Huang",
+        "Junfeng Zhou",
+        "Ming Du",
+        "Ziyang Chen"
+      ],
+      "year": 2026,
+      "venue": "PeerJ Computer Science",
+      "field": "计算机科学",
+      "topics": [
+        "Graph Theory and Algorithms",
+        "Complexity and Algorithms in Graphs",
+        "Complex Network Analysis Techniques"
+      ],
+      "abstract": "The Maximum Weighted Clique (MWC) problem has important applications in social network analysis, bioinformatics, computer vision, and pattern recognition. Existing studies mainly focus on static weighted graphs. However, in real-world scenarios, graph structures often evolve over time, such as the formation and dissolution of user relationships, changes in protein interactions, and frequent updates in transaction networks. In such dynamic graphs, traditional static algorithms incur high computational costs and often fail to meet real-time and scalability requirements. Moreover, existing methods typically address either the Maximum Vertex-Weighted Clique (MVWC) problem or the Maximum Edge-Weighted Clique (MEWC) problem, but not both, which prevents a unified solution framework and limits applicability in complex systems. To address these challenges, this article proposes a prefix-tree-based weighted maximal clique index, referred to as Prefix Tree Weighted Maximal Clique (PTWMC). The index organizes maximal cliques through prefix sharing, which enables rapid localization of affected index regions under dynamic updates and supports efficient computation of related vertex and clique weights. By mapping edge weights to node weights in the prefix tree, the proposed framework handles both MVWC and MEWC problems in a unified manner. By analyzing the impact range of weighted graph updates on the PTWMC index, this article develops a local update strategy for the index and designs efficient dynamic algorithms for MWC computation under edge insertion and deletion. The time cost of the dynamic algorithms mainly depends on the size of the affected maximal clique set and can be lower than global recomputation by static methods when the affected region is small. Although the initial construction of the index requires non-negligible overhead, this cost can be amortized in scenarios with frequent updates. Experiments on twelve real-world graph datasets show that the proposed dynamic algorithms achieve substantial speedups over the evaluated baselines in most tested cases, while maintaining stable performance for both types of MWC problems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://peerj.com/articles/cs-4181.pdf",
+      "url": "https://doi.org/10.7717/peerj-cs.4181"
+    },
+    {
+      "id": "openalex-W7252573897",
+      "doi": "10.4324/9781003748922-17",
+      "title": "Plant Disease Detection Using YOLOv8 and Explainable AI",
+      "title_zh": "",
+      "authors": [
+        "S. Geetha",
+        "B. Deepa",
+        "K.R. KavinSubash",
+        "S. Ajay",
+        "K. Gokul"
+      ],
+      "year": 2026,
+      "venue": "Routledge eBooks",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "This study presents an accurate recognition of plant diseases that incorporates Explainable AI (XAI) and advanced computer vision techniques. To accommodate agricultural contexts, a specific YOLOv8 model trained on Roboflow dataset that combined photos from PlantVillage and PlantDoc was used. Its architecture, which supports instance segmentation and anchor-free detection, allows for the precise detection of 29 types of diseases across a range of crops with YOLOv8. The explanation of each XAI integrated disease problem on this system is justified using simple languages that incorporate the ailment's symptoms, possible causes and how to treat it especially for farmers who do not have technical know how. The experiments established the robust of the YOLOv8 model as the mean Average Precision (mAP) of disease diagnosis is 99.5% performance. The model was also impressively shown the mixture of high reliability in various environmental settings and high versatility with graphical studies like Precision–Recall and Confidence Curve. This study demonstrates, particularly, the importance of the YOLOv8-XAI integration in helping to enhance precision agriculture by offering a means of controlling plant diseases that is both scalable and easily understandable.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.4324/9781003748922-17"
+    },
+    {
+      "id": "openalex-W7252540817",
+      "doi": "10.31462/jcemi.2026.775",
+      "title": "Identifying legally complex construction disputes through hybrid statutory mapping: Evidence from Turkish Court of cassation decisions",
+      "title_zh": "",
+      "authors": [
+        "Şirin Şevval Uçak",
+        "Mohammad Mobadersani",
+        "Hasan Efekan Bilen",
+        "Murat Kuruoğlu",
+        "Onur Behzat Tokdemir"
+      ],
+      "year": 2026,
+      "venue": "Journal of Construction Engineering Management & Innovation",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Law",
+        "Legal Language and Interpretation",
+        "Dispute Resolution and Class Actions"
+      ],
+      "abstract": "Turkish Court of Cassation Semantic clustering Construction disputes may involve technical, contractual, and statutory issues that extend across multiple areas of law. This study examines the cross-regulatory dimension of legal complexity in construction litigation by mapping the statutory provisions associated with different dispute types. A hybrid extraction framework was applied to 2,590 anonymized Turkish Court of Cassation decision records covering 199 technical and 60 legal dispute types. Rule-based natural language processing extracted statutory provisions explicitly cited in judicial reasoning, while a large language model proposed additional candidate provisions that were subsequently subjected to human verification. The two evidence layers were retained separately throughout the analysis. Independent expert review of an approximately 20% sample (n = 479) yielded 95.2% consistency. The Turkish Code of Obligations dominated both corpora, accounting for 750 statute-article associations in the technical corpus and 256 in the legal corpus. The most frequently cited provisions were Article 470 of the Turkish Code of Obligations (n = 51), Article 32 of the Zoning Law (n = 49), and Articles 475 (n = 47), 112 (n = 46), and 117 (n = 45) of the Turkish Code of Obligations. Cross-regulatory legal complexity was evaluated jointly through statutory breadth, represented by the number of distinct statutes associated with a dispute type, and article-level depth, represented by the number of associated statutory articles. The results show that high article counts do not necessarily correspond to broad statutory engagement, and that the strongest evidence of cross-regulatory complexity emerges from dispute types combining both dimensions. The resulting statutory map provides an empirical basis for analyzing legally complex construction disputes while preserving the distinction between judicially observed citations and human-verified model-assisted statutory associations.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.31462/jcemi.2026.775",
+      "url": "https://doi.org/10.31462/jcemi.2026.775"
+    },
+    {
+      "id": "openalex-W7252626728",
+      "doi": "10.58346/jowua.2026.i4.338",
+      "title": "Natural Language Processing of Western Gaze and Affective Cultural Distance in the Short Stories of Ruth Prawer Jhabvala",
+      "title_zh": "",
+      "authors": [
+        "P. Thripureswari",
+        "K. Suvarnalakshmi"
+      ],
+      "year": 2026,
+      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "field": "社会科学",
+      "topics": [
+        "Postcolonial and Cultural Literary Studies",
+        "Short Stories in Global Literature",
+        "Comparative and World Literature"
+      ],
+      "abstract": "Like Birds, Like Fishes and Other Stories by Ruth Prawer Jhabvala is one of the lesser researched examples of cross-cultural relationships in postcolonial Indian literature. The study examines the formation of the Western view and cultural distance via linguistic devices, narrative perspective, and affect within five stories, \"The Old Lady,\" \"My First Marriage,\" \"The Widow,\" \"The Aliens,\" and \"Like Birds, Like Fishes.\" The study accounts for the lack of research and considers how the concepts of Natural Language Processing (NLP) can be useful in literary analysis. The study uses the theories of Orientalism by Edward Said, Cultural Distance Theory, and Affect Theory combined with close reading and NLP-based analysis of lexical fields, sentiment, emotion, narrative perspective, dialogue, and irony. An annotation exercise of 100 textual units (20 units per story) was conducted to illustrate numeric patterns in an exploratory way. The sentiment distribution included 47% negative, 32% neutral, and 21% positive sentiments. “The Aliens” had the highest proportion of negative (60%) followed by “The Widow” (55%). The counts of features in the stories were 100 affective expressions, 101 interpersonal references, 84 cultural-space references, 43 communication breakdowns, and 42 ironies. From the close readings, it can be inferred that Jhabvala does not indulge in exoticization of India and chooses to highlight domestic conflicts, sensory discomfort, conflict of expectations from the family members, and the unresolved intercultural encounters. The study thus suggests that the notion of cultural distance works as a structure of narrative, linguistic, and affective nature and not merely as an obstacle in communication.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.338"
+    },
+    {
+      "id": "openalex-W7252540027",
+      "doi": "10.5281/zenodo.25301896",
+      "title": "AI-Enabled Research Methodology: Transforming the Traditional Literature Review into an Intelligent, Systematic, and Evidence-Based Research Process",
+      "title_zh": "",
+      "authors": [
+        "Nishigandha Pandharinath Sonawane"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Meta-analysis and systematic reviews",
+        "Computational and Text Analysis Methods",
+        "scientometrics and bibliometrics research"
+      ],
+      "abstract": "Artificial Intelligence (AI) is transforming academic research by offering new opportunities to improve the efficiency, systematicity and quality of literature reviews. Traditional literature review practices often involve time-consuming manual searching, screening, classification and synthesis of scholarly publications. This paper examines how AI technologies, including machine learning, natural language processing, semantic search, and generative AI, can transform these conventional practices. Using a conceptual and methodological approach, the study proposes an AI-Enabled Literature Review Framework (AIELRF) with six stages: research question formulation, intelligent literature discovery, automated screening and selection, thematic classification, evidence synthesis and research gap identification, and human validation. The paper also examines the opportunities and challenges of AI integration, particularly accuracy, algorithmic bias, transparency, and research integrity. It argues that combining AI capabilities with human critical judgment can facilitate more efficient, systematic and evidence-based literature reviews while maintaining academic rigour.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25301896"
+    },
+    {
+      "id": "openalex-W7252541892",
+      "doi": "10.5281/zenodo.25301952",
+      "title": "AI Applications in Commerce, Management, Humanities, Social and Natural Sciences",
+      "title_zh": "",
+      "authors": [
+        "Ankita Tejendra Vhatkar"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Impact of AI and Big Data on Business and Society",
+        "Ethics and Social Impacts of AI"
+      ],
+      "abstract": "Artificial Intelligence (AI) has evolved from a specialized subfield of computer science into a foundational general-purpose technology driving systemic transformation across academic and professional disciplines. This paper presents a comprehensive multidisciplinary examination of AI applications across five core domains: Commerce, Management, Humanities, Social Sciences, and Natural Sciences. Utilizing a qualitative, exploratory synthesis of peer-reviewed literature and contemporary industry frameworks, the study investigates how machine learning, natural language processing (NLP), predictive analytics, and generative AI are reshaping disciplinary paradigms. Findings indicate that while Commerce and Management leverage AI primarily for operational optimization, algorithmic trading, and strategic decision-making, Natural Sciences employ deep learning to accelerate scientific discovery, molecular modelling, and climate simulation. Simultaneously, the Humanities and Social Sciences are undergoing a computational turn—utilizing digital humanities tools and computational social science methods to analyse cultural corpora and macro-social behaviours while serving as critical lenses for evaluating algorithmic bias, labor displacement, and ethical governance. The paper concludes by proposing an integrated interdisciplinary framework that balances technological innovation with human-centric ethics, offering actionable recommendations for educators, policymakers, and researchers.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25301952"
+    },
+    {
+      "id": "openalex-W7252557275",
+      "doi": "10.5281/zenodo.25302016",
+      "title": "AI-Driven Research Transformation: Emerging Opportunities, Challenges and Ethical Considerations in Academic Research",
+      "title_zh": "",
+      "authors": [
+        "Anil Vishwanath Chaughule"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Artificial Intelligence Applications",
+        "Artificial Intelligence in Education"
+      ],
+      "abstract": "Artificial Intelligence (AI) is emerging as a transformative force in academic research by changing traditional research practices, methodologies and knowledge creation processes. The rapid development of generative AI, machine learning, natural language processing and data analytics has created new opportunities for researchers to improve the efficiency, accuracy and quality of academic investigations. AI-powered applications are increasingly being used for identifying research gaps, conducting literature reviews, collecting and analysing data, interpreting findings, preparing academic manuscripts and improving scholarly communication. These developments have opened new possibilities for interdisciplinary research and evidence-based decision-making. The present research paper examines the emerging role of AI in transforming academic research, with particular emphasis on its opportunities, applications, challenges and ethical considerations. It explores how AI-assisted technologies can simplify literature searching, facilitate systematic reviews, automate data processing, support statistical analysis and enhance academic writing. The paper also highlights the potential of AI to improve research productivity, accessibility, collaboration and innovation across different academic disciplines. However, the increasing dependence on AI also raises important concerns regarding data privacy, algorithmic bias, fabricated references, plagiarism, intellectual property rights, research transparency and academic integrity. The possibility of inaccurate or misleading AI-generated information further emphasises the need for human supervision and critical evaluation. The study therefore examines the importance of responsible AI adoption, institutional guidelines, transparent disclosure and ethical accountability in academic research. The paper is based on secondary information collected from academic publications, institutional reports, policy documents and international research guidelines. It adopts a descriptive and analytical approach to understand the changing relationship between AI and research methodology. The study concludes that AI should be considered a supportive research instrument rather than a substitute for human intelligence, creativity and scholarly judgement. Its responsible integration, supported by ethical standards, digital literacy and institutional accountability, can strengthen the quality, credibility and inclusiveness of academic research in the emerging knowledge economy.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25302016"
+    },
+    {
+      "id": "openalex-W7252577305",
+      "doi": "10.5281/zenodo.25302022",
+      "title": "AI-Enabled Research Methodology: Transforming Literature Review, Data Analysis, Academic Writing, and Research Ethics",
+      "title_zh": "",
+      "authors": [
+        "Aswar Kalyani Suresh",
+        "Neeta Bhagwan Kamble"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "Ethics and Social Impacts of AI",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Artificial Intelligence (AI) is transforming the landscape of academic research by introducing advanced technologies that improve the efficiency, accuracy, and accessibility of research activities. Traditional research methodologies often involve time-consuming processes such as literature searching, data collection, statistical analysis, academic writing, and reference management. AI-enabled tools offer innovative solutions to these challenges through automation, natural language processing, machine learning, predictive analytics, and generative AI. This paper examines the role of AI-enabled research methodology in four major dimensions: literature review, data analysis, academic writing, and research ethics. It explores how AI tools facilitate the identification of relevant scholarly literature, thematic analysis, data interpretation, manuscript preparation, and research communication. The paper also discusses critical challenges associated with AI adoption, including algorithmic bias, inaccurate information, fabricated references, plagiarism, data privacy, and intellectual dependency. A conceptual research framework is proposed to demonstrate how AI can be integrated into the research process while maintaining human supervision and academic integrity. The study concludes that AI should be considered a supportive research partner rather than a replacement for human researchers. Responsible implementation, transparency, verification, and ethical awareness are essential for ensuring the credibility and quality of AI-enabled academic research.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25302022"
+    },
+    {
+      "id": "openalex-W7252581304",
+      "doi": "10.5281/zenodo.25301836",
+      "title": "AI Applications in Commerce, Management, Humanities, Social Sciences and Natural Sciences: Transforming Research, Decision-Making and Knowledge Creation",
+      "title_zh": "",
+      "authors": [
+        "Pradnya V. Dhamankar"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Ethics and Social Impacts of AI",
+        "Impact of AI and Big Data on Business and Society"
+      ],
+      "abstract": "Artificial Intelligence (AI) is reshaping knowledge production and professional practice through pattern recognition, prediction, language processing, automation and the generation of content. Its applications now extend across commerce, management, humanities, social sciences and natural sciences. This paper examines these applications through a multidisciplinary review of selected scholarly and policy literature. It considers AI-supported financial services, marketing and supply chains; organisational planning; textual and cultural research; social data analysis; and scientific discovery, environmental monitoring and precision agriculture. The analysis indicates that AI can improve research efficiency, analytical capability and access to information, but its benefits depend on data quality, domain expertise, transparency and human oversight. Risks include algorithmic bias, privacy violations, fabricated outputs, unequal access, intellectual-property concerns and overdependence on automated systems. The paper argues for responsible, context-sensitive adoption supported by AI literacy, validation, disclosure and institutional safeguards. AI should augment rather than replace disciplinary judgement and human accountability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25301836"
+    },
+    {
+      "id": "openalex-W7166201523",
+      "doi": "10.21203/rs.3.rs-11646842/v1",
+      "title": "Multimodal Deep Learning for Feature Level Fusion in Automated Arecanut Quality Classification Using RGB and X-ray Imaging",
+      "title_zh": "",
+      "authors": [
+        "Duddela Sai Prashanth",
+        "Rakshith Bhandary",
+        "Preran Rai",
+        "Shivasubrahmanya KC",
+        "Manvith Kumar Ullal",
+        "G. Nisha Bangera",
+        "Vidya Kolur",
+        "Priya R. Kamath"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "工程学",
+      "topics": [
+        "Industrial Vision Systems and Defect Detection",
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Conventional single modality inspection cannot simultaneously assess external surface defects and internal anomalies (density variations, cavities, fungal decay) in arecanut, hindering automated quality assessment. This paper presents a multimodal deep learning framework combining RGB surface imaging and X-ray radiographic imaging for comprehensive, non-destructive quality grading. Four heterogeneous learning paradigms are systematically evaluated on two complementary datasets: 11,123 RGB images (three external grades: Bette, Gotu, Kole) and 10,076 X-ray images (three internal grades: Grade 1-3). The paradigms include: (1) joint multimodal end-to-end training, (2) cross modal domain adaptation via co-training a shared MobileNetV3Small backbone with selective RGB fine tuning, (3) independent encoder fusion where modality specific CNNs are fully trained before concatenating embeddings for final classification, and (4) heterogeneous ensemble learning combining EfficientNetV2-S, ConvNeXt-Small, and Swin-S3-Small via differentially optimised weighted probability averaging. Stratified 5 fold cross validation shows independent encoder fusion achieves the highest generalisability, with overall accuracy of 0.9980 ± 0.0014 and macro F1-score of 0.9981 ± 0.0014, consistently outperforming RGB only and X-ray only baselines. The improvement is statistically significant (paired t-test p < 0.0001; bootstrap hypothesis testing p = 0.0010), confirming that sequential independent encoding with embedding level fusion yields more discriminative multimodal representations than joint training or decision level aggregation for arecanut grading. This framework can support automated grading in industrial processing lines.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-11646842/v1.pdf?c=1797419511000",
+      "url": "https://doi.org/10.21203/rs.3.rs-11646842/v1"
+    },
+    {
+      "id": "openalex-W7224082732",
+      "doi": "10.12659/msm.953752",
+      "title": "Experimental Study of Machine Learning-Based Multimodal Ultrasound Radiomics for Evaluating the Pathological Stages of Lower Extremity Deep Vein Thrombosis in Rabbits",
+      "title_zh": "",
+      "authors": [
+        "Qiqi Li",
+        "Yue Li",
+        "Nan Jiang",
+        "Xiaoni Su",
+        "Xiaoshuang Song",
+        "Yufei Yang",
+        "Wenyiru Zhang",
+        "Xiaozhe Liu",
+        "Zhuang Jin"
+      ],
+      "year": 2026,
+      "venue": "Medical Science Monitor",
+      "field": "人工智能",
+      "topics": [
+        "Radiomics and Machine Learning in Medical Imaging",
+        "Ultrasound Imaging and Elastography",
+        "Venous Thromboembolism Diagnosis and Management"
+      ],
+      "abstract": "BACKGROUND Using a rabbit model of deep vein thrombosis (DVT) with pathological staging as the gold standard, this study aimed to develop a multimodal radiomics model integrating grayscale ultrasound and shear wave elastography (SWE) features for thrombus staging and treatment guidance. MATERIAL AND METHODS Fifty-six rabbits were used to establish lower extremity DVT models and were divided into 2 groups according to pathological stage: acute and non-acute. Grayscale ultrasound and SWE data were collected; radiomics features were extracted and subsequently selected. Based on the selected features, 3 models were constructed: grayscale, elasticity, and combined. Model performance was evaluated using receiver operating characteristic (ROC) curves, decision curve analysis, and the DeLong test. The Shapley Additive Explanations (SHAP) method was used to interpret the optimal model. RESULTS Of the 60 rabbits, 4 were excluded from the experiment and replaced with 4 additional rabbits. DVT was successfully induced in 56 rabbits (17 acute and 39 non-acute). Both the grayscale and elasticity models showed acceptable predictive performance, whereas the combined model demonstrated excellent performance. The areas under the ROC curve (AUCs) (95% confidence intervals [CIs]) were 0.85 (0.74-0.97) for the grayscale model, 0.83 (0.71-0.95) for the elasticity model, and 0.97 (0.88-1.00) for the combined model. The DeLong test confirmed that the predictive performance of the combined model was significantly superior to that of either the grayscale or elasticity model. CONCLUSIONS The machine learning-based multimodal ultrasound model demonstrated robust diagnostic performance for DVT staging in rabbits, although extrapolation to human thrombus staging should be approached with caution.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://medscimonit.com/download/inPress/idArt/953752",
+      "url": "https://doi.org/10.12659/msm.953752"
+    },
+    {
+      "id": "openalex-W7225397978",
+      "doi": "10.1021/acsomega.6c09055",
+      "title": "Toward Multiscale Molecular Representation Learning through Geometry-Based Fragmentation for Polymer Property Prediction",
+      "title_zh": "",
+      "authors": [
+        "Makoto Takamoto",
+        "Chaitanya Sampara",
+        "Viktor Zaverkin",
+        "Daniel Oñoro-Rubio",
+        "Mathias Niepert"
+      ],
+      "year": 2026,
+      "venue": "ACS Omega",
+      "field": "人工智能",
+      "topics": [
+        "Machine Learning in Materials Science",
+        "Computational Drug Discovery Methods",
+        "Advanced Chemical Physics Studies"
+      ],
+      "abstract": "It is well established that molecular substructures can contribute unequally to chemical and physical properties, with specific motifs or side chains often playing dominant roles. Fragment-based representations have therefore emerged as an effective strategy for incorporating chemically meaningful inductive biases, as exemplified by molecular fingerprints and fragment-based attention mechanisms. However, many existing fragmentation-based machine learning methods rely on predefined chemical rules, which may yield suboptimal fragmentation for previously unseen or chemically unfamiliar structures and often overlook the importance of multiscale molecular representations. To address these limitations, we formulate molecular fragmentation as a radius-constrained optimization problem inspired by the k-center formulation, where the number of clusters is not fixed a priori but emerges from the specified radius, and propose a geometry-based fragmentation method that partitions arbitrary molecular or material structures using largely geometric information, without relying on predefined chemical fragmentation rules. The method provides flexible control over fragment size, enabling the construction of multiscale fragment representations for scale-adaptive modeling. Building on this framework, we develop a geometric fragment-based attention mechanism that integrates multiscale structural information and incorporates it into a multimodal machine learning model combining p-SMILES representations with three-dimensional (3D) conformational information. Experiments on a benchmark polymer data set show that incorporating 3D conformational information improves prediction accuracy for several properties over models based exclusively on p-SMILES representations. Explainable artificial intelligence analyses further provide insights into the physical relevance of the learned representations, highlighting the potential of our approach to improve both the accuracy and interpretability of polymer informatics models.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://pubs.acs.org/acsodf/article-pdf/doi/10.1021/acsomega.6c09055/69524888/acsomega.6c09055.pdf",
+      "url": "https://doi.org/10.1021/acsomega.6c09055"
+    },
+    {
+      "id": "openalex-W7252411834",
+      "doi": "10.1038/s41598-026-67708-2",
+      "title": "Predicting Olympic medal outcomes in 1,011 elite athletes using multimodal machine learning",
+      "title_zh": "",
+      "authors": [
+        "Hyoungjoo Choi",
+        "Uiwon Hwang",
+        "Hyunchul Kim",
+        "Seonmi Park",
+        "Joshua H. You"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "社会科学",
+      "topics": [
+        "Sports Analytics and Performance",
+        "Sports Performance and Training",
+        "Sports injuries and prevention"
+      ],
+      "abstract": "Winning Olympic medals represents the pinnacle of athletic achievement; however, athlete-level predictors remain incompletely understood. We applied machine learning (ML) to integrate demographic, sports-discipline, physiotherapy-utilisation, and movement-performance data to predict medal outcomes. Data from 1,011 elite South Korean athletes who competed in the 19th Asian Games in Hangzhou and the 33rd Olympic Games in Paris were analysed. Gold, silver, bronze, and overall medal achievement were modelled using CatBoost, XGBoost, and LightGBM with nested cross-validation and Shapley additive explanations. CatBoost achieved the highest performance for gold, silver, and bronze medal prediction (area under the receiver operating characteristic curve up to 0.925), whereas XGBoost performed best for overall medal achievement (0.976). Sports discipline emerged as the strongest predictive feature, followed by movement performance scores and physiotherapy utilisation. Residual analyses revealed discipline-specific disparities in medal attainment, with movement performance indicators contributing to predictions. These findings indicate that medal classification reflects interactions among sports discipline, athlete characteristics, movement performance, and healthcare utilisation. Because physiotherapy records included services delivered during competition, treatment-related features should be interpreted as predictive associations rather than causal determinants. Prospective and external validation using predictors fixed before competition is required before clinical, training, administrative, or policy application.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41598-026-67708-2.pdf",
+      "url": "https://doi.org/10.1038/s41598-026-67708-2"
+    },
+    {
+      "id": "openalex-W7252539916",
+      "doi": "10.1080/10447318.2026.2773142",
+      "title": "Spatial Augmented Reality for Industrial Applications: A Systematic Review",
+      "title_zh": "",
+      "authors": [
+        "Jie Zhang",
+        "Xiaoqi Chen",
+        "Shuxia Wang",
+        "Mark Billinghurst",
+        "Yang Liu"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Human-Computer Interaction",
+      "field": "计算机科学",
+      "topics": [
+        "Interactive and Immersive Displays",
+        "Augmented Reality Applications",
+        "Teleoperation and Haptic Systems"
+      ],
+      "abstract": "Spatial augmented reality (SAR) embeds digital information into physical workspaces, enabling wearable-free, in-situ interaction for industrial tasks. This systematic review analyzed 133 publications on industrial projection-based SAR from 2021 to 2026. Product assembly was the most frequently investigated application. Fixed single-projector systems predominated, while multiple-projector systems supported wider coverage and mobile projection systems supported reconfigurable workspaces. Gesture-based and tangible-tool interaction were equally prevalent. Auxiliary models and human confirmation were the most frequently reported visual-instruction and feedback categories. Individual studies reported improvements in task performance, workload, and usability depended on tasks and comparison conditions. Laboratory and prototype studies predominated, and evidence for lasting learning and sustained workplace effectiveness remained limited. Key barriers included dynamic registration, projection visibility, environmental interference, and interaction reliability. This review discusses industrial SAR as a spatial human–computer interface and outlines future directions in context-aware multimodal interaction, adaptive assistance, and robot-enabled mobile SAR.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1080/10447318.2026.2773142"
     },
     {
       "id": "arxiv-2403.05530",
