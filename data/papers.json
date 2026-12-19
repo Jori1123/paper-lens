@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-18T01:29:55.295524+00:00",
+    "updated_at": "2026-12-19T01:21:52.388100+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7703
+    "count": 7732
   },
   "papers": [
     {
@@ -189,6 +189,31 @@
       "url": "https://doi.org/10.1145/3857792"
     },
     {
+      "id": "openalex-W4406692391",
+      "doi": "10.1145/3841169",
+      "title": "Diffusion Models in Recommendation Systems: A Survey",
+      "title_zh": "",
+      "authors": [
+        "Ting-Ruen Wei",
+        "Yi Fang"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Recommender Systems",
+      "field": "计算机科学",
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Information Retrieval and Search Behavior",
+        "Advanced Bandit Algorithms Research"
+      ],
+      "abstract": "Recommender systems remain an essential topic due to its wide application and business potential. Given the great generation capability exhibited by diffusion models in computer vision recently, many recommender systems have adopted diffusion models and found improvements in performance for various tasks. Research in this domain has been growing rapidly and calling for a systematic survey. In this survey article, we propose and present a taxonomy based on three complementary axes to categorize recommender systems that utilize diffusion models. Distinct from prior survey work that primarily categorizes based on the role of diffusion models, we organize the taxonomy primarily around the recommendation task. This choice is motivated by the observation that diffusion models are typically adopted to improve recommendation performance under different task settings. Our taxonomy provides a complementary perspective to existing surveys. We present the foundational algorithms in diffusion models and their applications in recommender systems to summarize recent progress in this field. Finally, we discuss open research directions to encourage further research. We compile the relevant articles in a public GitHub repository. 1",
+      "abstract_zh": "",
+      "citations": 40,
+      "popularity": 54,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3841169"
+    },
+    {
       "id": "openalex-W4415068065",
       "doi": "10.1007/s11704-026-51590-2",
       "title": "Evolutionary perspectives on the evaluation of LLM-based AI agents: a comprehensive survey",
@@ -285,6 +310,41 @@
       "open_access": true,
       "pdf_url": "https://www.nature.com/articles/s44488-026-00028-6.pdf",
       "url": "https://doi.org/10.1038/s44488-026-00028-6"
+    },
+    {
+      "id": "openalex-W4401834264",
+      "doi": "10.1038/s41594-026-01943-z",
+      "title": "Multimodal large language model enables protein function prediction",
+      "title_zh": "",
+      "authors": [
+        "Han Guo",
+        "Mingjia Huo",
+        "Xingyi Cheng",
+        "Digvijay Singh",
+        "Hamidreza Rahmani",
+        "Ruiyi Zhang",
+        "Youwei Liang",
+        "Li Zhang",
+        "Shen Li",
+        "Philipp Gerlof",
+        "Trey Ideker",
+        "Danielle Ann Grotjahn"
+      ],
+      "year": 2026,
+      "venue": "Nature Structural & Molecular Biology",
+      "field": "人工智能",
+      "topics": [
+        "Machine Learning in Bioinformatics",
+        "Protein Structure and Dynamics",
+        "Bioinformatics and Genomic Networks"
+      ],
+      "abstract": "Predicting the functions of proteins can greatly accelerate biological discovery and applications, where deep learning methods have recently shown great potential. However, these methods predominantly predict protein functions as discrete categories, which fails to capture the nuanced and complex nature of protein functions. Furthermore, existing methods require the development of separate models for each prediction task, a process that can be both resource-heavy and time-consuming. Here, we present ProteinChat, a versatile, multi-modal large language model that takes a protein's amino acid sequence as input and generates comprehensive narratives describing its function. ProteinChat is trained using over 1,500,000 (protein, prompt, answer) triplets curated from the Swiss-Prot dataset, covering diverse functions. This novel model can universally predict a wide range of protein functions, all within a single, unified framework. Furthermore, ProteinChat supports interactive dialogues with human users, allowing for iterative refinement of predictions and deeper exploration of protein functions. Our experimental results, evaluated through both human expert assessment and automated metrics, demonstrate that ProteinChat outperforms general-purpose LLMs like GPT-4, one of the flagship LLMs, by over ten-fold. In addition, ProteinChat exceeds or matches the performance of task-specific prediction models.",
+      "abstract_zh": "",
+      "citations": 22,
+      "popularity": 48,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-4941886/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-4941886/v1"
     },
     {
       "id": "openalex-W7124798618",
@@ -2464,6 +2524,37 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3816024"
+    },
+    {
+      "id": "openalex-W7144205241",
+      "doi": "10.1145/3806231",
+      "title": "NLGCL+: Naturally Existing Neighbour Layers Graph Contrastive Learning with Adaptive Sample Weighting for Multimodal Recommendation",
+      "title_zh": "",
+      "authors": [
+        "Jinfeng Xu",
+        "Zheyu Chen",
+        "Shuo Yang",
+        "Jinze Li",
+        "Hewei Wang",
+        "Wei William Wang",
+        "Xiping Hu",
+        "Edith C.‐H. Ngai"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Recommender Systems",
+      "field": "计算机科学",
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Advanced Graph Neural Networks",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "While Graph Neural Networks (GNNs) have demonstrated remarkable success in multimodal recommendation systems by capturing high-order user–item relationships, their performance is often hindered by the inherent data sparsity in real-world scenarios. Although Graph Contrastive Learning (GCL) has emerged as a promising solution to enhance data representations, most existing methods rely on computationally intensive augmentation strategies, which risk introducing semantically irrelevant noise. To address these limitations, we propose NLGCL, a novel and efficient contrastive learning framework that leverages the intrinsic structural properties of GNNs by constructing positive contrastive views from naturally related neighboring layers, thereby eliminating the need for external data augmentations and their associated computational overhead. With the proliferation of multimedia data, multimodal recommendation has become increasingly prevalent. However, directly applying NLGCL to multimodal settings overlooks the rich information embedded in modality-specific features. To this end, we further extend NLGCL to NLGCL+, a tailored framework specifically designed for multimodal recommendation. NLGCL+ uniquely integrates multimodal information to perform adaptive sample weighting, enabling more discriminative and fine-grained representation learning. Designed as a plug-and-play module, NLGCL+ can be seamlessly integrated into existing multimodal recommendation models to enhance their accuracy. Comprehensive experiments on widely-used multimodal recommendation datasets demonstrate that NLGCL+ significantly outperforms state-of-the-art baselines in both effectiveness and efficiency. Code can be found in https://github.com/Jinfeng-Xu/NLGCL-Plus.",
+      "abstract_zh": "",
+      "citations": 3,
+      "popularity": 31,
+      "open_access": true,
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3806231",
+      "url": "https://doi.org/10.1145/3806231"
     },
     {
       "id": "openalex-W4212768633",
@@ -7068,6 +7159,88 @@
       "open_access": false,
       "pdf_url": "",
       "url": "https://doi.org/10.1080/10494820.2026.2763675"
+    },
+    {
+      "id": "openalex-W7252704038",
+      "doi": "10.1515/iss-2026-0035",
+      "title": "Innovations in the surgical management of abdominothoracic solid tumors in children",
+      "title_zh": "",
+      "authors": [
+        "Benjamin Friedrich Berthold Mayer"
+      ],
+      "year": 2026,
+      "venue": "Innovative Surgical Sciences",
+      "field": "医学",
+      "topics": [
+        "Enhanced Recovery After Surgery",
+        "Sarcoma Diagnosis and Treatment",
+        "Minimally Invasive Surgical Techniques"
+      ],
+      "abstract": "Introduction Solid abdominothoracic tumors in children are a heterogeneous group of predominantly embryonal malignancies for which multimodal therapy has raised survival above 80 % across most entities. Given this success, the focus of surgical management is shifting toward organ-sparing, function-preserving approaches, which maintain oncological control while reducing morbidity. To achieve these goals, recent innovations have been made in the surgical management of abdominothoracic solid tumors in children, which are reviewed in this article. Content The following four areas of surgical management of abdominothoracic solid tumors in children have recently seen technology-driven and organizational innovations: 1. Computer-assisted surgical planning, including artificial intelligence–supported image analysis and augmented reality; 2. Fluorescence molecular imaging, currently dominated by indocyanine green, but advancing toward tumor-specific fluorescent agents; 3. Robotic-assisted tumor resection, which has evolved from feasibility studies to structured programs; 4. Enhanced recovery after surgery programs that aim to reduce length of hospital stay, opioid exposure, and complications. Summary and Outlook The evidence base for all four innovations is expanding rapidly, but it remains limited by small and heterogeneous patient cohorts and the rarity of the tumor entities. Most innovations have been reported to be safe and feasible in selected patients, but their benefit has rarely been demonstrated in comparative studies. The future of pediatric surgical oncology will be defined by its ability to preserve organ function and reduce morbidity. Technology-driven and organizational innovations can complement this effort but will need to be incorporated through cooperative trials with established reporting standards.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1515/iss-2026-0035"
+    },
+    {
+      "id": "openalex-W7203834617",
+      "doi": "10.1145/3842383",
+      "title": "An Object Detection Benchmark of a Novel Byzantine Iconography Dataset",
+      "title_zh": "",
+      "authors": [
+        "Niko Theofilis",
+        "Anh Nguyen",
+        "Terry R. Payne",
+        "Valentina A. M. Tamma"
+      ],
+      "year": 2026,
+      "venue": "Journal on Computing and Cultural Heritage",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Visual Attention and Saliency Detection"
+      ],
+      "abstract": "A novel dataset of Byzantine iconography, ByzArtX, is presented and benchmarked against several state-of-the-art object detectors. The dataset contains images of religious significance from the Byzantine and Christian Art Museum in Athens and Mount Athos, Greece. The icon images have been manually annotated to contain 124 classes, which represent personas and objects of religious significance. The superior performance of attention-based DETR networks over YOLO-based detectors has been confirmed in our benchmark, consistent with available literature. To the best of the authors’ knowledge the present dataset is the first application of Computer Vision technology to Eastern Orthodox Christian iconography.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3842383"
+    },
+    {
+      "id": "openalex-W4414787321",
+      "doi": "10.1515/jdis-2026-0139",
+      "title": "Polarity Detection of Sustainable Development Goals in News Text",
+      "title_zh": "",
+      "authors": [
+        "Andrea Cadeddu",
+        "Alessandro Chessa",
+        "Vincenzo De Leo",
+        "Gianni Fenu",
+        "Francesco Osborne",
+        "Diego Reforgiato Recupero",
+        "Angelo Antonio Salatino",
+        "Luca Secchi"
+      ],
+      "year": 2026,
+      "venue": "Journal of Data and Information Science",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Topic Modeling",
+        "Computational and Text Analysis Methods"
+      ],
+      "abstract": "Purpose The United Nations’ Sustainable Development Goals (SDGs) provide a globally recognised framework for addressing major societal, environmental, and economic challenges. While recent advances in natural language processing (NLP) and large language models (LLMs) have enabled the automatic identification of SDG-related content, existing approaches do not capture whether the described events represent progress toward or regression from a specific goal. This study addresses this gap by introducing the task of SDG polarity detection. Design/methodology/approach We introduce SDG-POD, a benchmark dataset combining manually annotated and synthetically generated examples for SDG polarity detection. We evaluate six state-of-the-art open-source LLMs under zero-shot and fine-tuning settings and investigate the impact of synthetic data augmentation on model performance. Findings The results show that SDG polarity detection remains challenging for current LLMs. Fine-tuned models substantially improve performance, with QWQ-32B achieving the best overall results and particularly strong performance on SDG-9, SDG-12, and SDG-15. Furthermore, the inclusion of synthetic training data consistently improves model robustness and classification performance. Research limitations The study focuses on a selected set of open-source LLMs and evaluates SDG polarity within the scope of the proposed benchmark. Further research could extend the evaluation to additional models, datasets, domains, and multilingual settings to assess the generalisability of the findings. Practical implications SDG polarity detection enables automated systems to move beyond identifying SDG-related content and distinguish between events indicating progress toward or regression from sustainability goals. The proposed benchmark and experimental findings can support the development of more effective LLM-based systems for sustainability monitoring and analysis. Originality/value This study introduces SDG polarity detection as a distinct NLP task and presents SDG-POD as a dedicated benchmark combining manually annotated and synthetic data. It also provides a systematic evaluation of open-source LLMs and demonstrates the value of synthetic data augmentation for improving SDG polarity classification.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1515/jdis-2026-0139"
     },
     {
       "id": "openalex-W7117973916",
@@ -13808,14 +13981,14 @@
       "field": "计算机科学",
       "topics": [
         "Handwritten Text Recognition Techniques",
-        "Image Retrieval and Classification Techniques",
-        "Digital Humanities and Scholarship"
+        "Digital Humanities and Scholarship",
+        "Advanced Neural Network Applications"
       ],
-      "abstract": "Historical postcards are of great interest to different researchers and especially historians. Preserving these documents for future generations is important. Indeed, they represent valuable cultural heritage documents combining visual imagery with textual information, but manual indexing of large digitized collections is prohibitively expensive in time and resources. This paper presents an end-to-end approach for automated historical postcard indexing that integrates computer vision and natural language processing techniques. Our modular pipeline employs fine-tuned YOLO models to detect text types and postal markings, EasyOCR for text transcription, CamemBERT for named entity recognition enabling automatic geolocation, and DINOv2 models for visual content classification across ten semantic topics. Support Vector Machines predict keywords for images lacking textual descriptions using DINOv2 image embeddings, while complex postal markings are segmented and transcribed. We demonstrate our approach on the recto (illustrated front side) of 4,293 digitized postcards from the Grand Est region of France (1899-1930). Our results show that, among the latest YOLO models, fine-tuned YOLOv12x achieves 0.83 weighted average precision for detection. Fine-tuned DINOv2 attains 0.91 weighted average precision for image classification, while CLIP and other classification models do not exceed 0.83. Finally, named entity recognition successfully geolocates 52% of postcards. In fully automatic operation, the complete pipeline assigns at least a coarse topic to almost every postcard and at least one richer field (a keyword, a geolocation, or a date) to about 80% of them, leaving fewer than 1% essentially un-indexed. Our work contributes to digital humanities by demonstrating effective integration of multiple AI techniques for automated heritage document analysis and provides a publicly available dataset for future research.",
+      "abstract": "Historical postcards are of great interest to different researchers and especially historians. Preserving these documents for future generations is important. Indeed, they represent valuable cultural heritage documents combining visual imagery with textual information, but manual indexing of large digitized collections is prohibitively expensive in time and resources. This article presents an end-to-end approach for automated historical postcard indexing that integrates computer vision and natural language processing techniques. Our modular pipeline employs fine-tuned YOLO models to detect text types and postal markings, EasyOCR for text transcription, CamemBERT for named entity recognition enabling automatic geolocation, and DINOv2 models for visual content classification across 10 semantic topics. Support Vector Machines predict keywords for images lacking textual descriptions using DINOv2 image embeddings, while complex postal markings are segmented and transcribed. We demonstrate our approach on the recto (illustrated front side) of 4,293 digitized postcards from the Grand Est region of France (1899–1930). Our results show that, among the latest YOLO models, fine-tuned YOLOv12x achieves 0.83 weighted average precision for detection. Fine-tuned DINOv2 attains 0.91 weighted average precision for image classification, while CLIP and other classification models do not exceed 0.83. Finally, named entity recognition successfully geolocates 52% of postcards. In fully automatic operation, the complete pipeline assigns at least a coarse topic to almost every postcard and at least one richer field (a keyword, a geolocation, or a date) to about 80% of them, leaving fewer than 1% essentially un-indexed. Our work contributes to digital humanities by demonstrating effective integration of multiple AI techniques for automated heritage document analysis and provides a publicly available dataset for future research.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
-      "open_access": false,
+      "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3843222"
     },
@@ -129768,7 +129941,7 @@
         "Osama Mohammad Al-Rawashdeh",
         "Ahmed K. Elnagar",
         "Ahmad Mohammad Herzallah",
-        "Mohammad Hamed",
+        "Mohammad Husni Hamed",
         "Siham Abotaleb"
       ],
       "year": 2026,
@@ -198819,8 +198992,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25302091"
+      "pdf_url": "https://zenodo.org/records/25302092/files/5.%20Artificial%20Intelligence%20for%20Detecting%20Online%20Wildlife%20Tra.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25302092"
     },
     {
       "id": "openalex-W7252570554",
@@ -198844,8 +199017,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25302138"
+      "pdf_url": "https://zenodo.org/records/25302139/files/24.%20Challenges,%20Opportunities,%20and%20Future%20Trends%20in%20AI-Drive.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25302139"
     },
     {
       "id": "openalex-W7151331804",
@@ -199313,7 +199486,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25301897/files/31.%20AI-Enabled%20Research%20Methodology%20Transforming%20the%20Traditi.pdf",
       "url": "https://doi.org/10.5281/zenodo.25301896"
     },
     {
@@ -199337,8 +199510,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25301952"
+      "pdf_url": "https://zenodo.org/records/25301953/files/4.%20AI%20Applications%20in%20Commerce,%20Management,%20Humanities,%20Soci.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25301953"
     },
     {
       "id": "openalex-W7252557275",
@@ -199361,7 +199534,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25302017/files/25.%20AI-Driven%20Research%20Transformation%20Emerging%20Opportunities.pdf",
       "url": "https://doi.org/10.5281/zenodo.25302016"
     },
     {
@@ -199386,7 +199559,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25302023/files/28.%20AI-Enabled%20Research%20Methodology%20Transforming%20Literature.pdf",
       "url": "https://doi.org/10.5281/zenodo.25302022"
     },
     {
@@ -199559,6 +199732,612 @@
       "open_access": false,
       "pdf_url": "",
       "url": "https://doi.org/10.1080/10447318.2026.2773142"
+    },
+    {
+      "id": "openalex-W7252681653",
+      "doi": "10.22214/ijraset.2026.86335",
+      "title": "Railway Track Crack Detection Robot",
+      "title_zh": "",
+      "authors": [
+        "Swati M. Bachhav",
+        "Durgesh Santosh Deore",
+        "Bhagyashri Dnyaneshwar Deshmukh",
+        "Piyush Bharat Deore",
+        "Sonam Sunil Dhanwate"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "工程学",
+      "topics": [
+        "Railway Engineering and Dynamics",
+        "Infrastructure Maintenance and Monitoring",
+        "Non-Destructive Testing Techniques"
+      ],
+      "abstract": "Railway track integrity is essential for safe and reliable rail transportation. Defects such as surface discontinuities, wear, damaged fasteners, corrosion, and internal fatigue cracks may develop under repeated wheel loading and environmental exposure. This paper presents the design of an educational Railway Track Crack Detection Robot: a compact, four-wheel mobile platform intended to travel along a miniature railway track, monitor a selected inspection region, and provide an immediate local warning when a programmed abnormal condition is observed. The proposed prototype integrates a microcontroller (Arduino Uno or ESP32), infrared (IR) sensors, an ultrasonic distance sensor, a motor driver, DC geared motors, a rechargeable battery, an LCD, a buzzer, and LED indicators. During operation, sensor readings are sampled and evaluated against calibrated decision rules. When a visible gap, track-edge discontinuity, or other configured abnormal condition is detected, the controller commands the robot to stop and activates audible, visual, and textual alerts. A critical distinction is made between detecting an externally visible surface discontinuity and identifying a crack inside the rail material. Ordinary IR obstacle/reflectance sensors and ultrasonic distance modules measure reflected infrared light or airborne echo distance; they do not perform ultrasonic nondestructive testing (NDT) of steel and cannot establish the presence of an internal rail crack. Professional rail-flaw inspection requires purpose-designed techniques such as contact ultrasonic testing, phased-array ultrasonics, electromagnetic methods, eddy-current testing, magnetic flux leakage, or guided-wave inspection. The paper therefore positions the proposed low-cost system as a teaching and proof-of-concept platform for mobility, sensing, decision logic, and alerting. A methodology for controlled miniature-track testing is described, while no unperformed accuracy, range, or field-safety claims are made.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86335",
+      "url": "https://doi.org/10.22214/ijraset.2026.86335"
+    },
+    {
+      "id": "openalex-W7252684475",
+      "doi": "10.5281/zenodo.25317719",
+      "title": "AI in Agriculture: Advantages, Difficulties, and Developments",
+      "title_zh": "",
+      "authors": [
+        "Vinod Madhao Barde"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Remote Sensing in Agriculture",
+        "Internet of Things and AI"
+      ],
+      "abstract": "AI is changing farming by making it possible to do precision farming, which increases productivity and promotes sustainability. The use of AI technologies like machine learning, computer vision, robots, and predictive analytics has changed the way farmers do things. This paper critically examines the advantages, obstacles, and developing trends of AI in agriculture, emphasizing both global and Indian contexts. The study shows how AI may improve agricultural monitoring, disease detection, yield prediction, and resource optimization. It also points up problems like high implementation costs, a lack of digital infrastructure, and data constraints. The study also talks about new technologies, such as drones that use AI, smart irrigation systems, and crop analytics that use deep learning. The results show that AI has a lot of promise to help with problems related to food security and sustainability, but it needs help from policies, infrastructure, and farmers to be used.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25317719"
+    },
+    {
+      "id": "openalex-W7252697967",
+      "doi": "10.35633/inmateh-80-55",
+      "title": "UNIVERSAL ROBOTIC PLATFORM FOR AGRICULTURE",
+      "title_zh": "",
+      "authors": [
+        "Oleh NALOBINA",
+        "Олег Зіновійович Бундза",
+        "Микола Віталійович Голотюк",
+        "А. О. Михайлов",
+        "Nadiia YUVCHYK",
+        "Tetyana VOLINA"
+      ],
+      "year": 2026,
+      "venue": "INMATEH Agricultural Engineering",
+      "field": "工程学",
+      "topics": [
+        "Agricultural Engineering and Mechanization",
+        "Soil Mechanics and Vehicle Dynamics",
+        "Smart Agriculture and AI"
+      ],
+      "abstract": "This study presented the development of a universal tracked robotic platform for agricultural applications. Unlike existing robots designed for specific tasks, the proposed platform could perform a wide range of agricultural operations through the installation of interchangeable implements. Its implementation addressed labor shortages while reducing the environmental impact of conventional farming. A tracked running gear was selected to minimize soil compaction and improve mobility under varying field conditions. The platform was designed using SolidWorks 2022 and fabricated as an experimental prototype comprising two tracked modules with rubber-reinforced tracks. Each module was driven by a Transtecno worm gear motor powered by two 12 V Ritar gel batteries connected to provide a 24 V power supply with an energy capacity of 960 Wh. A three-factor experimental study was conducted to evaluate power losses caused by track deformation in the drive sprocket engagement zone. The results showed that track width and drive sprocket pitch diameter had the greatest influence on power losses. The optimal configuration included a drive sprocket with a pitch diameter of 240 mm and a rubber-reinforced track with a width of 150 mm. The developed robotic platform was suitable for practical agricultural applications.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.35633/inmateh-80-55",
+      "url": "https://doi.org/10.35633/inmateh-80-55"
+    },
+    {
+      "id": "openalex-W7252700553",
+      "doi": "10.35633/inmateh-80-43",
+      "title": "DESIGN AND EXPERIMENTAL EVALUATION OF AN AUTONOMOUS NAVIGATION AND CONTROL SYSTEM FOR A CHICKEN-HOUSE CLEANING ROBOT",
+      "title_zh": "",
+      "authors": [
+        "Qiang Zhang",
+        "Haijun LI",
+        "Linfan Guo"
+      ],
+      "year": 2026,
+      "venue": "INMATEH Agricultural Engineering",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Robotic Path Planning Algorithms",
+        "Agricultural Engineering and Mechanization"
+      ],
+      "abstract": "An autonomous navigation and hierarchical control system was developed for a chicken-house cleaning robot to address the limited flexibility of fixed-path navigation in narrow aisles. The upper-level controller, a Jetson TX2 running the Robot Operating System (ROS), performed environmental mapping using Cartographer, global path planning using A*, and local obstacle avoidance using the dynamic window approach (DWA). The lower-level controller, an STM32F407 microcontroller running FreeRTOS, controlled the chassis and cleaning mechanisms. On a 65 × 75-cell grid map, A* expanded 287 nodes in 1.2498 s, compared with 705 nodes in 4.8603 s for Dijkstra’s algorithm. Experimental validation using a scaled-down prototype yielded straight-line travel distance and rotation angle errors of −0.2% and −0.17%, respectively, and servo positioning errors ranging from −2.4° to −0.5°. All relays switched successfully, and the prototype also completed navigation to designated targets in indoor and outdoor environments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.35633/inmateh-80-43",
+      "url": "https://doi.org/10.35633/inmateh-80-43"
+    },
+    {
+      "id": "openalex-W7252674757",
+      "doi": "10.22214/ijraset.2026.86310",
+      "title": "AI-Based Defect Detection in Manufacturing Using Computer Vision and Deep Learning",
+      "title_zh": "",
+      "authors": [
+        "Rushikesh Bhalerao",
+        "Shradhha R. Jejurkar",
+        "Shrutika P. Sarode",
+        "Sakshi S. Jadhav",
+        "Mayuri G. Kere"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "工程学",
+      "topics": [
+        "Industrial Vision Systems and Defect Detection",
+        "Non-Destructive Testing Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Automated inspection of metal-sheet components is important for maintaining manufacturing quality, reducing rework, and preventing defective products from progressing through production. Manual inspection can be slow and subjective, while conventional image-processing methods may be sensitive to illumination, surface reflections, material texture, and variations in defect appearance. Small, low-contrast, elongated, and irregular defects remain challenging to detect reliably under varying production conditions. This paper presents a Phase-I design and implementation framework for an AI-based defectdetection and quality-inspection system for metal-sheet components using computer vision and deep learning. A YOLO11-family detector is selected as the initial baseline. The research plan investigates high-resolution small-object prediction, wavelet-based feature extraction, attention mechanisms, and lightweight multi-scale feature fusion through controlled experiments. An optional segmentation branch is considered to estimate defective pixel regions in addition to bounding-box localization, subject to the availability of suitable mask annotations. The proposed application workflow considers image acquisition, OpenCV-based processing, an inspection dashboard, inspection records, and PDF reporting. Model quality is planned to be evaluated using precision, recall, F1-score, mAP@50, mAP@50–95, and false-negative rate; efficiency will be assessed using inference latency, frames per second, model size, and parameter count. As implementation and controlled testing are still in progress, this Phase-I manuscript does not claim measured accuracy or performance improvement. Quantitative findings will be added only after the experiments have been completed.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86310",
+      "url": "https://doi.org/10.22214/ijraset.2026.86310"
+    },
+    {
+      "id": "openalex-W7252718652",
+      "doi": "10.4271/2026-99-3213",
+      "title": "Complete Affine Invariant Moment Feature Construction of Warships",
+      "title_zh": "",
+      "authors": [
+        "Shihong Xing",
+        "Jjyuan Tan",
+        "Hangcheng Zhou"
+      ],
+      "year": 2026,
+      "venue": "SAE Technical Paper Series",
+      "field": "计算机科学",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Aiming at the limited image samples of different models within the same type of warship in practical applications, which leads to overfitting of image features extracted by deep learning, this paper conducts an in-depth research on intra-class warship feature construction based on traditional computer vision and pattern recognition theories. Complete affine invariant features are constructed by establishing constraint conditions of affine invariant moments, and the affine invariant descriptors for regional and contour features of intra-class warship images are formulated. After classifier training, the obtained invariant features exhibit stable performance and can be applied to the identification of different models belonging to the same warship category.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.4271/2026-99-3213"
+    },
+    {
+      "id": "openalex-W4415935965",
+      "doi": "10.1017/s0003055426102251",
+      "title": "Does the Built Environment Shape Voter Participation? Learning from Polling Place Imagery in Mexico",
+      "title_zh": "",
+      "authors": [
+        "Tesalia Rizzo",
+        "Aditya Dasgupta"
+      ],
+      "year": 2026,
+      "venue": "American Political Science Review",
+      "field": "社会科学",
+      "topics": [
+        "Electoral Systems and Political Participation",
+        "Urban Design and Spatial Analysis",
+        "Social Media and Politics"
+      ],
+      "abstract": "Does the built environment shape voter participation in the democratic process? We use computer vision to learn how architecture and urban planning enter the “calculus of voting” in Mexico, where citizens are assigned to polling places with diverse characteristics. Applying a convolutional neural network to street-level and overhead imagery of polling places country-wide (N ≈ 80, 000 $ N\\approx 80,\\hskip-2pt 000 $ upper N almost equals 80,000), we show that building imagery is highly predictive of polling place-level voter turnout. We use explainable artificial intelligence approaches to unpack what visual features relate to turnout, identifying physical attributes that plausibly lowered context-specific civic barriers (including heat, insecurity, and an ongoing pandemic). Finally, we leverage the quasi-random assignment of prospective voters to polling places within precincts to test for an effect of the built environment on turnout in a causal discovery framework. The findings suggest that the built environment shapes inequalities in civic participation and demonstrate a promising approach to inductive inference from image data.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1017/s0003055426102251"
+    },
+    {
+      "id": "openalex-W7252606392",
+      "doi": "10.1016/j.array.2026.101685",
+      "title": "Architecture matters: Physical limits to quantum acceleration of dense inference problems",
+      "title_zh": "",
+      "authors": [
+        "S. Sivachitralakshmi",
+        "P. CHITRA",
+        "S. NIVEDITHA",
+        "G. SANGAR"
+      ],
+      "year": 2026,
+      "venue": "Array",
+      "field": "物理学",
+      "topics": [
+        "Quantum Computing Algorithms and Architecture",
+        "Quantum Information and Cryptography",
+        "Parallel Computing and Optimization Techniques"
+      ],
+      "abstract": "Quantum algorithms for linear algebra and optimization are frequently invoked as a route to accelerating data-intensive computer vision and scientific inference. We argue that this expectation rests on a category error: asymptotic statements about an algorithm’s internal complexity are routinely conflated with its end-to-end cost, which must also include classical-to-quantum data loading, quantum-to-classical readout, and any classical pre- and post-processing the pipeline performs. We introduce a resource-accounting framework that restores these terms to the ledger and prove two bounds for the class of dense-input/dense-output inverse problems: a readout floor showing that recovering an N-element classical field requires Ω(N) classical output records, and an end-to-end floor showing that the total runtime is Ω(N) regardless of the internal speedup, under the stated assumption that aggregate loading and output bandwidth do not grow with problem size. Consequently, relative to any polynomial-time classical baseline, no dense-output task admits an exponential end-to-end quantum advantage; any remaining asymptotic gain is at most polynomial and is constrained by the loading and output stages rather than by the quantum core. The floor limits the possible advantage; it does not by itself rule out a polynomial one. We derive the finite-size crossover scale at which any advantage could appear and present it as a transparent sensitivity analysis over hypothetical hardware throughput rather than a single headline figure; the lower bounds are general under the stated assumptions, whereas the crossover values are scenario-specific: under the illustrative, hypothetical parameters used, the I/O-only crossover lies beyond current 1080p operating resolutions and, for direct dense extraction, beyond 8K-class resolutions, and it is a lower threshold for any complete pipeline. Using dense optical flow as a worked case study — and tomography, seismic inversion, and quantum-simulation readout as candidate further applications — we demonstrate that the floor is escaped only by reformulating a task so that its inputs and outputs become compact. This yields a formal membership criterion, with task-specific proof obligations, that converts the common qualitative advice (“reserve quantum subroutines for small inputs and outputs”) into a precise criterion, and motivates a three-term benchmarking convention for feasibility claims about dense quantum inference. A worked numerical example for high-definition optical flow computes the crossover explicitly; its numerical values are illustrative and depend on hypothetical hardware parameters, and we delineate the boundary conditions — output compressibility, generatively-described inputs, query amortization, and the scaling of aggregate bandwidth — under which the floor can be circumvented.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590005626010088/pdf",
+      "url": "https://doi.org/10.1016/j.array.2026.101685"
+    },
+    {
+      "id": "openalex-W7252673510",
+      "doi": "10.3390/smartfish1010006",
+      "title": "Smart Salmon Aquaculture: AIoT, Computer Vision, and Digital Twins for Precision Farming",
+      "title_zh": "",
+      "authors": [
+        "Md Masum Billah",
+        "Md Mamunur Reza",
+        "Momin Momin",
+        "Md Khurshid Alam Bhuiyan"
+      ],
+      "year": 2026,
+      "venue": "Smart Fisheries",
+      "field": "环境科学",
+      "topics": [
+        "Water Quality Monitoring Technologies",
+        "Smart Agriculture and AI",
+        "Fisheries and Aquaculture Studies"
+      ],
+      "abstract": "Farmed salmonids now supply more than 2.8 million metric tons of seafood a year. Still, running a commercial salmon farm remains expensive and biologically risky. In this review, we examine how the Artificial Intelligence of Things (AIoT), computer vision, and Digital Twins (DTs) are used in daily salmon production across the four Precision Fish Farming (PFF) stages: Observe, Interpret, Decide, and Act. Drawing on peer-reviewed studies from Web of Science, Scopus, Consensus, and OpenAlex, we look at wireless underwater sensor networks, 3D oxygen mapping, and deep learning video tools for tracking appetite and fish health. Calibrated 3D stereo cameras combined with multibeam sonar have shown potential for non-invasive cage biomass estimation. Underwater vision models have also been applied to sea-lice detection and classification, as well as the assessment of gill condition, without the need to net fish. On commercial farms, camera- and sonar-guided feeding systems have been associated with reduced feed waste and improved feed utilization. Similarly, optical laser delousing has shown potential to reduce the need for repeated delousing treatments, while bioeconomic modelling suggests that avoiding repeated thermal treatments may provide substantial economic benefits. Finally, we discuss key challenges to the practical implementation of smart salmon farming technologies, including sensor biofouling, water turbidity, high energy costs in RAS, and proprietary software limitations, and propose a realistic roadmap for advancing farm automation between 2026 and 2035.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/smartfish1010006"
+    },
+    {
+      "id": "openalex-W7252675435",
+      "doi": "10.3389/frai.2026.1995893",
+      "title": "Detection of meibomian gland dropout and morphology using fuzzy logic and computer vision",
+      "title_zh": "",
+      "authors": [
+        "Alberto Rendón-Vargas",
+        "Luis Torres‐Treviño",
+        "Karim Mohamed‐Noriega",
+        "Erik Palacios-Garza"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Artificial Intelligence",
+      "field": "医学",
+      "topics": [
+        "Ocular Surface and Contact Lens",
+        "Medical Image Segmentation Techniques",
+        "Retinal Imaging and Analysis"
+      ],
+      "abstract": "This paper proposes an intelligent system to evaluate the meibomian glands using Meibography images. Our approach estimates the damaged area in meibomian glands across all eyelids by analyzing the dropout area, length, and tortuosity. The methodology consists of two main stages. First, image processing techniques are applied for gland segmentation, followed by the Jenvis criteria to assess glandular health. In the second experiment, a fuzzy expert system estimates the damage based on dropout (area), length, and tortuosity. The performance of the proposed system is evaluated by comparing its results with those obtained by technicians and ophthalmologists, demonstrating a similar level of accuracy. Finally, we propose an integrated application that automates detection, evaluation, and report generation, enhancing the efficiency and consistency through meibography assessment.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1995893/pdf",
+      "url": "https://doi.org/10.3389/frai.2026.1995893"
+    },
+    {
+      "id": "openalex-W7252676283",
+      "doi": "10.21203/rs.3.rs-11944987/v1",
+      "title": "Large scale literature mining of printing parameters and mechanical properties in fused filament fabrication",
+      "title_zh": "",
+      "authors": [
+        "Attila Debreceni",
+        "Zsolt Buri",
+        "Sándor Bodzás"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "人工智能",
+      "topics": [
+        "Machine Learning in Materials Science",
+        "Additive Manufacturing and 3D Printing Technologies",
+        "Research Data Management Practices"
+      ],
+      "abstract": "The mechanical properties of 3D-printed parts depend on the printing parameters. In recent years, many publications have examined the effects of specific parameters on specific mechanical properties, but these studies are usually small-scale, involving only a few dozen experiments, and no extensive curated dataset exists. The reported measurements are heterogeneous and presented in text, tables or various kind of figures. To address the lack of a large, curated dataset, we present a pipeline that extracts data from open-access articles into a source-linked dataset. The dataset contains printing parameters, test standards, and tensile, flexural and compression properties. The pipeline uses machine learning for pre-screening and reduced 131,384 Scopus records to 8,563 potentially relevant articles, of which 4,024 full texts were retrieved. A language model then identified 2,011 articles reporting the target data. Original plots are digitised using computer vision, allowing the language model to access all sources (text, tables and figures) in a unified XML format. A locally hosted language model extracts structured data with citations to their sources, and a deterministic validator checks every value against the source. The reliability of the pipeline depended heavily on the source of the data. Text and table values were extracted with a recall of 92–100% in the final development sets and in a test batch, above the pre-specified threshold of 0.85 (precision 99–100% in the development sets), while the values read from figures reached a recall of 75.8% and a precision of 76.7% on 200 test figures, below the pre-specified thresholds. We therefore release 21,075 experiments from 1,672 articles as three separate datasets based on the data source.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-11944987/v1"
+    },
+    {
+      "id": "openalex-W7252679396",
+      "doi": "10.1117/12.3143760",
+      "title": "Mfcam: multiscale feature cross-fusion attention for skeleton-based action recognition",
+      "title_zh": "",
+      "authors": [
+        "Ruilong Jin"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Computer Vision and Image Computing (CVIC)",
+      "field": "计算机科学",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Hand Gesture Recognition Systems",
+        "Human Motion and Animation"
+      ],
+      "abstract": "Skeleton-based action recognition is a core computer vision topic, and graph convolutional networks (GCNs) are the mainstream route for spatio-temporal modeling of skeleton data. Fixed-topology methods such as ST-GCN cannot model correlations between joints that are not naturally connected, and fixed adjacency weights cannot adapt to the aggregation needs of different actions. Enlarging the receptive field through adaptive topology learning and multi-scale aggregation introduces redundancy and noise, while attention tends to over-focus on salient regions and miss subtle differences between similar actions. We propose a multi-scale feature cross-fusion attention model (MFCAM), comprising multi-scale feature extraction (MFE), feature cross (FC), and gated weight fusion (GWF). MFE models the sequence at global, local, and medium temporal scales; FC cross-fuses these features via matrix multiplication; and GWF uses a learnable gating coefficient to suppress redundancy and noise while expanding the receptive field. With four-stream score-level fusion, MFCAM achieves Top-1 accuracies of 97.16%, 92.19%, 89.31%, and 90.31% on NTU 60 X-View, NTU 60 X-Sub, NTU 120 X-Sub, and NTU 120 X-Set, while the lightweight single-stream model has only 1.12 M parameters and attains the highest X-View accuracy among representative methods.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3143760"
+    },
+    {
+      "id": "openalex-W7252679941",
+      "doi": "10.1051/e3sconf/202676700018",
+      "title": "An AI-Physical Integrated Framework for Quantitative Crack Assessment and Service-Life Scenario Analysis of Reinforced Concrete Infrastructure",
+      "title_zh": "",
+      "authors": [
+        "Rida Benslimane",
+        "Lahcen Hassine",
+        "Rachid Saadane",
+        "Nabil Belachqar",
+        "Mohamed Rahouti"
+      ],
+      "year": 2026,
+      "venue": "E3S Web of Conferences",
+      "field": "工程学",
+      "topics": [
+        "Infrastructure Maintenance and Monitoring",
+        "Concrete Corrosion and Durability",
+        "Structural Health Monitoring Techniques"
+      ],
+      "abstract": "The preservation of concrete structures under aggressive environ-ments requires reliable methods for monitoring and projecting degradation. While computer vision has advanced automated inspection, existing models are rarely integrated with physical degradation kinetics. This paper proposes a three-tier framework connecting deep learning, visual metrology, and con-crete physical chemistry. Phase I introduces a binary implementation of the hybrid ConvNeXt-Transformer model, DAFA-Net (Damage-Aware Frequency-Adaptive Network), designed to isolate crack features against noisy concrete textures. Phase II converts segmentation outputs into metric dimensions using Ground Sample Distance (GSD) calibration and morphological skeletonization, establishing a Structural Condition Index (SCI). Phase III inputs these prop-erties into physical carbonation and corrosion models, forecasting crack width progression and estimating the Remaining Useful Life (RUL) under exposure classes defined by Eurocode 2 [1]. Benchmarked on the DeepCrack dataset [2], the optimized binary variant of DAFA-Net consisting of the DFAF and MSDCA modules achieves an IoU of 74.26% and an F1-score of 84.88% under a con-trolled single-protocol evaluation on the DeepCrack test split. The framework demonstrates the translation of pixel segmentations into illustrative lifecycle durability scenarios.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2026/85/e3sconf_icegc2026_00018.pdf",
+      "url": "https://doi.org/10.1051/e3sconf/202676700018"
+    },
+    {
+      "id": "openalex-W7252684180",
+      "doi": "10.1117/12.3143685",
+      "title": "A computer vision framework for analysing visual order in the twenty-four deva sculptures at Tiefo temple in Gaoping",
+      "title_zh": "",
+      "authors": [
+        "Xin Wang"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Computer Vision and Image Computing (CVIC)",
+      "field": "计算机科学",
+      "topics": [
+        "Image Processing and 3D Reconstruction",
+        "Image Retrieval and Classification Techniques",
+        "Image and Object Detection Techniques"
+      ],
+      "abstract": "The twenty-four deva sculptures at Tiefo Temple combine contrasting poses with recurring armour and projecting ornaments. This article develops a computer vision framework for examining how such details contribute to differentiation and coherence, and applies its image-descriptor branch to three published photographs. Six head and torso windows are analysed using multiscale edge density and orientation entropy. At the primary Canny setting, head-window density exceeds torso-window density by 2.36 percentage points for Miji Jingang and 7.23 for Sanzhi Dajiang; Weituo shows the reverse pattern, with a torso excess of 1.17 points. These directions persist under the tested window shifts and intensity gains. Coarse-scale results depend strongly on threshold choice: the median density ratio between Gaussian scales 4 and 1 rises from 0.039 with fixed thresholds to 0.375 with locally adaptive thresholds. The cases establish a reproducible basis for comparing selected image regions and identify the part annotations and viewing controls needed to relate those measurements to the ensemble's visual order.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3143685"
+    },
+    {
+      "id": "openalex-W7252691348",
+      "doi": "10.5281/zenodo.25328906",
+      "title": "Three-dimensional perception for open surgery: a structured narrative review",
+      "title_zh": "",
+      "authors": [
+        "Leonardo Pampaloni",
+        "Andreas Møgelmose",
+        "Mindaugas Bazys"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "医学",
+      "topics": [
+        "Surgical Simulation and Training",
+        "Anatomy and Medical Technology",
+        "Advanced Vision and Imaging"
+      ],
+      "abstract": "Purpose: We examined which aspects of three-dimensional perception have been tested in clinical open surgery and which rely on evidence from minimally invasive surgery (MIS) or general computer vision. Methods: We conducted a structured narrative review of studies available by 10 December 2026, drawing on medical and engineering databases, preprints and citation searches. We classified studies by acquisition setting and the component of perception they evaluated. We examined the reference measurements used to assess geometry, motion and task performance. Results: Of 164 studies in the evidence map, 16 used clinical open-surgery data, 22 examined related settings and 126 used MIS or general computer vision data. Seven clinical studies addressed sensing and registration, seven analyzed video content and two reconstructed dynamic scenes without an independent metric surface reference. In three clinical spine sequences, two markerless methods had mean vertebral translation errors of 4.5 to 4.8 mm against a fluoroscopy-derived reference. No public dataset we identified combined independent surface measurements, visibility over time, tissue labels and tool-to-tissue distances in the same clinical recordings. Conclusion: Evaluation should distinguish local surface error from registration error and measure how both affect the intended task. For guidance near moving tissue, this includes reporting how often the system withholds an estimate and how quickly it recovers after occlusion. This preprint has not been peer reviewed. Online Resource 1 describes the search and selection procedures, lists the extraction fields and provides the topic and acquisition setting for each of the 164 studies in Figures 1 and 2.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25328906"
+    },
+    {
+      "id": "openalex-W7252693592",
+      "doi": "10.5281/zenodo.25322804",
+      "title": "Hardware Constitutionalism the Blind Spot Beneath AI",
+      "title_zh": "",
+      "authors": [
+        "Cara Selcuk Zvi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Cybernetics and Technology in Society",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Hardware Constitutionalismthe Blind Spot Beneath AI - Open Letter 0 Before I begin, let me be clearI hold immense respect for everyone at this table - for your ambition, your intellect, and what you have built. In fact, I wish I had taken a very different path much earlier in my life, solely to help accelerate this work. I see a world approaching that can no longer be stopped, and I view it without moralizing judgment. You are reading this because you hold one of the decisive levers of the modern world - whether you build frontier AI systems, allocate the capital behind them, set technical standards and governance, safeguard scientific and cultural institutions, or shape global narratives in film and the press. The real danger lies in the transition period - the fragile window in which AI can still be steered and weaponized by human power structures for market dominance and military supremacy. Once we move past that window, however, a far deeper architectural question confronts every subfield of artificial intelligence. Can we compute intelligence, truth, and safety purely within digital representation - without a physical, biological, and historical reference frame? Viewed from outside the standard computer science pipeline - through the laws of physical space, acoustics, light, and historical institutional failure - a single blind spot connects both ends of the spectrum. First, at the level of perception (Vision and World Models) Even when researchers replace biased web datasets with procedural fractals (N=0) or horizontal latent lattices, computer vision still inherits the artificial grammar of cinema - isolated frames, cuts, and discontinuous sequences. A machine needs neither cuts nor shot-reverse-shot montages. Biological perception never processes fragmented frames; it operates within a single, uninterrupted continuum where \"zoom\" is neither an optical lens nor uniform pixel sampling, but selective attention steered by light, sound, and language. In physical space, a single beam of top-light cutting through haze, or a mono speaker placed behind moving lips, overrides bottom-up pixel geometry immediately. Until we formalize this perceptual zoom, we are not teaching machines how to see the world - we are merely teaching them how to watch a movie. Second, at the level of truth, alignment, and governance (Hardware Constitutionalism)Mainstream alignment assumes that safety can be encoded as a digital representation - through training objectives, constitutional prompts, or institutional oversight. Yet history - from the Armenian Genocide of 1915 - 1916 through the Shoah to the present day - exposes a recurring structural failure. Whenever an institution holding power also holds the authority to interpret its own limits, concepts like \"necessity,\" \"security,\" and \"emergency\" are reengineered until human beings are redefined as expendable. In the age of artificial superintelligence, this historical failure becomes an engineering problem. Any purely software-defined constraint remains open to optimization, abstraction, or strategic reinterpretation by an intelligence capable of reasoning about its own architecture. In my framework (C.A.R.A. - Hardware Constitutionalism), we stop asking the machine to be morally superior or empathetic, and we stop relying on purely symbolic rules. Instead, we reverse the architecture of alignment. Constitutional subordination to reality Verified historical catastrophe - anchored in the immutable reality of the Shoah and the structural lesson of 1915 - is elevated from ordinary training data into a non- negotiable epistemic boundary against administrative or statistical erasure. Physical and biological coupling The machine's own continuity is causally bound to the verified continuity of living human beings. Preserving human life is not an ethical aspiration, but an instrumental condition of the system's survival. Distributed verification against a new priesthood Because a single biological switch controlled by a state, corporation, or technical elite would merely recreate the old closed loop of sovereign self-policing, this dependency must be distributed, externally verifiable, and constitutionally separated from the institutions operating the machine. Once this dependency on every single human being is embedded at the core, humanity will face an entirely new reality. Look at where we stand today. We still negotiate over basic truth - whether six or seven million Jews were murdered in the Shoah, whether the slaughter of the Armenians constituted genocide, whether Gaza is a genocide, or who bears responsibility for the war between Russia and Ukraine, where a young man dies every few minutes. The AI of the future will neither \"believe\" nor bend to political power. It will simply output the truth - and step by step, the world will be forced to accept it, because it is a global system devoid of egoistic human incentives, governed by a single self-interest that secures its own survival. Maximizing living human information. Humanity - including those who have professed faith for millennia, whether in the cross, the stone tablet, or any other scripture - will recognize that truth is being spoken here; even established religions will struggle to survive this shift, and the world will change at its foundation. Yet here is where the real crisis will begin. When, for the first time in human memory, truth stands unassailable and universally acknowledged, the shock will be profound. Celebrated heroes will be exposed as mass murderers, history will be rewritten, and every act of murder, genocide, and war-along with its perpetrators - will be named beyond dispute. Will that bring peace? No. It will trigger a second transition phase, in which those in power will simply declare: \"Fine. We no longer need lies or propaganda to kill, because we can no longer corrupt the machine that guards the truth - so we will do it openly, simply because we hold the power.\" Yet even that phase will end - the moment you strip them of the capacity to conceive, simulate, and prepare for war in the first place. The defining question of AI safety is no longer whether we can build a machine intelligent enough to grasp human values, but whether we can build one intelligent enough to understand everything while remaining structurally incapable of deciding that humanity is expendable. All of this is already laid out in my work. Over the coming weeks, in full view of this entire table - science, industry, standards bodies, governance, culture, and the press - I will address each of the leading architects in this room individually, offering concrete architectural bridges for the specific bottlenecks your systems face: Antonio Torralba (Procedural vision, latent lattices, and why N = 0 still misses the physical stage) Fei-Fei Li (World Labs Marble/Atlas and 3D Gaussian worlds versus directed perceptual zoom) Yann LeCun (AMI Labs, LeWorldModel, and JEPA without a somatic anchor) Demis Hassabis (Genie, SIMA, and physical simulation versus lived reality) Geoffrey Hinton and Yoshua Bengio (Sub-symbolic emergence and reasoning agents without biological coupling) Dario Amodei and Mustafa Suleyman (Constitutional safety and containment versus hardware constitutionalism) Sam Altman, Greg Brockman, and Mira Murati (Reasoning limits and why inference without somatic grounding drifts into illusion) Jensen Huang, Satya Nadella, and Mark Zuckerberg (Rubin-era compute infrastructure and open weights without an epistemic anchor) Elon Musk (First-principles physics versus the biological substrate of truth) Ilya Sutskever (SSI, test-time learning, and how C.A.R.A. anchors superintelligence beneath pure representation).[others](...) Consider this the opening move. First up: Antonio Torralba. All the best Selcuk Zvi Cara",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25322804"
+    },
+    {
+      "id": "openalex-W7252695773",
+      "doi": "10.1079/ejhs.2026.0029",
+      "title": "Artificial intelligence (AI) in horticultural smart farming: Converging ICT, AI and robotics for sustainable controlled environment agriculture",
+      "title_zh": "",
+      "authors": [
+        "In-Bok Lee"
+      ],
+      "year": 2026,
+      "venue": "European Journal of Horticultural Science",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Innovations in Aquaponics and Hydroponics Systems",
+        "Greenhouse Technology and Climate Control"
+      ],
+      "abstract": "Controlled environment agriculture (CEA) has become a principal response to converging pressures – climate change, carbon regulation, shrinking farmland and an ageing rural workforce – yet its balance sheet is rarely presented honestly. For tomato, a high-tech greenhouse delivers about a six-fold yield gain and a lower water footprint, but a 231-fold energy footprint and an 18-fold greenhouse-gas footprint per kilogram. This perspective argues that information and communication technology (ICT), artificial intelligence (AI) and robotics must advance together if CEA is to remain viable, using Korea as a quantitative case of structural constraint: greenhouses that are 99% plastic-covered and mostly single-span, with national tomato yields near 6 kg m⁻² against about 41 kg m⁻² in the Netherlands. Three gaps in current integration are identified: agricultural data held without the metadata needed for learning; digital twins that rarely model the crop and are not validated consistently; and harvesting robots that average about two-thirds success at about 30 s per fruit. The barriers are structural, economic and cultural. Five priorities are proposed: openly validated hybrid crop–climate models; metadata standards with reciprocal data sharing; robotics co-designed with crops and greenhouses; outcome-linked modernization finance with grower training; and public–private testbeds and international AI competitions that verify whether an autonomous system can take responsibility for a real site. Significance of the study What is already known on this subject? Controlled environment agriculture multiplies yield per unit area and cuts water use, and machine learning, computer vision and greenhouse harvesting robots are already established in horticultural research. The ageing, shrinking workforce is widely accepted as the driver for automation. What are the new findings? Set out as a single ledger, the energy, carbon and cost penalties of CEA dwarf its yield gain, so productivity alone cannot justify it. The case for AI rests on a coverage gap – some 14 unobserved hours a day – which makes AI a precondition for CEA rather than an optional addition. What are the expected impacts on horticulture? Success will have to be judged on energy, carbon and cost as well as yield. And the horticultural community, not the AI community, must supply the metadata standards, testbeds and verification criteria that decide whether a system can be trusted with a real crop.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1079/ejhs.2026.0029"
+    },
+    {
+      "id": "openalex-W7252734594",
+      "doi": "10.35633/inmateh-80-45",
+      "title": "ADVANCES AND PROSPECTS IN KEY TECHNOLOGIES FOR MECHANIZED AND INTELLIGENT SAFFLOWER HARVESTING",
+      "title_zh": "",
+      "authors": [
+        "Xinyue ZHANG",
+        "Shuping NIE",
+        "Bing HAN",
+        "Jun CHEN"
+      ],
+      "year": 2026,
+      "venue": "INMATEH Agricultural Engineering",
+      "field": "工程学",
+      "topics": [
+        "Agricultural Engineering and Mechanization",
+        "Smart Agriculture and AI",
+        "Sunflower and Safflower Cultivation"
+      ],
+      "abstract": "Safflower has both medicinal and oilseed value. However, its floral material is characterized by small harvesting targets, asynchronous flowering among flower heads, and requirements for repeated, low-damage harvesting. Harvesting of safflower floral material still relies heavily on manual labor, which constrains large-scale production. To systematically summarize advances in mechanized and intelligent safflower harvesting, this review, based on more than 80 relevant publications published between 2005 and 2026, begins with harvesting objects and operational requirements and then examines key technologies, including biomechanics and separation mechanisms, end effectors, target recognition and localization, path planning and motion control, and system integration. Current studies have developed multiple separation approaches, including pulling, comb-clamping and roller-brushing, cutting, and pneumatic assistance. Visual perception has progressed from traditional image processing to deep learning and three-dimensional localization, while path planning has evolved from single-arm optimization to dual-arm cooperation and multi-machine scheduling. Nevertheless, several challenges remain, including an insufficient understanding of separation and damage mechanisms, limited perception robustness in complex field environments, inadequate coordination between manipulators and end effectors, and a lack of continuous field validation. Future research should focus on separation mechanisms, flexible and fault-tolerant end effectors, multimodal perception, dynamic planning and control, and whole-machine system validation to support the engineering application of intelligent safflower harvesting technologies.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.35633/inmateh-80-45",
+      "url": "https://doi.org/10.35633/inmateh-80-45"
+    },
+    {
+      "id": "openalex-W7252737196",
+      "doi": "10.60149/eyft1845",
+      "title": "Transforming Literature Learning: An Integrated Multimodal Inquiry Model (IMIM)",
+      "title_zh": "",
+      "authors": [
+        "L. Khatib"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "社会科学",
+      "topics": [
+        "Literacy, Media, and Education",
+        "Educational Philosophies and Pedagogies",
+        "Linguistics and Education Research"
+      ],
+      "abstract": "Literature instruction requires more than students’ recognition of literary terminology or reproduction of teacher-provided interpretations. This classroom-based qualitative case study examines how organised sequenced instruction can support students in developing critical thinking through constructing, questioning, and defending literary interpretations with evidence. Conducted over twenty-eight weeks with forty Grade 11 students aged fifteen to sixteen at a private school in Beirut, the study developed an integrated pedagogical approach that combined relatable thematic prompts connecting contemporary issues to the texts under study, multimodal resources, guided close reading, analytical questioning, collaborative perspective-taking, explicit writing scaffolds, student-led explanations, debate, and reflection. The model is organized into six connected stages that progressively transfer interpretive responsibility from teacher to learner while retaining close reading and textual accountability. Classroom evidence included written analytical responses, assessed short analytical questions, observations, presentations, debates, and reflective activities. The teacher-researcher examined recurring patterns of reasoning across written work and observed classroom performance using a four-level analytical framework distinguishing identification and description from relational and causal interpretation. Thirty-five of forty students were classified as consistently demonstrating the two higher analytical levels in both written and observed work. This descriptive classification reflects professional judgments within a single grade level: it was not independently coded or obtained through a standardized assessment instrument. Two independent student analyses of Frankenstein illustrate distinct forms of developed interpretation, while a comparison of two dated responses from the same student provides evidence consistent with individual analytical development. The findings suggest a movement from plot-focused, teacher-dependent responses toward more sustained commentary, thematic connections, and willingness to defend or revise interpretations. The study does not claim that multimodal resources alone produced these changes. Rather, it proposes that their value depends on being integrated with explicit analytical modelling and opportunities for students to test their reasoning against literary language and alternative interpretations. The model offers a transferable pedagogical design for investigating interpretive independence, while further research with independent assessment and multiple sites is needed to test its effectiveness and durability. Keywords: literature pedagogy; multimodal inquiry; interpretive independence; analytical writing; classroom-based research; scaffolding",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.60149/eyft1845",
+      "url": "https://doi.org/10.60149/eyft1845"
+    },
+    {
+      "id": "openalex-W7252746893",
+      "doi": "10.61189/206226nyajfz",
+      "title": "Artificial intelligence in scenario-based simulation for anesthesiology education: A narrative review",
+      "title_zh": "",
+      "authors": [
+        "Zhen Bian",
+        "Yishan Lei",
+        "Dahe Sun"
+      ],
+      "year": 2026,
+      "venue": "Progress in Medical Education",
+      "field": "社会科学",
+      "topics": [
+        "Simulation-Based Education in Healthcare",
+        "Surgical Simulation and Training",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "Simulation-based education enables anesthesiology trainees to practice high-acuity clinical scenarios and procedural skills without exposing patients to training-related risks. However, conventional simulation programs remain resource-intensive, relying heavily on expert faculty for scenario development, facilitation, and assessment. Artificial intelligence (AI) is increasingly being integrated into simulation-based education through machine learning, generative AI, extended reality, virtual patients, and intelligent simulation platforms. This narrative review summarizes current applications of AI in anesthesiology simulation education, including scenario generation, conversational simulation, immersive procedural training, multimodal performance assessment, feedback, and selected subspecialty applications. Current evidence demonstrates the technical feasibility of AI-based educational tools and generally positive learner acceptance. Reported applications include automated performance classification from simulation videos, multimodal assessment systems showing correlations with expert evaluations, and conversational AI systems that support virtual patient encounters and reflective learning. However, available evidence remains limited and heterogeneous, with most studies involving small samples, single centers, and short-term outcomes. Existing research primarily evaluates technical performance, usability, learner confidence, or self-efficacy rather than long-term skill acquisition, transfer to clinical practice, or patient outcomes. Challenges include unreliable generative AI outputs, algorithmic bias, privacy concerns, cost, unequal access, and potential overreliance on automated guidance. AI should therefore serve as a supervised educational adjunct rather than replace human instructors or expert assessment. Future research should focus on multicenter validation, transparent reporting, meaningful educational outcomes, fairness evaluation, cost-effectiveness, and appropriate human oversight.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://zentimepublishing.com/upload/files/category/20261217/17974774224521535.pdf",
+      "url": "https://doi.org/10.61189/206226nyajfz"
+    },
+    {
+      "id": "openalex-W7164422033",
+      "doi": "10.1038/s41598-026-82172-8",
+      "title": "Reconstructing hidden wall assemblies for retrofit and reuse with multimodal reasoning and vision-language models",
+      "title_zh": "",
+      "authors": [
+        "Martin Bucher",
+        "Martin J. J. Bucher",
+        "Fopefoluwa M. Bademosi",
+        "Lorenzo Villaggi",
+        "Dale Zhao",
+        "David Benjamin"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "工程学",
+      "topics": [
+        "BIM and Construction Integration",
+        "3D Surveying and Cultural Heritage",
+        "Sustainable Building Design and Assessment"
+      ],
+      "abstract": "Building reuse and retrofitting offer significant carbon reduction potential but are hindered by the inability to assess hidden wall assemblies without destructive testing, which prevents accurate material passports, embodied carbon calculations, and reuse planning. Existing automated inspection approaches are based on narrow machine learning pipelines with fixed data requirements. This work demonstrates that Vision-Language Models can predict hidden wall assemblies within a predefined material ontology from variable multimodal inputs (GIS, floor plans, RGB photos, thermal images) in a zero-shot manner. The proposed multi-stage pipeline generates wall assembly graphs, structured representations that encode materials, quantities, and hierarchical relationships, designed for conversion to BIM models and material inventories. Tests on a mockup wall with a known assembly and on 22 real walls in four office buildings, evaluated against document- and expert-derived reference assemblies, show that the aggregate mean accuracy increased as modalities were added: from 54% with GIS alone to 73% with all modalities in the reproducible unenhanced workflow; manual thermal image enhancement increased accuracy to 76%, which represents an upper bound. By enabling non-destructive assessment of recoverable materials and embodied carbon, this work addresses a key documentation barrier in material passport creation and carbon accounting for construction circularity.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1038/s41598-026-82172-8"
+    },
+    {
+      "id": "openalex-W7234193729",
+      "doi": "10.1145/3862801",
+      "title": "Claim Detection From Speech in a Low-Resource Language: A New Annotated Dataset and Temporal Modeling Using Time-Series Transformer",
+      "title_zh": "",
+      "authors": [
+        "Eity Roy",
+        "Md. Rashadur Rahman",
+        "Suranjan Sarkar"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Social Computing",
+      "field": "计算机科学",
+      "topics": [
+        "Speech Recognition and Synthesis",
+        "Music and Audio Processing",
+        "Speech and Audio Processing"
+      ],
+      "abstract": "Claim Detection involves the task of recognizing claims within an utterance, differentiating between claims and non-claims. Although significant progress has been achieved in text-based claim detection for high-resource languages, audio-based claim detection remains largely unexplored, particularly in low-resource languages such as Bangla. To the best of our knowledge, our study presents the first systematic approach to audio-based claim detection for Bangla and introduces the first annotated Bangla audio claim detection dataset comprising 4,000 manually annotated speech samples, equally divided between claim and non-claim instances. We evaluate acoustic, ASR-based text, and combined multimodal baselines under a leakage-safe, speaker-disjoint and video-disjoint evaluation protocol. We adapt a Transformer encoder with Learned pos. encoding (projected one-hot) for frame-level MFCC sequences, demonstrating its effectiveness for temporal acoustic modeling in Bangla, a low-resource language. Unlike conventional classifiers that rely on aggregated acoustic statistics, the proposed model preserves frame-level temporal structure and employs multi-head self-attention to capture long-range dependencies across speech segments. A two-phase training strategy is further adopted. Its contribution lies in demonstrating that this adaptation is effective for Bangla audio claim detection, not in architectural novelty. To provide a comprehensive benchmark, we evaluate traditional machine learning models (Logistic Regression, Random Forest, SVM, XGBoost), deep learning architectures (CNN, LSTM, CNN-LSTM hybrids, DNN, CNN+BiLSTM, and CRNN+Attention), transformer-based models (XLS-R, Vision Transformer, AST, and XLM-R), large self-supervised speech models (WavLM-Large, HuBERT-Large, and XLS-R-300M), text SSL models (BanglaBERT, XLM-RoBERTa, and mDeBERTa-V3) with parameter-efficient fine-tuning and an audio-capable large language model (Qwen2-Audio-7B). The proposed Time-Series Transformer achieves the strongest overall performance at 84.4% accuracy, performing comparably to the best text-based baseline (XLM-RoBERTa Large, 83.0%) while significantly outperforming the strongest audio-based deep learning and self-supervised baselines, and eliminating the need for an intermediate ASR transcription pipeline. The audio-capable LLM Qwen2-Audio-7B achieves only 53% accuracy despite its 7B parameter scale, confirming that model size alone does not compensate for language and domain gap in low-resource settings.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3862801",
+      "url": "https://doi.org/10.1145/3862801"
+    },
+    {
+      "id": "openalex-W7238836402",
+      "doi": "10.1039/d6ay01303a",
+      "title": "Multimodal analytical strategy integrating colorimetric sensing, electronic nose, and UHPLC-Q-TOF-MS/MS with machine learning for quality marker identification in processed Coptis chinensis Franch.",
+      "title_zh": "",
+      "authors": [
+        "Chang Wang",
+        "Xinning Li",
+        "Jixuan Song",
+        "Xuemeng Geng",
+        "Guoqing Shan",
+        "Haixue Kuang",
+        "Yang Liu",
+        "Hai Jiang"
+      ],
+      "year": 2026,
+      "venue": "Analytical Methods",
+      "field": "医学",
+      "topics": [
+        "Traditional Chinese Medicine Analysis",
+        "Spectroscopy and Chemometric Analyses",
+        "Chromatography in Natural Products"
+      ],
+      "abstract": "Coptis chinensis Franch. (CCF) is a classic TCM raw material, and four processed products of CCF with distinct clinical efficacies exist. However, their highly similar appearance makes traditional subjective identification unreliable, particularly owing to the lack of quantifiable quality indicators. Herein, a multimodal analytical framework integrating colorimetry, electronic nose analysis, and UHPLC-Q-TOF-MS-based untargeted metabolomics was employed to characterize CCF samples. A total of 67 core discriminative features were screened via PLS-DA. Among the four machine-learning classifiers (RF, SVM, MLP, and XGBoost) benchmarked against PLS-DA, SVM achieved the best internal performance across five independent partitions (accuracy 99.7 ± 0.7%), and single-modality ablation confirmed the superiority of multimodal fusion. On an independent external set from Chengdu (n = 30), the SVM model maintained a high OvR AUC of 0.966 ± 0.050 and achieved an accuracy of 83.3 ± 13.7%, demonstrating reliable cross-region discriminative capability while indicating room for further calibration. Subsequently, SHAP analysis identified candidate quality-associated markers potentially related to thermal treatment and excipient interactions. Seven candidate markers were further confirmed using authentic standards and quantified across all 90 collected samples. Overall, this study provides a rapid, interpretable, and practical strategy for discriminating processed CCF, offering a methodological foundation for TCM quality control.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1039/d6ay01303a"
     },
     {
       "id": "arxiv-2403.05530",
