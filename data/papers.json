@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T01:21:52.388100+00:00",
+    "updated_at": "2026-12-20T01:02:44.509116+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7732
+    "count": 7757
   },
   "papers": [
     {
@@ -7241,6 +7241,30 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1515/jdis-2026-0139"
+    },
+    {
+      "id": "openalex-W7203764381",
+      "doi": "10.33425/3069-8316.1009",
+      "title": "Artificial Intelligence (AI) and Human Communication: From Machine-Mediated Human Communication to Human and Machine Communication",
+      "title_zh": "",
+      "authors": [
+        "Abdul Qahar Sarwari"
+      ],
+      "year": 2026,
+      "venue": "Journal of Advances in Artificial Intelligence and Machine Learning",
+      "field": "社会科学",
+      "topics": [
+        "AI in Service Interactions",
+        "Artificial Intelligence Applications",
+        "Social Robot Interaction and HRI"
+      ],
+      "abstract": "This systematic review assessed the ever-changing role of artificial intelligence and intelligent machines in human communication in the current globalized world. The findings reported in the current manuscript are from a systematic review of 17 papers published from 2002 to 2023. An online search using Web of Science (WoS) and SCOPUS databases was done to record the related works. A total of 58 works were recorded through an online search, and of all 58 items 17 works published from 2002 to 2023 in 15 different journals were selected and thoroughly reviewed. The reviewed works' results support the ever-growing and inevitable role of AI and intelligent machines in human communication. Based on the results, the influence of AI and intelligent machines on human communication is a modern opportunity. The results indicate that based on its fast growth, an intelligent machine powered by AI can conduct intra-machine communication and act as an autonomous communicator in active human interactions. Based on the results, people must adequately update their technical skills to deal with ever-growing communication technologies.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.33425/3069-8316.1009",
+      "url": "https://doi.org/10.33425/3069-8316.1009"
     },
     {
       "id": "openalex-W7117973916",
@@ -107885,7 +107909,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3856983",
       "url": "https://doi.org/10.1145/3856983"
     },
     {
@@ -173147,30 +173171,6 @@
       "url": "https://doi.org/10.64187/tme.2026.v1.i1.001"
     },
     {
-      "id": "openalex-W7203764381",
-      "doi": "10.33425/3069-8316.1009",
-      "title": "Artificial Intelligence (AI) and Human Communication: From Machine-Mediated Human Communication to Human and Machine Communication",
-      "title_zh": "",
-      "authors": [
-        "Abdul Qahar Sarwari"
-      ],
-      "year": 2026,
-      "venue": "Journal of Advances in Artificial Intelligence and Machine Learning",
-      "field": "社会科学",
-      "topics": [
-        "AI in Service Interactions",
-        "Artificial Intelligence Applications",
-        "Social Robot Interaction and HRI"
-      ],
-      "abstract": "This systematic review assessed the ever-changing role of artificial intelligence and intelligent machines in human communication in the current globalized world. The findings reported in the current manuscript are from a systematic review of 17 papers published from 2002 to 2023. An online search using Web of Science (WoS) and SCOPUS databases was done to record the related works. A total of 58 works were recorded through an online search, and of all 58 items 17 works published from 2002 to 2023 in 15 different journals were selected and thoroughly reviewed. The reviewed works' results support the ever-growing and inevitable role of AI and intelligent machines in human communication. Based on the results, the influence of AI and intelligent machines on human communication is a modern opportunity. The results indicate that based on its fast growth, an intelligent machine powered by AI can conduct intra-machine communication and act as an autonomous communicator in active human interactions. Based on the results, people must adequately update their technical skills to deal with ever-growing communication technologies.",
-      "abstract_zh": "",
-      "citations": 0,
-      "popularity": 18,
-      "open_access": true,
-      "pdf_url": "https://doi.org/10.33425/3069-8316.1009",
-      "url": "https://doi.org/10.33425/3069-8316.1009"
-    },
-    {
       "id": "openalex-W7204087470",
       "doi": "10.22266/ijies2026.1231.42",
       "title": "Areca-CEDNet: Arecanut Plant Disease Classification Using Convolutional Encoder–decoder Network",
@@ -199782,7 +199782,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25317720/files/031201.pdf",
       "url": "https://doi.org/10.5281/zenodo.25317719"
     },
     {
@@ -200338,6 +200338,680 @@
       "open_access": false,
       "pdf_url": "",
       "url": "https://doi.org/10.1039/d6ay01303a"
+    },
+    {
+      "id": "openalex-W7216207586",
+      "doi": "10.61440/jjmm.2026.v2.55",
+      "title": "Generative AI and Administrative Automation in Healthcare Evaluating Productivity Cost Savings and Financial Risk",
+      "title_zh": "",
+      "authors": [
+        "Nathaniel Sackey"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Impact of AI and Big Data on Business and Society",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Generative artificial intelligence is finding its way into healthcare administration to write letters, summarize documents, aid with coding, write prior-authorization documentation, aid follow-up forms on claims, clarify bills, and lessen documentation load. The financial argument is appealing since administrative tasks demand a lot of labor and bring about a slower payment process, payments being denied, re doing work and dissatisfaction among workers. However, the savings in time may not necessarily translate into cash savings, and faulty output or nonconformance can lead to revenue leakage, repayment risk, privacy breaches, operational crashes, and patient harm. This literature review builds up a systematic model to assess productivity, cost reductions, and monetary risk within healthcare organizations in the United States. It differentiates between the completion of technical tasks and the achieved operational value; illustrates the appropriate use cases by volume, and text intensity, rule stability, error detectability, financial impact, and proximity to clinical processes; and proposes a total-cost-of-ownership model that adds up licensing, integration, supervision, rework, security, governance, and added-value-of-residual-loss. A clear picture of analysis of scenarios shows the impact of labor redeployment and adopting and model error and denial avoidance and integration cost on a project resulting into positive net value. The discussion concludes that generative AI can be most justified as an administrative copilot to a supervised AI, rather than and an autonomous financial decision-maker. Hospitals ought to start with low volume, limited scope and reversible, high-volume tasks; claims, coding, coverage and patient facing records must be human verified; there should be subgroup and payer specific error; post deployment benefits and losses have to be monitored. Four analytical figures and four tables put in place a publication-quality structure in the hands of hospital leaders, finance departments, informatics and compliance departments, and researchers.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.61440/jjmm.2026.v2.55",
+      "url": "https://doi.org/10.61440/jjmm.2026.v2.55"
+    },
+    {
+      "id": "openalex-W7252834793",
+      "doi": "10.22214/ijraset.2026.86284",
+      "title": "Dry and Wet Floor Cleaning Robot Using STM32",
+      "title_zh": "",
+      "authors": [
+        "Prashant Sudhakar Bibave",
+        "Porje Shruti",
+        "Udawant Omkar",
+        "Sanap Tanuja",
+        "Ritesh Darade"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "机器人学",
+      "topics": [
+        "Robotics and Automated Systems",
+        "Control and Dynamics of Mobile Robots",
+        "Arduino and IoT Applications"
+      ],
+      "abstract": "Automated floor cleaning using embedded robotic systems is widely studied, but many existing solutions focus on either dry vacuum cleaning or wet mopping, and few describe an integrated system combining both cleaning methods with an STM32-based controller and obstacle detection. This paper presents the proposed design of a floorcleaning robot in which an STM32 microcontroller controls robot movement, dry-cleaning and wet-mopping mechanisms, and obstacle-detection sensors. The system integrates a motor driver, DC geared motors, a brush-based or suction-based dry-cleaning unit, and a controlled water-delivery mechanism for wet cleaning. The paper specifies the proposed hardware and software architecture, the control workflow, and an experimental methodology covering cleaning efficiency, floor-area coverage, obstacle-avoidance performance, water consumption and battery operating time. No measured results are reported at this stage: component part numbers, electrical ratings, control protocols and test outcomes that have not yet been finalized are marked “To be specified,” and expected behaviour is presented only as qualitative hypotheses to be verified experimentally",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86284",
+      "url": "https://doi.org/10.22214/ijraset.2026.86284"
+    },
+    {
+      "id": "openalex-W7252858944",
+      "doi": "10.6026/973206300229509",
+      "title": "Radiographic considerations in dental implant planning: The role of cone-beam computed tomography",
+      "title_zh": "",
+      "authors": [
+        "J.R Amith Kumar Singh"
+      ],
+      "year": 2026,
+      "venue": "Bioinformation",
+      "field": "Dentistry",
+      "topics": [
+        "Dental Radiography and Imaging",
+        "Dental Implant Techniques and Outcomes",
+        "Endodontics and Root Canal Treatments"
+      ],
+      "abstract": "Cone-beam computed tomography (CBCT) provides three-dimensional assessment of alveolar bone height, width and morphology and of anatomical structures including the mandibular canal, mental foramen, maxillary sinus, incisive canal, nasal floor and lingual undercuts, for preoperative dental implant planning. Integration of CBCT datasets with digital impressions and computer-aided design and manufacturing technologies enables virtual implant simulation and surgical guide fabrication. Computer-assisted implant placement shows mean deviations of approximately 1.1 mm at the entry point, 1.4 mm at the apex and 3.5 degrees of angulation, while image artefacts, radiation exposure and grayscale variability remain limitations. Conflicting findings on the effect of voxel size, with no effect reported on linear measurement accuracy versus significant volumetric underestimation at coarser voxels, and research gaps, including grayscale-to-Hounsfield unit calibration, long-term outcome data for dynamic and robot-assisted guidance and standardized implant-specific reporting, are discussed. Thus, appropriate case selection, adherence to professional guidelines and systematic interpretation are essential for maximizing diagnostic benefit with safety and predictability of implant treatment.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6026/973206300229509"
+    },
+    {
+      "id": "openalex-W7252907324",
+      "doi": "10.22306/atec.v12i4.368",
+      "title": "CAD-based design of manipulation tools for the WLKATA Mirobot educational robot intended for additive manufacturing",
+      "title_zh": "",
+      "authors": [
+        "Jakub Kovalčík"
+      ],
+      "year": 2026,
+      "venue": "Acta Tecnología",
+      "field": "工程学",
+      "topics": [
+        "Robotic Mechanisms and Dynamics",
+        "Educational Robotics and Engineering",
+        "Additive Manufacturing and 3D Printing Technologies"
+      ],
+      "abstract": "This study presents the development of customized CAD-based manipulation tools and supporting structures for the WLKATA Mirobot educational robotic platform. The objective is to extend the task-specific functionality of the robotic system through the design of components intended for additive manufacturing. The proposed methodological framework integrates mechanical design, CAD modelling, manufacturing preparation, mechanical integration and subsequent experimental validation. Three complementary design solutions were developed: a special-shaped gripper for shape-adapted grasping, a fork-type manipulation tool for lifting and transferring objects from below and supporting structures for mechanical integration and tooling adaptation. The proposed manufacturing process is based on polylactic acid (PLA), UltiMaker Cura slicing software and an UltiMaker S7 3D printer. A comparative design assessment identifies the anticipated functional benefits, geometric requirements and operational limitations of the individual solutions. The specific contribution of the study lies in combining different manipulation principles and auxiliary structural components within a unified design framework adapted to a compact educational robotic platform. The proposed solutions provide a basis for subsequent prototyping and laboratory applications in industrial logistics and educational robotics. The current research is limited to CAD-based design and manufacturing preparation. Physical fabrication and quantitative experimental validation are planned to assess manipulation success rates, cycle time, structural stability and positioning repeatability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22306/atec.v12i4.368",
+      "url": "https://doi.org/10.22306/atec.v12i4.368"
+    },
+    {
+      "id": "openalex-W7252901708",
+      "doi": "10.22214/ijraset.2026.86285",
+      "title": "Comparative Performance Study of CNNs for Hibiscus Leaf Diseases Detection",
+      "title_zh": "",
+      "authors": [
+        "Jeetumoni Barman",
+        "Nayana Das",
+        "Diganta Barman"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "In Ayurveda, plant leaves are important for medicine. Selecting healthy leaves is necessary to obtain required therapeutic value in preparing medicines. So, it is important to identify and distinguish healthy leaves from the diseased one. With the advancement in computer vision, CNN hold a prominent position in deep learning for feature extraction and image classification. This paper presents a comparative study of three Convolutional Neural Network (CNN) architectures for detecting leaf diseases of Hibiscus Rosa sinensis. In our study, we have done a comparative analysis of to deep learning models namely DenseNet121 and ResNet50 to find out which deep learning model classifier outperform the other in identifying the diseases leaves of Hibiscus Rosa-Sinensis plant. The CNN models are evaluated using accuracy, precision, recall, F1-score, and ROCAUC and thus the derived result suggest that that DenseNet121 achieves the highest degree of accuracy in comparison to ResNet50.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86285",
+      "url": "https://doi.org/10.22214/ijraset.2026.86285"
+    },
+    {
+      "id": "openalex-W7223915466",
+      "doi": "10.1186/s12894-026-02531-5",
+      "title": "Development of a computer vision system for stone segmentation during CVAC 2.0 in-scope aspiration ureteroscopy",
+      "title_zh": "",
+      "authors": [
+        "Kavita Gupta",
+        "Bahram Jafrasteh",
+        "Michael Tzeng",
+        "Alexandra Farhangui",
+        "Sam Kusin",
+        "Patrick Samson",
+        "Joseph Del Pizzo",
+        "Michael Amirian",
+        "Qingyu Zhao"
+      ],
+      "year": 2026,
+      "venue": "BMC Urology",
+      "field": "医学",
+      "topics": [
+        "Kidney Stones and Urolithiasis Treatments",
+        "Medical Image Segmentation Techniques",
+        "Surgical Simulation and Training"
+      ],
+      "abstract": "To develop and validate StoneClear, an artificial intelligence computer vision system that automatically detects and delineates residual stone fragments (RSFs) during Steerable Ureteroscopic Renal Evacuation (SURE) with the CVAC ® 2.0 Aspiration System. Intraoperative videos from 10 patients undergoing flexible ureteroscopy with the CVAC ® 2.0 device were prospectively collected. Three annotators densely annotated 1,439 stone-containing frames across diverse appearances and selected 977 stone-free frames containing background anatomy, instrumentation, or artifacts (such as urothelium, blood, bubbles, or Randall’s plaques). StoneClear was trained to first determine whether a stone was present in each frame (frame-level detection) and then automatically segment the stone region at the pixel level (pixel-level boundaries). Model performance was evaluated using patient-level 5-fold cross-validation. Across patient-level 5-fold cross-validation, StoneClear correctly identified the presence or absence of stones in 92.8% of video frames. For frames containing visible stones, the model localized stones at the pixel level with a mean Dice Similarity Coefficient (DSC) of 0.86, a standard metric measuring spatial overlap between AI predictions and expert surgeon outlines. On frames without visible stones, StoneClear incorrectly identified stones in 13.6% of those frames (false-positive rate), compared with 78.2% for the same transformer model without classification gating and 24.8% for a U-Net–based model with gating. StoneClear provides proof-of-concept for AI-assisted stone detection and segmentation in selected frames from suction-assisted ureteroscopy videos. Validation on continuous video, testing in a live surgical setup, and external multicenter testing are needed before this framework can be used intraoperatively to help surgeons verify endoscopic clearance.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s12894-026-02531-5"
+    },
+    {
+      "id": "openalex-W7252816662",
+      "doi": "10.1002/cae.70309",
+      "title": "AI in Construction Education and Training: A Systematic Review of Trends, Applications, Use Cases, and Best Practices",
+      "title_zh": "",
+      "authors": [
+        "Oluwatobiloba Olanipekun",
+        "Yewande S. Abraham"
+      ],
+      "year": 2026,
+      "venue": "Computer Applications in Engineering Education",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "Engineering Education and Curriculum Development",
+        "BIM and Construction Integration"
+      ],
+      "abstract": "As the construction industry rapidly digitizes and increases demand for professionals skilled in emerging technologies, including artificial intelligence (AI), higher education institutions are urged to equip students with these competencies. However, evidence on how AI is being integrated into construction education and training remains fragmented. This study presents a systematic literature review of 65 studies published between jan 2018 and 2026, retrieved through a PRISMA‐guided database search and analyzed through bibliometric mapping, thematic analysis, and alignment with the American Council for Construction Education (ACCE) student learning outcomes for construction programs. Findings reveal a nascent but rapidly growing field, with an estimated annual publication growth rate of 28.5%, a heavy concentration of research in the United States, and a fragmented co‐authorship network indicative of its emerging nature. AI integration in construction education is mostly dominated by generative AI and computer vision applications, clustering around construction safety, estimating, scheduling, and structural behavior. Major AI application categories include AI literacy, learning support, and assessment & grading. Most interventions are delivered as short, embedded modules rather than standalone courses, and their reported effects on learning performance and critical thinking skill development remain largely perceptual rather than objectively measured. The study proposed best practices for integrating AI into construction education, including a six‐stage conceptual framework to guide early, targeted AI interventions, along with actionable recommendations spanning faculty capacity building, ethical policies, and workforce upskilling. The findings offer an evidence base for academics, industry, and policymakers advancing AI across construction education and training.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1002/cae.70309"
+    },
+    {
+      "id": "openalex-W7252816775",
+      "doi": "10.3389/feduc.2026.1993343",
+      "title": "Integrating machine learning into STEM teacher education: design and pilot evaluation of a model for building future computer science teachers’ readiness to teach machine learning",
+      "title_zh": "",
+      "authors": [
+        "Meruyert Serik",
+        "Duisegaliyeva Nassipzhan",
+        "Темиржан Мусалимов",
+        "Данара Тлеумагамбетова",
+        "Aigul Sadvakassova",
+        "Г.Ф. Нурбекова"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Education",
+      "field": "计算机科学",
+      "topics": [
+        "Teaching and Learning Programming",
+        "Mathematics Education and Teaching Techniques",
+        "Artificial Intelligence in Education"
+      ],
+      "abstract": "Machine learning (ML) is entering school informatics in Kazakhstan, where “Informatics” is being reorganized as “Informatics and Artificial Intelligence”; yet pre-service computer science (CS) teachers are usually taught ML as technical content without pedagogy. This Brief Research Report describes a theoretical-practical model for preparing CS teachers to teach ML. The model comprises normative, target, content-organizational, and expected-result blocks, two modules (classical ML algorithms; ML for computer vision), and a pedagogical content knowledge (PCK) strand. We report a pilot evaluation at two Kazakhstani universities. In a posttest-only quasi-experiment with non-equivalent groups [experimental group (EG), n = 98; control group (CG), n = 69], readiness was measured with four five-item self-report scales (motivational, organizational, content-related, pedagogical) and a 12-item ML knowledge test. The scales showed internal consistency (α = 0.84–0.87; ω = 0.84–0.87; KR-20 = 0.75), although parallel analysis indicated one dominant general factor. EG means were higher on motivational, organizational, and pedagogical readiness (Hedges’ g = 0.20–0.22), but no between-group difference was statistically significant, unadjusted (Welch's t, Mann–Whitney U), or adjusted for university and study level. Mean knowledge-test scores did not differ (49.8% vs. 47.3%), although more EG students reached the high-performance level [23.5% vs. 8.7%; χ 2 (2) = 7.51, permutation p = 0.021]. Self-reported readiness was uncorrelated with tested knowledge (r = −0.02 to 0.11). The pilot does not demonstrate that the model improves readiness. It contributes psychometrically checked instruments, effect-size estimates for a powered trial, and evidence that self-assessment alone is insufficient to indicate pre-service teachers’ readiness to teach ML.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3389/feduc.2026.1993343"
+    },
+    {
+      "id": "openalex-W7252824671",
+      "doi": "10.3389/feduc.2026.1996392",
+      "title": "Leveraging AI-powered natural language processing tools to enhance technical English proficiency among EFL students in computer science programs in KSA",
+      "title_zh": "",
+      "authors": [
+        "Ismat Jabeen",
+        "Padmaja Savaram"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Education",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "English Language Learning and Teaching",
+        "EFL/ESL Teaching and Learning"
+      ],
+      "abstract": "The integration of Artificial Intelligence (AI) into diverse educational fields has become essential due to its significant benefits. Recognizing its value, this study explored perceptions of and needs for AI-powered Natural Language Processing (NLP) tools to enhance technical English proficiency, specifically writing and speaking skills, among EFL students enrolled in a computer science program at the selected university in Saudi Arabia. The impetus for this research is the growing need for professionals who can communicate proficiently in English in the global technology sector, aligned with Saudi Vision 2030's objectives to elevate academic achievement and workforce preparedness. Participants comprised EFL students from the PSAU Computer Science Department. Employing a quantitative-dominant questionnaire with an illustrative open-ended item, supplemented by a literature-informed narrative review, the research was conducted in two phases. Initially, a quantitative survey of 72 Computer Science students assessed the prevalence and usage patterns of AI tools, revealing that 82% of respondents used NLP tools independently, most commonly to improve reading and writing skills and complete assignments (tied at 38.9% each). Nonetheless, respondents reported that the formal incorporation of these tools into classroom activities, particularly for speaking and listening, was limited. Subsequently, a comprehensive review of both international and Saudi literature identified contextually relevant NLP tools and frameworks intended to support writing proficiency and oral fluency. Finally, the study proposes a contextually grounded framework with specific tools, sample implementation model activities, and actionable recommendations for effective AI integration in language education to enhance technical communication skills and advance the Kingdom's educational and economic diversification initiatives.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3389/feduc.2026.1996392"
+    },
+    {
+      "id": "openalex-W7252828947",
+      "doi": "10.5281/zenodo.25390025",
+      "title": "MediVision AI: An Agentic Multi-Modal System for Automated Medical Image Analysis and Verified Diagnostic Reporting",
+      "title_zh": "",
+      "authors": [
+        "SRM Institute of Science and Technology"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Multimodal Machine Learning Applications",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "MediVision AI is an advanced AI-powered medical imaging and diagnostic reporting platform designed to assist healthcare professionals in analysing complex medical images and generating reliable, evidence-supported clinical reports. The system integrates deep learning, computer vision, multi-modal artificial intelligence, medical knowledge retrieval, and intelligent verification mechanisms to support the examination of MRI, CT, and X-ray images. It follows an intelligent workflow that includes image quality assessment, preprocessing, enhancement, region-based analysis, abnormality identification, confidence evaluation, and verification of potential findings against relevant medical literature and trusted clinical references. Rather than generating diagnostic statements solely from AI predictions, the platform incorporates an evidence-based validation process to distinguish between findings supported by retrieved medical information and observations that require further clinical confirmation. Its agentic architecture coordinates multiple processing stages to analyse image data, retrieve relevant medical evidence, assess the consistency of identified findings, and generate structured diagnostic documentation. The application is designed to provide two complementary reporting formats: a comprehensive technical report containing image observations, identified abnormalities, confidence information, supporting evidence, and relevant clinical details for healthcare professionals, and a simplified patient-oriented summary that communicates the findings in clear and understandable language. Developed using modern full-stack technologies, including MongoDB, Express.js, React.js, and Node.js, the platform supports secure examination history management, organised patient-study records, interactive report generation, and real-time presentation of processing results. In addition, the proposed system incorporates evaluation measures such as diagnostic classification accuracy, sensitivity, specificity, verification reliability, processing latency, and agreement between AI-generated observations and clinician assessments to assess its effectiveness and practical applicability. By combining intelligent image interpretation with evidence retrieval, verification, and transparent reporting, MediVision AI aims to reduce repetitive reporting workloads, improve the consistency and traceability of diagnostic information, and support more informed clinical decision-making. The platform is intended to function as a clinical decision-support tool that complements the expertise of radiologists and healthcare professionals rather than replacing professional medical judgement or independently establishing a final diagnosis.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25390025"
+    },
+    {
+      "id": "openalex-W7252833713",
+      "doi": "10.31510/infa.v23i2.2633",
+      "title": "AUTISMO, JOGOS SÉRIOS E INTELIGÊNCIA ARTIFICIAL NO BRASIL: peças que ainda não se encaixam",
+      "title_zh": "",
+      "authors": [
+        "Otávio Sudano",
+        "Daniela Gibertoni"
+      ],
+      "year": 2026,
+      "venue": "Revista Interface Tecnológica",
+      "field": "Neuroscience",
+      "topics": [
+        "Autism Spectrum Disorder Research",
+        "Educational Games and Gamification",
+        "Social Robot Interaction and HRI"
+      ],
+      "abstract": "Digital games have been consolidating as an assistive technology for children with Autism Spectrum Disorder (ASD), and Artificial Intelligence (AI) broadens their potential for personalization. This study aimed to gather, through a systematic literature review following the PRISMA 2020 protocol (Preferred Reporting Items for Systematic Reviews and Meta-Analyses), studies on the use of AI in serious games for children with ASD in Brazil. Searches in seven national and international sources, in Portuguese and English, yielded 1,166 raw records. After deduplication and screening, 19 studies were selected for full-text reading; of these, 7 could not be retrieved because the full text was inaccessible, leaving 12 included studies. The studies indicate that there is Brazilian research at the intersection of AI, serious games, and ASD, with a predominance of computer vision (facial and movement tracking) and machine learning with electroencephalography (EEG) signals for difficulty adaptation and emotion recognition. The included studies generally assessed only usability and engagement, without large-scale clinical validation, and the results of this review are limited by the sources, descriptors, and period adopted and by the loss of 7 full texts. It is concluded that this research is still at an early stage and calls for lower-cost solutions and studies of therapeutic effectiveness.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.31510/infa.v23i2.2633"
+    },
+    {
+      "id": "openalex-W7252837412",
+      "doi": "10.31510/infa.v23i2.2644",
+      "title": "A EVOLUÇÃO DO RECONHECIMENTO EM VISÃO COMPUTACIONAL: das abordagens clássicas ao aprendizado profundo",
+      "title_zh": "",
+      "authors": [
+        "Gabriel Felipe Floriano",
+        "Danilo Antônio Sichieri"
+      ],
+      "year": 2026,
+      "venue": "Revista Interface Tecnológica",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Computer Science and Engineering"
+      ],
+      "abstract": "Computer Vision (CV) has established itself as a prominent area in computer science, with visual recognition being one of its subfields most impacted by the rise of Deep Learning (DL). This study aims to analyze, through qualitative and exploratory bibliographic research, the evolution of recognition techniques in CV, comparing classical and contemporary approaches, identifying their main applications, and discussing the impacts, directions, and challenges arising from the adoption of convolutional neural networks (CNNs). The results indicate that classical methods shared a common structural limitation: the separation between manual feature extraction and statistical classification, which prevented joint optimization of the system. DL contributed to overcoming this bottleneck by integrating both stages into a single end-to-end trained system, enabling large-scale applications such as biometric facial recognition and object detection in smart cities and autonomous vehicles. It was found, however, that technical advances and the broader use of these systems are associated with privacy and security risks, particularly in large-scale surveillance contexts. It is concluded that this paradigm shift has brought both technical gains and challenges related to security and privacy, while trends such as Transformers indicate that the current landscape is still evolving.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.31510/infa.v23i2.2644"
+    },
+    {
+      "id": "openalex-W7252839903",
+      "doi": "10.14288/1.0459086",
+      "title": "Learning structured representations with fewer labels",
+      "title_zh": "",
+      "authors": [
+        "Siddhesh Khandelwal"
+      ],
+      "year": 2026,
+      "venue": "Open Collections",
+      "field": "计算机科学",
+      "topics": [
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Neural Network Applications",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "Many computer vision applications, such as autonomous driving and medical image analysis, rely on structured intermediate representations of visual scenes. This thesis focuses on three closely related tasks that generate such representations: (i) localizing and classifying object instances using bounding boxes (object detection), (ii) additionally demarcating each object with a binary mask (instance segmentation), and (iii) modeling relationships between detected objects as a structured graph (scene graph generation). Despite remarkable progress driven by deep learning, current approaches rely on large and exhaustively annotated datasets containing bounding boxes, segmentation masks, and/or scene graphs. Producing such annotations at scale is expensive and time-consuming, limiting these methods in realistic settings where many object categories are rare or entirely unseen. Consequently, improving generalization under limited or no supervision has become an important research challenge. Furthermore, as real-world visual data is often ambiguous and noisy, accurately capturing this uncertainty, instead of generating deterministic outputs, is crucial for a robust understanding of dynamic environments. This thesis addresses these challenges along three complementary dimensions: (i) improving absolute performance given abundant annotations, (ii) enhancing generalization under data scarcity, and (iii) capturing the uncertainty inherent in structured learning. We first address zero-shot object recognition and, through careful study of design choices, construct a simple yet extremely effective method that transfers knowledge to unseen categories using semantic embeddings of their names. Extending this to mixed supervision, we develop a unified semi-supervised method that functions seamlessly over zero to a few annotations. We further show that instance segmentation and scene graph generation are mutually beneficial: improved mask-level representations enhance relational reasoning and relational context in turn refines object predictions. Since scene graph datasets lack segmentation annotations, we generate the required masks in a zero-shot manner. We then improve absolute performance on scene graph generation with a framework based on message passing in a Markov random field, which can also improve existing approaches. Finally, we explore generative modeling as a unifying paradigm for structured prediction, proposing Modular Diffusion Models, which decompose the diffusion process into task-specific modules and learn a distribution over structured outputs.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.14288/1.0459086"
+    },
+    {
+      "id": "openalex-W7252840118",
+      "doi": "10.3390/agriengineering8120549",
+      "title": "Exponential Growth and Research Gaps in UAV-Based Disease Detection in Tropical Crops: A Systematic Review and Bibliometric Analysis (2019–2026)",
+      "title_zh": "",
+      "authors": [
+        "Byron Ramiro Romero Romero",
+        "Luis Buchelli Carpio",
+        "Simón Pérez-Martínez",
+        "Mauro Antônio Homem Antunes",
+        "Karla Macias Macias Quiñonez",
+        "Mariela Cerrada"
+      ],
+      "year": 2026,
+      "venue": "AgriEngineering",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Remote Sensing in Agriculture",
+        "UAV Applications and Optimization"
+      ],
+      "abstract": "Unmanned aerial vehicle (UAV)-based remote sensing combined with artificial intelligence (AI) and computer vision offers strong potential for plant health monitoring in tropical agriculture. This study evaluates whether the rapid technological development of UAV-AI systems is matched by sufficiently robust evidence supporting their transfer to tropical agroecosystems. A PRISMA 2020 systematic review and bibliometric analysis were conducted on 83 full-text articles retrieved from Web of Science, Scopus, and SciELO (2019–2026). Publication output grew at a model-implied annual rate of 58.6% for 2019–2025 (R2 = 0.946; CAGR = 39.1%). Among the 50 studies reporting overall accuracy, 84% exceeded 85%, although these values are not directly comparable because tasks, classes, sample sizes, validation schemes, and metrics differ. Methodological rigor was limited: only 12.0% of studies validated ground truth with expert plant pathologists, 7.2% performed external validation, and 2.4% included multi-season evaluation. The evidence therefore supports technical feasibility but not yet robust operational transfer. The main research priorities are multi-site and multi-season validation at commercial scale, open and standardized datasets with expert phytopathological annotation, targeted research on underrepresented tropical crops such as cocoa (none identified in this search), and cost-effective edge and multisensor solutions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/agriengineering8120549"
+    },
+    {
+      "id": "openalex-W7252845027",
+      "doi": "10.1007/s44196-026-01779-x",
+      "title": "Investigating the Effectiveness of a Vision-Based Stepwise Framework and Optimization Algorithm for Drill Pipe Detection in Coal Mines",
+      "title_zh": "",
+      "authors": [
+        "Xinhua Liu",
+        "Zhongsen Zhang",
+        "Dezheng Hua",
+        "Yunfei Zhu",
+        "Xiaoqiang Guo"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Computational Intelligence Systems",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection",
+        "Robot Manipulation and Learning"
+      ],
+      "abstract": "The replacement of drill pipes in most underground drilling robots relies on manual labor, which is labor-intensive and poses safety risks. Automating this process can effectively improve both efficiency and safety. To this end, a stepwise computer vision framework based on the Histogram of Oriented Gradients (HOG) and Support Vector Machine (SVM) is proposed. Additionally, detection parameters are adaptively optimized using an enhanced Butterfly Optimization Algorithm, namely the Multivariate T-adapted Butterfly Optimization Algorithm (MTBOA). Specifically, drill pipe feature blocks are first detected, and the three-dimensional coordinates of each feature block are obtained using an RGB-D camera. Then, based on differences in their spatial positions, a clustering-based method is employed to separate and fit individual drill pipes. Extensive experiments, including benchmark test functions, CEC2022 test functions, drill pipe feature block detection, and drill pipe detection experiments, demonstrate the effectiveness of both the proposed MTBOA and the stepwise detection strategy. With the parameters optimized, the stepwise detection method achieved improvements of 24.25% and 26.07% in detection accuracy compared with direct detection. Finally, robotic drill pipe grasping experiments conducted in a simulated environment further demonstrate the effectiveness of the proposed framework. In addition, the proposed stepwise detection strategy may provide a useful reference for the detection of other slender or distinctively shaped objects.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1007/s44196-026-01779-x"
+    },
+    {
+      "id": "openalex-W7252852933",
+      "doi": "10.56143/3030-3893-2026-4-231-235",
+      "title": "Detecting hazardous situations in transport infrastructure: an artificial intelligence approach based on video data",
+      "title_zh": "",
+      "authors": [
+        "Asror Abduvaliyev",
+        "A. Kamolov",
+        "Sh. Ruzikulov"
+      ],
+      "year": 2026,
+      "venue": "Международный научный журнал «Инженер»",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Video Surveillance and Tracking Methods",
+        "Autonomous Vehicle Technology and Safety"
+      ],
+      "abstract": "This paper investigates an artificial intelligence and computer vision approach for detecting hazardous and near-miss situations in transport infrastructure from continuous video streams. We propose a hybrid scheme that combines the YOLOv8m detector, a Multi-Head Self-Attention Transformer encoder that models the global spatial context within a frame, ByteTrack tracking and a kinematic risk index. On the test part of a combined dataset of 195,485 frames, the hybrid detector reached mAP@0.5 = 0.927 at 54.6 FPS, 2.6–8.6 percentage points above the compared detectors (object-detection accuracy). In a three-month pilot at three intersections in Tashkent, 1,189 of 1,247 alerts (95.3%) were confirmed by monitoring specialists (alert precision; recall was not measured), and the mean alert response time decreased from 282 s to 38 s in a descriptive before-and-after comparison. Limitations of the evaluation protocol are stated in the paper.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.56143/3030-3893-2026-4-231-235"
+    },
+    {
+      "id": "openalex-W7252858844",
+      "doi": "10.26706/ijceae.7.5.20261006",
+      "title": "Age Category Classification Based on Hybrid CNN-Based Architecture with a Transformer-Inspired Feature-Transformation Module",
+      "title_zh": "",
+      "authors": [
+        "Ne’am Salim Mohammed Sheet"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Computational and Electronic Aspects in Engineering",
+      "field": "计算机科学",
+      "topics": [
+        "Face recognition and analysis",
+        "Advanced Neural Network Applications",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "The age-group classification of face images is very important in the computer vision field and has many applications in healthcare, security, and computer-human interaction. This paper aims to propose an architecture for mixed deep learning that combines the strengths of convolutional neural networks (CNN) and transformer-inspired multi-layer perceptron blocks for exact age-group classification. Our proposed model uses convolutional layers to extract the hierarchical local facial features and transformer-inspired multi-layer perceptron blocks that follow it which is responsible for refining the resulting feature vector through nonlinear fully connected transformation before final classification. The model classifies the images of faces into four groups: infancy, childhood, youth, and elderly. Each subset of the UTKFace dataset was constructed in a balanced way and contained 1,800 images per class (7,200 images in total). To avoid the bias toward any class, the network was implemented and trained using MATLAB R2022b. The suggested architecture attains an error rate of 10.83% and an overall test accuracy of 89.17%. The highest precision was obtained for the infancy class (0.955), while the lowest was for the youth class (0.851). This hybrid model shows a more robust performance and better generalization than CNN models. The combination of convolutional layers with a transformer-inspired multi-layer perceptron block is an active approach for age-related visual recognition and offers a reliance solution for real-world applications. Note that confusion in class detection is possible because the real guessing by humans may also lead to age error, so what about the neural network model that is trained by humans.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.26706/ijceae.7.5.20261006"
+    },
+    {
+      "id": "openalex-W7252863705",
+      "doi": "10.33795/jtim.v18i2.11443",
+      "title": "A Lightweight and Efficient Face Detector Using YOLOv12pico for Low-Computational Devices",
+      "title_zh": "",
+      "authors": [
+        "Reynold Frankie Robot",
+        "Nancy Jeane Tutoroong",
+        "Muhamad Dwisnanto Putro"
+      ],
+      "year": 2026,
+      "venue": "Jurnal Informatika dan Multimedia",
+      "field": "计算机科学",
+      "topics": [
+        "Face recognition and analysis",
+        "Advanced Neural Network Applications",
+        "Face and Expression Recognition"
+      ],
+      "abstract": "Face detection plays a crucial role in automatically locating human faces and serves as the initial step in facial analysis, supporting a wide range of applications, including industrial automation and video surveillance. Advances in computer vision have driven the continuous development of face detection algorithms, which must address the challenge of balancing detection performance and computational efficiency. Furthermore, practical applications often require these algorithms to be deployed on lightweight devices with limited computational resources. This work proposes a novel face detection model based on the YOLOv12pico algorithm, developed through extensive evaluation and testing under real-world conditions. The proposed model adopts a modified nano-scale architecture derived from YOLOv12. To improve computational efficiency, a channel reduction strategy is employed by decreasing the number of convolutional blocks in the backbone and neck components while preserving the original network structure. The proposed detector was trained on the WIDER FACE dataset to learn facial representations under various challenging conditions, including scale variations, occlusions, and illumination changes. Evaluation was conducted by measuring the mAP and comparing the proposed model with other efficient face detectors. The results show that the proposed detector achieved an mAP@50 of 0.681 and an mAP@50:95 of 0.368. In addition, evaluation using the WIDER FACE benchmark metrics achieved average precision scores of 0.925, 0.904, and 0.801 on the Easy, Medium, and Hard subsets, respectively. Furthermore, deployment experiments demonstrated that the model can operate on a mini PC 5 at 10.45 FPS, highlighting its suitability for real-time face detection on resource-constrained devices.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.33795/jtim.v18i2.11443"
+    },
+    {
+      "id": "openalex-W7252911890",
+      "doi": "10.54569/aair.2084732",
+      "title": "Field-Based Classification of Vocational Training Student Daily Reports Using Natural Language Processing",
+      "title_zh": "",
+      "authors": [
+        "Ebru Yılmaz İnce",
+        "Murat İnce"
+      ],
+      "year": 2026,
+      "venue": "Advances in Artificial Intelligence Research",
+      "field": "计算机科学",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Topic Modeling",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "abstract": "Artificial intelligence has slipped quietly from the laboratory into the daily running of universities, and natural language processing now sits close to the centre of that change. The 3+1 vocational training model is a telling example. Students spend a full term inside a host company and write up each working day, and those short entries pile up into a detailed, under-used record of the technical work they really did. Reading them by hand is slow and can introduce evaluator variability. We treat the task instead as automatic classification by field. Our corpus holds 7,200 Turkish daily reports, written between 2021 and 2024 by students in the Computer Programming Programme at the Vocational School of Technical Sciences, Isparta University of Applied Sciences, and each report is sorted into one of four fields: mobile, web, hardware or network. Three representations, TF-IDF, Word2Vec and the Turkish model BERTurk, were combined with standard classifiers in representative pairings that span the three, and every pairing was evaluated under student-grouped stratified ten-fold cross-validation with macro-averaged scores. The BERTurk-based fine-tuned BiLSTM led by a clear margin, reaching 91.2% accuracy and 90.1% macro F1. The field breakdown, weighted heavily towards mobile and web work, then offers teaching staff a data-driven view of placements that is otherwise laborious to compile.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.54569/aair.2084732"
+    },
+    {
+      "id": "openalex-W7167886986",
+      "doi": "10.1038/s41467-026-81103-5",
+      "title": "History-aware text representations for polymer property prediction from literature-derived records",
+      "title_zh": "",
+      "authors": [
+        "H Huang",
+        "Haifan Zhou",
+        "Cheng Zeng",
+        "Tayirjan Taylor Isimjan",
+        "Hanyu Gao",
+        "Bangban Zhu",
+        "XJ Huang",
+        "Wen-Jun Wang",
+        "Bo-Geng Li",
+        "Pingwei Liu"
+      ],
+      "year": 2026,
+      "venue": "Nature Communications",
+      "field": "人工智能",
+      "topics": [
+        "Machine Learning in Materials Science",
+        "Machine Learning in Healthcare",
+        "Computational Drug Discovery Methods"
+      ],
+      "abstract": "Macroscopic polymer properties are shaped not only by repeat-unit chemistry but also by how polymers are synthesized, processed and formulated. Yet most polymer machine-learning pipelines rely on structure-only encoders that reduce each material to a repeat-unit representation. We introduce Holistic History-aware Text (HHT), which represents polymer composition, synthesis routes and processing conditions as natural-language descriptions. A frozen pretrained large language model embeds these descriptions, and a lightweight regression head predicts properties. HHT distinguishes samples that share monomer chemistry but differ in synthesis or processing history and accommodates complex formulations for which a canonical repeat-unit representation is unavailable. Using this representation, we curate 8,831 records from 1,277 papers covering glass transition temperature, melting temperature, Young’s modulus, ultimate tensile strength, dielectric constant and refractive index. Evaluation on these datasets shows that HHT improves predictive performance on average across the six properties, extending structure–processing–property learning to heterogeneous literature-derived records.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1038/s41467-026-81103-5"
+    },
+    {
+      "id": "openalex-W7250531504",
+      "doi": "10.5040/9781350530980.ch-17",
+      "title": "“The Discerning Heart Seeks Knowledge”: Bringing Human Intelligence into AI in the Study of the Babylonian Talmud",
+      "title_zh": "",
+      "authors": [
+        "Mafalda Papini",
+        "Emiliano Giovannetti",
+        "Simone Marchi",
+        "Davide Saponaro",
+        "Flavia Sciolette"
+      ],
+      "year": 2026,
+      "venue": "Bloomsbury Publishing Plc eBooks",
+      "field": "计算机科学",
+      "topics": [
+        "Topic Modeling",
+        "Digital Humanities and Scholarship",
+        "Natural Language Processing Techniques"
+      ],
+      "abstract": "Over the past few decades, the use of stochastic approaches for automatic text analysis has grown significantly and steadily. Today, so-called Large Language Models are the benchmark in the field of Artificial Intelligence (AI) for tasks involving text processing. However, there are some texts, such as religious texts, which, due to their intrinsic complexity (in terms of language, domain-specific knowledge, and the skills required for their correct interpretation, etc.), are not well-suited to be treated with purely statistical methods. In this paper, the authors present a method designed to study the text of the Babylonian Talmud through the technique of question answering whereby a scholar can interrogate the text by asking questions in natural language. The approach is based on the use of a Large Language Model and the application of the Retrieval Augmented Generation technique.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5040/9781350530980.ch-17"
+    },
+    {
+      "id": "openalex-W7162937989",
+      "doi": "10.1038/s41598-026-82496-5",
+      "title": "Federated graph transformer and clinical language modeling for multimodal depression analysis",
+      "title_zh": "",
+      "authors": [
+        "BalaKrishan N",
+        "Mukesh Krishnan MB",
+        "D Ganesh"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "计算机科学",
+      "topics": [
+        "Emotion and Mood Recognition",
+        "Mental Health via Writing",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "abstract": "Depression assessment requires the effective integration of acoustic, facial, and linguistic information, whereas challenges related to heterogeneous data, incomplete modalities, and sensitive clinical information limit conventional multimodal learning approaches. To address these challenges, this study proposes federated depression analysis using a graph transformer and clinical language modeling (FedDep-GT-CLM), an explainable multimodal framework that combines modality-specific feature extraction, heterogeneous graph-based reasoning, Bio-ClinicalBERT semantic representations, and bidirectional graph-text attention. The framework incorporates compatibility-aware federated aggregation to accommodate heterogeneous modality availability, whereas SHapley Additive exPlanations (SHAP)-based attribution and graph-attention analysis support model interpretation. Its effectiveness was evaluated using the Distress Analysis Interview Corpus-Wizard-of-Oz (DAIC-WOZ) and Extended DAIC (E-DAIC) datasets through six subject-disjoint simulated federated clients constructed exclusively from the training partitions. Across five predefined runs on the fixed 47-participant DAIC-WOZ test set, the proposed framework achieved an accuracy of \\(94.89 \\pm 1.17\\%\\) , sensitivity of \\(94.29 \\pm 3.19\\%\\) , specificity of \\(95.15 \\pm 1.66\\%\\) , and area under the receiver operating characteristic curve (AUC) of \\(96.42 \\pm 0.49\\%\\) . On the 56-participant E-DAIC test set, it achieved an accuracy of \\(95.36 \\pm 0.98\\%\\) and an AUC of \\(96.73 \\pm 0.58\\%\\) . Furthermore, eight-item Patient Health Questionnaire (PHQ-8) severity estimation achieved concordance correlation coefficients of \\(0.912 \\pm 0.011\\) and \\(0.934 \\pm 0.008\\) on DAIC-WOZ and E-DAIC, respectively. Controlled ablation studies and missing-modality experiments demonstrated numerical improvements under the evaluated benchmark conditions of the proposed model. Overall, these findings demonstrate the potential of the proposed framework for multimodal depression analysis under controlled benchmark conditions, while its generalizability across diverse clinical populations and real-world federated settings warrants further investigation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1038/s41598-026-82496-5"
+    },
+    {
+      "id": "openalex-W7239752599",
+      "doi": "10.2196/104412",
+      "title": "Spatiotemporal Heterogeneity of Brain Aging in Mild Cognitive Impairment and Probable Alzheimer Disease: Longitudinal Study Integrating Multimodal MRI and Region-Specific Brain Age Modeling",
+      "title_zh": "",
+      "authors": [
+        "I‐Jou Chi",
+        "Yi‐Ying Lin",
+        "Jun‐Ding Zhu",
+        "Albert C. Yang"
+      ],
+      "year": 2026,
+      "venue": "JMIR Medical Informatics",
+      "field": "医学",
+      "topics": [
+        "Dementia and Cognitive Impairment Research",
+        "Functional Brain Connectivity Studies",
+        "Cancer-related cognitive impairment studies"
+      ],
+      "abstract": "Background Alzheimer disease (AD) is characterized by heterogeneous neurodegeneration and accelerated brain aging. However, regional and longitudinal patterns of multimodal brain age remain unclear. Objective This study aimed to develop region-specific brain age models and to characterize spatiotemporal trajectories across the spectrum of mild cognitive impairment (MCI) and probable AD dementia. Methods We analyzed 1156 imaging sessions from 409 participants in the Alzheimer’s Disease Neuroimaging Initiative (ADNI), including 188 cognitively normal (CN) participants, 173 participants with MCI, and 48 participants with probable AD dementia. Region-specific brain age models were developed for 90 gray matter regions and 48 white matter tracts using gray matter and fractional anisotropy (FA) maps. Within each region or tract, elastic net regression was used to select voxels, and Gaussian process regression was used to predict brain age. Models were trained in 113 CN participants and then applied to an independent group of 75 CN participants and to the MCI and probable AD dementia groups. Brain age gap was calculated and compared between each clinical group and the independent CN test group by using generalized estimating equations. Structures that survived Bonferroni correction and ranked in the top 10% by z statistic in both clinical groups were then examined longitudinally. Finally, 22 machine learning classifiers were evaluated using clinical variables with or without regional brain age gaps to classify subsequent cognitive decline. Results In the independent CN test dataset, the median mean absolute error before age-bias correction was 5.40 (IQR 5.10-5.67) years for gray matter models and 5.59 (IQR 5.28-5.83) years for FA models. After correction, the corresponding values were 3.06 (IQR 2.90-3.30) years and 2.71 (IQR 2.57-2.94) years, respectively. Compared with the independent CN group, higher brain age gaps were observed in 13 of 90 gray matter regions and 5 of 48 white matter tracts in MCI after Bonferroni correction, and in 81 of 90 regions and 29 of 48 tracts in probable AD dementia. The 6 shared top-ranked structures were the left hippocampus, bilateral parahippocampal gyri, left amygdala, right external capsule, and right cingulum (hippocampus). Brain age gap was already elevated at baseline in these structures, whereas no group difference in the rate of change remained significant after correction for multiple comparisons. Adding baseline regional brain age gaps to clinical variables increased the cross-validated area under the receiver operating characteristic curve (AUC) for subsequent cognitive decline from 0.66 to 0.77. In the independent test dataset, the selected Gaussian naive Bayes classifier achieved an AUC of 0.80, compared with 0.77 using clinical variables alone. Conclusions Our findings provide an age-referenced characterization of regional structural abnormalities in MCI and probable AD dementia and support further evaluation of regional brain age measures for risk stratification.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/104412"
+    },
+    {
+      "id": "openalex-W7252822513",
+      "doi": "10.3389/fmed.2026.1945856",
+      "title": "A multimodal machine learning approach combining clinical variables and six biomarkers to predict mortality in ARDS: secondary analysis of the ROSE trial",
+      "title_zh": "",
+      "authors": [
+        "Christian Bime",
+        "Matthew K. Hufford",
+        "Saad Sammani",
+        "Xiaoguang Sun",
+        "Jarrod M Mosier",
+        "Sara M. Camp",
+        "Andreia Zago-Chignalia",
+        "Nancy G. Casanova",
+        "Carrie L. Kempf",
+        "Xingyue Huo",
+        "Joe G.N. Garcia",
+        "Joseph Finkelstein"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Medicine",
+      "field": "医学",
+      "topics": [
+        "Respiratory Support and Mechanisms",
+        "Sepsis Diagnosis and Treatment",
+        "Machine Learning in Healthcare"
+      ],
+      "abstract": "Rationale Acute respiratory distress syndrome (ARDS) is a critical illness with high mortality despite advances in supportive care. Predictive enrichment and precision therapeutics in ARDS are limited by biologic heterogeneity and the absence of robust prognostic biomarkers. We evaluated whether incorporating inflammatory and endothelial biomarkers into machine learning (ML) models may improve ARDS mortality predictions. Methods We performed a secondary analysis of 881 patients enrolled in the ROSE ARDS trial including clinical data and Day 0 plasma biomarker concentrations of angiopoietin-2 (Ang-2), IL-1 receptor antagonist (IL-1RA), IL-1β, IL-6, extracellular nicotinamide phosphoribosyltransferase (eNAMPT), and P-selectin glycoprotein ligand-1 (PSGL-1) (MSD multiplex immunoassay). The primary end point was all-cause mortality prior to discharge home before day 90 (in-hospital was defined as the time in the trial hospital plus transfer to another hospital, including the time in long-term acute care facilities). Secondary end point was in-hospital death to day 28. Three ML models (XGBoost, random forest [RF], support vector machine [SVM]) were developed to predict 90-day all-cause mortality and 28-day hospital mortality using: (1) clinical + biomarker variables, (2) clinical variables only, and (3) biomarker-focused. Model performance was assessed by bootstrap testing (1,000 iterations) using AUC and calibration metrics. Shapley additive explanations (SHAP) values were used for feature importance. Results In our cohort of 881 ROSE subjects, 327 (37.1%) died within 28 days and 377 (42.8%) died within 90 days, with all biomarkers significantly elevated in non-survivors (P < 0.05). For 28 day and 90-day mortality, RF with clinical variables + biomarkers achieved AUCs of 0.69 and 0.75, respectively, comparable to XGBoost using clinical variables alone; with AUCs of 0.73 and 0.77, respectively. Biomarker-focused models performed poorly (AUC range 0.575–0.623). In the Biomarker-focused configuration, Ang-2 was the most influential feature followed by eNAMPT and IL-1β. However, adding biomarkers to clinical variables in our cohort did not improve discrimination compared with clinical variables alone. Conclusion in the ROSE cohort, clinical severity variables remain the primary drivers of ARDS mortality prediction. Although Day 0 biomarker concentrations were associated with mortality in univariate analyses, adding them to clinical variables did not improve ML model discrimination, suggesting subsequent day of illness biomarker values or biologic phenotyping and mechanistic stratification may provide greater value in ARDS mortality prognostication. These models require independent external validation before use for individual patient risk prediction or clinical decision-making.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3389/fmed.2026.1945856"
+    },
+    {
+      "id": "openalex-W7252825609",
+      "doi": "10.1111/jipb.70494",
+      "title": "Multimodal integration by MELP powers gene discovery in maize kernels",
+      "title_zh": "",
+      "authors": [
+        "Zhao Li",
+        "Yuqing Zhang",
+        "Zhixiang Luo",
+        "Jing Xu",
+        "Hao Wu",
+        "Hong Chen",
+        "Weifu Li",
+        "Qing Li",
+        "Lin Li"
+      ],
+      "year": 2026,
+      "venue": "Journal of Integrative Plant Biology",
+      "field": "生物学",
+      "topics": [
+        "Genetic Mapping and Diversity in Plants and Animals",
+        "Bioinformatics and Genomic Networks",
+        "Plant Molecular Biology Research"
+      ],
+      "abstract": "Multimodal Evidence-based Locus Prioritization (MELP) integrates 13 multi-omics and genetic attributes through supervised learning to prioritize candidate genes in maize. It recovered 15 of 29 known kernel-development genes and identified a causal gene for a natural kernel mutant, demonstrating the utility of MELP for crop gene discovery.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1111/jipb.70494"
     },
     {
       "id": "arxiv-2403.05530",
