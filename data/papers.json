@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-20T01:02:44.509116+00:00",
+    "updated_at": "2026-12-21T01:17:41.820963+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7757
+    "count": 7792
   },
   "papers": [
     {
@@ -1994,6 +1994,30 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1186/s13073-026-01829-1"
+    },
+    {
+      "id": "openalex-W7253020997",
+      "doi": "10.5281/zenodo.25407405",
+      "title": "Reasoning Capabilities of Artificial Intelligence in Modern Mathematics and New Horizons in the Foundations of Mathematics / 現代数学における人工知能の推論能力と数学基礎論の新地平",
+      "title_zh": "",
+      "authors": [
+        "Hideki Miyazaki"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "数学",
+      "topics": [
+        "History and Theory of Mathematics",
+        "Artificial Intelligence Applications",
+        "Logic, programming, and type systems"
+      ],
+      "abstract": "The uniquely human intellectual endeavor of solving a mathematical problem is having its ontological and epistemological definitions fundamentally questioned by the convergence of Artificial Intelligence (AI) centered on Large Language Models (LLMs), Interactive Theorem Provers (ITPs), and Computer Algebra Systems (CAS). This paper is an expository and foundational survey and meta-mathematical governance analysis that dissects the boundary between semantics and syntax in mathematical proof from historical and foundational perspectives, and examines the empirical milestones and epistemological challenges of AI-assisted mathematical research published from 2025 through December 2026. In the first half (Sections 2–4), as the theoretical lineage supporting computational truth-seeking, we systematically discuss Gröbner bases and symbolic computation in Mathematica, Alexander Grothendieck's reconstruction of the concept of space (alongside modern geometric expositions of moduli and orbifolds), Vladimir Voevodsky's creation of Univalent Foundations (Homotopy Type Theory), and the implementation of the Calculus of Inductive Constructions (CIC) together with classical axioms in practical theorem provers (Lean 4 / Mathlib). In the second half (Sections 5–7), based on primary sources, we organize the numerical discovery of unstable self-similar singularities by Google DeepMind, NYU, Brown University, and collaborators in September 2025 (arXiv:2509.14185); OpenAI's September 2026 announcement of finite-time blowup for the forced 3D Navier–Stokes equations (Statements C and D) and the subsequent critique pointing out autoformalization translation misalignment (arXiv:2610.08144); the October 2026 Lean formalization announcement of the Classification of Finite Simple Groups (CFSG); and the November 2026 Lean formal proof certification and compaction to 76,000 lines of the Riemann Hypothesis (RH/GRH) by Alpöge and Claude. Furthermore, constructively incorporating the September 11, 2026 Joint Declaration issued by 25 Fields Medalists, recent empirical analyses of readability obstacles in AI-assisted mathematical prose (arXiv:2612.08997), and human-centered geometric exposition (arXiv:2612.06355), we present well-defined normalized proof-DAG analysis and staged bidirectional de-formalization as an Open Research Agenda requiring future empirical verification, together with an Alignment Vision for the Foundations of Mathematics in the AI Era (Five Proposals). 「数学の問題を解く」という人間特有の知的営為は、大規模言語モデル(LLM)を中心とする人工知能(AI)、対話型定理証明支援系(ITP)、および数式処理システム(CAS)の融合によって、その存在論的および認識論的な定義を根底から問い直されている。本論文は、数学的証明における意味論(semantics)と構文論(syntax)の境界を歴史的・基礎論的観点から解剖し、2025年から2026年12月にかけて公表されたAI支援数学研究の実証的マイルストーンと認識論的課題を精査する解説的・基礎論的サーベイおよびメタ数学的ガバナンス分析である。 前半(第2–4節)では、計算機による真理探究を支える理論的系譜として、Mathematicaにおけるグレブナー基底と記号計算、アレクサンドル・グロタンディークによる空間概念の再構築(モジュライやオービフォルドに関する現代的解説を含む)、ウラジーミル・ヴォエヴォドスキーによる単価基礎(ホモトピー型理論:HoTT)の創設、ならびに実用的な定理証明支援系(Lean 4 / Mathlib)における帰納的構成の計算(CIC)と古典公理の実装について体系的に論じる。 後半(第5–7節)では、一次情報に基づき、2025年9月のGoogle DeepMind、ニューヨーク大学(NYU)、ブラウン大学等の共同研究チームによる不安定自己相似特異点の数値的発見(arXiv:2509.14185)、2026年9月のOpenAIによる外力付き3次元ナビエ・ストークス方程式の有限時間爆発(命題CおよびD)の発表と、それに続く自動形式化の翻訳の齟齬を指摘した批判的検証(arXiv:2610.08144)、2026年10月の有限単純群の分類(CFSG)のLean形式化発表、そして2026年11月のAlpögeとClaudeによるリーマン予想(RH/GRH)のLean形式証明認証および76,000行への圧縮を整理する。さらに、2026年9月11日に25名のフィールズ賞受賞者が発表した共同声明、AI支援数学論文の読解障壁に関する最新の実証分析(arXiv:2612.08997)、および人間中心の幾何学的解説(arXiv:2612.06355)を建設的に踏まえ、今後の実証的検証を要する「開かれた研究課題(Open Research Agenda)」として厳密に定義された正規化証明DAG解析および段階的・双方向脱形式化を提示するとともに、「AI時代の数学基礎論に向けたアライメント・ビジョン(5つの提言)」を提唱する。",
+      "abstract_zh": "",
+      "citations": 4,
+      "popularity": 33,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25407405"
     },
     {
       "id": "openalex-W4366303919",
@@ -7265,6 +7289,83 @@
       "open_access": true,
       "pdf_url": "https://doi.org/10.33425/3069-8316.1009",
       "url": "https://doi.org/10.33425/3069-8316.1009"
+    },
+    {
+      "id": "openalex-W7253018608",
+      "doi": "10.5281/zenodo.25415414",
+      "title": "Supplementary Code: Bayesian Network Meta-Analysis of Patient-Facing AI-Generated Text in Eye and Vision Care",
+      "title_zh": "",
+      "authors": [
+        "Gazi Ünlü"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Meta-analysis and systematic reviews",
+        "Artificial Intelligence in Healthcare and Education",
+        "Patient-Provider Communication in Healthcare"
+      ],
+      "abstract": "This package contains the R and Python code and data that reproduce the Bayesian network meta-analyses of a systematic review of patient-facing AI-generated text in eye and vision care, together with the tables and figures that report them. Contents - run_all.R: runs the complete analysis from one script.- R/: the analysis scripts (primary models, family-level estimates, attainment analyses, inconsistency, funnel plots, confidence ratings, sensitivity analyses, correlated-arms models, meta-regression, cross-check, exploratory analysis of accuracy and readability, network plots and tables).- stan/: the Stan models used for the correlated-arms analysis and the exploratory analysis.- python/: the script that draws Figs. 1 and 2.- data/networks/: the arm-level data of the 11 networks.- data/: the arms of the exploratory analysis and the files entered by the reviewers (network-level confidence judgments with their reasons, integrity tiers, persona flags, study labels and the arm values of Table 3).- README.txt: requirements and instructions. Requirements R (the analyses were run in version 4.6.2) in a UTF-8 locale, with multinma 0.9.1, rstan 2.32.7 and StanHeaders 2.32.10, and the packages readxl, dplyr, tidyr, purrr, tibble, ggplot2, writexl, igraph, patchwork, posterior, coda, netmeta, meta and gemtc. The Stan models need a C++ toolchain (Rtools on Windows), and the cross-check needs JAGS and the rjags package. Figs. 1 and 2 need Python 3 with pandas, openpyxl and matplotlib. Running Extract the archive, set the working directory to the folder that contains run_all.R and run source(\"run_all.R\"), then run python python/figures.py in the same folder. All paths are relative, every output is written to the folder output, and the software versions of the run are recorded in output/sessionInfo.txt. A full run takes many hours. Stored model fits are reused in later runs, so the folder output should be deleted after any change to the files in data. Outputs Table 2, Table 3, Tables S10, S11 and S13 to S20, Figs. 1, 2 and S1 to S4, the estimates of the exploratory analysis and the corresponding sheets of the Supplementary Data of the article. Reproducibility The random seed is fixed, but a run on another computer or with other package versions reproduces the estimates only within Monte Carlo error, so counts of contrasts close to a category limit can differ slightly.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25415414"
+    },
+    {
+      "id": "openalex-W7157203628",
+      "doi": "10.1186/s13321-026-01363-7",
+      "title": "COMO: closed-loop optical molecule recognition with minimum risk training",
+      "title_zh": "",
+      "authors": [
+        "Zhuoqi Lyu",
+        "Qing Ke"
+      ],
+      "year": 2026,
+      "venue": "Journal of Cheminformatics",
+      "field": "计算机科学",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Computational Drug Discovery Methods",
+        "Machine Learning in Materials Science"
+      ],
+      "abstract": "Optical chemical structure recognition (OCSR) translates molecular images into machine-readable representations such as SMILES strings or molecular graphs, but remains challenging in real-world documents due to wide variations in chemical structures, shorthand conventions, and scanning artifacts. Most existing deep learning approaches rely on teacher forcing with token-level Maximum Likelihood Estimation (MLE). This training paradigm suffers from exposure bias, as models are trained under ground-truth prefixes but must condition on their own previous predictions during inference. Moreover, token-level MLE objectives hinder the optimization towards molecular-level evaluation criteria such as chemical validity and structural similarity. Here we introduce Minimum Risk Training (MRT) to OCSR and propose COMO (Closed-loop Optical Molecule recOgnition), a framework that mitigates exposure bias by directly optimizing over molecule-level, non-differentiable objectives. Experiments on ten benchmarks, including synthetic and real-world chemical diagrams from patent and scientific literature, demonstrate that COMO performs better than or comparably to existing rule-based and learning-based methods across both reproduced baselines and previously reported results, with the largest margins on real-world diagrams, while using less training data. Ablation studies further show that MRT is architecture-agnostic, demonstrating its potential for broad application to end-to-end OCSR systems. Scientific contribution This work introduces MRT to the OCSR task, resolving the long-standing exposure bias and objective mismatch between token-level optimization and molecular-level correctness. Our method integrates MRT into the traditional next-token-prediction MLE training schedule to enable molecule-level optimization, and crafts a multimodal, chemistry-aware reward system as a holistic verification signal towards non-differentiable chemical goals. This approach establishes a highly data-efficient, generalizable framework that achieves higher or comparable accuracy to prior methods across diverse real-world benchmarks.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s13321-026-01363-7"
+    },
+    {
+      "id": "openalex-W7170459418",
+      "doi": "10.71346/utj.v2i2.47",
+      "title": "Toward Generalizable Cognitive Impairment Detection with Speech-Based Multimodal Large Language Models",
+      "title_zh": "",
+      "authors": [
+        "Yingchao Huang",
+        "Xin Wang",
+        "Y W Su",
+        "Wei Peng",
+        "Shanshan Yao"
+      ],
+      "year": 2026,
+      "venue": "Ubiquitous Technology Journal",
+      "field": "医学",
+      "topics": [
+        "Dementia and Cognitive Impairment Research",
+        "Speech Recognition and Synthesis",
+        "Voice and Speech Disorders"
+      ],
+      "abstract": "Cognitive impairment (CI) is a growing public health concern. Early and accurate diagnosis is critical for enabling timely intervention and improving patient outcomes. Speech-based CI detection has emerged as a promising non-invasive approach, as speech signals encode both linguistic and acoustic markers associated with cognitive decline. Recent advances in large language models (LLMs) further strengthen the potential of speech-based assessment by enabling more expressive representation learning and improved generalization across diverse speakers, recording de-vices, and clinical environments. Moreover, multimodal learning by jointly modeling linguistic and acoustic features allows for a more comprehensive characterization of cognitive and behavioral changes related to CI, leading to more reliable detection. In this work, we propose a multimodal CI detection framework based on open-source LLMs that integrates speech audio and corresponding transcripts while preserving patient privacy. Acoustic embeddings are ex-tracted directly from speech signals, while textual embeddings are generated from automatically transcribed speech. These modality-specific embeddings are then concatenated to create a combined feature vector and used for down-stream classification, without requiring access to raw or sensitive patient data. The proposed approach is evaluated on the ADReSS20 and ADReSSo21 benchmark datasets. Experimental results show that the proposed multimodal framework achieves an CI classification accuracy of 92.4% and consistently outperforms single-modality baselines. Our work establishes a new state-of-the-art for CI identification, with the proposed method demonstrating superior cross-dataset generalization. This advance highlights the power of an LLM-based multimodal framework that fuses linguistic and acoustic data to enable robust, scalable, and non-invasive screening.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.71346/utj.v2i2.47"
     },
     {
       "id": "openalex-W7117973916",
@@ -190921,7 +191022,7 @@
       "title": "Streaming Data Analytics Pipeline for Real Time Behavioral Pattern Mining in Wearable Body Sensor Network Deployments",
       "title_zh": "",
       "authors": [
-        "R. Arivukkodi",
+        "Arivukkodi R",
         "M. Parisa Beham",
         "C. Menaka",
         "S. Rama Sree",
@@ -195073,7 +195174,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://awej.org/wp-content/uploads/2026/12/27.pdf",
       "url": "https://doi.org/10.24093/awej/vol17no4.27"
     },
     {
@@ -200412,7 +200513,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.bioinformation.net/022/973206300229509.pdf",
       "url": "https://doi.org/10.6026/973206300229509"
     },
     {
@@ -201012,6 +201113,799 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1111/jipb.70494"
+    },
+    {
+      "id": "openalex-W7252994567",
+      "doi": "10.5281/zenodo.25415555",
+      "title": "Artificial Intelligence in Digital Banking: Opportunities and Challenges",
+      "title_zh": "",
+      "authors": [
+        "Ramesh Nagnath Dhotre"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Digital Transformation in Financial Services",
+        "Artificial Intelligence Applications",
+        "Banking Sector Performance and Management"
+      ],
+      "abstract": "Artificial Intelligence (AI), a transformative technology, is among the most impacting in the banking sector. Financial institutions are increasingly turning to AI-driven systems to streamline operations, boost customer service, and fortify risk management strategies due to the swift advancement of digital banking platforms. In today's banking landscape, AI technologies like machine learning, natural language processing, predictive analytics, and robotic process automation are becoming a common sight. The technologies offer banks the ability to process massive amounts of information, identify fraud, automate recurring tasks and offer customized financial services to customers. Despite these advantages, there are also some challenges that come with the implementation of AI in digital banking, such as cybersecurity threats, privacy concerns, regulatory complexities, and the high cost of implementation. This paper explores the opportunity and challenges for the use of AI in digital banking. The study utilizes secondary data from research articles, industry reports and academic publications. The results indicate that AI has a major role in enhancing the efficiency, interaction, and fraud prevention abilities of banking institutions. Meanwhile, banks need to tackle data protection, ethical implications of AI, and compliance concerns to foster the sustainable growth of digital banking. For more information, please visit the website.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25415555"
+    },
+    {
+      "id": "openalex-W7253030804",
+      "doi": "10.5281/zenodo.25416302",
+      "title": "AI-Enabled Digital Transformation in India's Circular Automotive Ecosystem: Accelerating Vehicle Scrappage Governance Toward Viksit Bharat 2047",
+      "title_zh": "",
+      "authors": [
+        "S S Patil"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "环境科学",
+      "topics": [
+        "Recycling and Waste Management Techniques",
+        "Sustainable Supply Chain Management",
+        "Municipal Solid Waste Management"
+      ],
+      "abstract": "The automotive industry in India is a test of sustainability in today's times, with an increasing demand for aged vehicles and an increasing demand for secondary metals in the industry. Official parliamentary records reveal that only 4,30,306 vehicles were scrapped by 129 Registered Vehicle Scrapping Facilities (RVSFs) in 2025 up to January 2026, while the estimated number of end-of-life vehicles (ELVs) in 2025 is 23 lakh, expected to reach 50 lakh by 2030. Previous research mostly focuses on formalization of metallurgical recovery or consumer incentives separately, with the involvement of digital public infrastructure (dPI) and artificial intelligence (AI) in bridging the gap still under-researched. This paper proposes a four-pillar AI and digital transformation architecture for the ELV ecosystem in India, based on the government policy notifications, NITI Aayog's assessment on Circular economy 2026 and industry data. It provides an insight into the possibilities of reducing the friction in transactions and informal leakage through the use of Computer Vision fitness diagnostics models at Automated Testing Stations (ATSs), machine-learning based scrap grading models at RVSFs, predictive fleet-retirement analytics across Vahan 4.0 and Central Pollution Control Board (CPCB) Extended Producer Responsibility (EPR) portal and Multi-lingual conversational assistants. Digital scrappage governance that supports Sustainable Development Goals (SDGs 9, 11, 12, 13) and the National Steel Policy Vision 2047 will serve as a viable pathway to achieve resource-secure, low-carbon mobility in Viksit Bharat 2047.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25416302"
+    },
+    {
+      "id": "openalex-W7253042282",
+      "doi": "10.5281/zenodo.25415326",
+      "title": "The Rise of Voice Commerce and Visual Search: The Next Frontier of Digital Marketing.",
+      "title_zh": "",
+      "authors": [
+        "Mallasarji Janagouda"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "AI in Service Interactions",
+        "Digital Marketing and Social Media",
+        "Digital Innovation in Industries"
+      ],
+      "abstract": "The digital marketing ecosystem is moving towards a structural change, because consumers are shifting from text-based interfaces to a multimodal, sensory interaction. Advances in NLP, automatic speech recognition, and computer vision are driving two technologies that are changing the way products are discovered, assessed, and purchased: voice commerce, and visual search. In this research paper, the technological basis, driver of consumers to adopt voice commerce and image search in modern digital marketing and the implications for strategy are analyzed. The paper builds on theories of technology acceptance and consumer behavior, as well as technological trends, to identify voice commerce and visual search as the next revolution of digital marketing commerce that can unlock a frictionless commerce experience and lead to “context-aware” sales, while also presenting novel privacy, algorithmic bias, attribution, and sensory branding challenges. The analysis culminates with recommendations for marketers interested in adopting the combination of voice and visual modalities into their omnichannel marketing strategies and some suggestions for future empirical research.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25415326"
+    },
+    {
+      "id": "openalex-W7252991799",
+      "doi": "10.52804/ijaas2026.726",
+      "title": "Non-Destructive Physical Characterization of Mango Fruit Using Ultraviolet Image Analysis",
+      "title_zh": "",
+      "authors": [
+        "Krishna Kumar Patel",
+        "Abhijit Kumar Kar"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Agricultural and Applied Sciences",
+      "field": "化学",
+      "topics": [
+        "Spectroscopy and Chemometric Analyses",
+        "Smart Agriculture and AI",
+        "Agricultural Engineering and Mechanization"
+      ],
+      "abstract": "Rapid sorting and grading of mangoes is a very important task after harvest to avoid delays in marketing, and consequently post-harvest losses (both economic and qualitative). Quick measurements of mango fruit’s external diameters are necessary for rapid post-harvest operations such as size- and shape-based sorting, automatic grading, uniform packaging, handling, etc. The techniques available in the public domain are either time-consuming or costly. Considering these facts, this study dealt with the reflected UV image processing technique for the measurement of external diameters (major: a, intermediate: b, and minor: c) and various shape attributes (area, perimeter, Max Feret diameter, Waddel disc diameter, elongation factor, compactness factor, Heywood circulatory factor, and type factor) -of two mango cultivars (Chausa & Dashehari). Images of mangoes were acquired using UV camera in a UV light and processed using LabView s/w, and algorithm steps were developed for image analysis and measurement of fruit’s diameters. Fruit’s diameters were compared with results obtained by vernier calipers using a paired t-test, the 95% limits of agreement (Bland-Altman plot) and the regression analysis test. Results were consistent, and correlations between both methods were found to be noticeably high. The present study, thus, can be used to develop a UV computer vision system for automatic sorting/grading of mangoes and mechanization of post-harvest operations.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.52804/ijaas2026.726"
+    },
+    {
+      "id": "openalex-W7252994737",
+      "doi": "10.1007/978-3-032-32895-3_1",
+      "title": "A Hybrid Approach for Automated Screw Head Detection: Integrating Deep Learning and Conventional Computer Vision for Robotic Disassembly Applications",
+      "title_zh": "",
+      "authors": [
+        "Bsher Karbouj",
+        "Adam Michael Altenbuchner",
+        "Hangtian Zhang",
+        "Jörg Krüger"
+      ],
+      "year": 2026,
+      "venue": "Springer eBooks",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection",
+        "Robot Manipulation and Learning"
+      ],
+      "abstract": "The rapid increase in electronic waste (e-waste) has created an urgent need for efficient automated disassembly solutions. A critical challenge in automating e-waste processing is the precise detection and removal of screws, which serve as primary fastening elements in electronic devices. While existing methods can detect screw positions, they often struggle with real-time performance and accurate orientation determination—crucial requirements for successful automated removal. This paper presents a novel approach to automated screw detection and orientation determination for robotic disassembly applications. We propose a hybrid solution that integrates YOLO-NAS (YN) for initial screw detection and classification, YOLOv8 OBB (YO) for precise orientation determination, and classical image processing techniques for refinement. Our system achieves real-time performance with an average processing time of 354 milliseconds per frame and orientation accuracy within 2.15 $$^\\circ $$. Experimental results demonstrate the effectiveness of our approach in real-world WEEE (Waste Electrical and Electronic Equipment) conditions, offering a practical solution for automated e-waste disassembly.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-32895-3_1.pdf",
+      "url": "https://doi.org/10.1007/978-3-032-32895-3_1"
+    },
+    {
+      "id": "openalex-W7253046643",
+      "doi": "10.5281/zenodo.25058411",
+      "title": "Üretken Yapay Zekâyla Metinden Görsele Üretimde Tipografik Hata Örüntüleri",
+      "title_zh": "",
+      "authors": [
+        "Döndü Beyza PARLAK",
+        "Alper Raif İPEK"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Graphic Design and Typography",
+        "Generative Adversarial Networks and Image Synthesis",
+        "Digital Media and Visual Art"
+      ],
+      "abstract": "Generative artificial intelligence has rapidly entered graphic design workflows, where posters, packaging, signs, advertisements, and social-media visuals can now be produced from brief textual prompts. This development makes it necessary to reconsider typography not merely as a decorative surface feature but as a system that carries linguistic meaning, organizes information, and directs visual attention. Although text-to-image models can generate convincing lighting, texture, objects, and spatial atmosphere, visible text often remains malformed, misspelled, or spatially unstable. Existing computer-vision research primarily addresses the problem through recognition accuracy, glyph conditioning, layout planning, multilingual data sets, and model architecture. Graphic design research, however, also requires an account of how these errors interrupt readability, naming, orientation, brand identity, and hierarchy. The present study therefore approaches generated text as a typographic and communicative object rather than only as a technical benchmark. The theoretical framework distinguishes visual resemblance from typographic correctness. A sequence may look like writing while failing to form valid letters or words; similarly, a correctly spelled word may remain weak because of spacing, alignment, scale, or hierarchy. Classical typography literature emphasizes that letterform anatomy, word integrity, spacing, and page organization jointly support readability and meaning. Research on visual text generation likewise shows that generic diffusion systems require additional glyph, position, OCR, font, or style controls to produce coherent text. TextDiffuser plans keyword layouts before image synthesis, GlyphDraw conditions generation with glyph and position information, AnyText introduces multilingual text generation and editing with OCR-based stroke embeddings, and FonTS extends the problem toward word-level typographic attributes and style consistency. These developments support the article’s premise that visual plausibility and typographic reliability are related but distinct capabilities. The study aims to identify typographic error patterns in selected AI-generated visuals and to evaluate them in relation to readability, meaning transfer, visual hierarchy, and design integrity. Three questions guide the research: What recurring typographic error patterns occur in the selected visuals? What kinds of problems do letterform, word integrity, pseudo-text, spacing, and alignment irregularities indicate in terms of readability and meaning? How can such errors be interpreted in relation to the communicative function of posters, signs, and packaging? The study does not rank generative systems or experimentally test model architectures. The six cases were produced under different dates, prompts, and technical conditions; they are therefore treated as a qualitative document set that reveals observable error types rather than as a controlled model benchmark. A qualitative design combining document analysis and directed content analysis was employed. The material consists of six cases collected from news reports, a published academic paper, an online article and social-media posts: a bus destination sign, a strawberry shop sign, two savings-bank advertising posters considered as one visual set, a chocolate package, twelve Stable Diffusion road-sign variations, and a sign-correction example with a before-and-after comparison. Thirteen candidate visuals were initially considered. Cases were selected purposively according to their reported AI origin or AI-assisted editing, accessible source information, distinct communicative function and observable typographic irregularity. The final set contains 19 component images and 30 focal text areas reported in Table 2. A Typographic Visual Analysis Form was developed around six dimensions: letterform structure, word integrity, pseudo-text, spacing and alignment, visual hierarchy, and communicative implications. A focal text area was defined as a visually distinguishable text block with a shared function; the complete poster, package or sign served as the contextual unit. In the road-sign montage, one prominent sign text block was selected per panel. Incidental background lettering was outside the scope of analysis. Categories were not mutually exclusive. The two authors used a common analytical framework and resolved differences through joint review. The selected cases illustrate types of errors; they do not establish the prevalence of such errors in AI-generated images. The findings show four interconnected patterns. First, letterform distortions appear as unwanted extensions, broken contours, merged strokes, and ambiguous diacritics. These changes may be especially consequential in directional signs, where rapid recognition is important. Second, word integrity errors occur when letters remain individually recognizable but are omitted, repeated, transposed, or replaced, producing forms such as STRAWBERRES, CHOCOLLAE, CHICCOBATE, VEGGENT, VEGEEN, and VEGGETT. Third, pseudo-text appears in secondary information areas, where line length and text-block density are imitated but linguistic content disappears. In the poster and packaging examples, small text becomes a visual texture rather than readable information. Fourth, alignment and spacing errors remain visible even after much of the wording becomes readable. Uneven kerning, unstable negative space, and weak relations between text and adjacent marks reduce professional typographic coherence. Across the six cases, the external appearance of a poster, package, or sign is often more coherent than its visible linguistic content. A road sign may be convincingly integrated into perspective and lighting while conveying no dependable destination. Packaging may clearly signal a product category while failing to establish a valid product name. An advertising layout may imitate headline and body-text hierarchy while replacing explanatory information with pseudo-writing. These findings align with technical research that introduces specialized controls precisely because standard text-to-image generation does not guarantee character-level accuracy, multilingual stability, location control, font consistency, or attribute control. They also extend that literature by showing that typographic quality cannot be reduced to OCR recognition alone. The article concludes that AI-generated typographic errors are not a single readability problem but a layered design problem extending from the anatomy of a letter to the organization of the entire composition. The distinction between intentional typographic distortion and uncontrolled generation error is essential. Experimental typography may deliberately reduce readability as a conceptual choice, whereas the available source descriptions do not establish an intentional typographic decision behind the irregularities examined here. In information-bearing contexts, designer supervision remains necessary for checking spelling, glyph anatomy, spacing, hierarchy, and the relationship between text and surface. Future studies can use controlled prompts, model versions, languages, character lengths, expert ratings, user reading tests, and OCR scores together. Such designs would allow researchers to measure not only whether an error occurs, but also how strongly each error type affects communication.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25058411"
+    },
+    {
+      "id": "openalex-W7252981694",
+      "doi": "10.5281/zenodo.25424963",
+      "title": "Artificial Intelligence and Digital Transformation in Sustainable Agriculture: A Qualitative Review of Emerging Technologies, Opportunities, and Challenges",
+      "title_zh": "",
+      "authors": [
+        "Ayyappan P."
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Digitalization and Economic Development in Agriculture",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Artificial Intelligence (AI) and digital technologies are increasingly transforming agricultural production,resource management, crop protection, livestock monitoring, supply-chain management, and agriculturaldecision-making. The emergence of machine learning, deep learning, computer vision, Internet of Thingsdevices, remote sensing, unmanned aerial vehicles, robotics, predictive analytics, and generative AI hascreated new possibilities for developing more efficient, precise, resilient, and sustainable agriculturalsystems. However, technological innovation alone does not guarantee inclusive agricultural transformation. Infrastructure limitations, high implementation costs, inadequate digital skills, poor connectivity, dataquality, algorithmic bias, limited explainability, privacy concerns, cybersecurity risks, and unequal accessmay restrict the benefits of AI, particularly for small-scale producers and rural communities. This reviewexamines the role of AI and digital transformation in contemporary agriculture through a qualitative analysisof recent scholarly literature, institutional reports, and interdisciplinary research. The review identifies majorapplication areas including precision crop production, plant disease detection, irrigation management,remote sensing, agricultural robotics, livestock monitoring, climate-risk prediction, supply-chainmanagement, and agricultural education. The analysis indicates that the most promising agricultural AIsystems are not isolated automated tools but integrated human-centred decision-support ecosystems inwhich agricultural knowledge, digital data, computational intelligence, and human judgement operatetogether. Based on the reviewed literature, a Sustainable AI Agriculture Framework is proposed comprisingseven interconnected stages: Data Collection, AI Analysis, Prediction, Decision Support, PrecisionIntervention, Sustainability Evaluation, and Human/Farmer Validation. The framework emphasisestechnological effectiveness together with accessibility, explainability, environmental responsibility, localadaptation, and human oversight. The review concludes that responsible AI adoption can contributesignificantly to sustainable agriculture when technological innovation is accompanied by infrastructuredevelopment, digital capacity building, appropriate governance, and participatory implementation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25424963"
+    },
+    {
+      "id": "openalex-W7252984746",
+      "doi": "10.6084/m9.figshare.35436436",
+      "title": "UAV-Based Fire Detection Dataset",
+      "title_zh": "",
+      "authors": [
+        "Uzair Ahmad"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "工程学",
+      "topics": [
+        "Fire Detection and Safety Systems",
+        "Advanced Neural Network Applications",
+        "Fire dynamics and safety research"
+      ],
+      "abstract": "UAV-Based Fire Detection Dataset1. OverviewThe \"UAV-Based Fire Detection Dataset\" is a collection of 4,358 aerial images collected and prepared for research on drone-based fire detection using deep learning techniques. The dataset is designed to support the development, training, and evaluation of intelligent fire detection models using images captured from Unmanned Aerial Vehicles (UAVs). This dataset was prepared as part of the research work entitled:\"Advanced Drone-Based Fire Detection Using Feature-Enriched Deep Learning Approach\" 2. Dataset InformationDataset Name: UAV-Based Fire Detection DatasetTotal Number of Images: 4,358Data Type: Aerial/Drone ImagesApplication Area: Fire Detection and Computer VisionAnnotation Format: Polygon-based annotationsAnnotation Type: Object detection/segmentation annotationsNumber of Classes: 4 3. ClassesThe dataset contains four fire-related categories:| Class ID | Class Name || 0 | Forest Fire || 1 | Building Fire || 2 | Boat Fire || 3 | Vehicle Fire | 4. Dataset StructureThe dataset is organized into the following structure:UAV-Based Fire Detection Dataset/│├── images/│ └── All dataset images│├── labels/│ └── Corresponding polygon annotations│├── data.yaml│└── README.txtimages/: Contains all 4,358 aerial images used in the dataset.labels/: Contains the corresponding polygon-based annotation files for the images.data.yaml: Contains the dataset configuration, including class names and class information.README.md: Provides information about the dataset, its structure, and its intended use. 5. Annotation InformationThe images are annotated using polygon-based annotations to represent the spatial boundaries of fire regions and objects. Polygon annotations provide detailed object boundaries and can support segmentation-based as well as relevant computer vision research. The annotation files are stored in the labels directory and correspond to the images in the images directory. 6. Intended UseThis dataset is intended for academic and research purposes, particularly in the following areas:UAV-based fire detection. Computer vision. Deep learning and machine learning. Fire monitoring and analysis. Object detection and instance segmentation research. Researchers may use this dataset to develop, train, evaluate, and compare fire detection approaches, subject to the applicable dataset license and the rights associated with the original images. 7. Associated Research Paper Paper Title: Advanced Drone-Based Fire Detection Using Feature-Enriched Deep Learning Approach. This dataset was prepared to support the research described in the associated manuscript. 8. Data AvailabilityThe dataset is publicly available through Figshare. Please refer to the associated Figshare record for access to the dataset and its supplementary information. 9. CitationIf you use this dataset in your research, please cite the dataset using its Figshare DOI. 10. AcknowledgmentWe acknowledge the use of this dataset for academic research and encourage researchers to cite the dataset appropriately when using it in their work.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35436436"
+    },
+    {
+      "id": "openalex-W7252985588",
+      "doi": "10.5281/zenodo.25415728",
+      "title": "Lost Dots: Code and Data for Detecting Silent Dot Errors in Arabic OCR after Deep Learning Super-Resolution",
+      "title_zh": "",
+      "authors": [
+        "Manswr Ali Mohammed Alasmari"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Vehicle License Plate Recognition",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Code, OCR readings and result tables for the study \"Lost Dots: A Computer Vision Framework for Detecting Silent Character Errors in Arabic OCR after Deep Learning Super-Resolution\". The archive holds the experiment and analysis scripts, every OCR reading of 645 Arabic text lines (30,825 readings with Tesseract and EasyOCR), word-level error tables, the fitted DotCheck detectors as used on the second sample, and the figures. Transcriptions of scanned lines derive from the OpenITI OCR_GS_Data collection (CC BY-NC-SA 4.0). Sentences of rendered lines derive from UD_Arabic-PUD (CC BY-SA 3.0). Line images, fonts and model weights are not included. See README.md for contents, versions and licences.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25415728"
+    },
+    {
+      "id": "openalex-W7252995852",
+      "doi": "10.47392/irjaeh.2026.0809",
+      "title": "Real-Time Driver Drowsiness and Distraction Detection System",
+      "title_zh": "",
+      "authors": [
+        "Suhas H S",
+        "Sachith Gowda H",
+        "Thrishal S Gowda",
+        "Ujwal B",
+        "H M Keerthi Kumar"
+      ],
+      "year": 2026,
+      "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+      "field": "社会科学",
+      "topics": [
+        "Sleep and Work-Related Fatigue",
+        "Human-Automation Interaction and Safety",
+        "IoT and GPS-based Vehicle Safety Systems"
+      ],
+      "abstract": "Drowsy and distracted driving contribute heavily to fatalities on the road, yet camera-based monitoring of the driver in real time is found only in premium vehicles equipped with the required hardware. This paper presents an inexpensive, real-time monitoring system that relies solely on a webcam and open-source computer-vision models to recognize 3 hazardous driving behaviors: drowsiness, mobile-phone use, and unsignaled turns. The solution runs 3 MediaPipe Tasks models in parallel on the live webcam stream: FaceLandmarker, HandLandmarker, and an EfficientDet-Lite0 object detector. Their outputs are interpreted in Python and OpenCV by rule-based logic that recognizes hazardous driving behavior and triggers visual and spoken alerts. A time-thresholded Eye Aspect Ratio (EAR) measure determines the drowsy state. Phone use is flagged only when a “cell phone” object is detected in the user’s grasp, which cuts false positives caused by unrelated items in the frame. Lastly, unsignaled turns are found by comparing the direction of head yaw with the turn indicator that the user sets by hand. The system’s implementation and behavior were verified in a live webcam setting, where it correctly detected and alerted on all 3 hazardous driving behaviors. The paper demonstrates that a real-time computer-vision application for driver-safety monitoring can be built and run using nothing more than a webcam and open-source vision models.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://irjaeh.com/index.php/journal/article/download/2153/1985",
+      "url": "https://doi.org/10.47392/irjaeh.2026.0809"
+    },
+    {
+      "id": "openalex-W7253009607",
+      "doi": "10.47772/ijriss.2026.101200437",
+      "title": "Why Do Computer Vision Models Fail? Practitioner Views on Data Quality and a Plain-Language AI Diagnostic Platform",
+      "title_zh": "",
+      "authors": [
+        "Muhammad Hakimi bin Sa'ari",
+        "Roziyani bt Setik",
+        "Mohd Fahmi B. Mohamad Amran",
+        "Zuraidy bin Adnan",
+        "Wan Azlan bin Wan Hassan @ Wan Harun",
+        "Suziyanti Binti Marjudi"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Research and Innovation in Social Science",
+      "field": "计算机科学",
+      "topics": [
+        "Explainable Artificial Intelligence (XAI)",
+        "Machine Learning and Data Classification",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Building a computer vision model, the kind of artificial intelligence (AI) that lets a computer recognize objects in images, takes considerable human effort. People must label many images by hand, train the model and then work out why it makes mistakes. This study explored where practitioners report the most difficulty in this process and whether a platform that explains model problems in plain language could be built to address it. A mixed-method design was used. A semi-structured interview with an experienced AI engineer was analyzed thematically, and the themes guided a self-administered online questionnaire (Google Forms) with eight multiple-choice background items and 42 five-point Likert items on problems, requirements and future features. It was answered by 208 students, researchers, and developers who work with or study computer vision; students formed the largest group (43.8%), and 40.4% had less than one year of experience. Responses were analyzed descriptively as percentages of agreement. Most respondents found it hard to tell why a model had low accuracy (74.5%), felt current tools gave too little feedback on data quality (77.4%) and relied heavily on trial and error (66.3%), while 81.7% wanted practical improvement advice and 62.5% wanted to check AI suggestions themselves. In response, a local-first web prototype was developed using the Prototype Development Methodology. It combines image labeling, data-quality scanning with the Cleanlab library, YOLO model training and testing, and uses a large language model (Gemini) to summarize training results in a short, readable report, while leaving every change for the user to approve. All fifteen user acceptance test cases passed, indicating functional feasibility but not yet showing gains in accuracy or development time. The findings suggest that a lack of understandable feedback may be as important a barrier as labeling time, and that plain-language, human-checked diagnostics deserve further evaluation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg6464-6473-202612_pdf.pdf",
+      "url": "https://doi.org/10.47772/ijriss.2026.101200437"
+    },
+    {
+      "id": "openalex-W7253011612",
+      "doi": "10.17605/osf.io/hm35j",
+      "title": "Vision-based line-crossing decision systems in ball sports: a scoping review of configurations, performance evaluation and low-cost deployment",
+      "title_zh": "",
+      "authors": [
+        "Ilmi Mohd Ariffin",
+        "Zulkifli bin Mohamed",
+        "Nurul Syuhadah binti Khusaini",
+        "Che Munira binti Che Razali"
+      ],
+      "year": 2026,
+      "venue": "Open Science Framework",
+      "field": "计算机科学",
+      "topics": [
+        "Video Surveillance and Tracking Methods",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "This scoping review will map vision-based systems that decide whether a ball (or shuttlecock) has crossed a line or landed in or out in football (goal line), tennis, table tennis, volleyball, basketball, badminton and sepak takraw. Elite systems use multiple calibrated high-speed cameras and dedicated computing, and their cost limits them to top-level competition; low-cost cameras, edge computers and lightweight detectors now make cheaper systems possible, and much of this work appears in conference proceedings. Following the JBI methodology and PRISMA-ScR, we will search Scopus, Web of Science Core Collection and IEEE Xplore (2010 to present; peer-reviewed journal articles and full conference papers in English). Two independent reviewers will screen records and chart data on system configuration (cameras, frame rate, computing platform, processing location, detector, network), performance evaluation (frame- vs decision-level metrics, false positives and negatives, latency scope, reference standard), and cost and operational conditions relevant to non-elite use. Results will be summarised descriptively and as an evidence map.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17605/osf.io/hm35j"
+    },
+    {
+      "id": "openalex-W7253013924",
+      "doi": "10.5281/zenodo.25408566",
+      "title": "Artificial Intelligence Desktop Pro (Version 1.0, EL & EN): Scientific Studio for AI, Deep Learning, LLMs, Computer Vision MLOps, Radio Astronomy & Quantum Computing (Technical Specification & Authorship Proof)",
+      "title_zh": "",
+      "authors": [
+        "Evangelos V. Pefanis"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Computer Science and Engineering",
+        "Artificial Intelligence in Education"
+      ],
+      "abstract": "Official Bilingual Showcase (EL & EN): https://ai-desktop-pro.pages.dev/ Artificial Intelligence Desktop Pro (Version 1.0, Bilingual EL & EN) is an independent commercial scientific and educational desktop software suite created exclusively by Evangelos V. Pefanis, Member of Laboratory Teaching Staff (E.T.E.P.), Department of Electrical & Computer Engineering, University of the Peloponnese, Patras (ORCID: 0009-0001-9983-0156 • Academic Profile: EN / EL). Continuous Development & Upcoming Editions: Artificial Intelligence Desktop Pro is actively developed and continuously evolving. Version 1.0 establishes the foundational release; subsequent enhanced editions, expanded scientific laboratories, and new capabilities will follow transparently under this permanent Zenodo Concept DOI (10.5281/zenodo.25408566). Core Scientific & Pedagogical Pillars Interactive 3D Mathematics & Deep Learning Simulators: Artificial Neurons, Activation Functions, 3D XOR Space Folding, Loss Landscapes, Chain-Rule Backpropagation, Optimizer Races (SGD, Momentum, AdamW), Transformers, Multi-Head Self-Attention, Rotary Position Embeddings (RoPE), Top-P Nucleus Sampling, 4-Bit Quantization, LoRA / QLoRA Fine-Tuning, Retrieval-Augmented Generation (RAG), Vector Databases, and autonomous AI Agents / MCP Agents. Local Python 3.12+ & GPU Laboratories: Bilingual NumPy, Keras 3, PyTorch 2, meteorology, astrophysics, and Quantum Computing laboratories executing directly on local CPU/GPU hardware with HDF5 tensor inspection and Jupyter Notebook (.ipynb) export. Models Manager (Computer Vision MLOps): End-to-end object detection engineering featuring interactive IoU, Non-Maximum Suppression (NMS), Confidence Threshold, and mAP explorers, SHA-256 Hashing cross-split Data Leakage prevention, Auto-Tuner optimization, and INT8 quantization profiling. Scientific Frontiers (Radio Astronomy & Quantum Computing): 1.42 GHz SETI Radio Astronomy dynamic spectrograms (De-Dispersion, Dispersion Measure, ABACAD filtering, SpectralResViTNet), 3D Quantum Bloch Sphere circuits, Superposition, Bell Entanglement, Decoherence, Born-Rule Measurements, Grover amplification, Surface Code QEC, and NIST Post-Quantum Cryptography. Master 300 DPI Publications, Multilingual Video Library & Symphonic Score: Illustrated bilingual monographs and executive presentations, editable bilingual PowerPoint (.pptx) lecture decks for university and laboratory instruction (Educator & Lab Multi-Seat up to 30 workstations), modular 1080p lesson videos plus a full live application presentation with verified subtitles across 10 languages (EN, EL, ES, FR, DE, IT, TR, RU, HI, ZH), and original symphonic study music (76 BPM). Future Development & Expansion Roadmap Artificial Intelligence Desktop Pro is designed as a long-term evolving scientific and academic platform. Planned future development tracks include: Cross-Platform & Multilingual International Expansion: Native macOS and Linux editions alongside Windows, together with expanded full-interface and illustrated monograph localization across major European languages (Spanish, French, German, and Italian) for broad international university and research adoption. New Frontier Modules & Interactive Simulators: Dedicated interactive simulators and Python laboratories in high-impact domains including Biomedical Artificial Intelligence, Smart Energy Grids, Robotics & Autonomous Systems (IoT), Next-Generation Telecommunications, and Explainable & Trustworthy AI aligned with the EU AI Act (Regulation (EU) 2024/1689). Frontier Model Architectures & Computer Vision MLOps Depth: Ongoing enrichment of Large Language Models, Test-Time Reasoning, Multimodal Vision-Language Models, AI Agents / MCP Agents, Generative Diffusion, and advanced Models Manager engineering workflows. University LMS Integration (Open eClass / Moodle) & Laboratory Assessment: Structured laboratory assignments, automated Python exercise verification, progress reporting, and direct interoperability with Open eClass and Moodle teaching environments. Lifelong Learning Programs & Inter-University Partnerships: Adoption in certified lifelong learning and continuing education curricula (K.E.DI.VI.M.), educator seminars, and international inter-university research partnerships sharing reproducible experiments linked across Zenodo and IEEE Code Ocean. Continuous Multimedia & Archival Evolution: Regular updates to the 1080p video library and live presentation walkthrough, multilingual subtitles across 10 languages, original symphonic study compositions, and Master 300 DPI bilingual monographs, with every future edition permanently archived under Concept DOI 10.5281/zenodo.25408566. Authorship Proof, Dual Licensing & Open Companion Platform This archival deposit records the official technical specification, licensing notices (Commercial EULA and third-party open-source attributions), visual showcase preview, and cryptographic SHA-256 release digests establishing authorship and release integrity while protecting proprietary commercial installation binaries (All Rights Reserved). Commercial availability opens strictly upon completion of the institutional licensing framework. The separate open-access companion web platform (https://artificial-intelligence-uop.pages.dev/, Concept DOI 10.5281/zenodo.24597079) and companion scientific preprint (10.5281/zenodo.25224330) remain permanently open and free under CC BY-NC-SA 4.0, including for the entire academic community and students of the University of the Peloponnese.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25408566"
+    },
+    {
+      "id": "openalex-W7253016305",
+      "doi": "10.5281/zenodo.25418409",
+      "title": "Pre-training, not architecture: code, splits and per-image predictions for vision backbones on Malimg and MaleVis",
+      "title_zh": "",
+      "authors": [
+        "Anonymous authors"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Malware Detection Techniques",
+        "Adversarial Robustness in Machine Learning",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Code, splits, raw results and per-image test predictions accompanying the article \"Pre-training, Not Architecture: Re-evaluating Vision Backbones for Malware Image Classification\" (submitted to the Journal of Computer Virology and Hacking Techniques). The record contains the Kaggle notebooks (de-duplication, near-duplicate grouping, group-aware splits, fine-tuning of fifteen backbones, frozen-feature and texture classifiers, malware-domain prior, CKA, saliency deletion test, stricter pHash splits), the result table and the per-image predictions of every run, and a script that recomputes the main tables of the article from these files. No image is included. This version is anonymised for double-anonymised review; the files are restricted during review and will be made public upon publication. See README.md for the content of each archive.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25418409"
+    },
+    {
+      "id": "openalex-W7253019163",
+      "doi": "10.67308/irjist.161",
+      "title": "Artificial Intelligence in Pharmaceutical Sciences: Applications, Scientific Evidence, and Challenges in Clinical and Industrial Implementation",
+      "title_zh": "",
+      "authors": [
+        "Ravindra Hanwate",
+        "R. M. Kawde",
+        "N. S. Khairnar",
+        "S. S. Chavan",
+        "Sudhir Narwade"
+      ],
+      "year": 2026,
+      "venue": "International Research Journal of Innovation in Science and Technology",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Artificial Intelligence in Healthcare and Education",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "Artificial intelligence (AI) is being explored across many stages of pharmaceutical research and practice, from the selection of drug candidates to the monitoring of medicine quality and safety. This review considers the methods most often discussed in this field—machine learning, deep learning, natural language processing, computer vision, and generative models—and examines how they are being applied to target identification, molecular design, protein-structure analysis, drug repurposing, ADMET prediction, formulation development, drug delivery, clinical research, manufacturing, quality control, pharmacovigilance, and personalised medicine. It also considers developments in protein-structure prediction, molecular generation, multi-omics analysis, and digital-twin modelling. These applications do not all have the same level of evidence: some are established research tools, while others remain at an exploratory or early-validation stage. The review therefore looks beyond reported computational performance to the issues that determine whether a model can be trusted in practice, including data provenance, external validation, interpretability, reproducibility, privacy, regulatory credibility, and experimental confirmation. It argues that AI is most useful when it addresses a clearly defined problem and supports, rather than replaces, the judgement of pharmaceutical scientists, clinicians, and quality professionals. Its contribution must be demonstrated for the intended use and supported by appropriate laboratory, clinical, and regulatory evidence.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.67308/irjist.161"
+    },
+    {
+      "id": "openalex-W7253025225",
+      "doi": "10.1117/12.3140097",
+      "title": "Isovist-based visual depth computation for intelligent spatial analysis of Lingnan gardens",
+      "title_zh": "",
+      "authors": [
+        "Chun Zhu",
+        "Yile Chen"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Environmental Science and Civil Engineering (ICESCE)",
+      "field": "社会科学",
+      "topics": [
+        "Urban Design and Spatial Analysis",
+        "Architecture and Art History Studies",
+        "3D Surveying and Cultural Heritage"
+      ],
+      "abstract": "Against the background of artificial intelligence and smart life, quantitative spatial perception and intelligent environment analysis have become important research directions of computer vision in urban and landscape applications. Focusing on visual depth as the core feature, this paper proposes a computational method for spatial visual depth based on isovist calculation and space syntax. By constructing a standardized visual computing model, we realize the quantitative measurement of sight extension, occlusion intensity, and visual hierarchy for Lingnan gardens, which are typical heritage spaces in smart cultural tourism scenarios. The maximum radial distance of isovist is used as the key index to characterize visual depth, and combined with boundary occlusion calculation, the hierarchical distribution of visual space is automatically analyzed. Experiments on real garden plans show that the method can efficiently identify open and secluded spatial areas and quantify the rhythm of visual experience along touring paths. This research provides an interpretable computing framework for digital heritage protection and intelligent spatial design, which fits the application demand of artificial intelligence in smart cultural tourism and smart life services.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3140097"
+    },
+    {
+      "id": "openalex-W7252996917",
+      "doi": "10.5281/zenodo.25409319",
+      "title": "AI-Powered Business Analytics for Strategic Decision-Making and Growth",
+      "title_zh": "",
+      "authors": [
+        "Shivakumar C Mestri."
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Big Data and Business Intelligence",
+        "Impact of AI and Big Data on Business and Society",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "More and more organizations are working in markets that require data and systems to support intricate business decisions, with reliance on traditional reporting and intuition often inadequate. This paper explores the potential of AI-driven business analytics in bolstering strategic decision-making and driving growth within organizations. It builds a conceptual account based on Resource Based View, Dynamic Capabilities Theory, Information Processing Theory and bounded rationality and human-AI collaboration. The paper covers the various ways that machine learning, predictive and prescriptive analytics, natural language processing and automation can help with forecasting, risk identification, resource allocation, customer analysis, operational improvement and innovation. It also explores the organization conditions that need to be in place to leverage these analytical outputs into business value, such as data quality, technical infrastructure, skills of employees, leadership engagement, and responsible governance. The report of the exploratory text-analytic component of the source material revealed that the 1st, 2nd and 3rd principal components explained 69.98% of variation (PC1 = 44.53%, PC2 = 16.80% and PC3 = 8.65%). The visualization embedded terms related to AI, analytics, organizational activity, decision-making, efficiency and performance in a coherent conceptual landscape. The findings are presented as descriptive information on the theme structure rather than causational effects. The paper concludes that AI capability is not sufficient to drive growth, strategic value is contingent on decision quality and upon an organisation's capability to turn the insight that it can rely on into effective action, whilst not compromising privacy or bias, explaining the decision making, reducing costs, skills shortages and model reliability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25409319"
+    },
+    {
+      "id": "openalex-W7253058533",
+      "doi": "10.5281/zenodo.25404548",
+      "title": "Лингвистический подход к переводческой норме как основное направление в переводоведении",
+      "title_zh": "",
+      "authors": [
+        "Kazakova Ra’no Mashrabayevna"
+      ],
+      "year": 2026,
+      "venue": "Oʻzbekiston olimlarining ilmiy-amaliy tadqiqotlari",
+      "field": "社会科学",
+      "topics": [
+        "Translation Studies and Practices",
+        "Linguistic research and analysis",
+        "Syntax, Semantics, Linguistic Variation"
+      ],
+      "abstract": "Аннотация: В статье рассматривается лингвистический подход к переводческой норме как одно из основных направлений современного переводоведения. Раскрываются теоретические основы данного подхода, анализируются особенности взаимодействия исходного и переводящего языков, а также роль языковых закономерностей в процессе межъязыкового преобразования. Особое внимание уделяется лексическому, морфологическому, синтаксическому и стилистическому уровням перевода. Рассматриваются основные переводческие трансформации и их значение для обеспечения эквивалентности переводного текста. На основе теоретического и сравнительно-сопоставительного анализа определяется роль лингвистического подхода в изучении переводческой нормы. Делается вывод о том, что учёт системных особенностей языков является необходимым условием создания точного, естественного и функционально полноценного перевода. Annotatsiya: Maqolada tarjima me'yoriga lingvistik yondashuv zamonaviy tarjimashunoslikning asosiy yo'nalishlaridan biri sifatida ko'rib chiqiladi. Ushbu yondashuvning nazariy asoslari yoritib beriladi, manba va tarjima tillarining o'zaro ta'sir xususiyatlari, shuningdek, tillararo o'zgartirish jarayonida til qonuniyatlarining o'rni tahlil qilinadi. Tarjimaning leksik, morfologik, sintaktik va uslubiy darajalariga alohida e'tibor qaratiladi. Asosiy tarjima transformatsiyalari va ularning tarjima matni ekvivalentligini ta'minlashdagi ahamiyati ko'rib chiqiladi. Nazariy va qiyosiy-chog'ishtirma tahlil asosida tarjima me'yorini o'rganishda lingvistik yondashuvning roli belgilanadi. Tillarning tizimli xususiyatlarini hisobga olish aniq, tabiiy va funksional jihatdan to'laqonli tarjima yaratishning zaruriy sharti ekanligi haqida xulosa chiqariladi. Abstract: The article examines the linguistic approach to the translation norm as one of the main directions in modern translation studies. The theoretical foundations of this approach are explored, the features of interaction between the source and target languages are analyzed, as well as the role of linguistic patterns in the process of interlingual transformation. Special attention is paid to the lexical, morphological, syntactic, and stylistic levels of translation. The main translation transformations and their significance for ensuring the equivalence of the translated text are considered. Based on theoretical and comparative analysis, the role of the linguistic approach in the study of the translation norm is determined. It is concluded that taking into account the systemic features of languages is a necessary condition for creating an accurate, natural, and functionally complete translation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25404548"
+    },
+    {
+      "id": "openalex-W7253034063",
+      "doi": "10.52859/jem.v2i2.1101",
+      "title": "KECERDASAN BUATAN SEBAGAI PELINDUNG TERHADAP GREENWASHING: MENINGKATKAN KUALITAS AUDIT DAN INTEGRITAS DALAM PELAPORAN KEUANGAN BERKELANJUTAN",
+      "title_zh": "",
+      "authors": [
+        "Alfreddo Christian"
+      ],
+      "year": 2026,
+      "venue": "Jurnal Ekonomi Mahasiswa",
+      "field": "社会科学",
+      "topics": [
+        "Auditing, Earnings Management, Governance",
+        "Accounting and Financial Management",
+        "Corporate Governance and Financial Management"
+      ],
+      "abstract": "Meningkatnya penggunaan pelaporan keberlanjutan menimbulkan kekhawatiran terhadap praktik greenwashing dan kredibilitas pengungkapan non-keuangan. Prosedur audit konvensional dinilai belum cukup mampu mengidentifikasi ketidaksesuaian antara klaim keberlanjutan dan kondisi operasional perusahaan sehingga diperlukan dukungan teknologi yang lebih canggih dalam proses audit. Penelitian ini bertujuan untuk menguji pengaruh kapabilitas kecerdasan buatan, yaitu Natural Language Processing (NLP), otomasi verifikasi data, dan deteksi anomali terhadap kualitas audit dan integritas pelaporan keberlanjutan. Penelitian ini menggunakan pendekatan kuantitatif dengan data primer yang diperoleh melalui penyebaran kuesioner kepada auditor independen pada Kantor Akuntan Publik di Jakarta. Data dianalisis menggunakan regresi linier berganda. Hasil penelitian menunjukkan bahwa deteksi anomali berpengaruh positif dan signifikan terhadap kualitas audit dan integritas pelaporan, sedangkan NLP dan otomasi verifikasi data tidak berpengaruh secara parsial. Namun, seluruh kapabilitas AI secara simultan berkontribusi terhadap peningkatan kualitas audit dan integritas pelaporan keberlanjutan. Penelitian ini menegaskan pentingnya integrasi teknologi berbasis AI untuk mendukung efektivitas audit dan mengurangi risiko praktik greenwashing.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.52859/jem.v2i2.1101"
+    },
+    {
+      "id": "openalex-W7253057286",
+      "doi": "10.5281/zenodo.24730477",
+      "title": "Cumhuriyet'ten Dijital Çağa: Milli Piyango'nun Görsel Kimliğindeki Dönüşüm ve Kültürel Temsil",
+      "title_zh": "",
+      "authors": [
+        "Yaşar ÖZDEMİR",
+        "Tolga OKAN"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "National Identity and Symbolism",
+        "Semiotics and Representation Studies",
+        "Graphic Design and Typography"
+      ],
+      "abstract": "The present study examines the transformation in the visual identity of National Lottery tickets over the period spanning from the early years of the Republic to the present day. The aim is to reveal how this transformation relates to Turkey's political, economic and cultural changes. The products of graphic design are not merely aesthetic objects; they are also visual texts that convey the ideological discourses, social values and cultural memory of the era in which they were produced. In this context, National Lottery tickets have been assessed not only as design artefacts circulating in everyday life, but also as significant documents reflecting the state's modernisation policies, the construction of national identity and the social ideals that came to the fore in different periods. The present study aspires to make a contribution to the field by examining National Lottery tickets. Previous studies have examined Milli Piyango tickets through semiotic analysis. This study compares nine tickets from three periods between 1941 and 2025 to trace how recurring themes were expressed through different visual elements. The theoretical foundation of the research is constituted by semiotics, with particular reference to Roland Barthes's concepts of denotation, connotation and myth. Semiotics is a significant analytical method that elucidates not only the representation of signs but also the cultural and ideological meanings they engender. According to Barthes, visual signs carry cultural connotations that extend beyond the direct meaning apparent at first glance, thereby producing myths that, over time, transform specific ideological discourses into natural and unquestionable realities. Consequently, the visual elements comprising the National Lottery ticket, including figures, architectural structures, colours, typographical arrangements and symbols, have been subjected to scrutiny beyond the confines of mere aesthetic considerations. These elements have been evaluated as manifestations of the prevailing political, economic and cultural codes of the respective eras. The central research question is: through which visual codes do National Lottery tickets designed in different periods produce meaning, and how have these meanings changed over the course of history? The research was designed within the framework of a qualitative research approach. The present study elected to utilise document analysis as the data collection method, employing ticket images from the archives of the National Lottery Administration and digital sources. The research material consists of a total of nine National Lottery tickets dating from 1941, 1946, 1948, 1950, 1978, 1995, 2000, 2008 and 2025. The sample was determined using purposive sampling to represent three distinct historical periods. The analysis first described the visual signs on each ticket at the level of denotation and then interpreted their cultural and ideological associations at the level of connotation. A final evaluation was conducted to ascertain which social myths these signs reproduce. Throughout the analysis, the use of figures, colour choices, typography, compositional approach and thematic emphases were examined comparatively; in this way, continuities and breaks between the periods were brought to light. It was determined that themes of agriculture, production, labour, national development and modernisation were prominent on tickets from the early Republican era. The figures on the early tickets evoke ideals of Republican citizenship. The images in question feature agricultural scenes, figures of young and strong people, and national symbols, and support the new state's developmentalist and modernising ideology. The 1946 and 1950 tickets foreground post-war aspirations for prosperity and modern domestic life. Symbols of a Western way of life and economic prosperity included modern housing, cars, family life, the radio and contemporary lifestyles. Consequently, the lottery was depicted as a conduit for achieving individual happiness and a contemporary way of life. Themes of national history, military victory and collective memory were prominent in the 1978, 1995 and 2000 tickets. It is evident that tickets thematically aligned with the Cyprus Peace Operation, Sabiha Gökçen, and the 30 August Victory Day, served to underscore national unity, heroism, the role of women in society, and the values of the Republic. In the tickets examined from 2000 onwards, the visual language reflects both the continuation of traditional representations and the emergence of contemporary design approaches. Rather than a complete replacement of conventional illustrations, national symbols and figurative elements continue to appear alongside newer visual arrangements and themes. Concurrently, themes such as public health, major infrastructure projects, financial centres and urban development can be observed in the tickets examined from 2008 and 2025. The 2025 ticket, with its emphasis on the Istanbul Financial Centre, bridges and high jackpots, serves as a visual representation of discourses pertaining to economic power, global competition and individual success. The findings of the research demonstrate that National Lottery tickets are not merely a product of chance, but also significant graphic design products that reflect Turkey's social memory, cultural identity and ideological transformation. Barthes's semiotics has been utilised to demonstrate that the signs featured in these visual texts are not used solely for aesthetic purposes; rather, they constitute systems of meaning that reproduce state policies, cultural values and social ideals. Discourses on nation-building and modernisation were prominent during the early Republican period. However, subsequent periods have been shown to reflect new narratives such as prosperity, consumer culture, historical memory, health policies and global economic power in the designs. In view of the findings, it is recommended that future research examine National Lottery tickets using more extensive samples, conduct comparative analyses using different semiotic theories, and evaluate them in conjunction with other official graphic design products in Turkey. Moreover, an augmentation in interdisciplinary studies that examine the impact of the digitalisation process on public institutions' understanding of visual identity will make significant contributions to the existing literature on the history of graphic design, visual culture and semiotics.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24730477"
+    },
+    {
+      "id": "openalex-W7252977105",
+      "doi": "10.5281/zenodo.25410155",
+      "title": "Design and Development of a Multilingual AI-Assisted Translation System with Terminology Management and Document Processing",
+      "title_zh": "",
+      "authors": [
+        "moalifardi mohammad ali fardi anarjan"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Translation Studies and Practices",
+        "Topic Modeling"
+      ],
+      "abstract": "This paper presents the design and development of a multilingual AI-assisted translation system aimed at supporting translation workflows through artificial intelligence, terminology management, and document processing. The proposed system integrates AI-powered translation capabilities with terminology management features to help users maintain consistency in translated texts. It also provides document-processing functionality, allowing users to upload and work with different file formats, including PDF, DOCX, and TXT. Additional features include translation history management, terminology storage and retrieval, and export functionality. The system is developed using Python and Flask, with SQLite used for data storage and OpenRouter API integration for AI-assisted translation. Its design focuses on combining practical translation tools with accessible web-based functionality. This study discusses the system's architecture, key features, implementation approach, and potential applications in multilingual translation workflows. It also highlights the role of AI-assisted tools in improving terminology consistency, document handling, and translation productivity. Keywords: AI-Assisted Translation, Machine Translation, Multilingual Translation, Natural Language Processing, Terminology Management, Document Processing, Python, Flask.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25410155"
+    },
+    {
+      "id": "openalex-W7252984341",
+      "doi": "10.46789/edugeo.v16i26.1560",
+      "title": "Fontes espaciais e dialogia na infância: a criação de imagens de mundo pelas crianças",
+      "title_zh": "",
+      "authors": [
+        "Leandro Faber Lopes",
+        "Jader Janer Moreira Lopes",
+        "Diego Maia"
+      ],
+      "year": 2026,
+      "venue": "Revista Brasileira de Educação em Geografia",
+      "field": "社会科学",
+      "topics": [
+        "Geography Education and Pedagogy",
+        "Geography and Education Methods",
+        "Psychology of Development and Education"
+      ],
+      "abstract": "This article proposes the concept of spatial sources as a theoretical and methodological key to understanding the processes of creating images of the world in childhood. Based on research grounded in the Geography of Childhood, developed with sixth-grade students from a public school, the fundamentals of Vygotsky's Cultural-Historical Theory and Bakhtin's Philosophy of Language, and his Circle, are articulated. It is argued that such images emerge from a spatial dialogue, woven into children's spatial experiences and mediated by natural, cultural, affective, and symbolic elements, understood here as spatial sources. These sources act as matrices of children's geographies, revealing the creative power of childhood and its ability to signify the world in a plural, authorial, and imaginative way.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.46789/edugeo.v16i26.1560"
+    },
+    {
+      "id": "openalex-W7252989353",
+      "doi": "10.5281/zenodo.25410994",
+      "title": "Unified Software Maintenance Request Priority Dataset (Apache Jira and Mozilla Bugzilla) and Code for a Hybrid NLP Prioritization Framework",
+      "title_zh": "",
+      "authors": [
+        "Talha Safdar"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Software Engineering Research",
+        "Software Engineering Techniques and Practices",
+        "Software Testing and Debugging Techniques"
+      ],
+      "abstract": "This record accompanies the paper \"An Intelligent Hybrid Machine Learning Framework for Prioritizing Software Maintenance Requests Using Natural Language Processing\". It provides a unified, cleaned priority dataset of 96,393 public bug reports from eight open source projects (Apache Jira: Cassandra, Hadoop, HBase, Spark; Mozilla Bugzilla: Firefox, Thunderbird, SeaMonkey, Mozilla Core), derived from the GitBugs collection (CC BY 4.0). Tracker-specific priorities are mapped to a common P1-P5 scale and to three levels (High, Medium, Low). The record includes the fixed stratified train/validation/test split (67,475 / 14,459 / 14,459, seed 42) used for all experiments, the label mapping, and Google Colab notebooks to rebuild the dataset from its sources, run the TF-IDF and DistilBERT baselines, and reproduce the hybrid stacking framework with ablations and significance tests. The NLBSE'24 issue-type data used by one feature branch is not redistributed; a download script is provided. See README.md for columns, cleaning rules and reproduction steps.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25410994"
+    },
+    {
+      "id": "openalex-W7253001843",
+      "doi": "10.5281/zenodo.25407824",
+      "title": "The Body That Remembers: Human Evolution After Augmentation",
+      "title_zh": "",
+      "authors": [
+        "Onindo Ahmed"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Cybernetics and Technology in Society",
+        "Embodied and Extended Cognition",
+        "Neuroethics, Human Enhancement, Biomedical Innovations"
+      ],
+      "abstract": "Independent conceptual preprint; not peer reviewed. What happens when a machine starts to feel like part of the body? Using a bionic tail and mentally controlled wings as thought experiments, this paper distinguishes adaptation within a lifetime, cultural and material transmission across generations, and genetic evolution. Evidence from tool use, robotic augmentation, virtual embodiment and neural interfaces supports parts of the first process, but does not establish a lasting phantom sensation for an artificial limb. The paper outlines how to test this distinction and when a technology could indirectly alter conditions for natural selection. No new empirical data are reported. Onindo Ahmed originated the questions and thought experiments; AI assisted with drafting, organization and language editing.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25407824"
+    },
+    {
+      "id": "openalex-W7127562123",
+      "doi": "10.1080/1554480x.2026.2781498",
+      "title": "Comics in the classroom: pre-service teachers’ engagement with visual narratives in Swedish and history education",
+      "title_zh": "",
+      "authors": [
+        "Radu Harald Dinu",
+        "Joakim Öberg",
+        "Stina-Karin Skillermark"
+      ],
+      "year": 2026,
+      "venue": "Pedagogies: An International Journal",
+      "field": "社会科学",
+      "topics": [
+        "Comics and Graphic Narratives",
+        "Educator Training and Historical Pedagogy",
+        "Literacy, Media, and Education"
+      ],
+      "abstract": "Comics are increasingly recognized as complex multimodal narratives yet remain underused in Swedish and history education. This article explores how pre-service teachers engage with comics and how this informs subject-specific didactics in Swedish and history education. Based on two qualitative case studies at a Swedish university, the study examines students’ production of comics adaptations of literary texts and their reflections on comics as historical representations. Using the Designs for Learning framework, the analysis shows that comics act as design resources that reshape learning processes rather than merely illustrating content. In Swedish, comic production supported close reading, interpretation, and visual literacy. In history, participants identified comics’ potential to foster historical empathy, perspective-taking, and historical consciousness. Overall, participants developed a nuanced didactic understanding of comics’ possibilities and limits, highlighting their potential for disciplinary learning and multimodal competence in humanities education.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/1554480X.2026.2781498?needAccess=true",
+      "url": "https://doi.org/10.1080/1554480x.2026.2781498"
+    },
+    {
+      "id": "openalex-W7252927946",
+      "doi": "10.4324/9781003766780-16",
+      "title": "Educational Technology",
+      "title_zh": "",
+      "authors": [
+        "Alicja Fandrejewska",
+        "Małgorzata Twardzik",
+        "Les Dolega"
+      ],
+      "year": 2026,
+      "venue": "Productivity Press eBooks",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "Artificial Intelligence in Healthcare and Education",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "abstract": "This chapter explores the evolving role of autonomous artificial intelligence (AI) systems adopted by businesses, with particular attention paid to their application in learning, training, and assessment processes. Drawing on empirical research examining the perception of innovative e-learning systems, applications, and tools by young users, Gen Z representatives, the analysis highlights how generative and autonomous AI tools transform knowledge acquisition and application through personalisation, contextual search, multimodal content delivery, adaptation to users’ needs, and automated assessment. These AI-based solutions enhance learners’ experience by generating summaries, providing contextual information, visual materials, and audiovisual interpretations. While these innovations improve accessibility and learners’ engagement, they also raise critical regulatory and ethical challenges. The discussion examines issues of intellectual property protection, content reliability, algorithmic hallucination, and the potential risks associated with incorrect, incomplete, outdated, or biased information, and, as a consequence, the potential spread of misinformation. It also considers the need for transparent corporate governance frameworks to ensure that AI-assisted educational practices remain reliable, equitable, and trustworthy. This chapter draws on literature review, secondary research, as well as the authors’ own empirical research conducted among Gen Z representatives, students, and young professionals. The study results are part of a pilot survey in which respondents answered questions about various e-learning solutions, the frequency of their use, and the degree of engagement and collaboration with others using various educational platforms, systems, and applications. It presents the results of a statistical analysis of selected variables, including gender, place of residence, financial situation, and employment status, which did not reveal any statistically significant differences between groups. Due to the exploratory nature of the sample, these results offer preliminary insights that can inform further research and practice-oriented recommendations. Given the above observations and the relative consistency of results across subgroups identified in the authors’ literature review, including secondary research, the authors offer recommendations and present best practices for a safe, responsible, and sustainable implementation of autonomous AI in the workplace. They also focus on establishing regulatory mechanisms to ensure the successful application of autonomous AI in education, training, and assessment, which is essential to balancing technological innovation with the integrity, transparency, and accountability of workplace learning and assessment procedures and processes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.4324/9781003766780-16"
+    },
+    {
+      "id": "openalex-W7252983755",
+      "doi": "10.1186/s13244-026-02513-z",
+      "title": "Deep learning model integrating MRI and clinical data for differentiating tuberculous and pyogenic spondylitis",
+      "title_zh": "",
+      "authors": [
+        "Weijian Zhu",
+        "Wei Chen",
+        "Zhiguo Zhou",
+        "Yujiao Guo",
+        "Nianrong Zhang",
+        "Jin Li",
+        "Li Li",
+        "Wei Xiong"
+      ],
+      "year": 2026,
+      "venue": "Insights into Imaging",
+      "field": "医学",
+      "topics": [
+        "Infectious Diseases and Tuberculosis",
+        "Medical Imaging and Analysis",
+        "Radiomics and Machine Learning in Medical Imaging"
+      ],
+      "abstract": "Objectives To develop and evaluate MRI-based deep learning models and a combined clinical–AI model for differentiating pyogenic from tuberculous spondylitis. Materials and methods This retrospective study included 273 confirmed patients. The model-development cohort comprised 236 patients and was divided into training and validation sets; 37 patients formed a temporally independent external test set. Separate sagittal and axial models were trained from STIR MRI. Slice-level probabilities were averaged to obtain patient-level predictions. A clinical model used selected clinical variables, whereas the combined clinical–AI model added sagittal and axial model probabilities. Performance was assessed by AUC, accuracy, sensitivity, specificity, and F1 score with patient-level bootstrap confidence intervals. Three musculoskeletal radiologists evaluated the validation set. Attention maps were reviewed to identify discriminative imaging patterns. Results In the validation set, sagittal and axial models achieved AUCs of 0.810 and 0.803, respectively, and performed comparably to the most experienced radiologist. The clinical model achieved an AUC of 0.836, compared with 0.887 for the combined clinical–AI model. In the external test set, sagittal, axial, clinical, and combined clinical–AI models achieved AUCs of 0.861, 0.876, 0.755, and 0.915, respectively. The combined clinical AI model showed a numerically higher AUC than the clinical model alone (external ΔAUC + 0.16). Attention maps highlighted endplate defects and disc destruction in pyogenic disease, and intraosseous and paraspinal abscesses in tuberculous disease. Conclusion Combining clinical variables with patient-level MRI model outputs provided higher discrimination than the clinical model alone. The findings support further prospective, multicenter evaluation before clinical use. Key Points Question Can an interpretable deep learning model combining MRI and clinical data improve differentiation between pyogenic and tuberculous spondylitis when conventional imaging findings overlap? Findings The combined clinical AI model integrating MRI and clinical variables showed higher discriminatory performance than the clinical model in confirmed pyogenic and tuberculous spondylitis cases. Critical relevance statement This study presents an interpretable proof-of-concept deep learning model integrating multimodal MRI and clinical data that may support radiologic evaluation of confirmed infectious spondylitis cases and guide future prospective clinical validation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1186/s13244-026-02513-z.pdf",
+      "url": "https://doi.org/10.1186/s13244-026-02513-z"
+    },
+    {
+      "id": "openalex-W7253001126",
+      "doi": "10.1016/j.nxsust.2026.100644",
+      "title": "Artificial intelligence for sustainability: Advances in Internet of Things (IoT), multimodal data fusion, and edge-enabled analytics",
+      "title_zh": "",
+      "authors": [
+        "Ch Lekhana",
+        "Praveen Kumar Guttula"
+      ],
+      "year": 2026,
+      "venue": "Next Sustainability",
+      "field": "计算机科学",
+      "topics": [
+        "Internet of Things and AI",
+        "IoT and Edge/Fog Computing",
+        "Smart Agriculture and AI"
+      ],
+      "abstract": "Artificial intelligence (AI) is often promoted as a driver of sustainable systems, though its energy costs are rarely addressed. This structured narrative review evaluates how machine learning, deep learning, reinforcement learning, and graph neural networks are integrated with Internet of Things (IoT) sensing, edge computing, and multimodal data fusion in agriculture, forestry, and biodiversity monitoring; energy and buildings; urban mobility; and water and weather forecasting. The review is based on an audited corpus of 168 sources. Each primary quantitative study is classified as a simulation or benchmark evaluation, a pilot or field trial, or an operational deployment, ensuring results from different datasets, metrics, and baselines are not conflated. The review provides consistent definitions of early, intermediate, and late fusion, and discusses attention-based, graph-based, and Bayesian fusion methods. It also summarizes direct comparisons of fusion strategies. Edge inference is examined in relation to hardware, connectivity, and interoperability protocols. Reported energy and carbon figures for training and inference are compiled, a break-even condition for net environmental benefit is established, and potential rebound effects are addressed. The review includes a catalogue of public datasets, benchmarks. The evidence shows that substantial gains are mainly observed in simulations and curated benchmarks, while field deployments show more modest, better-validated benefits. The review concludes by outlining its limitations and identifying key priorities for future research, such as field validation, standardized reporting of evidence levels and energy use, and comprehensive net benefit accounting.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1016/j.nxsust.2026.100644"
+    },
+    {
+      "id": "openalex-W7253001741",
+      "doi": "10.1038/s41598-026-83884-7",
+      "title": "NanoForgeAI: physics-informed AI for nanomaterial synthesis planning and multi-modal quality evaluation",
+      "title_zh": "",
+      "authors": [
+        "B. V. S. P. Pavan Kumar",
+        "B. Jyoshna",
+        "Tarun Kumar Juluru",
+        "Durga Prasad Balam",
+        "Karthik Nasani",
+        "Sukanya Ledalla"
+      ],
+      "year": 2026,
+      "venue": "Scientific Reports",
+      "field": "人工智能",
+      "topics": [
+        "Machine Learning in Materials Science",
+        "Chemical and Physical Properties of Materials",
+        "Computational Drug Discovery Methods"
+      ],
+      "abstract": "Nanomaterial synthesis is a vital component in sophisticated applications, including energy storage, catalysis, and biomedicine. Still, classic methods are often time-consuming, costly, and poorly reproducible, relying on trial-and-error experimentation. Artificial intelligence-based approaches to property prediction have proven effective but have thus far suffered from fragmented workflows, physics-agnostic solutions, poor inverse-design capabilities, and weak evaluation of multimodality terms. This prevents their use in practical synthesis situations. To address these difficulties, we present NanoForgeAI. This deep learning framework combines physics-informed and multi-modal learning for nanomaterial synthesis planning (optimal) and quality assessment (forward). Our framework incorporates a multi-task predictive model (SynthPredictNet), an inverse design engine comprising conditional generation and constrained Bayesian optimisation, and a multimodal quality assessment module that integrates XRD, Raman, and microscopy data into a common Quality Index. Three methodological mechanisms are used: before the three components are concatenated as before, the geometry is corrected using a physics-consistency loss that penalises thermodynamically unstable and diffraction-inconsistent predictions; the three components are then coupled by prior-guided cross-attention fusion; finally, a quality-coupled constrained acquisition function augmenting inverse design is employed, with an uncertainty- and quality-aware active learning loop closing the circle. The framework is tested on 13,634 records (12,486 Open Reaction Database records and 1,148 in-house paired records) with leakage-controlled group splits on five random seeds. The proposed method outperforms state-of-the-art methods such as FT-Transformer, MMoE, and PLE, achieving the highest phase classification accuracy (93.8%), the lowest yield prediction mean absolute error (0.072), and the highest morphology F1-score (91.3%). The inverse design engine achieves Success@10 of 88.4% with fewer convergence iterations, and the fused quality assessment achieves 96.3% accuracy and is well correlated with a blinded expert evaluation (Pearson r = 0.937). Laboratory validation was carried out with 40 top-ranked synthesised recipes, and 72.5% met all target specifications. This efficient synthesis planning, robust quality assessment, and low experimental cost enable scalable access to the proposed synthesis framework, accelerating nanomaterial discovery and optimisation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1038/s41598-026-83884-7"
+    },
+    {
+      "id": "openalex-W7253004811",
+      "doi": "10.5281/zenodo.25405964",
+      "title": "Athlete wellness forecasting with a JEPA-based hybrid model: code, protocols and aggregate results",
+      "title_zh": "",
+      "authors": [
+        "Pavankumar Thirukkavalluru",
+        "Manoj Kumar Sivapuram",
+        "Srujan Prabhu Itukulapati",
+        "L. Kiran Kumar Reddy",
+        "Ambedkar Kanapala",
+        "Ganesh Vemula"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Context-Aware Activity Recognition Systems",
+        "Machine Learning in Healthcare",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "Initial archival release accompanying the manuscript \"Multimodal Athlete Wellness Forecasting Using a Joint-Embedding Predictive Architecture: A Temporal Evaluation Against Personal and Machine Learning Baselines.\" This release includes experimental source code, evaluation protocols, baseline implementations, environment specifications, aggregate results, statistical analysis scripts, and figure and table generation procedures. Raw participant data, individual-level predictions and participant identifiers are excluded. Dataset access and reproduction instructions are provided in the repository.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25405964"
+    },
+    {
+      "id": "openalex-W7253007819",
+      "doi": "10.51903/jtie.v5i3.610",
+      "title": "Classification of Indonesian Alternative Music Popularity using Machine Learning and Shap Analysis Based on Audio Features",
+      "title_zh": "",
+      "authors": [
+        "Bima Maulana Hariady",
+        "Monica Cinthya",
+        "Nisa Dwi Septiyanti"
+      ],
+      "year": 2026,
+      "venue": "Journal of Technology Informatics and Engineering",
+      "field": "计算机科学",
+      "topics": [
+        "Music and Audio Processing",
+        "Data Mining and Machine Learning Applications",
+        "Music Technology and Sound Studies"
+      ],
+      "abstract": "Digital streaming platforms such as Spotify, Apple Music, and YouTube have transformed the global recorded music industry. In Indonesia, rapid streaming adoption has expanded the independent and alternative music market, highlighting the need to understand relationships between acoustic characteristics and track popularity. This study compares four supervised machine learning classifiers—Support Vector Machine (SVM), Random Forest, Extreme Gradient Boosting (XGBoost), and Light Gradient Boosting Machine (LightGBM)—for predicting Indonesian alternative music popularity through multimodal audio feature fusion. To ensure reproducibility and prevent artist-level data leakage, 4,583 unique tracks across 272 artists tagged with the Indonesian indie genre were extracted from the open-source Embeat 45M Spotify Tracks repository and combined with 30 low-level spectral, timbral, and harmonic descriptors extracted using Librosa. Feature standardization and Synthetic Minority Over-sampling Technique (SMOTE) were confined to cross-validation folds, with decision thresholds optimized using training out-of-fold (OOF) probability estimates. Conventional random track-level splitting resulted in 72.1% artist overlap between training and test sets, yielding substantially higher apparent discrimination than zero-leakage artist-grouped splitting, reflecting shared artist identity and partition composition differences. Under 5×5 repeated stratified group cross-validation, all four classifiers demonstrated moderate, statistically comparable discrimination above the majority-class baseline. Spotify and Librosa feature fusion significantly improved precision-recall ranking over single-source representations without altering balanced accuracy. Cross-validated SHapley Additive exPlanations (SHAP) and permutation importance analyses further distinguished in-model attribution magnitude from out-of-sample predictive utility across high-level and low-level acoustic descriptors.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://jtie.stekom.ac.id/index.php/jtie/article/download/610/386",
+      "url": "https://doi.org/10.51903/jtie.v5i3.610"
     },
     {
       "id": "arxiv-2403.05530",
