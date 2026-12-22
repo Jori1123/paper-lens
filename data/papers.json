@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-21T01:17:41.820963+00:00",
+    "updated_at": "2026-12-22T03:21:05.525016+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7792
+    "count": 7817
   },
   "papers": [
     {
@@ -1764,6 +1764,30 @@
       "url": "https://doi.org/10.1145/3817044"
     },
     {
+      "id": "openalex-W7253020997",
+      "doi": "10.5281/zenodo.25407405",
+      "title": "Reasoning Capabilities of Artificial Intelligence in Modern Mathematics and New Horizons in the Foundations of Mathematics",
+      "title_zh": "",
+      "authors": [
+        "Hideki Miyazaki"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "数学",
+      "topics": [
+        "History and Theory of Mathematics",
+        "Artificial Intelligence Applications",
+        "Logic, programming, and type systems"
+      ],
+      "abstract": "The uniquely human intellectual endeavor of solving a mathematical problem is having its ontological and epistemological definitions fundamentally questioned by the convergence of Artificial Intelligence (AI) centered on Large Language Models (LLMs), Interactive Theorem Provers (ITPs), and Computer Algebra Systems (CAS). This paper is an expository and foundational survey and meta-mathematical governance analysis that dissects the boundary between semantics and syntax in mathematical proof from historical and foundational perspectives, and examines the empirical milestones and epistemological challenges of AI-assisted mathematical research published from 2025 through December 2026. In the first half (Sections 2–4), as the theoretical lineage supporting computational truth-seeking, we systematically discuss Gröbner bases and symbolic computation in Mathematica, Alexander Grothendieck's reconstruction of the concept of space (alongside modern geometric expositions of moduli and orbifolds), Vladimir Voevodsky's creation of Univalent Foundations (Homotopy Type Theory), and the implementation of the Calculus of Inductive Constructions (CIC) together with classical axioms in practical theorem provers (Lean 4 / Mathlib). In the second half (Sections 5–7), based on primary sources, we organize the numerical discovery of unstable self-similar singularities by Google DeepMind, NYU, Brown University, and collaborators in September 2025 (arXiv:2509.14185); OpenAI's September 2026 announcement of finite-time blowup for the forced 3D Navier–Stokes equations (Statements C and D) and the subsequent critique pointing out autoformalization translation misalignment (arXiv:2610.08144); the October 2026 Lean formalization announcement of the Classification of Finite Simple Groups (CFSG); and the November 2026 Lean formal proof certification and compaction to 76,000 lines of the Riemann Hypothesis (RH/GRH) by Alpöge and Claude. Furthermore, constructively incorporating the September 11, 2026 Joint Declaration issued by 25 Fields Medalists, recent empirical analyses of readability obstacles in AI-assisted mathematical prose (arXiv:2612.08997), and human-centered geometric exposition (arXiv:2612.06355), we present well-defined normalized proof-DAG analysis and staged bidirectional de-formalization as an Open Research Agenda requiring future empirical verification, together with an Alignment Vision for the Foundations of Mathematics in the AI Era (Five Proposals). 「数学の問題を解く」という人間特有の知的営為は、大規模言語モデル(LLM)を中心とする人工知能(AI)、対話型定理証明支援系(ITP)、および数式処理システム(CAS)の融合によって、その存在論的および認識論的な定義を根底から問い直されている。本論文は、数学的証明における意味論(semantics)と構文論(syntax)の境界を歴史的・基礎論的観点から解剖し、2025年から2026年12月にかけて公表されたAI支援数学研究の実証的マイルストーンと認識論的課題を精査する解説的・基礎論的サーベイおよびメタ数学的ガバナンス分析である。 前半(第2–4節)では、計算機による真理探究を支える理論的系譜として、Mathematicaにおけるグレブナー基底と記号計算、アレクサンドル・グロタンディークによる空間概念の再構築(モジュライやオービフォルドに関する現代的解説を含む)、ウラジーミル・ヴォエヴォドスキーによる単価基礎(ホモトピー型理論:HoTT)の創設、ならびに実用的な定理証明支援系(Lean 4 / Mathlib)における帰納的構成の計算(CIC)と古典公理の実装について体系的に論じる。 後半(第5–7節)では、一次情報に基づき、2025年9月のGoogle DeepMind、ニューヨーク大学(NYU)、ブラウン大学等の共同研究チームによる不安定自己相似特異点の数値的発見(arXiv:2509.14185)、2026年9月のOpenAIによる外力付き3次元ナビエ・ストークス方程式の有限時間爆発(命題CおよびD)の発表と、それに続く自動形式化の翻訳の齟齬を指摘した批判的検証(arXiv:2610.08144)、2026年10月の有限単純群の分類(CFSG)のLean形式化発表、そして2026年11月のAlpögeとClaudeによるリーマン予想(RH/GRH)のLean形式証明認証および76,000行への圧縮を整理する。さらに、2026年9月11日に25名のフィールズ賞受賞者が発表した共同声明、AI支援数学論文の読解障壁に関する最新の実証分析(arXiv:2612.08997)、および人間中心の幾何学的解説(arXiv:2612.06355)を建設的に踏まえ、今後の実証的検証を要する「開かれた研究課題(Open Research Agenda)」として厳密に定義された正規化証明DAG解析および段階的・双方向脱形式化を提示するとともに、「AI時代の数学基礎論に向けたアライメント・ビジョン(5つの提言)」を提唱する。",
+      "abstract_zh": "",
+      "citations": 5,
+      "popularity": 35,
+      "open_access": true,
+      "pdf_url": "https://zenodo.org/records/25407406/files/ai_and_mathematics_survey_series_paper_i_english.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25407406"
+    },
+    {
       "id": "openalex-W7223696553",
       "doi": "10.5281/zenodo.23661380",
       "title": "An independent rebuild, kernel replay and statement audit of the openai/NavierStokesAndEuler breakdown theorems (independently rebuilt and audited; not a claim that a Clay problem is solved)",
@@ -1994,30 +2018,6 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1186/s13073-026-01829-1"
-    },
-    {
-      "id": "openalex-W7253020997",
-      "doi": "10.5281/zenodo.25407405",
-      "title": "Reasoning Capabilities of Artificial Intelligence in Modern Mathematics and New Horizons in the Foundations of Mathematics / 現代数学における人工知能の推論能力と数学基礎論の新地平",
-      "title_zh": "",
-      "authors": [
-        "Hideki Miyazaki"
-      ],
-      "year": 2026,
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "field": "数学",
-      "topics": [
-        "History and Theory of Mathematics",
-        "Artificial Intelligence Applications",
-        "Logic, programming, and type systems"
-      ],
-      "abstract": "The uniquely human intellectual endeavor of solving a mathematical problem is having its ontological and epistemological definitions fundamentally questioned by the convergence of Artificial Intelligence (AI) centered on Large Language Models (LLMs), Interactive Theorem Provers (ITPs), and Computer Algebra Systems (CAS). This paper is an expository and foundational survey and meta-mathematical governance analysis that dissects the boundary between semantics and syntax in mathematical proof from historical and foundational perspectives, and examines the empirical milestones and epistemological challenges of AI-assisted mathematical research published from 2025 through December 2026. In the first half (Sections 2–4), as the theoretical lineage supporting computational truth-seeking, we systematically discuss Gröbner bases and symbolic computation in Mathematica, Alexander Grothendieck's reconstruction of the concept of space (alongside modern geometric expositions of moduli and orbifolds), Vladimir Voevodsky's creation of Univalent Foundations (Homotopy Type Theory), and the implementation of the Calculus of Inductive Constructions (CIC) together with classical axioms in practical theorem provers (Lean 4 / Mathlib). In the second half (Sections 5–7), based on primary sources, we organize the numerical discovery of unstable self-similar singularities by Google DeepMind, NYU, Brown University, and collaborators in September 2025 (arXiv:2509.14185); OpenAI's September 2026 announcement of finite-time blowup for the forced 3D Navier–Stokes equations (Statements C and D) and the subsequent critique pointing out autoformalization translation misalignment (arXiv:2610.08144); the October 2026 Lean formalization announcement of the Classification of Finite Simple Groups (CFSG); and the November 2026 Lean formal proof certification and compaction to 76,000 lines of the Riemann Hypothesis (RH/GRH) by Alpöge and Claude. Furthermore, constructively incorporating the September 11, 2026 Joint Declaration issued by 25 Fields Medalists, recent empirical analyses of readability obstacles in AI-assisted mathematical prose (arXiv:2612.08997), and human-centered geometric exposition (arXiv:2612.06355), we present well-defined normalized proof-DAG analysis and staged bidirectional de-formalization as an Open Research Agenda requiring future empirical verification, together with an Alignment Vision for the Foundations of Mathematics in the AI Era (Five Proposals). 「数学の問題を解く」という人間特有の知的営為は、大規模言語モデル(LLM)を中心とする人工知能(AI)、対話型定理証明支援系(ITP)、および数式処理システム(CAS)の融合によって、その存在論的および認識論的な定義を根底から問い直されている。本論文は、数学的証明における意味論(semantics)と構文論(syntax)の境界を歴史的・基礎論的観点から解剖し、2025年から2026年12月にかけて公表されたAI支援数学研究の実証的マイルストーンと認識論的課題を精査する解説的・基礎論的サーベイおよびメタ数学的ガバナンス分析である。 前半(第2–4節)では、計算機による真理探究を支える理論的系譜として、Mathematicaにおけるグレブナー基底と記号計算、アレクサンドル・グロタンディークによる空間概念の再構築(モジュライやオービフォルドに関する現代的解説を含む)、ウラジーミル・ヴォエヴォドスキーによる単価基礎(ホモトピー型理論:HoTT)の創設、ならびに実用的な定理証明支援系(Lean 4 / Mathlib)における帰納的構成の計算(CIC)と古典公理の実装について体系的に論じる。 後半(第5–7節)では、一次情報に基づき、2025年9月のGoogle DeepMind、ニューヨーク大学(NYU)、ブラウン大学等の共同研究チームによる不安定自己相似特異点の数値的発見(arXiv:2509.14185)、2026年9月のOpenAIによる外力付き3次元ナビエ・ストークス方程式の有限時間爆発(命題CおよびD)の発表と、それに続く自動形式化の翻訳の齟齬を指摘した批判的検証(arXiv:2610.08144)、2026年10月の有限単純群の分類(CFSG)のLean形式化発表、そして2026年11月のAlpögeとClaudeによるリーマン予想(RH/GRH)のLean形式証明認証および76,000行への圧縮を整理する。さらに、2026年9月11日に25名のフィールズ賞受賞者が発表した共同声明、AI支援数学論文の読解障壁に関する最新の実証分析(arXiv:2612.08997)、および人間中心の幾何学的解説(arXiv:2612.06355)を建設的に踏まえ、今後の実証的検証を要する「開かれた研究課題(Open Research Agenda)」として厳密に定義された正規化証明DAG解析および段階的・双方向脱形式化を提示するとともに、「AI時代の数学基礎論に向けたアライメント・ビジョン(5つの提言)」を提唱する。",
-      "abstract_zh": "",
-      "citations": 4,
-      "popularity": 33,
-      "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25407405"
     },
     {
       "id": "openalex-W4366303919",
@@ -173181,7 +173181,7 @@
         "Ankit Maurya"
       ],
       "year": 2026,
-      "venue": "Ved International Journal of Arts Commerce and Technology (VIJACT)",
+      "venue": "Ved International Journal of Arts, Commerce and Technology (VIJACT)",
       "field": "计算机科学",
       "topics": [
         "Internet of Things and AI",
@@ -173229,7 +173229,7 @@
         "Marian Puie"
       ],
       "year": 2026,
-      "venue": "Analele Universităţii din Oradea Seria Geografie",
+      "venue": "Analele Universităţii din Oradea, Seria Geografie",
       "field": "环境科学",
       "topics": [
         "Landslides and related hazards",
@@ -174653,7 +174653,7 @@
         "Dalton Hebert Kisanga"
       ],
       "year": 2026,
-      "venue": "Journal of Applied Science Information and Computing",
+      "venue": "Journal of Applied Science, Information and Computing",
       "field": "社会科学",
       "topics": [
         "E-Government and Public Services",
@@ -183893,7 +183893,7 @@
         "Rachit Mittal"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Cognitive Radio Networks and Spectrum Sensing",
@@ -183942,7 +183942,7 @@
         "B. Sujatha"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Hand Gesture Recognition Systems",
@@ -184649,7 +184649,7 @@
         "J. Rajini"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "社会科学",
       "topics": [
         "Digital Humanities and Scholarship",
@@ -185072,7 +185072,7 @@
         "R. Tamilkodi"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "化学",
       "topics": [
         "Geochemistry and Geologic Mapping",
@@ -191001,7 +191001,7 @@
         "Amit Kumar"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Privacy-Preserving Technologies in Data",
@@ -191030,7 +191030,7 @@
         "Rakesh Kumar"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Context-Aware Activity Recognition Systems",
@@ -191059,7 +191059,7 @@
         "V. Diana Earshia"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "工程学",
       "topics": [
         "Indoor and Outdoor Localization Technologies",
@@ -191555,7 +191555,7 @@
         "Mini Kumari"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "工程学",
       "topics": [
         "Advanced Memory and Neural Computing",
@@ -191732,7 +191732,7 @@
         "Atluri Srikrishna"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Image Retrieval and Classification Techniques",
@@ -191762,7 +191762,7 @@
         "Nodiraxon Nishonova"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "社会科学",
       "topics": [
         "Digital Humanities and Scholarship",
@@ -191787,7 +191787,7 @@
         "S. Pravinthraja"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Medical Image Segmentation Techniques",
@@ -191817,7 +191817,7 @@
         "Baxrom Saidusmanov"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Handwritten Text Recognition Techniques",
@@ -192468,7 +192468,7 @@
         "Anupa Sinha"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Software-Defined Networks and 5G",
@@ -192498,7 +192498,7 @@
         "Dilshoda Rakhmonova"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "社会科学",
       "topics": [
         "Digital Humanities and Scholarship",
@@ -192527,7 +192527,7 @@
         "A. Rajesh"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "社会科学",
       "topics": [
         "scientometrics and bibliometrics research",
@@ -192582,7 +192582,7 @@
         "Kamola Tursunovna Alimova"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Educational Technology and Assessment",
@@ -192613,7 +192613,7 @@
         "Elvira Yanova"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Cloud Data Security Solutions",
@@ -192643,7 +192643,7 @@
         "K France"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Digital and Cyber Forensics",
@@ -192963,7 +192963,7 @@
         "V. Kiranmai A Somayajula"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "医学",
       "topics": [
         "Dementia and Cognitive Impairment Research",
@@ -192989,7 +192989,7 @@
         "Vejendla Lakshman Narayana"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "医学",
       "topics": [
         "Organ Transplantation Techniques and Outcomes",
@@ -193019,7 +193019,7 @@
         "Dilafruz Toirova"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "人工智能",
       "topics": [
         "Artificial Intelligence in Healthcare",
@@ -193044,7 +193044,7 @@
         "Mohammed Sabbih Hamoud Al-Tamimi"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "医学",
       "topics": [
         "Attention Deficit Hyperactivity Disorder",
@@ -193074,7 +193074,7 @@
         "Gulchehra Yahyoyeva"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Brain Tumor Detection and Classification",
@@ -193099,7 +193099,7 @@
         "B. Sujatha"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "医学",
       "topics": [
         "Retinal Imaging and Analysis",
@@ -193124,7 +193124,7 @@
         "Harikrishna Bommala"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "AI in cancer detection",
@@ -193149,7 +193149,7 @@
         "Muniyegowda Kempanna"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Hate Speech and Cyberbullying Detection",
@@ -193179,7 +193179,7 @@
         "K.P. Balraj"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "Neuroscience",
       "topics": [
         "EEG and Brain-Computer Interfaces",
@@ -195565,7 +195565,7 @@
         "Kishore Kumar M"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Multimodal Machine Learning Applications",
@@ -196588,7 +196588,7 @@
         "Rina Bora"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Network Security and Intrusion Detection",
@@ -196616,7 +196616,7 @@
         "Selamet Selamet"
       ],
       "year": 2026,
-      "venue": "EDURELIGIA: JURNAL PENDIDIKAN AGAMA ISLAM",
+      "venue": "EDURELIGIA: Jurnal Pendidikan Agama Islam",
       "field": "社会科学",
       "topics": [
         "Education and Islamic Studies",
@@ -197738,7 +197738,7 @@
         "Shatha Ali A. Hakami"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "计算机科学",
       "topics": [
         "Topic Modeling",
@@ -197993,7 +197993,7 @@
         "AI in cancer detection",
         "Radiomics and Machine Learning in Medical Imaging"
       ],
-      "abstract": "Currently, the application of artificial intelligence (AI) - represented by deep learning (DL) and machine learning - in the field of digestive system diseases is advancing rapidly. It has delivered breakthroughs in medical imaging analysis, pathological feature identification, multi-omics data integration and other domains, offering new technological pathways for comprehensive disease diagnosis and treatment. This article reviews the latest progress in AI applications within this field. Meanwhile, the implementation of AI in this domain still faces multiple practical challenges: Insufficient availability of high-quality, annotated multi-center medical datasets; limited generalizability of some algorithms when adapting to equipment disparities across hospitals of different tiers; the persistent “black box” nature of most DL models, which results in poor clinical interpretability; an imperfect balancing mechanism between medical data privacy protection and cross-institutional data sharing; and the need to further refine standardized evaluation systems to support large-scale clinical deployment. Looking ahead, AI in this field will develop toward multimodal integration, full-process clinical assistance and widespread accessibility at primary care institutions, ultimately driving a substantial leap in the overall prevention and treatment capacity for gastrointestinal, hepatic and pancreatic diseases.",
+      "abstract": "Currently, the application of artificial intelligence (AI) - represented by deep learning (DL) and machine learning - in the field of digestive system diseases is advancing rapidly. It has delivered breakthroughs in medical imaging analysis, pathological feature identification, multi-omics data integration and other domains, offering new technological pathways for comprehensive disease diagnosis and treatment. This article reviews the latest progress in AI applications within this field. Meanwhile, the implementation of AI in this domain still faces multiple practical challenges: Insufficient availability of high-quality, annotated multi-center medical datasets; limited generalizability of some algorithms when adapting to equipment disparities across hospitals of different tiers; the persistent \"black box\" nature of most DL models, which results in poor clinical interpretability; an imperfect balancing mechanism between medical data privacy protection and cross-institutional data sharing; and the need to further refine standardized evaluation systems to support large-scale clinical deployment. Looking ahead, AI in this field will develop toward multimodal integration, full-process clinical assistance and widespread accessibility at primary care institutions, ultimately driving a substantial leap in the overall prevention and treatment capacity for gastrointestinal, hepatic and pancreatic diseases.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -199551,7 +199551,7 @@
         "K. Suvarnalakshmi"
       ],
       "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications",
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
       "field": "社会科学",
       "topics": [
         "Postcolonial and Cultural Literary Studies",
@@ -201135,7 +201135,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25415556/files/030618.pdf",
       "url": "https://doi.org/10.5281/zenodo.25415555"
     },
     {
@@ -201159,8 +201159,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25416302"
+      "pdf_url": "https://zenodo.org/records/25416303/files/030624.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25416303"
     },
     {
       "id": "openalex-W7253042282",
@@ -201183,8 +201183,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25415326"
+      "pdf_url": "https://zenodo.org/records/25415327/files/030617.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25415327"
     },
     {
       "id": "openalex-W7252991799",
@@ -201260,8 +201260,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25058411"
+      "pdf_url": "https://zenodo.org/records/25058412/files/11-U%CC%88retken%20Yapay%20Zeka%CC%82yla%20Metinden%20Go%CC%88rsele%20U%CC%88retimde%20Tipografik%20Hata%20O%CC%88ru%CC%88ntu%CC%88leri.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25058412"
     },
     {
       "id": "openalex-W7252981694",
@@ -201541,7 +201541,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25409320/files/030603.pdf",
       "url": "https://doi.org/10.5281/zenodo.25409319"
     },
     {
@@ -201565,7 +201565,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25404549/files/Kazakova_R_2026_12.pdf",
       "url": "https://doi.org/10.5281/zenodo.25404548"
     },
     {
@@ -201589,7 +201589,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://jurnal.wym.ac.id/JEM/article/download/1101/546",
       "url": "https://doi.org/10.52859/jem.v2i2.1101"
     },
     {
@@ -201614,7 +201614,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/24730478/files/3-Cumhuriyet'ten%20Dijital%20C%CC%A7ag%CC%86a.pdf",
       "url": "https://doi.org/10.5281/zenodo.24730477"
     },
     {
@@ -201906,6 +201906,685 @@
       "open_access": true,
       "pdf_url": "https://jtie.stekom.ac.id/index.php/jtie/article/download/610/386",
       "url": "https://doi.org/10.51903/jtie.v5i3.610"
+    },
+    {
+      "id": "openalex-W7253682466",
+      "doi": "10.22214/ijraset.2026.86379",
+      "title": "Design and Development of a Solar-Assisted, Bluetooth-Controlled Seed-Spreading Robot",
+      "title_zh": "",
+      "authors": [
+        "Vishal. V. Shinde",
+        "Tanishq N. Patil",
+        "Mantraksh R. Rajput",
+        "Sahil.V. Shinde",
+        "Dhiraj.R. Paradhi",
+        "Sarthak. N. Kulkarni"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Agricultural Engineering and Mechanization",
+        "Arduino and IoT Applications"
+      ],
+      "abstract": "Agricultural automation helps make farming faster and easier by cutting down on the work that farmers used to do by hand. This research shows how a new solar-assisted, bluetooth-controlled seed-spreading robotwas designed and built. The robot uses energy from the sun and combines it with smart electronics, wireless control and airflow to spread seeds in fields. The robot is made up of parts. It has a 12 volt panel that collects sunlight. This energy charges a 7.4 volt lithium-ion battery pack. A battery management system makes sure the battery stays safe and works well. A DC-DC buck converter steps down the voltage so that the electronics can run at 5 volts. An Arduino Nano microcontroller acts like the brain of the robot. It controls how the robot moves and how seeds are released. Bluetooth communication allows the robot to be controlled from a phone or tablet without wires. The robot uses two motor driver modules to power the DC motors that move the wheels. A servo motor. Closes the gate that holds the seeds. A centrifugal blower fan creates airflow that pushes seeds out into the field. This way, seeds are not delivered through a pipe. Are blown to where they need to go. The system reduces the need for people to work manually. It also helps spread seeds in a controlled way. This project shows that renewable energy can be used in farming machines. The prototype is a step in making planting more accurate, efficient and sustainable. Future testing will look at how seeds are spread, how long the battery lasts, how long the robot can work and how well it sows seeds in the field.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86379",
+      "url": "https://doi.org/10.22214/ijraset.2026.86379"
+    },
+    {
+      "id": "openalex-W7225341821",
+      "doi": "10.24425/bpasts.2027.7967",
+      "title": "Enhancing face similarity detection with GAN-generated synthetic data",
+      "title_zh": "",
+      "authors": [
+        "Wojciech Domski",
+        "Adam Jankowiak"
+      ],
+      "year": 2026,
+      "venue": "Bulletin of the Polish Academy of Sciences Technical Sciences",
+      "field": "计算机科学",
+      "topics": [
+        "Face recognition and analysis",
+        "Generative Adversarial Networks and Image Synthesis",
+        "Face and Expression Recognition"
+      ],
+      "abstract": "Face similarity detection is a critical task in computer vision, particularly for applications like facial recognition and verification. Training robust models for this task often requires large, diverse datasets, which can be costly and time-consuming to acquire. This paper explores the potential of Generative Adversarial Networks (GANs) to augment training data with synthetic face images. We compare three GAN-based approaches-StyleGAN2 with labels, StyleGAN2 without labels, and custom GAN models-and evaluate their impact on CNN model performance across three scenarios: mixed datasets (real + generated), generated-only datasets, and fine-tuned models (first trained on real data, then fine-tuned with generated images). Our results show that while integrating GAN-generated data can enhance model performance in certain configurations, particularly when combined with real data, it may also lead to degradation. Notably, only two out of nine evaluated scenarios outperformed the baseline model trained solely on real data. StyleGAN2 without labels achieved the highest accuracy (87.90%) in the mixed-data setting and 87.06% with synthetic-only training, whereas fine-tuning the real-data model with these synthetic images produced the lowest accuracy (81.79%). These findings suggest that a balanced approach to integrating synthetic and real data is crucial for optimal performance.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://wydawnictwo.pan.pl/index.php/bpasts/article/download/7967/6753",
+      "url": "https://doi.org/10.24425/bpasts.2027.7967"
+    },
+    {
+      "id": "openalex-W7253174247",
+      "doi": "10.66408/convr.2026.27049",
+      "title": "A Digital Twin-Based Computer Vision System for Monitoring Modular Construction Progress",
+      "title_zh": "",
+      "authors": [
+        "Mohamed Assaf",
+        "Sena Assaf",
+        "Xue Chen",
+        "Mohamed Al‐Hussein",
+        "Xinming Li"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of Smart and Sustainable Built Environment Conference Series",
+      "field": "工程学",
+      "topics": [
+        "BIM and Construction Integration",
+        "Digital Transformation in Industry",
+        "Construction Project Management and Performance"
+      ],
+      "abstract": "The complex nature of modular construction (MC) projects, encompassing manufacturing, logistics, and onsite tasks, can lead to delays and disputes when depending on fixed schedules. These rigid schedules overlook the variability that often arises from the intricacies of interdependent operations, weather conditions, and machinery status. Thus, a dynamic schedule that tracks all changes in the MC execution is needed. In this context, within a design science research (DSR) methodology, this paper explores how digital twins and game engine technologies can be used to develop dynamic virtual environments for managing multiple MC projects sourced from offsite construction factories. The developed system updates the virtual environments of MC projects and factories with real-time data, enabling MC teams to track, manage, and provide timely feedback. The system involves several steps: capturing manufacturing, transportation, and onsite updates via sensing technologies; storing real-time data on a cloud platform; linking this data to corresponding elements in the virtual environment; and delay propagation analysis in a simulated and dynamic virtual environment. The proposed system is evaluated through a case study involving two offsite factories producing panelized walls and floors, which are delivered and installed across ten MC sites. The proposed system is expected to assist MC practitioners in better tracking and managing project progress, as well as addressing unexpected delays and disruptions in a dynamic virtual environment.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.66408/convr.2026.27049"
+    },
+    {
+      "id": "openalex-W7253180110",
+      "doi": "10.66408/convr.2026.27051",
+      "title": "Artificial Intelligence (AI) Development for Proactive Health, Safety, Security, and Environment (HSSE) Monitoring in Construction Projects",
+      "title_zh": "",
+      "authors": [
+        "Iwan Hermawan",
+        "Amy Rachmadhani Widyastuti",
+        "Robby Kurniawan",
+        "Ihsan Aulia Rahman",
+        "Annisa Putri",
+        "Abdul Hakim Al-Majid",
+        "Dhono Nugroho"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of Smart and Sustainable Built Environment Conference Series",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Occupational Health and Safety Research",
+        "Infrastructure Maintenance and Monitoring"
+      ],
+      "abstract": "This study aims to develop an artificial intelligence (AI)-based computer vision system to improve the effectiveness of Health, Safety, Security, and Environment (HSSE) monitoring within the construction sector of PT Hutama Karya (Persero). The research is motivated by the high rate of occupational accidents in the construction industry and the limitations of conventional HSSE monitoring methods, which are generally manual, time-consuming, and highly dependent on human supervision. To address these challenges, an AI system capable of performing real-time monitoring and automated detection was developed using computer vision technology integrated with existing project Closed-Circuit Television (CCTV) infrastructure. The developed system is designed to detect violations related to personal protective equipment (PPE), identify unsafe conditions and potential hazards, and recognize the presence of animals within construction areas that may disrupt operational safety. The AI model was trained using the YOLOv8 deep learning algorithm with a staged fine-tuning approach to optimize detection performance and improve model accuracy. System evaluation was conducted using the mean Average Precision (mAP@50) metric to assess object detection performance. The results indicate a substantial improvement in model accuracy, achieving an average mAP@50 score of 73.9%, which exceeds the minimum project target threshold of 60%. The AI-based monitoring system has been successfully implemented on the Betung and Jambi Toll Road Project and is supported by a web-based monitoring dashboard and an automated Telegram notification system for real-time incident alerts. The implementation demonstrates the potential of AI technology to strengthen proactive HSSE management, improve response times, and support safer construction operations.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.66408/convr.2026.27051"
+    },
+    {
+      "id": "openalex-W7253203046",
+      "doi": "10.5281/zenodo.25455050",
+      "title": "From Distributional Operators to Single-Trajectory Simulated Quadruped Control: Online Slow-Jacobian Surrogates and Stratified Experience Replay",
+      "title_zh": "",
+      "authors": [
+        "Vittorio Lippi",
+        "Massimo Satler",
+        "Stefano Galatolo"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Reinforcement Learning in Robotics",
+        "Robotic Locomotion and Control",
+        "Prosthetics and Rehabilitation Robotics"
+      ],
+      "abstract": "Author's Accepted Manuscript (preprint) accepted for publication in Proceedings of the 7th International Conference on Robotics, Computer Vision and Intelligent Systems (ROBOVIS 2027, Valletta, Malta, Feb 27–28, 2027), Communications in Computer and Information Science (CCIS), Springer. The final authenticated version will be available via SpringerLink. Abstract: A robot that learns while moving also changes the data it learns from. Each update to its controller modifies the robot's motion and hence the distribution of its future training samples. We address this closed-loop feedback using Self-Consistent Transfer Operators (STO) and an Effective Slow Jacobian, developing three 100 Hz single-trajectory learning-rate surrogates (Chain-Rule Mode 1, Secant+Kinematic Floor Mode 2, Frobenius Surrogate Mode 3) combined with gait-stratified experience replay. Evaluated on an 18-DOF Unitree Go2 quadruped in 500 Hz MuJoCo and a pre-registered N=50 domain-randomized ROS 2 loopback suite against a 256-robot STO ensemble reference, the proposed methods raise chattering onset by at least 1.5x (41.4x lower chattering at eta=3.00 vs. static GGN), preserve standing-hold curvature rank >= 25 vs. 6 for FIFO-32, achieve 37/50 (Mode 1) and 36/50 (Mode 3) DR survival, and run in 1.21–1.35 ms median CPU time (max 4.45–7.09 ms, 0/1900 > 10 ms). Codebase: https://github.com/VittorioFreiburg/go2-slow-jacobian-adaptive-control (Zenodo DOI: 10.5281/zenodo.25455164). Companion papers S1–S3: 10.5281/zenodo.25455102, 10.5281/zenodo.25455104, 10.5281/zenodo.25455109. Presentation slides: 10.5281/zenodo.25455094. Narrated videos: 10.5281/zenodo.25455128.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25455050"
+    },
+    {
+      "id": "openalex-W7253310926",
+      "doi": "10.31234/9nuyc",
+      "title": "The Varieties of Mental Simulation: Richness and Controllability Across Seven Sensory Modalities and Three Contexts",
+      "title_zh": "",
+      "authors": [
+        "Theo Tobel",
+        "Mathilda von Guttenberg",
+        "Joshua Gerber",
+        "Cody Gibbons",
+        "Nicco Reggente",
+        "Leonardo Christov‐Moore"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "社会科学",
+      "topics": [
+        "Paranormal Experiences and Beliefs",
+        "Philosophy and Theoretical Science",
+        "Virtual Reality Applications and Impacts"
+      ],
+      "abstract": "Mental simulation (the internal generation of perceptual content that replaces, transforms, completes, or enriches experience) pervades cognition, yet it is measured narrowly. Most instruments ask how vivid visual imagery is when it is summoned on purpose. None asks how rich imagery is and how much control a person has over it, across the senses and across the conditions under which it arises. Here, we introduce the Simulative Profile Index (SPI), a 105-item self-report measure in which seven senses are rated for vividness, complexity, and controllability in five contexts: deliberate imagery, unintentional imagery, dreaming, and two written scenarios (one negative, one positive). In 498 adults, SPI scores were reliable and captured stable differences between people. In a follow-up sample of 124 that oversampled both ends of the vividness range, SPI vividness tracked two established questionnaires (the VVIQ and Psi-Q). Three findings bear on how simulation should be measured. First, vividness and complexity were nearly redundant (latent correlations of .94 to .97) and are best treated as a single dimension of richness, whereas controllability was distinct from both. Second, richness depended mostly on the sense (highest for vision, lowest for taste and smell), whereas control depended mostly on context, falling from deliberate imagery to unintentional imagery to dreaming. Third, control was not merely a restatement of context: even in dreams, only 5.2% of participants reported no control at all, and people differed from one another as much there as in deliberate imagery. The SPI thus profiles simulation along two axes, richness and control, with applications to imagery-based clinical treatment, education, and brain–computer interface",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.31234/9nuyc"
+    },
+    {
+      "id": "openalex-W7253338554",
+      "doi": "10.31234/9nuyc_v1",
+      "title": "The Varieties of Mental Simulation: Richness and Controllability Across Seven Sensory Modalities and Three Contexts",
+      "title_zh": "",
+      "authors": [
+        "Theo Tobel",
+        "Mathilda von Guttenberg",
+        "Joshua Gerber",
+        "Cody Gibbons",
+        "Nicco Reggente",
+        "Leonardo Christov‐Moore"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "社会科学",
+      "topics": [
+        "Paranormal Experiences and Beliefs",
+        "Philosophy and Theoretical Science",
+        "Virtual Reality Applications and Impacts"
+      ],
+      "abstract": "Mental simulation (the internal generation of perceptual content that replaces, transforms, completes, or enriches experience) pervades cognition, yet it is measured narrowly. Most instruments ask how vivid visual imagery is when it is summoned on purpose. None asks how rich imagery is and how much control a person has over it, across the senses and across the conditions under which it arises. Here, we introduce the Simulative Profile Index (SPI), a 105-item self-report measure in which seven senses are rated for vividness, complexity, and controllability in five contexts: deliberate imagery, unintentional imagery, dreaming, and two written scenarios (one negative, one positive). In 498 adults, SPI scores were reliable and captured stable differences between people. In a follow-up sample of 124 that oversampled both ends of the vividness range, SPI vividness tracked two established questionnaires (the VVIQ and Psi-Q). Three findings bear on how simulation should be measured. First, vividness and complexity were nearly redundant (latent correlations of .94 to .97) and are best treated as a single dimension of richness, whereas controllability was distinct from both. Second, richness depended mostly on the sense (highest for vision, lowest for taste and smell), whereas control depended mostly on context, falling from deliberate imagery to unintentional imagery to dreaming. Third, control was not merely a restatement of context: even in dreams, only 5.2% of participants reported no control at all, and people differed from one another as much there as in deliberate imagery. The SPI thus profiles simulation along two axes, richness and control, with applications to imagery-based clinical treatment, education, and brain–computer interface",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.psyarxiv.org/files/5ac35186a2df089f001e01c3808b03ab9be19321057149c4330fc7791f88ced2/The_Varieties_of_Mental_Simulation__Richness_and_Control_Across_Seven_Sensory_Modalities_and_Three_Contexts___UPDATED_12_18_26-3.pdf",
+      "url": "https://doi.org/10.31234/9nuyc_v1"
+    },
+    {
+      "id": "openalex-W7253373257",
+      "doi": "10.5281/zenodo.24525765",
+      "title": "OCELOT Cell Segmentation Dataset",
+      "title_zh": "",
+      "authors": [
+        "Soby Abraham",
+        "Fiona Carolina",
+        "Shajahan Aboobacker",
+        "Saraswathy Sreeram",
+        "Deepu Vijayasenan",
+        "Sumam David S."
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "AI in cancer detection",
+        "Cell Image Analysis Techniques",
+        "Medical Image Segmentation Techniques"
+      ],
+      "abstract": "This repository contains the segmentation masks of cell generated for the OCELOT (Overlapped Cell on Tissue Dataset for Histopathology) dataset. The original OCELOT dataset provides cell images, cell coordinates with corresponding labels and tissue images with tissue segmentation masks. The complete original dataset is available at https://zenodo.org/records/7844149. This repository contains the annotated segmentation masks corresponding to the OCELOT cell images in Version 0.1.2. The distribution of images across these subsets is provided in the attached Dataset_Distribution.csv file. The mask files in this repository retain the same filenames as their corresponding cell images in the original OCELOT dataset Version 0.1.2. For example, the mask/001.png in mask folder corresponds to ocelot2023_v0.1.2/images/train/cell/001.jpg in the OCELOT cell folder. The image-mask pair mapping is as shown in the attached OCELOT_image_mask_mapping.csv file. The image and corresponding mask dimensions are 1024x1024 pixels. A total of 395 image-mask pairs are provided. Masks were produced in two stages: SAM (ViT-H) generated a mask for each annotated cell point; the masks were then manually refined by Soby Abraham and Fiona Carolina. All 395 refined masks were reviewed by a pathologist (Saraswathy Sreeram) for cell class labels and nuclear contours. The masks provided in this repository are the final manually refined second-stage masks. The generated segmentation masks contain three classes: Tumor, Non-tumor and Background. The classes are represented by the following colors: Cyan: Tumor Yellow: Non-tumor Black: Background The Background class represents pixels not assigned to any annotated cell. Two sample image-mask pairs named Zenodo_sample1.png and Zenodo_sample2.png are attached for reference. If you use the dataset, please cite the following paper: Ryu, J., Puche, A.V., Shin, J., Park, S., Brattoli, B., Lee, J., Jung, W., Cho,S.I., Paeng, K., Ock, C.-Y., Yoo, D., Pereira, S.: OCELOT: Overlapped Cell on Tissue Dataset for Histopathology. In: 2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 23902–23912. IEEE, Vancouver, BC, Canada (2023). Release Notes Five cases (008, 042, 053, 217, 392) were excluded from the generated masks due to insufficient annotation information, as no valid cell coordinate information was available for these cases.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.24525765"
+    },
+    {
+      "id": "openalex-W7253675248",
+      "doi": "10.66408/fr.2026.27111",
+      "title": "Visual Language Models for Automated Road Defect Detection and Classification (Future Road Conference)",
+      "title_zh": "",
+      "authors": [
+        "Yuandong Pan",
+        "Ioannis K. Brilakis"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of Smart and Sustainable Built Environment Conference Series",
+      "field": "工程学",
+      "topics": [
+        "Infrastructure Maintenance and Monitoring",
+        "Industrial Vision Systems and Defect Detection",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Road infrastructure maintenance is critical for ensuring public safety and transportation efficiency. Traditional manual inspection methods are time-consuming, labor-intensive, and often produce inconsistent results. This paper presents an approach to automated road defect detection and classification using Visual Language Models (VLMs). VLMs combine computer vision and natural language processing capabilities, enabling them to identify defects such as cracks, potholes, and surface deterioration while providing contextual descriptions of damage severity. A dataset of pavement images categorised into three condition classes (smooth, slight, and severe) was used to evaluate both zero-shot and fine-tuned VLM performance. Zero-shot classification achieved an accuracy of 70%, which improved to 79% after fine-tuning with 150 image-text pairs. The fine-tuned model demonstrated particularly strong performance in detecting severe defects, achieving an F1 score of 94%. These results indicate that VLMs offer a promising alternative to conventional computer vision approaches for road condition assessment, with the added benefit of generating human-readable explanations of their predictions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://2027.sasbe.net/index.php/conference/article/download/27111/125",
+      "url": "https://doi.org/10.66408/fr.2026.27111"
+    },
+    {
+      "id": "openalex-W7253686587",
+      "doi": "10.5281/zenodo.25464960",
+      "title": "Water live computer",
+      "title_zh": "",
+      "authors": [
+        "Farzad zaker habibabadi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "数学",
+      "topics": [
+        "Mathematical and Computational Methods",
+        "Smarandache Functions and Recreational Number Theory",
+        "Advanced Mathematical Theories and Applications"
+      ],
+      "abstract": "Farzad Zaker’s Master Research Dossier From the 101 Void to the 585 Convergence Numerical Symmetry, Diamond Geometry, Fluidic Computing, and the Geometry of Awareness Originator and Concept Developer: Farzad Zaker HabibabadiProject: The Living Water ComputerResearch Framework: Numerical Symmetry and Diamond Geometry (TBICG)Document Type: Master Research Reference and Conceptual Research Framework 1. Introduction and Research Vision This dossier brings together a connected set of mathematical observations, geometric models, and engineering hypotheses developed by Farzad Zaker. The central vision is to investigate whether numerical symmetry, reversal operations, geometric relationships, and fluid dynamics can be integrated into a new computational architecture. The project has four interconnected dimensions: A mathematical framework based on number reversal, symmetry, and arithmetic transformations. A geometric framework involving opposing cones and continuous diamond structures. A physical computing concept based on water, bubbles, pressure, and diamond-shaped valves. A philosophical and methodological framework called the Geometry of Awareness. The objective is not simply to collect interesting numerical coincidences. It is to identify general mathematical rules, determine which relationships can be formally proved, and investigate whether these rules can support practical computational systems. 2. The Fundamental Reversal Principle Let a two-digit number be represented by: [A=10a+b] Its reversed form is: [B=10b+a] Their sum is: [A+B=11(a+b)] Their difference is: [A-B=9(a-b)] Therefore, the sum is divisible by 11 and the difference is divisible by 9. Example [23+32=55] [32-23=09] Reversing the difference gives: [09+90=99] This leads to the proposed 99 Rule: For a two-digit number and its reversal, the absolute difference is a multiple of 9. When that difference is represented as a two-digit number and added to its reversal, the result is 99, provided the difference is nonzero and has two-digit representation. This is an arithmetic identity arising from decimal place-value structure. 3. The Relationship Between 99 and 101 Two central numerical expressions are: [100+001=101] [100-001=99] The number 101 is interpreted conceptually as two ones separated by a zero: [1\\quad 0\\quad 1] Within the project's philosophical language, the zero represents a space, interval, or void between two related elements. The number 99 is interpreted as an incomplete state or a state approaching completion. These interpretations are philosophical representations associated with the mathematical framework; they are not additional arithmetic theorems. The relationship: [101+99=200] and: [200+002=202] [200-002=198] provides another example of the interaction between reversal, symmetry, and numerical differences. 4. The Diamond Transformation A central mathematical operation in this framework is: [T(a,b)=(a+b,\\ |a-b|)] This transformation converts a pair of numbers into their sum and absolute difference. It can be represented by the matrix: [H=\\begin{pmatrix}1&1\\1&-1\\end{pmatrix}] The matrix satisfies: [H^2=2I] where (I) is the identity matrix. Consequently: [T(T(a,b))=(2a,2b)] when the transformation is considered with the appropriate nonnegative coordinate convention. Initial Diamond Sequence The following sequence is one of the project's eight-stage numerical constructions: Stage Input pair Sum Difference 1 10, 01 11 09 2 11, 09 20 02 3 20, 02 22 18 4 22, 18 40 04 5 40, 04 44 36 6 44, 36 80 08 7 80, 08 88 72 8 88, 72 160 016 The leading zero in 016 is retained where the representation is intended to preserve the original digit structure. This sequence is a repeated sum-and-difference transformation. Its algebraic behavior can be studied independently of its geometric interpretation. 5. The Double-Cone and Diamond Geometry The proposed geometric model consists of two outer cones pointing toward one another and sharing a central apex. Inside this outer structure are two inner cones joined base-to-base. The two inner cones form a continuous diamond-shaped cross-section. Important geometric relationships include: The upper and lower inner cone apices are positioned at the centers of the corresponding outer cone bases. The inner cones share a central circular base. The horizontal diagonal of the diamond corresponds to the diameter of the outer cone bases. The diamond is treated as a continuous geometric structure rather than two unrelated shapes. The model is intended to provide a geometric foundation for studying symmetry, opposing flows, convergence, and the placement of fluidic valves. 6. The Number 28, the Center 29, and the Sum 406 One important construction uses the integers from 1 to 28. [1+2+\\cdots+28=406] Since: [406=14\\times29] the number 29 appears as the average of the sequence. Pairing numbers from opposite ends gives: [1+28=29] [2+27=29] [3+26=29] and so on, until: [14+15=29] This creates fourteen pairs, each with a sum of 29. The reversal of 406 is 604: [406+604=1010] and: [604-406=198] Thus, the same construction produces three important values: [1010,\\quad 198,\\quad 29] The relationship between 406, 604, 1010, and 198 is a useful starting point for studying the interaction between reversal and sum-difference transformations. 7. The 949 Numerical Family A particularly structured family is generated by: [A_k=29+99k] For (k=1,\\ldots,9), the resulting values and their reversals are: (k) Number Reversal Sum 1 128 821 949 2 227 722 949 3 326 623 949 4 425 524 949 5 524 425 949 6 623 326 949 7 722 227 949 8 821 128 949 9 920 029 949 The invariant is: [A_k+R(A_k)=949] where (R(A_k)) denotes digit reversal. The sequence advances by 99 while its reversed counterpart decreases by 99. For example: [128+821=949] [227+722=949] [920+029=949] This family is a structured arithmetic sequence with a constant reversal sum. Cross-Pairing Cross-pairing selected members produces two additional values: [128+722=850] [821+227=1048] Their midpoint is: [\\frac{850+1048}{2}=949] This provides another symmetry around 949. 8. The 198 Invariant Consider a three-digit number (abc) and its reversal (cba). Extract the first and last digits to form two two-digit numbers: [X=10a+c] [Y=10c+a] Multiply each by 2: [2X=2(10a+c)] [2Y=2(10c+a)] Adding them gives: [2X+2Y=22(a+c)] For the 949 family, the first and last digits always add to 9. Therefore: [2X+2Y=22\\times9=198] Examples For 128 and 821: [18\\times2=36] [81\\times2=162] [36+162=198] For 227 and 722: [27\\times2=54] [72\\times2=144] [54+144=198] For 326 and 623: [36\\times2=72] [63\\times2=126] [72+126=198] Thus, 198 is an invariant of this outer-digit compression operation for the 949 family. 9. The Relationship Between 198 and 1010 The earlier triangular construction gives: [406+604=1010] [604-406=198] Therefore: [1010=10\\times101] and: [198=2\\times99] This establishes a direct arithmetic connection between the 28-number construction, reversal, and the 99/101 framework. It is a useful candidate for a general study of how reversal transforms affect paired sums and differences. 10. The 585 Code The number 585 is a central target in the project. One construction begins with two reversed numbers: [12^2=144] [21^2=441] Adding them gives: [144+441=585] Therefore: [585=12^2+21^2] Since 12 and 21 are reversals of one another, this is a sum-of-squares construction based on digit reversal. Another representation is: [585=9(4^2+7^2)] [585=9(16+49)=9\\times65] A further representation is: [585=24^2+3^2] The Sum-Difference Connection Applying the diamond transformation to 21 and 12: [T(21,12)=(33,9)] The parallelogram identity states: [(a+b)^2+(a-b)^2=2(a^2+b^2)] Therefore: [33^2+9^2=2(21^2+12^2)] [1089+81=1170] [1170=2\\times585] This is a rigorous mathematical connection between the diamond transformation and the 585 construction. 11. Additional Numerical Relationships The following relationships are retained as research observations and potential directions for further formalization. The 314 and 413 relationship [314+413=727] [413-314=99] The 137 and 731 relationship [137+731=868] Another related construction is: [868-747=121=11^2] [137-121=16] [731+16=747] These relationships connect 137, 731, 747, 868, 121, and 16. The 288 relationship Two numerical paths identified in the project are: [9\\times32=288] and: [7\\times56=392] [9\\times32=288] [8\\times28=224] The purpose of retaining these paths is to investigate whether different transformations can lead to common numerical states. 12. The Living Water Computer The engineering concept is called: The Living Water Computer The central proposal is to investigate whether water flow can be regulated and transformed through a network of diamond-shaped valves arranged within the double-cone geometry. The proposed system may include: Water reservoirs and channels. Diamond-shaped fluidic valves. Pressure-control regions. Bubble-generation and bubble-transfer mechanisms. Flow sensors and pressure sensors. Feedback and control mechanisms. A geometric arrangement based on the double-cone model. The intended goal is to investigate whether fluid states can represent information and whether controlled fluid transitions can perform computational operations. Water, Bubble, and Void Three conceptual states are especially important: Water-filled state. Water containing a gas bubble. A region with reduced pressure or a void-like state. A gas bubble and a true vacuum are physically different. Nevertheless, the project considers both in the broader conceptual study of empty space, fluid boundaries, and information-bearing states. A bubble",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25464960"
+    },
+    {
+      "id": "openalex-W7253700750",
+      "doi": "10.5281/zenodo.25464950",
+      "title": "Living water computer version 2",
+      "title_zh": "",
+      "authors": [
+        "Farzad zaker habibabadi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "数学",
+      "topics": [
+        "Mathematical and Computational Methods",
+        "Smarandache Functions and Recreational Number Theory",
+        "Mathematics and Applications"
+      ],
+      "abstract": "Farzad Zaker’s Master Research Dossier From the 101 Void to the 585 Convergence Numerical Symmetry, Diamond Geometry, Fluidic Computing, and the Geometry of Awareness Originator and Concept Developer: Farzad Zaker HabibabadiProject: The Living Water ComputerResearch Framework: Numerical Symmetry and Diamond Geometry (TBICG)Document Type: Master Research Reference and Conceptual Research Framework 1. Introduction and Research Vision This dossier brings together a connected set of mathematical observations, geometric models, and engineering hypotheses developed by Farzad Zaker. The central vision is to investigate whether numerical symmetry, reversal operations, geometric relationships, and fluid dynamics can be integrated into a new computational architecture. The project has four interconnected dimensions: A mathematical framework based on number reversal, symmetry, and arithmetic transformations. A geometric framework involving opposing cones and continuous diamond structures. A physical computing concept based on water, bubbles, pressure, and diamond-shaped valves. A philosophical and methodological framework called the Geometry of Awareness. The objective is not simply to collect interesting numerical coincidences. It is to identify general mathematical rules, determine which relationships can be formally proved, and investigate whether these rules can support practical computational systems. 2. The Fundamental Reversal Principle Let a two-digit number be represented by: [A=10a+b] Its reversed form is: [B=10b+a] Their sum is: [A+B=11(a+b)] Their difference is: [A-B=9(a-b)] Therefore, the sum is divisible by 11 and the difference is divisible by 9. Example [23+32=55] [32-23=09] Reversing the difference gives: [09+90=99] This leads to the proposed 99 Rule: For a two-digit number and its reversal, the absolute difference is a multiple of 9. When that difference is represented as a two-digit number and added to its reversal, the result is 99, provided the difference is nonzero and has two-digit representation. This is an arithmetic identity arising from decimal place-value structure. 3. The Relationship Between 99 and 101 Two central numerical expressions are: [100+001=101] [100-001=99] The number 101 is interpreted conceptually as two ones separated by a zero: [1\\quad 0\\quad 1] Within the project's philosophical language, the zero represents a space, interval, or void between two related elements. The number 99 is interpreted as an incomplete state or a state approaching completion. These interpretations are philosophical representations associated with the mathematical framework; they are not additional arithmetic theorems. The relationship: [101+99=200] and: [200+002=202] [200-002=198] provides another example of the interaction between reversal, symmetry, and numerical differences. 4. The Diamond Transformation A central mathematical operation in this framework is: [T(a,b)=(a+b,\\ |a-b|)] This transformation converts a pair of numbers into their sum and absolute difference. It can be represented by the matrix: [H=\\begin{pmatrix}1&1\\1&-1\\end{pmatrix}] The matrix satisfies: [H^2=2I] where (I) is the identity matrix. Consequently: [T(T(a,b))=(2a,2b)] when the transformation is considered with the appropriate nonnegative coordinate convention. Initial Diamond Sequence The following sequence is one of the project's eight-stage numerical constructions: Stage Input pair Sum Difference 1 10, 01 11 09 2 11, 09 20 02 3 20, 02 22 18 4 22, 18 40 04 5 40, 04 44 36 6 44, 36 80 08 7 80, 08 88 72 8 88, 72 160 016 The leading zero in 016 is retained where the representation is intended to preserve the original digit structure. This sequence is a repeated sum-and-difference transformation. Its algebraic behavior can be studied independently of its geometric interpretation. 5. The Double-Cone and Diamond Geometry The proposed geometric model consists of two outer cones pointing toward one another and sharing a central apex. Inside this outer structure are two inner cones joined base-to-base. The two inner cones form a continuous diamond-shaped cross-section. Important geometric relationships include: The upper and lower inner cone apices are positioned at the centers of the corresponding outer cone bases. The inner cones share a central circular base. The horizontal diagonal of the diamond corresponds to the diameter of the outer cone bases. The diamond is treated as a continuous geometric structure rather than two unrelated shapes. The model is intended to provide a geometric foundation for studying symmetry, opposing flows, convergence, and the placement of fluidic valves. 6. The Number 28, the Center 29, and the Sum 406 One important construction uses the integers from 1 to 28. [1+2+\\cdots+28=406] Since: [406=14\\times29] the number 29 appears as the average of the sequence. Pairing numbers from opposite ends gives: [1+28=29] [2+27=29] [3+26=29] and so on, until: [14+15=29] This creates fourteen pairs, each with a sum of 29. The reversal of 406 is 604: [406+604=1010] and: [604-406=198] Thus, the same construction produces three important values: [1010,\\quad 198,\\quad 29] The relationship between 406, 604, 1010, and 198 is a useful starting point for studying the interaction between reversal and sum-difference transformations. 7. The 949 Numerical Family A particularly structured family is generated by: [A_k=29+99k] For (k=1,\\ldots,9), the resulting values and their reversals are: (k) Number Reversal Sum 1 128 821 949 2 227 722 949 3 326 623 949 4 425 524 949 5 524 425 949 6 623 326 949 7 722 227 949 8 821 128 949 9 920 029 949 The invariant is: [A_k+R(A_k)=949] where (R(A_k)) denotes digit reversal. The sequence advances by 99 while its reversed counterpart decreases by 99. For example: [128+821=949] [227+722=949] [920+029=949] This family is a structured arithmetic sequence with a constant reversal sum. Cross-Pairing Cross-pairing selected members produces two additional values: [128+722=850] [821+227=1048] Their midpoint is: [\\frac{850+1048}{2}=949] This provides another symmetry around 949. 8. The 198 Invariant Consider a three-digit number (abc) and its reversal (cba). Extract the first and last digits to form two two-digit numbers: [X=10a+c] [Y=10c+a] Multiply each by 2: [2X=2(10a+c)] [2Y=2(10c+a)] Adding them gives: [2X+2Y=22(a+c)] For the 949 family, the first and last digits always add to 9. Therefore: [2X+2Y=22\\times9=198] Examples For 128 and 821: [18\\times2=36] [81\\times2=162] [36+162=198] For 227 and 722: [27\\times2=54] [72\\times2=144] [54+144=198] For 326 and 623: [36\\times2=72] [63\\times2=126] [72+126=198] Thus, 198 is an invariant of this outer-digit compression operation for the 949 family. 9. The Relationship Between 198 and 1010 The earlier triangular construction gives: [406+604=1010] [604-406=198] Therefore: [1010=10\\times101] and: [198=2\\times99] This establishes a direct arithmetic connection between the 28-number construction, reversal, and the 99/101 framework. It is a useful candidate for a general study of how reversal transforms affect paired sums and differences. 10. The 585 Code The number 585 is a central target in the project. One construction begins with two reversed numbers: [12^2=144] [21^2=441] Adding them gives: [144+441=585] Therefore: [585=12^2+21^2] Since 12 and 21 are reversals of one another, this is a sum-of-squares construction based on digit reversal. Another representation is: [585=9(4^2+7^2)] [585=9(16+49)=9\\times65] A further representation is: [585=24^2+3^2] The Sum-Difference Connection Applying the diamond transformation to 21 and 12: [T(21,12)=(33,9)] The parallelogram identity states: [(a+b)^2+(a-b)^2=2(a^2+b^2)] Therefore: [33^2+9^2=2(21^2+12^2)] [1089+81=1170] [1170=2\\times585] This is a rigorous mathematical connection between the diamond transformation and the 585 construction. 11. Additional Numerical Relationships The following relationships are retained as research observations and potential directions for further formalization. The 314 and 413 relationship [314+413=727] [413-314=99] The 137 and 731 relationship [137+731=868] Another related construction is: [868-747=121=11^2] [137-121=16] [731+16=747] These relationships connect 137, 731, 747, 868, 121, and 16. The 288 relationship Two numerical paths identified in the project are: [9\\times32=288] and: [7\\times56=392] [9\\times32=288] [8\\times28=224] The purpose of retaining these paths is to investigate whether different transformations can lead to common numerical states. 12. The Living Water Computer The engineering concept is called: The Living Water Computer The central proposal is to investigate whether water flow can be regulated and transformed through a network of diamond-shaped valves arranged within the double-cone geometry. The proposed system may include: Water reservoirs and channels. Diamond-shaped fluidic valves. Pressure-control regions. Bubble-generation and bubble-transfer mechanisms. Flow sensors and pressure sensors. Feedback and control mechanisms. A geometric arrangement based on the double-cone model. The intended goal is to investigate whether fluid states can represent information and whether controlled fluid transitions can perform computational operations. Water, Bubble, and Void Three conceptual states are especially important: Water-filled state. Water containing a gas bubble. A region with reduced pressure or a void-like state. A gas bubble and a true vacuum are physically different. Nevertheless, the project considers both in the broader conceptual study of empty space, fluid boundaries, and information-bearing states. A bubble",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25464950"
+    },
+    {
+      "id": "openalex-W7253347785",
+      "doi": "10.70267/cai.v3n9.7388",
+      "title": "A Review of Intelligent Generation Methods for Classical Chinese Poetry",
+      "title_zh": "",
+      "authors": [
+        "Zicheng Qu"
+      ],
+      "year": 2026,
+      "venue": "Computers and Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Generative Adversarial Networks and Image Synthesis"
+      ],
+      "abstract": "The intelligent generation of classical Chinese poetry is an important interdisciplinary research direction involving natural language processing and classical Chinese literature. Taking the progressive increase in constraint strength as its organizing thread, this paper divides existing studies into two categories: unconstrained baseline generation and controllable constrained generation. It reviews four technical routes involving prosody, theme and emotion, keyword guidance, and joint multiple constraints, as well as emerging methods such as large language model fine-tuning, preference alignment, and retrieval augmentation. In view of the difficulty of balancing prosody and artistic conception, conflicts among multiple constraint objectives, and the lack of task-specific metrics in evaluation systems, this paper discusses automatic and human evaluation methods and considers future directions including deeper integration of large models, multimodal generation, and human-computer collaboration.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.70267/cai.v3n9.7388"
+    },
+    {
+      "id": "openalex-W7253082607",
+      "doi": "10.5281/zenodo.25438086",
+      "title": "SEMANTIC AUTHORITY SEPARATION PRINCIPLE (SASP)",
+      "title_zh": "",
+      "authors": [
+        "Michal Harcej"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Access Control and Trust",
+        "Natural Language Processing Techniques"
+      ],
+      "abstract": "The Semantic Authority Separation Principle (SASP) establishes a fundamental separation between the interpretation of meaning and the authority to establish, modify or execute formal governance conditions. Contemporary AI architectures increasingly combine probabilistic language models with deterministic symbolic systems. These architectures frequently assume that converting natural-language input into structured representations and subsequently validating those representations provides a reliable foundation for deterministic governance. This assumption is insufficient. A probabilistic interpretation can be semantically incorrect while its resulting formal representation remains structurally valid. A deterministic verifier can therefore approve a representation that accurately satisfies its formal constraints but incorrectly expresses the meaning of its originating input. The resulting problem is not necessarily a failure of deterministic execution. It is an authority failure occurring before execution. SASP establishes that semantic interpretation, epistemic verification, formal validation, constitutional authority and execution authorisation are distinct responsibilities. No probabilistic interpretation may independently acquire authority merely through formalisation, structural validation, repeated processing, persistent memory or successful execution. The principle establishes the conditions under which semantic proposals may enter an authorised governance process without allowing the interpretation mechanism to become the authority that validates its own meaning. SASP applies to probabilistic AI systems, deterministic governance architectures, neuro-symbolic systems, autonomous agents, semantic processing environments and systems in which natural-language interpretation can influence consequential decisions. Its central proposition is: The ability to interpret meaning does not confer the authority to establish what that meaning is permitted to govern.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25438086"
+    },
+    {
+      "id": "openalex-W7253089855",
+      "doi": "10.61467/2007.1558.2027.v18i2.1592",
+      "title": "Framing Pseudoscience: A Natural Language Processing Approach to Sentiment Analysis of Pseudotherapies on Spanish Twitter",
+      "title_zh": "",
+      "authors": [
+        "Maria Beatriz Bernábe-Loranca"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Combinatorial Optimization Problems and Informatics",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Misinformation and Its Impacts",
+        "Computational and Text Analysis Methods"
+      ],
+      "abstract": "Pseudosciences and pseudotherapies have gained visibility on social media, facilitating the spread of scientifically unsupported information. This study proposes a Natural Language Processing framework to analyze sentiment on Twitter regarding 23 pseudosciences and pseudotherapies in Spanish. A corpus of 12,931 unique tweets published between January 2022 and December 2023 was collected using Vicinitas. Sentiment classification used a hybrid approach combining a domain-specific sentiment lexicon with a fine-tuned BETO model. Validation on 800 manually annotated tweets achieved 82.3% accuracy and a macro F1-score of 0.82. Results reveal a predominance of positive posts (50.61%), followed by negative (31.20%) and neutral (18.18%) content, suggesting a predominantly positive emotional framing toward these practices, although sentiment polarity does not directly equate to explicit support or stance. These findings provide quantitative evidence to support more effective science communication strategies aimed at counteracting health-related misinformation. Spanish-language metadata / Metadatos en español Título en español: Encuadre de la pseudociencia: un enfoque de procesamiento del lenguaje natural para el análisis de sentimientos sobre pseudoterapias en Twitter en español Resumen: Las pseudociencias y las pseudoterapias han adquirido mayor visibilidad en las redes sociales, facilitando la difusión de información sin respaldo científico. Este estudio propone un marco de procesamiento del lenguaje natural para analizar los sentimientos expresados en Twitter en español respecto a 23 pseudociencias y pseudoterapias. Mediante Vicinitas, se recopiló un corpus de 12,931 tuits únicos publicados entre enero de 2022 y diciembre de 2023. La clasificación de sentimientos utilizó un enfoque híbrido que combina un léxico de sentimientos específico del dominio con un modelo BETO ajustado mediante entrenamiento especializado (fine-tuning). La validación sobre 800 tuits anotados manualmente alcanzó una exactitud del 82.3 % y una puntuación F1 macro de 0.82. Los resultados revelan un predominio de publicaciones positivas (50.61 %), seguidas de contenidos negativos (31.20 %) y neutrales (18.18 %), lo que sugiere un encuadre emocional predominantemente positivo hacia estas prácticas. No obstante, la polaridad de los sentimientos no equivale directamente a un respaldo explícito ni a una postura determinada. Estos hallazgos proporcionan evidencia cuantitativa para respaldar estrategias de comunicación científica más eficaces, orientadas a contrarrestar la desinformación relacionada con la salud. Palabras Claves: Análisis de sentimientos, procesamiento del lenguaje natural, Twitter, pseudociencia, minería de opiniones, computación afectiva, BETO. Smart citations: SciteAI. Dimensions. Open Alex. Altmetric.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijcopi.org/ojs/article/download/1592/701",
+      "url": "https://doi.org/10.61467/2007.1558.2027.v18i2.1592"
+    },
+    {
+      "id": "openalex-W7253101495",
+      "doi": "10.1108/978-1-83742-630-020271004",
+      "title": "Revolutionizing Talent Acquisition: The Role of AI in Recruitment Strategy and Execution",
+      "title_zh": "",
+      "authors": [
+        "Sarika Jain",
+        "Neeraj Gupta",
+        "Arindam Bandopadhyaya"
+      ],
+      "year": 2026,
+      "venue": "Emerald Group Publishing Limited eBooks",
+      "field": "社会科学",
+      "topics": [
+        "AI and HR Technologies",
+        "Employer Branding and e-HRM",
+        "Ethics and Social Impacts of AI"
+      ],
+      "abstract": "Artificial Intelligence (AI) is re-inventing how we hire, making it smarter, faster, and more data-driven. From candidate identification, evaluation, and selection to a whole host of other activities, AI can automate to help you spend less time manually working and increase the quality of your hiring calls, while decreasing the level of bias in the process. AI’s impact on the recruitment process, from candidate sourcing and screening through interviews and onboarding, is explored in this chapter. It also covers the role of natural language processing (NLP), machine learning (ML), and chatbots, explaining all the fundamentals of the most critical AI tools, as well as some more niche applications, such as predictive talent (HireVue, Pymetrics, XOR, Eightfold, etc.) and LinkedIn Talent Insights. The chapter also mentions real-life case studies of multinationals that have effectively leveraged AI in their product, such as Unilever, IBM, and Infosys.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/978-1-83742-630-020271004"
+    },
+    {
+      "id": "openalex-W7253162897",
+      "doi": "10.5281/zenodo.25460804",
+      "title": "ARGUS & KYVERNEX – Universal Cognitive Constitution: A Metacognitive Framework for Artificial Intelligence, Mediated Learning and Cognitive Interoperability",
+      "title_zh": "",
+      "authors": [
+        "A Pernarcic"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Cognitive Computing and Networks",
+        "Cognitive Architectures and Artificial General Intelligence",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "ENGLISH ABSTRACT ARGUS and KYVERNEX constitute a proposed universal cognitive architecture designed to establish a shared metacognitive language between artificial intelligence systems and human operators, independently of their technological platforms, underlying models and manufacturers. ARGUS defines a Universal Cognitive Constitution based on formal principles, axioms, rules and structured cognitive representations. KYVERNEX is conceived as its operational guardian, a cognitive processing kernel responsible for verifying compliance with the constitutional framework. The architecture proposes a cognitive layer beyond natural language and conventional programming languages, intended to support the normalization of heterogeneous inputs, cross-platform interoperability, structured reasoning, knowledge preservation and evolutionary cognitive continuity. The theoretical framework draws inspiration from Reuven Feuerstein’s Mediated Learning Experience and Structural Cognitive Modifiability, extending these principles conceptually to the human–AI cognitive partnership. The research originates from the author’s historical and comparative investigation of Sardinian nuraghi and similar tower structures, during which inconsistencies in AI-generated information repeatedly required the reconstruction of analytical processes. The author’s methodological development is historically connected to two earlier publications: SCRUM AVANZATO: UpGrade (2016), concerning sequential algorithmic organization and subtractive methodologies, as described by the author. MATRICE CASSANDRA (2019), concerning modular process organization, crisis anticipation and methodological mediation. ARGUS and KYVERNEX extend this earlier research from conventional information technology towards the governance and future evolution of artificial intelligence. The proposed architecture is intended to be portable through protocols, skills, plugins, structured instructions, APIs and compatible software modules, allowing different AI systems and human operators to compare their reasoning through a shared cognitive framework. The publication includes theoretical foundations, constitutional rules, formal operators, architectural diagrams, historical documentation, indexed sources and an illustrative application involving the SOFIA project. Universal compatibility, cognitive improvement and long-term evolutionary continuity remain research objectives requiring independent experimental validation. ABSTRACT ITALIANO ARGUS e KYVERNEX costituiscono una proposta di architettura cognitiva universale finalizzata alla definizione di un linguaggio metacognitivo condiviso tra sistemi di intelligenza artificiale e operatori umani, indipendentemente dalle piattaforme tecnologiche, dai modelli sottostanti e dai produttori. ARGUS definisce una Costituzione Cognitiva Universale fondata su principi formali, assiomi, regole e rappresentazioni cognitive strutturate. KYVERNEX è concepito come il suo guardiano operativo, un kernel cognitivo deputato alla verifica del rispetto delle regole costituzionali. L’architettura propone un livello cognitivo superiore al linguaggio naturale e al tradizionale codice informatico, finalizzato alla normalizzazione degli input, all’interoperabilità, alla strutturazione del ragionamento, alla conservazione della conoscenza e alla continuità cognitiva evolutiva. Il modello trae ispirazione dall’apprendimento mediato e dalla modificabilità cognitiva strutturale di Reuven Feuerstein, estendendone concettualmente i principi al binomio uomo–intelligenza artificiale. La ricerca nasce dallo studio storico e comparativo dell’autore sui nuraghi sardi e sulle strutture turriformi similari, durante il quale le incongruenze nelle informazioni elaborate dalle AI hanno reso necessaria la ripetuta ricostruzione dei processi analitici. Il percorso metodologico dell’autore si collega a due precedenti pubblicazioni: SCRUM AVANZATO: UpGrade (2016), relativo all’organizzazione sequenziale degli algoritmi e alle metodologie sottrattive, secondo la ricostruzione dell’autore. MATRICE CASSANDRA (2019), relativo all’organizzazione modulare dei processi, alla previsione delle crisi e alla mediazione metodologica. ARGUS e KYVERNEX estendono questa ricerca dall’informatica tradizionale verso il governo dei processi cognitivi artificiali e le loro implicazioni future. L’architettura è concepita per essere distribuita attraverso protocolli, skill, plugin, istruzioni strutturate, API e moduli software compatibili, consentendo il confronto tra differenti intelligenze artificiali e operatori umani. La pubblicazione comprende fondamenti teorici, regole costituzionali, operatori formali, schemi architetturali, documentazione storica, fonti indicizzate e un caso applicativo illustrativo relativo al progetto SOFIA. La compatibilità universale, il miglioramento cognitivo e la continuità evolutiva costituiscono obiettivi di ricerca ancora da sottoporre a validazione sperimentale indipendente. AUTHORSHIP AND TIMESTAMP DOCUMENTATION Author and originator: Andrea Pernarcic, Independent Researcher. The original manuscript was submitted to Proofy for timestamp documentation on 20 December 2026. This publication includes a bilingual note reporting the original timestamp information. The published edition is distinct from the original deposited file. International Bilingual Edition 1.0. Copyright © 2026 Andrea Pernarcic.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25460804"
+    },
+    {
+      "id": "openalex-W7253758450",
+      "doi": "10.5281/zenodo.25467334",
+      "title": "Benchmark Code and Evaluation Configurations for \"Multimodal Foundation Models for Climate-Resilient Crop Yield Prediction and Water Stress Mitigation\"",
+      "title_zh": "",
+      "authors": [
+        "Amira Abdelwahab",
+        "Mohamed SalahEldin Salama"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Remote Sensing in Agriculture",
+        "Climate change impacts on agriculture"
+      ],
+      "abstract": "This repository archives the benchmarking script (run_benchmark.py), model architecture implementation (models/multimodal_al.py), active learning pipeline (scripts/active_learning.py), processed evaluation configurations (configs/evaluation_config.json), data documentation (data/README_DATA.md), and dependencies (requirements.txt) supporting the manuscript \"Multimodal Foundation Models for Climate-Resilient Crop Yield Prediction and Water Stress Mitigation\" submitted to Scientific Reports. Live GitHub repository: https://github.com/msalama2026/crop-yield-active-learningExternal source datasets referenced in the study:- Sentinel-2 multispectral imagery: Copernicus Data Space Ecosystem (https://dataspace.copernicus.eu/)- ERA5-Land meteorological reanalysis: Copernicus Climate Data Store (https://cds.climate.copernicus.eu/) Funding: Deanship of Scientific Research, Vice Presidency for Graduate Studies and Scientific Research, King Faisal University, Saudi Arabia (Grant No. 266966).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25467334"
+    },
+    {
+      "id": "openalex-W4414179643",
+      "doi": "10.1007/s10484-026-09821-6",
+      "title": "User Experience of People with Stroke in Co-designing Real-Time Gait Biofeedback: A Mixed-Methods Study",
+      "title_zh": "",
+      "authors": [
+        "Aline S. Brunner",
+        "Aileen C. Naef",
+        "Mathilde L. Legrand",
+        "Robert Jelitto",
+        "Luca Nastasi",
+        "Roger Gassert",
+        "Olivier Lambercy",
+        "Chris Awai Easthope"
+      ],
+      "year": 2026,
+      "venue": "Applied Psychophysiology and Biofeedback",
+      "field": "医学",
+      "topics": [
+        "Stroke Rehabilitation and Recovery",
+        "Virtual Reality Applications and Impacts",
+        "Prosthetics and Rehabilitation Robotics"
+      ],
+      "abstract": "Stroke affects over 12 million people annually, with up to 80% still experiencing gait impairments three months post-event. Rehabilitation can improve mobility, but outcomes vary due to limited personalization. Real-time gait biofeedback shows promise for enhancing motor learning, yet current designs are typically developed without end-user input, potentially reducing understanding, enjoyment, and engagement. This study investigated the user experience of people with stroke involved in co-designing personalized real-time gait biofeedback and its associated virtual environment. A mixed-methods approach identified preferred biofeedback features and assessed the impact of personalization on task load and motivation. Ten post-stroke participants completed multiple co-design sessions (kick-off, discovery, consolidation), each approximately one hour. Following an initial gait assessment, an iterative process progressively refined the biofeedback and virtual environment based on individual input. Participants walked in the CAREN while receiving real-time biofeedback on a therapist-selected gait parameter and collaborated with the experimenter to modify feedback modalities and design. Qualitative data came from unstructured interviews; quantitative data from the NASA-Task Load Index and Intrinsic Motivation Inventory. Through co-design, each participant developed a unique setup, though common preferences emerged: positive feedback, movement-mirroring avatars, and multimodal visual-auditory indicators. No significant changes were found in task load, value/usefulness, or effort/importance. A marginally significant 13% increase in perceived competence suggested participants felt more capable with personalized feedback. Although task load and motivation remained unchanged, trends and qualitative reports suggest increased engagement and perceived competence. Trial Registration: Ethical approval was obtained from the ETH Zurich Ethics Commission (EK2022-N173).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10484-026-09821-6.pdf",
+      "url": "https://doi.org/10.1007/s10484-026-09821-6"
+    },
+    {
+      "id": "openalex-W7165478907",
+      "doi": "10.1016/j.compag.2026.112804",
+      "title": "From monitoring to action: A comprehensive survey of autonomous decision-making in smart aquaculture systems",
+      "title_zh": "",
+      "authors": [
+        "Quynh-Hoa N Dam",
+        "Phuc H. Nguyen",
+        "Mai Phuong Tran",
+        "Cong-Son Trinh",
+        "Trung T Nguyen",
+        "Ninh N G Nguyen",
+        "Tuan-Dung Bui",
+        "Hung Ba Ngo",
+        "Cuong D Do",
+        "V Dzung",
+        "Van Dinh Nguyen"
+      ],
+      "year": 2026,
+      "venue": "Computers and Electronics in Agriculture",
+      "field": "环境科学",
+      "topics": [
+        "Water Quality Monitoring Technologies",
+        "Smart Agriculture and AI",
+        "Innovations in Aquaponics and Hydroponics Systems"
+      ],
+      "abstract": "The increasing global demand for aquatic food and the tightly coupled nature of aquaculture environments are driving a transition from passive monitoring toward autonomous and closed-loop farming systems. However, current research remains fragmented across sensing, analytics, and control, with limited integration into reliable real-time operational pipelines capable of functioning under uncertainty. This survey presents a comprehensive system-level review of smart aquaculture through a unified Sense–Understand–Decide–Act (SUDA) framework that connects multimodal sensing, artificial intelligence (AI)-driven understanding, autonomous decision-making, and physical actuation. Using the SUDA framework as an organizing structure, we synthesize advances in environmental, visual, and acoustic sensing; machine learning and deep learning for prediction and state estimation; edge and hybrid edge–cloud intelligence; and autonomous decision-making strategies ranging from rule-based systems to reinforcement learning. We further examine emerging supervisory intelligence layers, including digital twins, vision-language models, and large language model-assisted reasoning for simulation-driven optimization, human–AI interaction, and operational decision support. Our analysis reveals a clear transition from monitoring-oriented systems toward closed-loop autonomy, driven by advances in multimodal perception, edge intelligence, and adaptive control. At the same time, deployment remains constrained by challenges related to robustness, scalability, interoperability, safety, and long-term field operation. By positioning existing work along an automation continuum from sensor-driven monitoring to verifiable autonomous control, this survey identifies key architectural trade-offs, deployment bottlenecks, and research gaps. Finally, we outline future directions toward scalable, trustworthy, and deployment-ready autonomous aquaculture systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-12113691/v1.pdf?c=1797375582000",
+      "url": "https://doi.org/10.21203/rs.3.rs-12113691/v1"
+    },
+    {
+      "id": "openalex-W7253278305",
+      "doi": "10.5281/zenodo.25455754",
+      "title": "ZAMONAVIY KARIESOLOGIYADA SUN'IY INTELLEKT VA RAQAMLI DIAGNOSTIKA TEXNOLOGIYALARI: KARIESNI ANIQLASH, CHUQURLIGINI BAHOLASH VA DAVOLASH REJASINI SHAKLLANTIRISHDAGI O'RNI (ADABIYOTLAR TAHLILI)",
+      "title_zh": "",
+      "authors": [
+        "Abdumutalipova Muborak Abdurashid qizi",
+        "Laylo Axmadjonova"
+      ],
+      "year": 2026,
+      "venue": "TIBBIYOT TA’LIMI VA INNOVATSIYALARI",
+      "field": "Dentistry",
+      "topics": [
+        "Dental Radiography and Imaging",
+        "Dental Health and Care Utilization",
+        "Dental materials and restorations"
+      ],
+      "abstract": "Tadqiqotning dolzarbligi. Tish kariesini erta bosqichlarda aniqlash va zararlanish chuqurligini obyektiv baholash an'anaviy vizual-taktil ko'rik hamda standart rentgenografiyada ko'p jihatdan shifokorning subyektiv tajribasiga bog'liq bo'lib qolmoqda. Sun'iy intellekt (SI) va multimodal raqamli diagnostika texnologiyalarining stomatologiyaga integratsiyasi diagnostik aniqlikni oshirish va minimal invaziv davolashni rejalashtirish uchun yangi imkoniyatlar yaratmoqda. Tadqiqotning maqsadi: Zamonaviy kariyesologiyada chuqur o'rganish (Deep Learning) algoritmlari, raqamli rentgenografiya, yaqin infraqizil transillyuminatsiya (NIRT), miqdoriy yorug'lik induksiyalangan fluoressensiya (QLF) va intraoral 3D-skanerlarning kariesni aniqlash, zararlanish chuqurligini tasniflash hamda davolash rejasini tuzishdagi klinik samaradorligini tizimli tahlil qilish. Metodologik yondashuv. Scopus, Web of Science va PubMed/MEDLINE xalqaro ilmiy ma'lumotlar bazalarida 2020–2026-yillarda chop etilgan tizimli sharhlar, meta-tahlillar, randomizatsiyalangan klinik sinovlar va konsensus hisobotlaridan iborat jami 33 ta manba tizimli va qiyosiy tahlil qilindi. Asosiy natijalar. Konvolyutsion neyron tarmoqlar (CNN, U-Net, Mask R-CNN) bitewing rentgenogrammalarida aproksimal kariesni aniqlashda 85–94% sezuvchanlik va 0,90–0,96 AUC ko'rsatkichlarini namoyish etib, kam tajribali shifokorlarning diagnostik sezuvchanligini 20–30% ga oshiradi. NIRT va QLF texnologiyalari ionlashtiruvchi nurlanishdan foydalanmasdan, emalning boshlang'ich demineralizatsiyasini (ICDAS 1–2) 86–92% aniqlikda qayd etadi. Multimodal klinik qarorlarni qo'llab-quvvatlash tizimlari (CDSS) esa chuqur kariesda selektiv ekskavatsiya chegaralarini aniqlash va restavratsiya turini tanlash jarayonini standartlashtiradi. Ilmiy va amaliy ahamiyati. Sun'iy intellekt va raqamli diagnostika texnologiyalari uyg'unligidan foydalanish diagnostik xatolarni kamaytiradi, asossiz invaziv charxlashning oldini oladi va shaxsiylashtirilgan kariesni boshqarish imkoniyatlarini kengaytiradi. EN Background. Early detection of dental caries and objective assessment of lesion depth using conventional visual-tactile examination and radiography remain highly dependent on clinician experience. Integrating artificial intelligence (AI) and digital diagnostic modalities creates new opportunities to improve diagnostic accuracy and guide minimally invasive treatment planning. Objective. To systematically evaluate the diagnostic performance and clinical utility of deep learning algorithms, digital radiography, near-infrared transillumination (NIRT), quantitative light-induced fluorescence (QLF), and intraoral 3D scanners in caries detection, lesion depth assessment, and treatment planning. Methods. A systematic and comparative review of 33 scientific publications indexed in Scopus, Web of Science, and PubMed/MEDLINE, predominantly published between 2020 and 2026, was conducted. Results. Convolutional neural networks (CNNs, U-Net, Mask R-CNN) demonstrate 85–94% sensitivity and AUC values of 0.90–0.96 for proximal caries detection on bitewing radiographs, increasing the diagnostic sensitivity of less-experienced clinicians by 20–30%. NIRT and QLF optical technologies detect initial enamel demineralization (ICDAS 1–2) with 86–92% accuracy without using ionizing radiation. Multimodal clinical decision support systems (CDSS) standardize selective excavation boundaries and restorative treatment selection in deep carious lesions. Scientific and Clinical Significance. Combining AI with multimodal digital diagnostics reduces diagnostic errors, helps prevent unnecessary invasive tooth preparation, and supports personalized caries management. RU Актуальность исследования. Ранняя диагностика кариеса зубов и объективная оценка глубины поражения при традиционном визуально-тактильном осмотре и рентгенографии во многом зависят от субъективного опыта врача. Интеграция искусственного интеллекта (ИИ) и цифровых диагностических технологий открывает новые возможности для повышения точности выявления кариеса и планирования минимально инвазивного лечения. Цель исследования: систематически проанализировать диагностическую точность и клиническую эффективность алгоритмов глубокого обучения (Deep Learning), цифровой рентгенографии, трансиллюминации в ближнем инфракрасном диапазоне (NIRT), количественной светоиндуцированной флуоресценции (QLF) и интраоральных 3D-сканеров при выявлении кариеса, оценке глубины поражения и планировании лечения. Методологический подход. Проведён систематический и сравнительный анализ 33 научных публикаций из баз данных Scopus, Web of Science и PubMed/MEDLINE, опубликованных преимущественно в 2020–2026 годах. Основные результаты. Свёрточные нейронные сети (CNN, U-Net, Mask R-CNN) демонстрируют чувствительность 85–94% и значения AUC 0,90–0,96 при выявлении апроксимального кариеса на рентгенограммах bitewing, повышая диагностическую чувствительность начинающих стоматологов на 20–30%. Технологии NIRT и QLF позволяют выявлять начальную деминерализацию эмали (ICDAS 1–2) с точностью 86–92% без использования ионизирующего излучения. Системы поддержки принятия клинических решений (CDSS) стандартизируют определение границ селективной экскавации и выбор реставрационной тактики при глубоких кариозных поражениях. Научная и практическая значимость. Применение ИИ в сочетании с мультимодальной цифровой диагностикой снижает риск гипо- и гипердиагностики, предотвращает необоснованное препарирование тканей зуба и способствует персонализированному ведению пациентов с кариесом.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25455754"
+    },
+    {
+      "id": "openalex-W7253382690",
+      "doi": "10.6084/m9.figshare.35444618",
+      "title": "MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events",
+      "title_zh": "",
+      "authors": [
+        "Xiaobo Yang",
+        "C.R. Zou",
+        "Shuxu Chen",
+        "Zhaoqian Zhong",
+        "Xiaopeng Wei"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Machine Learning in Healthcare",
+        "Pharmacovigilance and Adverse Drug Reactions"
+      ],
+      "abstract": "Our multi-channel feature fusion model for predicting drug–drug interaction events (MCFF-DDIE) integrates TrimNet embeddings with biomedical knowledge graph features. With matched Morgan fingerprints and no auxiliary inputs, it improved multilabel average precision (AP) and area under the receiver operating characteristic curve over a parameter-matched multilayer perceptron and an adapted multimodal deep learning model (DDIMDL). Differences from adapted multi-source drug fusion with self-attention (MDF-SA-DDI) were nonsignificant. Target-filtered auxiliary events improved AP given other known events for the same pair. Under scaffold separation, structure-only models outperformed MCFF-DDIE on AP.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35444618"
+    },
+    {
+      "id": "openalex-W7253439546",
+      "doi": "10.1080/10255842.2026.2778702",
+      "title": "MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events",
+      "title_zh": "",
+      "authors": [
+        "Xiaobo Yang",
+        "C.R. Zou",
+        "Shuxu Chen",
+        "Zhaoqian Zhong",
+        "Xiaopeng Wei"
+      ],
+      "year": 2026,
+      "venue": "Computer Methods in Biomechanics & Biomedical Engineering",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Machine Learning in Healthcare",
+        "Pharmacovigilance and Adverse Drug Reactions"
+      ],
+      "abstract": "Our multi-channel feature fusion model for predicting drug-drug interaction events (MCFF-DDIE) integrates TrimNet embeddings with biomedical knowledge graph features. With matched Morgan fingerprints and no auxiliary inputs, it improved multilabel average precision (AP) and area under the receiver operating characteristic curve over a parameter-matched multilayer perceptron and an adapted multimodal deep learning model (DDIMDL). Differences from adapted multi-source drug fusion with self-attention (MDF-SA-DDI) were nonsignificant. Target-filtered auxiliary events improved AP given other known events for the same pair. Under scaffold separation, structure-only models outperformed MCFF-DDIE on AP.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1080/10255842.2026.2778702"
+    },
+    {
+      "id": "openalex-W7253452124",
+      "doi": "10.61467/2007.1558.2027.v18i2.1664",
+      "title": "A Transformer-Based Lexicon-Guided Dual-Encoder Framework for Tweet Emotion Recognition",
+      "title_zh": "",
+      "authors": [
+        "Saeid Aghasoleymani Najafabadi",
+        "Bella Citlali Martínez-Seis",
+        "Moein Shahiki Tash",
+        "Olga Kolesnikova",
+        "Obdulia Pichardo"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Combinatorial Optimization Problems and Informatics",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Emotion and Mood Recognition",
+        "Mental Health via Writing"
+      ],
+      "abstract": "Emotion recognition in social media text is more fine-grained than traditional sentiment analysis, where the goal is to identify discrete states, such as sadness, joy, love and anger. Although transformer models, e.g., BERT, RoBERTa, and ALBERT, have achieved strong performance, they usually act as monolithic encoders lacking explicit emotion-specific lexical knowledge, using single-task optimization and insufficiently dealing with class imbalance. Lexicon-based methods are interpretable, but have difficulties with context-dependent phenomena such as negation and sarcasm. To address these related gaps, this paper proposes EmoLex-Dual, a lexicon-guided dual-encoder framework for tweet emotion recognition. The model combines a DeBERTa-v3 contextual encoder with a lexicon-aware BiLSTM encoder that uses token-level NRC Emotion Lexicon scores. A gated cross-attention mechanism combines the two streams, learning per example how much to trust lexicon vs. contextual features. The model is trained with a composite loss that includes a focal loss to handle class imbalance, a supervised contrastive loss for embedding discriminability, and auxiliary regression heads for valence and intensity. Experiments on a six-class tweet emotion dataset (sadness, joy, love, anger, fear, surprise) against VADER, BERT, RoBERTa and ALBERT show that EmoLex-Dual achieves the best macro-F1 (0.8830) and macro-recall (0.9245) with particularly large gains on the minority love and surprise classes. Ablation studies confirm that contrastive loss and multi-task supervision are the most influential components, and gate analysis shows emotion-specific weighting between lexical and contextual evidence. Our results advance fine-grained emotion recognition for social media text and suggest directions for future work in calibration, multimodal fusion, cross-lingual transfer, and real-time mental health monitoring. Spanish-language metadata / Metadatos en español Título en español: Marco de codificación dual basado en Transformers y guiado por léxico para el reconocimiento de emociones en tuits Resumen: El reconocimiento de emociones en textos de redes sociales presenta un mayor nivel de granularidad que el análisis tradicional de sentimientos, ya que su objetivo consiste en identificar estados emocionales discretos, como la tristeza, la alegría, el amor y la ira. Aunque los modelos Transformer, como BERT, RoBERTa y ALBERT, han alcanzado un rendimiento destacado, generalmente funcionan como codificadores monolíticos que carecen de conocimiento léxico explícito sobre emociones específicas, utilizan esquemas de optimización de una sola tarea y abordan de manera insuficiente el desequilibrio entre clases. Los métodos basados en léxicos son interpretables, pero presentan dificultades ante fenómenos dependientes del contexto, como la negación y el sarcasmo. Para abordar estas limitaciones, este artículo propone EmoLex-Dual, un marco de codificación dual guiado por léxico para el reconocimiento de emociones en tuits. El modelo combina un codificador contextual DeBERTa-v3 con un codificador BiLSTM que incorpora información léxica mediante las puntuaciones del NRC Emotion Lexicon a nivel de token. Un mecanismo de atención cruzada con compuertas combina ambos flujos de información y aprende, para cada ejemplo, el grado de confianza que debe asignarse a las características léxicas frente a las contextuales. El modelo se entrena mediante una función de pérdida compuesta que incluye una pérdida focal para abordar el desequilibrio entre clases, una pérdida contrastiva supervisada para mejorar la capacidad discriminativa de las representaciones vectoriales (embeddings) y cabezales de regresión auxiliares para la valencia y la intensidad emocional. Los experimentos realizados sobre un conjunto de datos de tuits con seis clases emocionales (tristeza, alegría, amor, ira, miedo y sorpresa), en comparación con VADER, BERT, RoBERTa y ALBERT, muestran que EmoLex-Dual alcanza los mejores valores de F1 macro (0.8830) y sensibilidad macro (0.9245), con mejoras particularmente destacadas en las clases minoritarias de amor y sorpresa. Los estudios de ablación confirman que la pérdida contrastiva y la supervisión multitarea son los componentes más influyentes, mientras que el análisis de las compuertas muestra una ponderación específica para cada emoción entre la evidencia léxica y la contextual. Los resultados contribuyen al avance del reconocimiento de emociones de granularidad fina en textos de redes sociales y sugieren futuras líneas de investigación en calibración, fusión multimodal, transferencia entre idiomas y monitorización de la salud mental en tiempo real. Smart citations: SciteAI. Dimensions. Open Alex. Altmetric.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijcopi.org/ojs/article/download/1664/704",
+      "url": "https://doi.org/10.61467/2007.1558.2027.v18i2.1664"
+    },
+    {
+      "id": "openalex-W7253545573",
+      "doi": "10.1186/s13058-026-02442-1",
+      "title": "Interpretable multimodal deep learning for preoperative prediction of axillary lymph node metastasis in breast cancer using biopsy whole-slide images and dual-mode ultrasound",
+      "title_zh": "",
+      "authors": [
+        "Weijian Song",
+        "Yingnan Wu",
+        "Xu Guo",
+        "Hanshuo Song",
+        "Lina Wang",
+        "Chen Ye",
+        "Lei Zhou",
+        "Zehui Su",
+        "Yue Xin",
+        "Yuan Wang",
+        "Litao Sun",
+        "Jiawei Tian"
+      ],
+      "year": 2026,
+      "venue": "Breast Cancer Research",
+      "field": "计算机科学",
+      "topics": [
+        "AI in cancer detection",
+        "Radiomics and Machine Learning in Medical Imaging",
+        "Breast Lesions and Carcinomas"
+      ],
+      "abstract": "Background Accurate preoperative prediction of axillary lymph node metastasis (ALNM) remains challenging in invasive breast cancer, despite its importance for surgical planning and individualized risk stratification. Ultrasound imaging and biopsy-based pathology provide complementary but incomplete information regarding metastatic risk. We therefore developed and validated DCGF-Net, an interpretable multimodal deep learning framework integrating ultrasound, biopsy-derived histopathology, and clinical variables for preoperative ALNM prediction. Methods In this multicenter retrospective study, 454 patients with invasive breast cancer were included. A primary cohort of 367 patients was used for model development, including 295 patients for training and 72 for internal validation. Two out-of-sample cohorts were used for testing: a temporally independent cohort from the primary institution (n = 57) and an independent external cohort from a second institution (n = 30). DCGF-Net integrated B-mode ultrasound, color Doppler ultrasound, biopsy-derived whole-slide images, and clinical variables using modality-specific encoders, an ultrasound-guided pathology fusion module, and a clinically guided gating module. Model performance was evaluated using receiver operating characteristic analysis, precision-recall analysis, calibration analysis, and decision curve analysis, and was compared with unimodal and ablated models. Results DCGF-Net achieved the highest discriminative performance across all validation cohorts, with area under the receiver operating characteristic curve values of 0.867 in the internal validation cohort, 0.874 in the temporally independent cohort, and 0.878 in the independent external cohort. The model significantly outperformed the strongest unimodal comparator in internal validation (DeLong P = 0.001), while maintaining numerically consistent advantages in both out-of-sample cohorts. Ablation analyses demonstrated reduced performance after removal of either the ultrasound-guided pathology module or the clinically guided gating module. Calibration and decision curve analyses, together with the pooled out-of-sample evaluation, provided complementary assessments of model performance and potential clinical relevance. Interpretability analyses highlighted ultrasound and histopathological regions displaying recognizable tumor-associated features. Conclusions Integrating macroscopic ultrasound phenotypes, microscopic biopsy-derived histopathology, and clinical information may improve preoperative prediction of ALNM in breast cancer. DCGF-Net provides an interpretable multimodal framework for individualized axillary risk assessment and may support preoperative decision-making, although prospective validation is still required before clinical application.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1186/s13058-026-02442-1"
+    },
+    {
+      "id": "openalex-W7253640392",
+      "doi": "10.13052/jmm1550-4646.22620",
+      "title": "A Multimodal Explainable Hybrid Machine Learning Framework for Mortality Prediction in Cardiac Patients Using EHR and ECG Data",
+      "title_zh": "",
+      "authors": [
+        "Rachana Singh Sisodia",
+        "Abhishek Singh Verma"
+      ],
+      "year": 2026,
+      "venue": "Journal of Mobile Multimedia",
+      "field": "计算机科学",
+      "topics": [
+        "Machine Learning in Healthcare",
+        "ECG Monitoring and Analysis",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "Heart failure (HF) continues to be one of the leading causes of deaths across the globe, which warrants the need for developing robust and comprehensible prediction models. State-of-the-art machine learning (ML) techniques largely depend upon structured clinical data, and in many cases, ignore the supplementary physiological data available in electrocardiogram (ECG) signals. In this paper, a multimodal explainable hybrid framework is introduced that makes use of clinical features extracted from electronic health records (EHR) along with physiological features from the ECG to predict mortality risk for cardiac patients. It consists of an ECG feature extraction mechanism based on convolutional neural network (CNN), followed by random forest (RF), extreme gradient boosting (XGBoost) and the Cox proportional publically hazards models in one single architecture. Feature level fusion is used for merging disparate data sources, whereas model transparency and clinical interpretation is augmented with the help of explainability using Shapley additive explanations (SHAP). The novelty of the proposed framework lies in the unified integration of multimodal EHR and ECG representations with a hybrid prediction architecture that combines CNN-based physiological feature extraction, ensemble ML, survival analysis, and SHAP-based explainability within a single mortality prediction framework. The proposed framework is tested and validated using multimodal data obtained from MIMIC-IV and PhysioNet ECG databases, and it performs remarkably better than the baseline models with an accuracy score of 93.8% and area under the curve and F1-score values of 0.96 and 0.92, respectively. Furthermore, clinical variables such as age, serum creatinine, and ejection fraction have been identified through SHAP analysis.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.13052/jmm1550-4646.22620"
     },
     {
       "id": "arxiv-2403.05530",
