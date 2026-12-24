@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-23T02:27:53.341134+00:00",
+    "updated_at": "2026-12-24T02:41:43.441276+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7852
+    "count": 7883
   },
   "papers": [
     {
@@ -310,6 +310,34 @@
       "open_access": true,
       "pdf_url": "https://www.nature.com/articles/s44488-026-00028-6.pdf",
       "url": "https://doi.org/10.1038/s44488-026-00028-6"
+    },
+    {
+      "id": "openalex-W7143989786",
+      "doi": "10.1145/3806229",
+      "title": "Towards Knowledge Guided Pretraining Approaches for Multimodal Foundation Models: Applications in Remote Sensing",
+      "title_zh": "",
+      "authors": [
+        "Praveen Ravirathinam",
+        "Ajitesh Parthasarathy",
+        "Ankush Khandelwal",
+        "Rahul Ghosh",
+        "Vipin Kumar"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Spatial Algorithms and Systems",
+      "field": "计算机科学",
+      "topics": [
+        "Remote-Sensing Image Classification",
+        "Remote Sensing in Agriculture",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Self-supervised learning has emerged as a powerful paradigm for pretraining foundation models using large-scale data. Existing pretraining approaches predominantly rely on masked reconstruction or next-token prediction strategies, demonstrating strong performance across various downstream tasks, including geoscience applications. However, these approaches do not fully capture the knowledge of causal interplay between different geospatial and environmental variables. To address this limitation, we propose Knowledge Guided Variable-Step Forecasting (KG-VSF), a novel pretraining task that models forecasting as a conditional generation task, where driver variables (e.g., weather) inform the prediction of response variables (e.g., satellite imagery). We demonstrate that pretraining in such a fashion leads to strong embeddings which give enhanced performance when finetuned on downstream tasks where capturing this causality matters such as pixel wise crop type mapping, soil moisture estimation and forecasting, missing image prediction, and future image forecasting when compared with finetuning embeddings from other standard pretraining approaches.",
+      "abstract_zh": "",
+      "citations": 23,
+      "popularity": 49,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://dl.acm.org/doi/10.1145/3806229"
     },
     {
       "id": "openalex-W4401834264",
@@ -1788,6 +1816,30 @@
       "url": "https://doi.org/10.5281/zenodo.25407406"
     },
     {
+      "id": "openalex-W3100610995",
+      "doi": "10.5121/ijnlc",
+      "title": "International Journal on Natural Language Computing",
+      "title_zh": "",
+      "authors": [
+        "Omar ASBAYOU"
+      ],
+      "year": 2026,
+      "venue": "International Journal on Natural Language Computing",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "abstract": "Natural Language Processing is a programmed approach to analyze text that is based on both a set of theories and a set of technologies. This forum aims to bring together researchers who have designed and build software that will analyze, understand, and generate languages that humans use naturally to address computers.",
+      "abstract_zh": "",
+      "citations": 5,
+      "popularity": 35,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5121/ijnlc"
+    },
+    {
       "id": "openalex-W7223696553",
       "doi": "10.5281/zenodo.23661380",
       "title": "An independent rebuild, kernel replay and statement audit of the openai/NavierStokesAndEuler breakdown theorems (independently rebuilt and audited; not a claim that a Clay problem is solved)",
@@ -2579,6 +2631,36 @@
       "open_access": true,
       "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3806231",
       "url": "https://doi.org/10.1145/3806231"
+    },
+    {
+      "id": "openalex-W7167592507",
+      "doi": "10.1145/3828541",
+      "title": "Emerging Flexible Designs for Geospatial Multimodal Foundation Models",
+      "title_zh": "",
+      "authors": [
+        "Philipe Ambrozio Dias",
+        "Waqwoya Mesfin Abebe",
+        "Abhishek V. Potnis",
+        "Aristeidis Tsaris",
+        "Dan Lu",
+        "Xiao Wang",
+        "Dalton D. Lunga"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Spatial Algorithms and Systems",
+      "field": "计算机科学",
+      "topics": [
+        "Remote-Sensing Image Classification",
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "abstract": "Foundation models are rapidly transforming Earth observation by enabling scalable pretraining across diverse unlabeled geospatial modalities. However, their architectural diversity—ranging from encoder-only to encoder-decoder and masked autoencoding paradigms—makes it challenging to assess performance trade-offs in a consistent manner. In this work, we present an apples-to-apples comparison of leading FM architectures designed for geospatial multimodal reasoning, with a particular focus on flexibility across varied spectral band configurations. We standardize pretraining using identical self-supervised learning objectives and training datasets, and evaluate all models under consistent parameterization on the GEOBench benchmark across classification and segmentation tasks. Our results offer new insights into the design trade-offs between model flexibility, modality alignment, and downstream task performance. By highlighting architectural strengths and limitations under controlled conditions, this study provides practical guidance for building next-generation geospatial foundation models capable of robust multimodal reasoning.",
+      "abstract_zh": "",
+      "citations": 3,
+      "popularity": 31,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2606.12595",
+      "url": "https://arxiv.org/abs/2606.12595"
     },
     {
       "id": "openalex-W4212768633",
@@ -7498,6 +7580,34 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1016/j.rse.2026.115830"
+    },
+    {
+      "id": "openalex-W7120022391",
+      "doi": "10.2196/104972",
+      "title": "Machine Learning and Natural Language Processing for Mental Health Detection in Clinical Text: Scoping Review",
+      "title_zh": "",
+      "authors": [
+        "Xiaochen Ding",
+        "Charlene L.M. Lam",
+        "See Heng Yim",
+        "Amanda K. Cheung",
+        "Tatia M.C. Lee"
+      ],
+      "year": 2026,
+      "venue": "JMIR AI",
+      "field": "社会科学",
+      "topics": [
+        "Mental Health via Writing",
+        "Machine Learning in Healthcare",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "abstract": "Background With the widespread use of clinical text data in digital forms such as electronic health records, a large volume of textual information about patients’ psychological states has been accumulated. Natural language processing (NLP) and machine learning (ML) can efficiently extract key information to assist in identifying mental health issues such as depression and anxiety, thereby improving the accuracy and efficiency of early screening and intervention, and advancing the development of precision mental health care. Objective This study aimed to systematically map the current status of ML-based clinical text analysis in the field of mental health detection, comprehensively analyzing algorithmic architectures, diagnostic performance, data representation, and methodological limitations to provide a scientific basis for future research and practical applications. Methods This study adhered to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines and adopted the Population-Concept-Context framework. A comprehensive search was conducted across 5 databases (Web of Science Core Collection, Scopus, PubMed, American Psychological Association PsycInfo, and Institute of Electrical and Electronics Engineers Xplore) through April 7, 2026. A total of 18 studies were included. Results The field has shown emerging interest since 2021 and is directly driven by the structural maturity of deep learning and NLP. The analysis revealed significant linguistic homogeneity across 18 studies, with English-language texts accounting for 72.2% (13/18) of all studies. Clinically, research has explored various mental health disorders. However, the majority of this research focused on mood disorders, specifically depressive disorders, which accounted for 44.4% (8/18) of all cases, while mapping the boundaries of complex, multilabel psychiatric conditions remains a substantial challenge. Conclusions Architecturally, the field has been revolutionized by hierarchical attention mechanisms and contextual transformers designed to handle clinical sequence complexities. Nevertheless, the stable performance and explainability of traditional ensemble models such as random forest and extreme gradient boosting make them indispensable. Recent literature has also marked a paradigm shift toward zero-shot large language models. Despite strong internal predictive metrics, the current landscape is hindered by a lack of external validation and a high risk of institutional overfitting. Future work should focus on developing localized, multilingual NLP pipelines, mandating robust external validation frameworks, and integrating rigorous explainable AI to ensure the transparency, generalizability, and global equity required to translate these predictive tools into standard clinical practice.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/104972"
     },
     {
       "id": "openalex-W7117973916",
@@ -202739,8 +202849,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25473276"
+      "pdf_url": "https://zenodo.org/records/25473277/files/030638.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25473277"
     },
     {
       "id": "openalex-W7109024684",
@@ -203538,6 +203648,754 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1186/s12880-026-03177-3"
+    },
+    {
+      "id": "openalex-W7254008053",
+      "doi": "10.5281/zenodo.25516338",
+      "title": "Democratizing Computer Vision: Low-Cost Object Detection for Agriculture, Healthcare and Urban Safety",
+      "title_zh": "",
+      "authors": [
+        "Subhadra Akella"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Smart Agriculture and AI",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "abstract": "Object detection has reached high accuracy on benchmark datasets, yet its benefits remain out of reach for many communities that need them most. State-of-the-art detectors demand costly hardware, large annotated datasets and reliable connectivity, which are scarce in rural farms, primary health centres and fast-growing cities. This review argues that accuracy per unit of cost, rather than accuracy alone, should guide detector selection. It examines lightweight architectures, model compression, edge deployment and annotation-efficient learning, and reviews applications in agriculture, healthcare and urban safety. The review identifies a research gap: cost, annotation effort and energy use are rarely considered together, and the three domains are seldom compared on shared deployment criteria. To address this, the paper proposes a five-stage, cost-aware framework for inclusive and sustainable detection systems and outlines future directions including TinyML, federated learning and Green AI.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25516338"
+    },
+    {
+      "id": "openalex-W7253999926",
+      "doi": "10.65927/9253xd84",
+      "title": "Deepfake Detection Using Deep Learning Techniques and Future Perspectives",
+      "title_zh": "",
+      "authors": [
+        "Samdurai Ruban",
+        "Irash A",
+        "Narmadha",
+        "D. Levin"
+      ],
+      "year": 2026,
+      "venue": "Journal of Human-Centered Design for Manufacturing",
+      "field": "计算机科学",
+      "topics": [
+        "Digital Media Forensic Detection",
+        "Misinformation and Its Impacts",
+        "Generative Adversarial Networks and Image Synthesis"
+      ],
+      "abstract": "Deep Learning (DL) has driven extensive progress in Artificial Intelligence (AI) and data analysis in areas such as communication and computer vision but this progress also increased misuse. A significant example is deepfake technology, which produces highly realistic fake videos, images, and audio. Such content is deceptive and risks privacy, trust, and national security. Deepfake attacks are now common in multimedia processing and are spreading to Internet of Things (IoT) edge devices. As IoT systems handle large amounts of on-demand multimedia traffic in innovative applications, they are vulnerable to deepfake threats. Hence, automatic detection is essential to ensure authenticity in communication. This work surveys deepfake generation and detection methods. The survey focuses on recent studies. It examines research directions and applications in IoT systems. The survey draws on publications from 2018 to 2025. It highlights the use of DL and neural networks in comparing detection strategies across computing and IoT systems. The rapid development of artificial intelligence has made it possible to generate highly realistic images, videos and audio that can imitate real people and events. Such manipulated media are commonly referred to as deepfakes. Although these technologies have useful applications in areas such as entertainment, education and digital content creation, their misuse can create serious concerns related to misinformation, identity impersonation, fraud and digital trust. Detecting manipulated media has therefore become an important research area within artificial intelligence and digital forensics. This paper reviews the major approaches used for deepfake detection, with particular attention to deep learning and computer vision techniques. The discussion covers convolutional neural networks, transfer learning, facial-feature analysis and temporal analysis of video sequences. It also examines commonly used datasets for training and evaluating detection systems. A general detection architecture is presented in which video frames are extracted, facial regions are identified and processed, relevant features are learned by a deep learning model, and the final media is classified as real or manipulated. The paper also discusses challenges such as unseen manipulation methods, compression, dataset bias and false predictions. Finally, possible future directions including multimodal detection, explainable AI and real-time detection are discussed.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.65927/9253xd84"
+    },
+    {
+      "id": "openalex-W4417308580",
+      "doi": "10.3762/bjnano.17.127",
+      "title": "Time-dependent thermal evolution of silver nanowires: a high-throughput experimental and simulation study",
+      "title_zh": "",
+      "authors": [
+        "Elyad Damerchi",
+        "Sven Oras",
+        "Sergei Vlassov",
+        "Roni Aleksi Koitermaa",
+        "Ehsan Moradpur-Tari",
+        "Mougin Karine",
+        "Loïc Vidal",
+        "Andreas Kyritsakis",
+        "Vahur Zadin"
+      ],
+      "year": 2026,
+      "venue": "Beilstein Journal of Nanotechnology",
+      "field": "工程学",
+      "topics": [
+        "Nanomaterials and Printing Technologies",
+        "Thermal properties of materials",
+        "Electronic Packaging and Soldering Technologies"
+      ],
+      "abstract": "Silver nanowires (NWs) are commonly used in flexible electronics, transparent conductive films, and sensors. However, their performance is often compromised by heat-induced fragmentation, which reduces the lifetime and limits operating conditions and application scenarios of such devices. In this study, we investigate the fundamental mechanisms of NW breakup phenomena using scanning electron microscopy, transmission electron microscopy, and molecular dynamics simulations from the onset of damage in the NW structure to the complete fragmentation of single NWs. We exploit physics-based computer vision to conduct large-scale testing and characterisation of NW networks under different thermal loading scenarios, including tens of thousands of individual wires. We investigate the dependence of fragmentation on heating duration. Combined analyses reveal the surface diffusion as a mechanism responsible for NW degradation. We obtain predictable fragmentation patterns and timescales as well as stability conditions for long-term operation of NW networks, providing valuable insights and guidelines for practical applications of NW-based systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.beilstein-journals.org/bjnano/content/pdf/2190-4286-17-127.pdf",
+      "url": "https://doi.org/10.3762/bjnano.17.127"
+    },
+    {
+      "id": "openalex-W7125934022",
+      "doi": "10.1145/3860537",
+      "title": "A Survey on Robust Sequential Recommendation: Fundamentals, Challenges, Taxonomy, and Future Directions",
+      "title_zh": "",
+      "authors": [
+        "Yatong Sun",
+        "Xiaochun Yang",
+        "Bin Wang",
+        "Zhu Sun"
+      ],
+      "year": 2026,
+      "venue": "ACM Transactions on Information Systems",
+      "field": "计算机科学",
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Advanced Bandit Algorithms Research",
+        "Information Retrieval and Search Behavior"
+      ],
+      "abstract": "Sequential Recommender Systems (SRSs) have become essential for modeling users’ evolving preferences and supporting personalized information filtering. Most existing SRSs rely on the assumption that the input and target of each data instance are sequentially relevant. However, this assumption is frequently violated because real-world interactions arise from complex hidden motivations, including personal preferences, behavioral randomness, contextual influences, and malicious attacks. Motivational inconsistency among interactions can create spurious sequential patterns, forming unreliable instances with mismatched input–target pairs that mislead model training and inference and ultimately impair recommendation accuracy. To mitigate unreliable instances, R obust S equential R ecommenders (RSRs) have emerged as an important research direction. This survey presents the first systematic review of RSR research. We first analyze unreliable instances in sequential recommendation, clarifying their causes, manifestations, and adverse impacts. We then identify the distinctive challenges of RSRs, highlighting how they differ from robustness problems in non-sequential recommendation and from label denoising tasks in computer vision and natural language processing. Building on these foundations, we propose a lifecycle-oriented taxonomy that organizes existing RSRs into architecture-centric, data-centric, learning-centric, and inference-centric paradigms. We further conduct a comparative analysis of representative RSRs along seven key properties, revealing their strengths and weaknesses. In addition, we summarize commonly used evaluation metrics and benchmarks for RSRs. Finally, we discuss open issues and promising future directions. To facilitate further research, we maintain a curated repository of RSR resources at https://github.com/AlchemistYT/Awesome-RSRs.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3860537?download=true",
+      "url": "https://doi.org/10.1145/3860537"
+    },
+    {
+      "id": "openalex-W7128730770",
+      "doi": "10.1038/s41746-026-03746-4",
+      "title": "High-sensitivity radiation-free triage for adolescent idiopathic scoliosis via 3D point cloud geometry",
+      "title_zh": "",
+      "authors": [
+        "Jingfan Yang",
+        "Haonan Shi",
+        "Zifang HUANG",
+        "X Wang",
+        "Wenhui Wang",
+        "Tianyuan Zhang",
+        "Jingwen Wang",
+        "Yifan Zhan",
+        "Hui Liu",
+        "Zifang Zhang",
+        "Jiannan Zhang",
+        "Zhijun Fei"
+      ],
+      "year": 2026,
+      "venue": "npj Digital Medicine",
+      "field": "医学",
+      "topics": [
+        "Scoliosis diagnosis and treatment",
+        "Medical Imaging and Analysis",
+        "3D Shape Modeling and Analysis"
+      ],
+      "abstract": "Widespread screening for Adolescent Idiopathic Scoliosis (AIS) is critical for early intervention, yet conventional pathways are bottlenecked by the cumulative radiation risks of radiography and the subjectivity of physical examinations. While recent 2D computer vision approaches offer non-invasive alternatives, they suffer from a “dimensionality gap,” failing to capture the complex spatial asymmetries essential for accurate spinal evaluation. To address this, we present PointScol, a radiation-free, deep-learning triage system that directly processes 3D back-surface point clouds. Developed and validated on a multi-center dataset of 765 individuals, the framework integrates automated dorsal-region segmentation with geometry-aware classification. For the primary screening task (referral threshold of > 10° Cobb angle), PointScol achieved 100.00% observed sensitivity in an independent external validation cohort ( n = 129). Furthermore, an exploratory five-class analysis demonstrated the framework’s capacity to capture severity-related geometric representations. These findings support the potential of PointScol as a high-sensitivity, radiation-free triage tool for large-scale AIS screening.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41746-026-03746-4_reference.pdf",
+      "url": "https://doi.org/10.1038/s41746-026-03746-4"
+    },
+    {
+      "id": "openalex-W7251381570",
+      "doi": "10.1364/oe.623272",
+      "title": "Closed-loop 3D multiphoton targeting enabled by real-time light-field microscopy",
+      "title_zh": "",
+      "authors": [
+        "Van-Tung Nguyen",
+        "Feng‐Chun Hsu",
+        "En-Jia Chiang",
+        "HSIEN-LUNG LIU",
+        "Chi-Hsiang Lien",
+        "Ann‐Shyn Chiang",
+        "Shean-Jen Chen"
+      ],
+      "year": 2026,
+      "venue": "Optics Express",
+      "field": "物理学",
+      "topics": [
+        "Digital Holography and Microscopy",
+        "Advanced Optical Imaging Technologies",
+        "Advanced Fluorescence Microscopy Techniques"
+      ],
+      "abstract": "Rapid microscale three-dimensional (3D) optical targeting necessitates real-time volumetric localization coupled with adaptive beam shaping within the timescale of target motion. We present a closed-loop micrometer-precision 3D multiphoton targeting platform combining snapshot epi-illumination light-field microscopy (LFM) with physics-informed deconvolution and temporally focused, deep-learning-accelerated computer-generated holography with a digital propagation matrix (TF-DeepCGH-DPM). Single-shot LFM captures are reconstructed within 20 ms, immediately directing TF-DeepCGH-DPM to synthesize phase-only holograms for scanless, axially confined multiphoton exposure. With an imaging-to-pattern latency under 60 ms, the integrated platform sustains closed-loop update rates of 10–15 Hz and executes complete targeting cycles in under 100 ms. Using 2-µm fluorescent beads, we demonstrate high-precision 3D localization and selective multipoint fluorescence suppression across both immobilized and suspended targets without predefined trajectories. Subsequent LFM imaging confirms targeting fidelity, establishing a responsive volumetric feedback framework for vision-guided multiphoton intervention.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1364/oe.623272"
+    },
+    {
+      "id": "openalex-W7253869107",
+      "doi": "10.1016/j.ecoenv.2026.121189",
+      "title": "Decoding acute nitrite toxicity in Schizopygopsis younghusbandi via computer vision and multi-omics: From branchial barrier disruption to microbial succession",
+      "title_zh": "",
+      "authors": [
+        "Yuting Duan",
+        "Yinhua Zhou",
+        "Xiao Chen",
+        "Mei Peng",
+        "Rongrong Liao",
+        "Wenzhuo Ban",
+        "Xinyu Liu",
+        "RenYi Yang",
+        "Cheng Chen",
+        "Yougang TAN",
+        "Zhongyu Huang",
+        "Dengyue Yuan"
+      ],
+      "year": 2026,
+      "venue": "Ecotoxicology and Environmental Safety",
+      "field": "环境科学",
+      "topics": [
+        "Environmental Toxicology and Ecotoxicology",
+        "Aquaculture disease management and microbiota",
+        "Aquaculture Nutrition and Growth"
+      ],
+      "abstract": "Nitrite is a common environmental pollutant in aquaculture, and its effects are of particular concern for fish inhabiting the Qinghai-Tibetan Plateau. This study evaluated the behavioral, branchial histomorphological, biochemical, transcriptomic, and gill mucosal microbial responses of the Tibetan endemic fish Schizopygopsis younghusbandi under acute nitrite exposure (CO: 0 mg/L, NL: 2 mg/L NO2-, and NH: 5 mg/L NO2-). Fish detections in the NL group were temporarily concentrated near the bottom at 48-60 h, whereas mean surface-zone occupancy in the NH group peaked at 96 h. Histopathological and TUNEL analyses revealed concentration-dependent branchial lesions, characterized by lamellar edema, epithelial lifting, and increased cell apoptosis. Low-nitrite exposure elevated antioxidant enzyme activities (SOD, CAT, GSH-Px), whereas these enzymatic responses were less pronounced in the NH group, accompanied by malondialdehyde accumulation and suppressed NA+/K+-ATPase activity. Transcriptomic profiling indicated that nitrite exposure downregulated genes associated with the steroid and glycosphingolipid biosynthesis pathways, together with altered expression of genes involved in calcium signaling and pattern recognition receptor pathways (NOD-like and RIG-I-like receptors). Concurrently, nitrite exposure reduced gill mucosal microbial diversity, marked by reduced relative abundances of Cetobacterium and Aurantimicrobium and enrichment of potentially opportunistic taxa, such as Limnohabitans, whose relative abundance was positively correlated with the expression of the pro-inflammatory chemokine il8. Core interaction network analysis highlighted potential associations linking host genes associated with proteolysis and hemostasis (ctrl, par1, fa7) with candidate bacterial hubs (Pseudobdellovibrio, Deinococcus). These findings elucidates the responses of its branchial structural and mucosal barriers to chemical stress, providing toxicological insights for water quality risk assessment and the conservation of highland schizothoracine fishes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1016/j.ecoenv.2026.121189"
+    },
+    {
+      "id": "openalex-W7253939530",
+      "doi": "10.6084/m9.figshare.35465338",
+      "title": "AIROBO Embodied Operations Agent: A Robot-Cursor Architecture for Community and Service Robot Operations",
+      "title_zh": "",
+      "authors": [
+        "Xian Yue",
+        "Yang Yang"
+      ],
+      "year": 2026,
+      "venue": "Figshare",
+      "field": "机器人学",
+      "topics": [
+        "Robotics and Automated Systems",
+        "Social Robot Interaction and HRI",
+        "Robot Manipulation and Learning"
+      ],
+      "abstract": "Service robots are increasingly deployed in properties and urban facilities, yet heterogeneous fleets, site-specific infrastructure and fragmented workflows keep much of their operation manual. We propose the AIROBO Embodied Operations Agent (EOA), a supervisory architecture in which a language-and-vision agent helps operators specify, develop, test and monitor robot services through a \"robot cursor\": an observable, interruptible interface to a typed operations layer. Inspired by the human-in-the-loop computer interaction of ChatGPT Skydive, the proposed interface separates semantic planning from deterministic dispatch, local motion control and independent safety functions. Vendor adapters, capability contracts, versioned site models and an event ledger enable reuse across cleaning, delivery and inspection fleets without assuming a common robot controller. A staged roadmap starts with read-only assistance and simulation, then moves to bounded, approved pilot actions and audited expansion. We specify an evaluation protocol comparing existing operations with agent-assisted workflows on service outcomes, human workload, integration effort and safety. This is a design and research proposal, not a report of implementation or measured gains. It does not claim to originate embodied agents generally, nor to transfer desktop-agent performance to physical robots. Its contribution is a practical integration pattern and testable operational contracts for a governed ecosystem of secondary development.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.6084/m9.figshare.35465338"
+    },
+    {
+      "id": "openalex-W7253940623",
+      "doi": "10.4018/979-8-3373-9405-3.ch007",
+      "title": "Revolutionizing Sports Coaching Through Artificial Intelligence in Athlete Development and Performance Optimization",
+      "title_zh": "",
+      "authors": [
+        "Awesh Khati",
+        "Anindita Das",
+        "Sohom Saha"
+      ],
+      "year": 2026,
+      "venue": "Advances in computational intelligence and robotics book series",
+      "field": "医学",
+      "topics": [
+        "Sports Performance and Training",
+        "Sport Psychology and Performance",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "One of the most transformative developments in modern sports science is the integration of artificial intelligence (AI) into coaching practices. This chapter examines how AI technologies machine learning, computer vision, natural language processing, and predictive analytics are reshaping athlete development and performance enhancement. Through a thematic review of recent literature and empirical evidence, four key themes emerge: AI-driven performance and biomechanical analysis; personalized and adaptive training systems; injury prediction, prevention, and rehabilitation; and psychological assessment with mental performance optimization. Drawing on contemporary studies and applied frameworks, the chapter argues that AI is not merely a supportive tool but a paradigm-shifting force that redefines the coach–athlete relationship and challenges traditional methods. It also addresses ethical concerns such as data privacy, algorithmic bias, and human autonomy, and proposes a conceptual framework for responsible AI adoption in sport.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.4018/979-8-3373-9405-3.ch007"
+    },
+    {
+      "id": "openalex-W7253945727",
+      "doi": "10.17632/9nkf5r3f2k",
+      "title": "MangoLesion-BD: An annotated image dataset for mango leaf disease and insect damage detection in Bangladesh",
+      "title_zh": "",
+      "authors": [
+        "Tanbir Hossain Siam",
+        "Bishwajit Banik Pathik",
+        "Fauzia Fariha Trona",
+        "Farhan Ferdous"
+      ],
+      "year": 2026,
+      "venue": "Mendeley Data",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "MangoLesion-BD is a custom image dataset developed to support computer vision-based detection and localization of mango leaf diseases, insect damage, and healthy leaves under natural field conditions. The dataset comprises 523 original photographs collected between 13 and 17 December 2026 from five locations in Tangail Sadar, Tangail, Bangladesh, including Nagar Jalfai, Mirer Betka, Tarotia, Biswas Beta, and Korer Betka. The original photographs contain 9,722 bounding box annotations across eight classes, namely algal leaf spot, anthracnose, fungal leaf spot, insect damage, healthy leaf, leaf miner infestation, powdery mildew, and sooty mold. The images capture variations in illumination, leaf orientation, background complexity, overlapping foliage, and visible symptom characteristics. Annotations were prepared using Roboflow in YOLO-compatible format. The original images were divided into training (70%), validation (15%), and testing (15%) subsets before augmentation. Preprocessing included automatic orientation correction and resizing to 640 × 640 pixels. Training-only augmentation included horizontal and vertical flipping, 90° rotations, brightness adjustment, saturation adjustment, hue variation, and Gaussian blur. The dataset is intended to support research in object detection, plant disease localization, precision agriculture, lightweight deep learning, and embedded computer vision applications, including Raspberry Pi-based and UAV-assisted agricultural monitoring. Mango leaf disease, MangoLesion-BD, object detection, insect damage, precision agriculture, YOLO, plant pathology, computer vision, Bangladesh, edge AI.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17632/9nkf5r3f2k"
+    },
+    {
+      "id": "openalex-W7253951371",
+      "doi": "10.1007/s42452-026-10164-4",
+      "title": "Artificial intelligence-enabled non-destructive fruit quality assessment using advanced sensing technologies and machine learning",
+      "title_zh": "",
+      "authors": [
+        "Muhammad Usama",
+        "Muhammad Waqar",
+        "Nur Athiqah Md Yusof",
+        "Humaira Ashraf",
+        "Sabrin R. M. Ibrahim",
+        "Gamal Abdallah Mohamed",
+        "Hagar M. Mohamed",
+        "Abdifetah Ibrahim Omar"
+      ],
+      "year": 2026,
+      "venue": "Discover Applied Sciences",
+      "field": "化学",
+      "topics": [
+        "Spectroscopy and Chemometric Analyses",
+        "Smart Agriculture and AI",
+        "Postharvest Quality and Shelf Life Management"
+      ],
+      "abstract": "The global fruit industry is under pressure to produce high-quality fruits while reducing postharvest spoilage and resource waste. Traditional fruit quality assessment methods are often subjective, labor-intensive, and rely heavily on destructive testing, which limits their use and applicability in high-throughput supply chains. Subsequently, non-destructive technologies, combined with artificial intelligence, have emerged as objective, rapid, scalable, and transformative approaches for fruit quality assessment. This review examines the latest developments in non-destructive fruit quality assessment achieved through the integration of multimodal sensing technologies, including computer vision systems, hyperspectral imaging, near-infrared spectroscopy, acoustic and electromagnetic sensing, electronic nose methods, and dielectric sensing. Special attention is given to the use of machine learning and deep learning models to convert raw sensory signals into precise predictions of external quality traits, such as color, texture, defects, and size, and internal quality attributes, such as soluble solids content, maturity, firmness, and biochemical composition. The review also analyzes the shift from traditional feature-engineering methods to deep neural networks, transformer models, and hybrid multimodal models that improve classification precision and predictive stability. Applications in industrial sorting, disease detection, and intelligent harvesting systems are critically discussed, along with practical constraints such as environmental variability, scarcity of data, computational constraints, and integration of systems. New directions, such as explainable artificial intelligence, portable sensing platforms, IoT-enabled monitoring, and standardized digital frameworks, are discussed to facilitate scalable deployment in smart agricultural ecosystems and future postharvest quality management systems worldwide.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1007/s42452-026-10164-4"
+    },
+    {
+      "id": "openalex-W7253952504",
+      "doi": "10.12913/22998624/231534",
+      "title": "Advances in automatic seedling detection and localization using CNN-based computer vision for precision agriculture",
+      "title_zh": "",
+      "authors": [
+        "Łukasz Adam Gierz",
+        "Dominik Ryder",
+        "Łukasz Warguła",
+        "Murat Köklü"
+      ],
+      "year": 2026,
+      "venue": "Advances in Science and Technology – Research Journal",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "It can be observed that dynamic developments in artificial intelligence contributing to the evolution of existing techniques used in agricultural research and crop protection systems. Currently, innovative methods are being sought to support unit processes such as precision agrochemical application, while at the same time monitoring crop health and reducing herbicide usage. The development of innovative technology using convolutional neural networks (CNNs) for the automatic detection, classification, and localization of plant seedlings seems highly desirable. This will translate into obtaining localized spot-spraying capabilities based on the specific morphological structure and geometric positioning of the young plants. This study aims to apply convolutional neural networks to the classification and precise localization of radish, parsley, and cress seedlings supported by comparative image processing using the LAB and HSV color spaces combined with Otsu thresholding. The results show that LAB-based segmentation using the a channel is highly effective and stable when identifying plant morphological structures using CNNs, particularly under challenging illumination conditions. The use of CNNs, contour analysis, and geometric center (centroid) calculations together with dataset expansion via Auxiliary Classifier Generative Adversarial Networks (AC-GAN) shows the most favorable results. The best results were obtained for a sample during the intermediate growth stage (5–12 days) under sunny conditions, where the LAB-based approach achieved a precision of 0.89, recall of 0.84, and accuracy of 0.93. The CNN model achieved an overall classification accuracy of 93% on a balanced dataset comprising over 1,200 samples generated from approximately 60 original field images using AC-GAN, confirming its effectiveness for the classification of seedling microstructures under realistic field conditions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.12913/22998624/231534"
+    },
+    {
+      "id": "openalex-W7253957797",
+      "doi": "10.51532/meyve.1994267",
+      "title": "Detection of Neoscytalidium dimidiatum-Infected Apricot Trees Using UAV Imagery and an Ensemble of Convolutional Neural Networks",
+      "title_zh": "",
+      "authors": [
+        "Erçin Oksal",
+        "Yahya Altuntaş",
+        "Mert Baran"
+      ],
+      "year": 2026,
+      "venue": "Meyve Bilimi",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Remote Sensing in Agriculture"
+      ],
+      "abstract": "Neoscytalidium dimidiatum has recently emerged as a major threat to apricot production in Türkiye, particularly in Malatya Province, which accounts for approximately 65% of global dried apricot production. The growing prevalence of this pathogen and the lack of efficient methods for large-scale monitoring have increased the need for rapid and objective disease surveillance tools. In this study, we developed a UAV-based computer vision framework to detect N. dimidiatum-infected apricot trees at the individual tree level. UAV imagery was acquired from commercial apricot orchards in Malatya Province, Türkiye. Individual tree crowns were manually delineated and labeled as healthy or infected based on laboratory-confirmed diagnoses. The dataset comprised 1,000 tree crown images, including 500 healthy and 500 infected trees. Three ImageNet-pretrained convolutional neural network (CNN) architectures, namely ResNet50, DenseNet121, and EfficientNetB0, were trained using a transfer learning strategy with five-fold stratified cross-validation. Subsequently, their out-of-fold prediction probabilities were fused at the decision level using the proposed soft voting ensemble framework. All evaluated CNN models achieved high classification performance. The proposed ensemble achieved an accuracy of 88.5%, an F1-score of 89.3%, and an AUC of 0.969, outperforming the individual CNN models. Statistical significance tests confirmed that the performance improvements achieved by the proposed ensemble were statistically significant (p < 0.05). These findings demonstrate that UAV-derived tree crown imagery can be effectively used for reliable detection of N. dimidiatum-infected apricot trees. The proposed framework provides a practical, rapid, and non-contact approach to large-scale surveillance of N. dimidiatum in commercial apricot orchards.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.51532/meyve.1994267"
+    },
+    {
+      "id": "openalex-W7253958890",
+      "doi": "10.5281/zenodo.25510597",
+      "title": "Gesture and Mannerisms Recognition in Human Computer Interaction Using Computer Vision",
+      "title_zh": "",
+      "authors": [
+        "Doris Jinani",
+        "Laida Isirael",
+        "Crushnalyn Isirael",
+        "Alnahar Amirul"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Education, Research, and Innovation Perspectives",
+      "field": "计算机科学",
+      "topics": [
+        "Hand Gesture Recognition Systems",
+        "Gaze Tracking and Assistive Technology",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "Most computer users still interact with digital systems through keyboards, mouse devices, and touchscreens, which require physical contact and may not suit users who need hands-free interaction. Local computer vision research in the Philippines has concentrated on Filipino Sign Language recognition, leaving few systems that recognize mannerisms for Human-Computer Interaction (HCI). This study designed and developed a computer vision-based system that detects, classifies, and interprets six predefined mannerisms: head nodding, head shaking, scratching the head, avoiding eye contact, frequent blinking, and eyebrow raising. The system was built through the Agile Methodology across the Plan, Design, Develop, Test, Deploy, Review, and Launch phases, using Python, OpenCV, and MediaPipe for camera access and landmark detection, Flask and SQLite for the web dashboard and database, and HTML, CSS, JavaScript, and Bootstrap for the interface. Requirements were gathered through interviews, observation, document review, and technical analysis. The completed system was evaluated by the proponents, the adviser, IT evaluators, and test users through functional, performance, reliability, compatibility, and supportability testing in a controlled environment. All tested modules performed their intended functions. The system processed video at about 25 frames per second, displayed recognition results within an average of 0.4 second, and ran without crashes. It produced consistent results in 86.67 percent of repeated mannerism trials and in all continuous 60-minute camera sessions, and it operated on Google Chrome, Microsoft Edge, Mozilla Firefox, and both built-in and external webcams. New mannerisms, users, and settings could be added without affecting existing modules. The findings show that landmark-based mannerism recognition can provide a responsive, consistent, and maintainable hands-free alternative for HCI, and that the system can serve as an instructional tool and a foundation for accessible interaction systems. Recognition accuracy per mannerism, usability, and user acceptance remains to be measured in future work.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://ijerip.erio.org.ph/index.php/articles/article/view/2601"
+    },
+    {
+      "id": "openalex-W7253959510",
+      "doi": "10.5281/zenodo.25534790",
+      "title": "Porto Accessibility Dataset (PTD): Annotated Street-Level Imagery for Urban Pedestrian Accessibility (YOLO Format)",
+      "title_zh": "",
+      "authors": [
+        "Rui Silva Moreira",
+        "Sérgio Moita",
+        "José Manuel Torres",
+        "Feliz Ribeiro Gouveia",
+        "Maria Alzira Pimenta Dinis",
+        "Diogo Ferreira",
+        "Madalena Araújo",
+        "Maria João Guerreiro"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Infrastructure Maintenance and Monitoring",
+        "Urban Transport and Accessibility"
+      ],
+      "abstract": "The Porto Accessibility Dataset (PTD) is an annotated street-level image dataset developed under the ACAMAI project (Automating City Accessibility Mapping through AI-assisted Scanning) for computer vision and object detection research on urban pedestrian accessibility. This dataset accompanies the paper: Moreira, R. S., Moita, S., Torres, J. M., Gouveia, F., Dinis, M. A. P., Ferreira, D., Araújo, M., & Guerreiro, M. J. S. (2025). Automating City Accessibility Constraints Mapping Through AI-Assisted Scanning of Street View Imagery. IET Smart Cities, 7(1), e70020. https://doi.org/10.1049/smc2.70020 Dataset Summary: - Total images: 2,044 street-level JPEG images (640 x 640 px) - Total annotations: 2,044 YOLO bounding box labels (1 centered bounding box per image, normalized as 0.5 0.5 0.2 0.2) - Geographic coverage: Porto, Portugal — Paranhos (1,540 images; 75.34%) and Centro Histórico (504 images; 24.66%) - Format: YOLO object detection format (.txt labels, data.yaml, classes.txt) Class Distribution: - 0: CurbRamp — 1,008 instances (49.32%) - 1: NoCurbRamp — 243 instances (11.89%) - 2: Obstacle — 711 instances (34.78%) - 3: SurfaceProblem — 82 instances (4.01%) Notes: The dataset is released without fixed train/validation/test splits so researchers can apply custom partitioning strategies (e.g., stratified splits or k-fold cross-validation). In data.yaml, both train and val point to images/ by default and should be updated after creating custom splits.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25534790"
+    },
+    {
+      "id": "openalex-W7253963154",
+      "doi": "10.35848/1347-4065/aed233",
+      "title": "A 60.7dB 61.2pJ/pixel/conversion high-energy-efficiency time-domain WDR processing-in-sensor unit with graphene/silicon heterogeneous integration and correlated double sampling",
+      "title_zh": "",
+      "authors": [
+        "Ruotong JiaRuotong",
+        "Qingan Chen",
+        "Zhaolong He",
+        "Chuan Qin",
+        "Bin Yu",
+        "Xu Yang",
+        "Yitao Ma"
+      ],
+      "year": 2026,
+      "venue": "Japanese Journal of Applied Physics",
+      "field": "工程学",
+      "topics": [
+        "CCD and CMOS Imaging Sensors",
+        "Analog and Mixed-Signal Circuit Design",
+        "Advanced Optical Sensing Technologies"
+      ],
+      "abstract": "This paper proposes a processing-in-sensor (PIS) architecture based on graphene/silicon (Gr/Si) heterogeneous integration. The dual-branch pixel encodes varying photocurrents into pulse widths. A self-developed high-precision SPICE model of the Gr/Si sensor device is established to enable co-simulation and performance analysis in a 55 nm CMOS process. A time-domain PIS pixel circuit with simultaneous correlated double sampling (CDS) suppresses noise for wide-dynamic-range (WDR) detection and high-energy-efficiency. Operating at 0.8 V power supply, the simulated pixel covers a nominal optical input span of more than 1000× (60.7 dB) and consumes 61.2 pJ per pixel conversion at an incident optical power of 5 µW. The projected frame rate for the proposed row-by-row readout is 1041 fps. Verification results under varying light intensities indicate that the cycle-energy floor is determined by the reset phase. At low light intensities, the output-drive capability becomes the primary limiting factor. These results clarify the energy and timing budget of time-domain processing-in-sensor pixels for always-on edge computer vision.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.35848/1347-4065/aed233"
+    },
+    {
+      "id": "openalex-W7253964334",
+      "doi": "10.68336/b1yrtz42",
+      "title": "Vision-Based Foot Gesture Recognition: A Method for Landmark Signal Processing, Temporal Segmentation, Calibration, and Uncertainty-Aware Command Inference",
+      "title_zh": "",
+      "authors": [
+        "Mohamad Hasan Bahari",
+        "Mohyeddin Saffar"
+      ],
+      "year": 2026,
+      "venue": "Open Research Europe",
+      "field": "计算机科学",
+      "topics": [
+        "Hand Gesture Recognition Systems",
+        "Gaze Tracking and Assistive Technology",
+        "Interactive and Immersive Displays"
+      ],
+      "abstract": "Background Foot gesture recognition enables hands-free human–computer interaction in hands-occupied industrial tasks, sterile surgical suites, and assistive interfaces. While basic prototypes pass monocular pose-estimation landmarks directly to classifiers, practical deployment is frequently hindered by landmark jitter, user variability, ambiguous temporal boundaries, and accidental foot motion. Methods This article presents a complete, stage-by-stage engineering method for robust vision-based foot gesture recognition from continuous landmark streams. The pipeline incorporates coordinate normalization, signal-quality gating, low-latency smoothing, hysteresis segmentation, dynamic time warping template matching, one-shot per-user calibration, and explicit uncertainty-based rejection of non-gesture movements. Each component is defined with its formal mathematical formulation, parameter guidelines, and failure diagnostics. Results The method formalizes continuous interaction trade-offs, prioritizing false activations per minute over isolated-clip classification accuracy. Theoretical formulations, algorithmic specifications, and synthetic illustrative traces delineate the physical rationale of each processing block. Numerical trace validation demonstrates reliable hysteresis segmentation and template separation, while practical use cases highlight deployment feasibility across medical and industrial domains. Conclusions By distinguishing established signal processing methods from newly proposed foot-gesture formulations, this method equips researchers and practitioners with the theoretical foundations and practical engineering tools necessary to implement, calibrate, and rigorously evaluate deployable foot-gesture interfaces.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.68336/b1yrtz42"
+    },
+    {
+      "id": "openalex-W7253945759",
+      "doi": "10.5281/zenodo.25516221",
+      "title": "AI and Machine Learning for Preserving and Analyzing Ancient Indian Manuscripts: Opportunities and Challenges",
+      "title_zh": "",
+      "authors": [
+        "Meghraj Manikrao Jogi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Digital Humanities and Scholarship",
+        "Image Processing and 3D Reconstruction"
+      ],
+      "abstract": "Ancient Indian manuscripts, inscribed in scripts such as Devanagari, Grantha, Sharada, and Modi, encapsulate knowledge across diverse fields, including mathematics, medicine, governance, and philosophy. However, their accessibility is compromised by physical deterioration, script diversity, and a diminishing pool of trained readers. This paper explores the role of artificial intelligence and machine learning in the preservation, recognition, analysis, and translation of these manuscripts. It evaluates practices in digitisation and archiving, image restoration, handwritten text recognition, and natural language processing for Sanskrit and other low-resource languages, while comparing commonly used recognition tools. A human-in-the-loop framework is proposed, integrating imaging, preprocessing, recognition, expert correction, linguistic analysis, and archiving. The discussion addresses challenges such as limited annotated data, script variability, translation reliability, and cultural ownership. The paper posits that AI should augment rather than supplant scholars and custodians, thereby reinforcing the continuity of Indian Knowledge Systems through technological support.(Bhurke et al., 2020; Gaikwad et al., 2025; O’Neill & Hill, 2022)",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25516221"
+    },
+    {
+      "id": "openalex-W7253988064",
+      "doi": "10.5281/zenodo.25513052",
+      "title": "Artificial Intelligence and Machine Learning: Concepts, Trends, and Applications",
+      "title_zh": "",
+      "authors": [
+        "Sujal Sakhare"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Internet of Things and AI",
+        "Impact of AI and Big Data on Business and Society"
+      ],
+      "abstract": "This paper presents artificial intelligence (AI) and machine learning (ML), examining their foundational concepts, emerging trends, and diverse applications. AI and ML have evolved rapidly, becoming integral to fields such as healthcare, finance, manufacturing, and autonomous systems. The review begins by distinguishing AI, ML, and deep learning, then explores key learning paradigms, including supervised, unsupervised, and reinforcement learning. It highlights significant advances in neural networks, natural language processing, and generative models, emphasizing their impact on industry and research. The paper also examines current trends, including ethical AI, explain ability, and the integration of AI with the Internet of Things (IoT) and edge computing, which are shaping the future of AI applications. Additionally, it addresses challenges and limitations related to data privacy, model interpret ability, and the need for sustainable computing solutions. By synthesizing insights from recent literature, this review offers a holistic understanding of AI and ML and provides perspectives on future directions and innovations.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25513052"
+    },
+    {
+      "id": "openalex-W7254009149",
+      "doi": "10.5281/zenodo.25513594",
+      "title": "Integrating Generative AI and Big Data Analytics for Intelligent Decision Support: A Framework, Challenges, and Future Directions",
+      "title_zh": "",
+      "authors": [
+        "Nikita Navanath Raut",
+        "Iram Kudarat Sayyad"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Big Data and Business Intelligence",
+        "Artificial Intelligence Applications",
+        "Decision Support System Applications"
+      ],
+      "abstract": "The rapid growth of digital data and the development of Generative Artificial Intelligence (GenAI) have created new opportunities for intelligent decision support systems. Big Data Analytics enables organizations to process large volumes of structured, semi-structured, and unstructured data to identify patterns, discover trends, and generate predictive insights. Generative AI, particularly Large Language Models (LLMs), can transform these analytical results into natural-language explanations, summaries, and recommendations. However, integrating these technologies presents challenges involving data quality, hallucination, privacy, computational cost, explain ability, and decision reliability. This paper proposes a conceptual framework that integrates Big Data Analytics, machine learning, Retrieval-Augmented Generation (RAG), and Generative AI to support intelligent decision-making. The framework consists of data collection, pre-processing, analytical processing, knowledge retrieval, AI-based interpretation, recommendation generation, and human validation. The paper also identifies evaluation metrics for assessing predictive accuracy, factual consistency, response time, and recommendation usefulness. The proposed framework provides a foundation for future empirical research on reliable, transparent, and scalable intelligent decision support systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25513594"
+    },
+    {
+      "id": "openalex-W7254010318",
+      "doi": "10.1162/leon.a.2808",
+      "title": "The Affective Horizon: Love, Mediation, and Projection in a Technological World",
+      "title_zh": "",
+      "authors": [
+        "Ziyao Lin"
+      ],
+      "year": 2026,
+      "venue": "Leonardo",
+      "field": "社会科学",
+      "topics": [
+        "Cybernetics and Technology in Society",
+        "Art, Technology, and Culture",
+        "Innovative Human-Technology Interaction"
+      ],
+      "abstract": "Love Letters Without Recipients is a conceptual art installation. The work features 12 love letters generated by the large language model (LLM) ChatGPT, presented through a writing machine. The text is written in evaporative ink, gradually disappearing over time, leaving no trace. The futile process symbolizes the impermanence of love and its inherently elusive nature. This article reviews the historical trajectory of emotional mediation, from natural imagery to artificial intelligence, and introduces the concept of the Affective Horizon to elucidate the dilemmas faced by humanity in attempting to make AI process and interpret emotions. Through case studies and theoretical analysis, this article examines the potential and limitations of technology as both a medium for emotional mediation and an object of emotional projection. Additionally, it critiques the conceptual ambiguity of emotion AI and its reduction to functional technical applications.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1162/leon.a.2808"
+    },
+    {
+      "id": "openalex-W7253940234",
+      "doi": "10.67620/ajousci.250062",
+      "title": "THE ROLE OF SOCIAL MEDIA AND HYPERMEDIA IN EXPANDING ENGLISH VOCABULARY IN EFL CLASSROOMS: A CRITICAL LITERATURE REVIEW",
+      "title_zh": "",
+      "authors": [
+        "Veronika Zaynutdinova",
+        "Nodirabegim Shodieva"
+      ],
+      "year": 2026,
+      "venue": "“ADVANCED JOURNAL OF UNIVERSITY SCIENCE AND CREATIVE INNOVATIONS” AJOU SCI",
+      "field": "社会科学",
+      "topics": [
+        "Second Language Acquisition and Learning",
+        "English Language Learning and Teaching",
+        "Mobile Learning in Education"
+      ],
+      "abstract": "Vocabulary acquisition is essential for EFL learners’ reading, listening, speaking and writing development. Traditional instruction based on memorisation and translation can support initial learning but may provide insufficient contextual exposure and productive practice. This critical narrative review examines the contribution of social media and hypermedia to English vocabulary development, drawing on theoretical publications, empirical studies and research syntheses. It considers Facebook, WhatsApp, Instagram and YouTube alongside captioned videos, digital glosses, dictionaries and interactive vocabulary tools. Evidence supports the potential of selected digital affordances to enhance lexical learning, particularly immediate form–meaning knowledge. However, findings vary with task design, comparison conditions, proficiency and assessment type; motivation and immediate recognition do not establish durable or productive lexical knowledge. The review distinguishes social interaction from multimodal support, evaluates their overlapping functions and proposes a five-stage integrated instructional model for classroom application. Distraction, cognitive load, unequal access and register awareness require pedagogical attention. Evidence of the superiority of combined social media and hypermedia instruction remains insufficient, particularly in Uzbek EFL contexts. The model is therefore presented as a theoretically informed proposal requiring empirical validation rather than an established intervention.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.67620/ajousci.250062"
+    },
+    {
+      "id": "openalex-W7253993294",
+      "doi": "10.5281/zenodo.25515299",
+      "title": "AI-Driven Smart Attendance Systems: A Multimodal Framework for Face, Voice, and Iris Recognition",
+      "title_zh": "",
+      "authors": [
+        "Shruti. Rayaji"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Biometric Identification and Security",
+        "Face recognition and analysis",
+        "User Authentication and Security Systems"
+      ],
+      "abstract": "Attendance management is a critical administrative function in educational institutions and corporate environments. Traditional methods—manual registers and unimodal biometric systems—suffer from inefficiencies, susceptibility to proxy attendance, and hygiene concerns. This paper proposes a Smart Attendance System using multi-modal biometrics (face, voice, and iris recognition) enhanced with CNN-based emotion and fatigue detection for student engagement analysis. The system leverages state-of-the-art deep learning models including FaceNet, ArcFace, and Siamese networks for robust identity verification. A hybrid Agile-Spiral development model guides the implementation, with tools such as OpenCV, Dlib, Librosa, TensorFlow/Keras, and PostgreSQL. The proposed system achieves >95% verification accuracy, <3 second processing time per student, and >80% emotion classification accuracy. By integrating liveness detection and multi-factor authentication, the system prevents spoofing and impersonation, particularly in high-stakes examination scenarios. The solution is scalable, privacy-compliant (GDPR/FERPA), and deployable on low-cost hardware such as Raspberry Pi with IR cameras.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25515299"
+    },
+    {
+      "id": "openalex-W7254010543",
+      "doi": "10.26803/ijlter.25.12.7",
+      "title": "Embodied Intercultural Learning in AI-Adaptive Immersive Environments: A Bibliometric–Narrative Review of Technologies, Assessment, and Equity",
+      "title_zh": "",
+      "authors": [
+        "Taqdir Taqdir",
+        "Chadijah Isfariani Iqbal",
+        "Onin Najmudin",
+        "Shabrina Rahmalia",
+        "Abdul Kholiq",
+        "Novita Puspahaty"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Learning, Teaching and Educational Research",
+      "field": "计算机科学",
+      "topics": [
+        "Virtual Reality Applications and Impacts",
+        "Augmented Reality Applications",
+        "Digital Education and Society"
+      ],
+      "abstract": "Immersive technologies and artificial intelligence (AI) are increasingly used in intercultural learning, but evidence on their pedagogical mechanisms, assessment, and equity remains fragmented. This study aimed to map research on embodied intercultural learning in immersive environments and to examine what the available studies show about AI-driven adaptivity, assessment evidence, and equity. A bibliometric analysis of 490 Scopus documents (retrieved 17 September 2026) was combined with a structured narrative synthesis of 36 empirical studies selected from 106 records. The narrative component was not PRISMA-based, and screening decisions were not independently duplicated. Publication output rose from 28 documents in 2022 to 119 in 2025, led by the United States (134 documents) and China (62), with a thematic shift from virtual worlds toward immersive and AI-related topics. Embodiment was widely reported, whereas explicit AI-driven adaptivity appeared in only four of the 27 studies relevant to embodiment and AI, all four among the 12 examined in depth, and its effects could not be separated from those of immersion. Assessment (seven studies) relied mainly on self-report, sometimes supplemented by behavioral or qualitative multimodal data; no study used neurophysiological measures, and none tested validity against self-report. Of 11 equity-relevant studies, three reported subgroup or participation data, and none demonstrated equitable learning outcomes. The evidence therefore supports cautious statements about the field’s trajectory rather than claims of effectiveness. Priorities include designs that isolate AI adaptivity, validity studies of multimodal assessment, and disaggregated equity outcomes.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.26803/ijlter.25.12.7"
+    },
+    {
+      "id": "openalex-W7253938202",
+      "doi": "10.5281/zenodo.25542160",
+      "title": "AI - Based Multimodel Fake News Detection Using deep Learning",
+      "title_zh": "",
+      "authors": [
+        "Divya Rajendraprasad Sharma"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Misinformation and Its Impacts",
+        "Digital Media Forensic Detection",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "With the rapid propagation of digital media on social platforms, misinformation has evolved beyond pure text to incorporate visual and auditory context, making multimodal fake news detection a critical security and content integrity challenge. Traditional single-modality detection frameworks often fail when misleading information is conveyed through complex combinations of manipulated imagery and contextually mismatched textual content. This paper proposes a deep learning-based multimodal fake news detection architecture designed to jointly analyze text features and image representations. The textual components are processed using advanced language embeddings (such as BERT/ROBERTa), while visual features are extracted using Convolutional Neural Networks (CNNs) and Vision Transformers (ViT). A late-fusion multimodal attention mechanism is integrated to effectively cross-align cross-modal dependencies and detect subtle inconsistencies between image and text pairs. Evaluated on standard benchmark datasets, the proposed approach demonstrates improved classification accuracy, precision, and robustness against complex cross-modal misinformation compared to baseline single-modality models.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25542160"
+    },
+    {
+      "id": "openalex-W7212437546",
+      "doi": "10.21203/rs.3.rs-11929715/v1",
+      "title": "Aberrant Intrinsic Hemodynamic Fluctuations and Functional Connectivity in Patients with Chronic Pain: a Resting-state fNIRS Study",
+      "title_zh": "",
+      "authors": [
+        "Fenglin Wu",
+        "Yilin Zhang",
+        "Yifang He",
+        "Nan Wang",
+        "Wei Hao",
+        "Xu Liu",
+        "Lili Kong",
+        "Jianping Wu",
+        "Gao Xinyou",
+        "Dongsheng Liu",
+        "Yi Yang",
+        "Juanning Si"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "Neuroscience",
+      "topics": [
+        "Functional Brain Connectivity Studies",
+        "Pain Mechanisms and Treatments",
+        "Pain Management and Treatment"
+      ],
+      "abstract": "Background Understanding the neural mechanisms and ongoing brain dynamics underlying chronic pain is essential for developing objective biomarkers. This study aimed to explore resting-state cortical dynamics in chronic pain patients and identify neural biomarkers associated with chronic pain. Methods Resting-state functional near-infrared spectroscopy (fNIRS) measured cortical hemodynamics in patients with chronic pain (CP) and healthy controls (HC). The amplitude of low-frequency fluctuation (ALFF), functional connectivity, graph-theoretical analysis were used to investigated cortical functional differences between groups, and machine learning classification evaluated the discriminative ability of fNIRS-derived features. Results Compared with HCs, patients with CP demonstrated significantly enhanced functional connectivity, with the right dorsolateral prefrontal cortex (R_DLPFC) and inferior frontal gyrus (R_IFG) serving as network hubs. They also exhibited significantly reduced ALFF across bilateral IFG, DLPFC, primary motor cortex (M1), and visual cortex (VC). Additionally, patients with CP showed significantly increased nodal degree (ND) and nodal efficiency (NE) in the R_DLPFC and right visual cortex (R_VC), whereas reduced NE was observed in the R_M1, indicating altered network properties. Multimodal features improved classification performance in distinguishing patients with CP from HCs, with support vector machine (SVM) and random forest (RF) classifiers which achieved AUCs of 0.776 ± 0.008 and 0.800 ± 0.008, respectively. Conclusions These findings indicate a pattern of altered intrinsic cortical dynamics in patients with chronic pain, characterized by reduced low-frequency spontaneous activity in frontal, sensorimotor, and visual cortical regions, alongside enhanced large-scale functional connectivity. Resting-state fNIRS may provide an approach for elucidating the underlying neural mechanisms of chronic pain and identifying neuroimaging markers.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-11929715/v1"
+    },
+    {
+      "id": "openalex-W7238187783",
+      "doi": "10.3390/agriengineering0004730551",
+      "title": "Artificial Intelligence for Weed Detection in Precision Agriculture: A Review from Classical Machine Learning to Foundation Models",
+      "title_zh": "",
+      "authors": [
+        "Md Anisur Rahman",
+        "Choudhury Sawon Imtiaz",
+        "D M Motiur Rahaman",
+        "Emtiaz Hussain",
+        "Luat Do",
+        "Joydeb Kumar Sana"
+      ],
+      "year": 2026,
+      "venue": "AgriEngineering",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Weed Control and Herbicide Applications"
+      ],
+      "abstract": "Weeds are among the most significant biotic constraints to global agricultural production, and the emergence of herbicide resistance has eroded the effectiveness of conventional management, particularly that of blanket herbicide application. This review, conducted in accordance with PRISMA 2020 guidelines, synthesises evidence from 117 peer-reviewed studies (2015–2026) across five major databases. It provides a unified analysis spanning RGB, multispectral and hyperspectral imagery, together with classical machine learning, deep learning, multimodal AI, and foundation models. Deep learning has become the dominant paradigm, delivering substantial gains in accuracy and robustness over traditional approaches, while vision transformers and multimodal architectures continue to advance feature learning and model adaptability. However, the application of foundation models and vision–language models in weed detection remains limited, with their potential yet to be fully explored. Despite these advances, the translation of benchmark performance into operational agricultural systems also remains limited. Major barriers include limited cross-site generalisation, computational constraints for edge deployment, the scarcity of large-scale and geographically diverse annotated datasets, and the absence of standardised evaluation protocols. Ethical and responsible AI considerations also warrant greater attention. Six research priorities are proposed: standardised benchmarks, cross-site datasets, edge-optimised architectures, foundation model adaptation, multimodal fusion, and ethical AI frameworks, charting a roadmap toward deployment-ready weed management systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/agriengineering0004730551"
     },
     {
       "id": "arxiv-2403.05530",
