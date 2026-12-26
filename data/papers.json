@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-24T02:41:43.441276+00:00",
+    "updated_at": "2026-12-26T02:22:11.394839+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7883
+    "count": 7908
   },
   "papers": [
     {
@@ -2070,6 +2070,35 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1186/s13073-026-01829-1"
+    },
+    {
+      "id": "openalex-W4404405938",
+      "doi": "10.1145/3873132",
+      "title": "New Emerged Security and Privacy of Large Pre-trained Model: A Survey and Outlook",
+      "title_zh": "",
+      "authors": [
+        "Meng Tao Yang",
+        "Tianqing Zhu",
+        "Chi Liu",
+        "Wanlei Zhou",
+        "Shui Yu",
+        "Philip S. Yu"
+      ],
+      "year": 2026,
+      "venue": "ACM Computing Surveys",
+      "field": "计算机科学",
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Privacy-Preserving Technologies in Data",
+        "Security and Verification in Computing"
+      ],
+      "abstract": "Thanks to the explosive growth of data and the development of computational resources, it is possible to build large pre-trained models (LPMs) that can achieve outstanding performance on various tasks, such as neural language processing, computer vision, and more. Despite their powerful capabilities, LPMs have also sparked attention to the emerging security challenges associated with their real-world applications. Security and privacy issues, such as leaking privacy information and generating harmful responses, have seriously undermined users’ confidence in these powerful models. Concerns are growing as model performance improves dramatically. Researchers are eager to explore the unique security and privacy issues that have emerged, their distinguishing factors, and how to defend against them. However, the current literature lacks a clear taxonomy of emerging attacks and defenses for LPMs, which hinders a high-level and comprehensive understanding of these questions. To fill the gap, we conduct a systematical survey on the security and privacy risks of LPMs, proposing a taxonomy of attack and defense methods based on the accessibility of models’ input and weights in various scenarios. This taxonomy categorizes attacks and defenses into Input-Change, Model-Change and Zero-Change approaches. With the taxonomy analysis, we capture the unique security and privacy issues of LPMs, categorizing and summarizing existing security and privacy issues based on their characteristics. In addition, we offer a timely and comprehensive review of each category’s strengths and limitations. Our survey concludes by highlighting potential new research opportunities in the security and privacy of LPMs.",
+      "abstract_zh": "",
+      "citations": 4,
+      "popularity": 33,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1145/3873132"
     },
     {
       "id": "openalex-W4366303919",
@@ -7610,6 +7639,61 @@
       "url": "https://doi.org/10.2196/104972"
     },
     {
+      "id": "openalex-W7250721228",
+      "doi": "10.58346/jowua.2026.i4.316",
+      "title": "A Security-Aware Multimodal Deep Learning Framework for Threat-Resilient Healthcare Assessment",
+      "title_zh": "",
+      "authors": [
+        "Seema Sandeep Redekar",
+        "Suvarna Chaure",
+        "Rizwana A.R. Shaikh",
+        "Abhishek A. Vichare",
+        "Kanchan Dabre",
+        "Rina Bora"
+      ],
+      "year": 2026,
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Network Security and Intrusion Detection",
+        "Privacy-Preserving Technologies in Data",
+        "Adversarial Robustness in Machine Learning"
+      ],
+      "abstract": "The quick deployment of IoT-based patient monitoring gadgets, electronic health records (EMRs), and diagnostic imaging technologies in hospital networks has broadened the attack surface of contemporary healthcare cyberattacks that pose threats to the safety of patients and the confidentiality of their data. Although existing multimodal and federated intrusion detection approaches outperform unimodal models, they still have limitations in handling attacks in two data streams while having to employ relatively shallow fusion approaches under an attack- and bandwidth-constrained environment. This study develops a security-aware multimodal deep learning framework that utilizes a modality-specific encoder for IoT telemetry, EMR, and clinical imaging/text data using temporal, tabular transformer, and vision-language encoders, respectively, while employing a gated cross-modal fusion head using contrastive and temporal-consistency loss functions. Security is embedded in the model end-to-end through adversarial training, Byzantinerobust federated averaging, differential privacy with secure aggregation, and a blockchain audit trail for client update provenance. The framework was validated on two publicly available healthcare cybersecurity data sets (IoT-ICU and EMR incident detection), along with a synthetic imaging/clinical text data set, employing seven metrics including accuracy, precision, recall, F1- score, AUROC, AUPRC, and Matthew’s correlation coefficient (MCC). Using the combined data set, the proposed framework attained 0.974 accuracy, 0.960 F1-score, 0.981 AUROC, and 0.972 AUPRC, surpassing the best previously achieved secure multimodal pipeline by +0.021 accuracy and +0.028 F1-score, while maintaining an accuracy of 0.909 in the presence of 40% client poisoning attacks (compared with 0.842 for the best alternative) and lowering mean attack detection latency to 4.2-time steps. Ablation study results show that the tri-modal fusion head and adversarial training module contribute the highest individual gains. Thus, the experiments have shown that combining three different healthcare data types under one security-oriented framework outperforms existing dual-modal secure pipelines",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.58346/jowua.2026.i4.316",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.316"
+    },
+    {
+      "id": "openalex-W7212830336",
+      "doi": "10.1103/dkjp-dpwf",
+      "title": "Collective behavior of intelligent active brownian particles in the presence of a static obstacle",
+      "title_zh": "",
+      "authors": [
+        "Surya Narayan Sahoo",
+        "Arabinda Bera",
+        "Jiarul Midya"
+      ],
+      "year": 2026,
+      "venue": "Physical review. E",
+      "field": "机器人学",
+      "topics": [
+        "Micro and Nano Robotics",
+        "Evacuation and Crowd Dynamics",
+        "Modular Robots and Swarm Intelligence"
+      ],
+      "abstract": "Using computer simulations, we investigate the collective behavior of two-dimensional active Brownian particles (ABPs) with excluded-volume interactions at low packing fractions, in the bulk and in the presence of a single static circular obstacle. Perception-mediated interactions are implemented via a vision-based steering mechanism that enables each particle to reorient its propulsion direction based on the instantaneous positions of neighboring particles within a prescribed vision cone. In the bulk, these intelligent active Brownian particles (iABPs) exhibit distinct collective states, including aggregated clusters, worm-like chains, worm–aggregate coexistence, and dilute gas phases. At higher densities, crowding favors compact aggregates and suppresses the worm-like states; we therefore restrict our study to the dilute regime. The presence of a static obstacle with purely repulsive interactions qualitatively alters their collective behavior. In contrast to conventional ABPs, whose isotropic accumulation around the obstacle increases with activity, iABPs exhibit the opposite trend: boundary accumulation decreases as activity increases. We further propose empirical scaling relations that describe particle accumulation and cluster formation at the obstacle boundary. Consequently, the relative effective diffusion coefficient of iABPs displays a nonmonotonic dependence on self-propulsion speed, whereas that of conventional ABPs decreases monotonically with increasing activity. In addition, we show that the residence times of iABPs are orders of magnitude shorter than those of conventional ABPs, indicating that perception-mediated interactions can be useful for controlling the organization and transport of active particles in complex environments.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2609.12160",
+      "url": "https://arxiv.org/abs/2609.12160"
+    },
+    {
       "id": "openalex-W7117973916",
       "doi": "10.5281/zenodo.18112866",
       "title": "Artificial Coherence Intelligence (ACI): Behavioral Demonstration of a New Intelligence Class",
@@ -7990,7 +8074,7 @@
         "Yang Kong"
       ],
       "year": 2026,
-      "venue": "OpenAlex",
+      "venue": "Knowledge Commons Works (Michigan State University)",
       "field": "社会科学",
       "topics": [
         "Educational Technology and Pedagogy",
@@ -170160,7 +170244,7 @@
         "Aike C. Horstmann"
       ],
       "year": 2026,
-      "venue": "OpenAlex",
+      "venue": "Open Science Framework",
       "field": "社会科学",
       "topics": [
         "Social Skills and Education",
@@ -170261,7 +170345,7 @@
         "Sarah Diefenbach"
       ],
       "year": 2026,
-      "venue": "OpenAlex",
+      "venue": "Open Science Framework",
       "field": "社会科学",
       "topics": [
         "Social Robot Interaction and HRI",
@@ -173782,7 +173866,7 @@
         "Elizabeth Naa Barnor"
       ],
       "year": 2026,
-      "venue": "International Journal on Engineering Science and Technology",
+      "venue": "International Journal on Engineering, Science and Technology",
       "field": "人工智能",
       "topics": [
         "Artificial Intelligence in Education",
@@ -196817,35 +196901,6 @@
       "url": "https://doi.org/10.25781/kaust-7049f"
     },
     {
-      "id": "openalex-W7250721228",
-      "doi": "10.58346/jowua.2026.i4.316",
-      "title": "A Security-Aware Multimodal Deep Learning Framework for Threat-Resilient Healthcare Assessment",
-      "title_zh": "",
-      "authors": [
-        "Seema Sandeep Redekar",
-        "Suvarna Chaure",
-        "Rizwana A.R. Shaikh",
-        "Abhishek A. Vichare",
-        "Kanchan Dabre",
-        "Rina Bora"
-      ],
-      "year": 2026,
-      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
-      "field": "计算机科学",
-      "topics": [
-        "Network Security and Intrusion Detection",
-        "Privacy-Preserving Technologies in Data",
-        "Adversarial Robustness in Machine Learning"
-      ],
-      "abstract": "The quick deployment of IoT-based patient monitoring gadgets, electronic health records (EMRs), and diagnostic imaging technologies in hospital networks has broadened the attack surface of contemporary healthcare cyberattacks that pose threats to the safety of patients and the confidentiality of their data. Although existing multimodal and federated intrusion detection approaches outperform unimodal models, they still have limitations in handling attacks in two data streams while having to employ relatively shallow fusion approaches under an attack- and bandwidth-constrained environment. This study develops a security-aware multimodal deep learning framework that utilizes a modality-specific encoder for IoT telemetry, EMR, and clinical imaging/text data using temporal, tabular transformer, and vision-language encoders, respectively, while employing a gated cross-modal fusion head using contrastive and temporal-consistency loss functions. Security is embedded in the model end-to-end through adversarial training, Byzantinerobust federated averaging, differential privacy with secure aggregation, and a blockchain audit trail for client update provenance. The framework was validated on two publicly available healthcare cybersecurity data sets (IoT-ICU and EMR incident detection), along with a synthetic imaging/clinical text data set, employing seven metrics including accuracy, precision, recall, F1- score, AUROC, AUPRC, and Matthew’s correlation coefficient (MCC). Using the combined data set, the proposed framework attained 0.974 accuracy, 0.960 F1-score, 0.981 AUROC, and 0.972 AUPRC, surpassing the best previously achieved secure multimodal pipeline by +0.021 accuracy and +0.028 F1-score, while maintaining an accuracy of 0.909 in the presence of 40% client poisoning attacks (compared with 0.842 for the best alternative) and lowering mean attack detection latency to 4.2-time steps. Ablation study results show that the tri-modal fusion head and adversarial training module contribute the highest individual gains. Thus, the experiments have shown that combining three different healthcare data types under one security-oriented framework outperforms existing dual-modal secure pipelines",
-      "abstract_zh": "",
-      "citations": 0,
-      "popularity": 18,
-      "open_access": true,
-      "pdf_url": "https://doi.org/10.58346/jowua.2026.i4.316",
-      "url": "https://doi.org/10.58346/jowua.2026.i4.316"
-    },
-    {
       "id": "openalex-W7250729763",
       "doi": "10.33650/edureligia.v10i3.16383",
       "title": "INCLUSIVE ISLAMIC EDUCATION LEARNING MANAGEMENT: REALIZING EDUCATIONAL JUSTICE THROUGH A HUMANISTIC APPROACH IN A UNIVERSITY",
@@ -200189,7 +200244,7 @@
       "title": "AI-Based Defect Detection in Manufacturing Using Computer Vision and Deep Learning",
       "title_zh": "",
       "authors": [
-        "Rushikesh Bhalerao",
+        "Rushikesh S. Bhalerao",
         "Shradhha R. Jejurkar",
         "Shrutika P. Sarode",
         "Sakshi S. Jadhav",
@@ -203670,8 +203725,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25516338"
+      "pdf_url": "https://zenodo.org/records/25516339/files/020619.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25516339"
     },
     {
       "id": "openalex-W7253999926",
@@ -204155,7 +204210,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25516222/files/020618.pdf",
       "url": "https://doi.org/10.5281/zenodo.25516221"
     },
     {
@@ -204179,7 +204234,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25513053/files/020605.pdf",
       "url": "https://doi.org/10.5281/zenodo.25513052"
     },
     {
@@ -204204,7 +204259,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25513595/files/020609.pdf",
       "url": "https://doi.org/10.5281/zenodo.25513594"
     },
     {
@@ -204277,8 +204332,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25515299"
+      "pdf_url": "https://zenodo.org/records/25515300/files/020614.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25515300"
     },
     {
       "id": "openalex-W7254010543",
@@ -204306,7 +204361,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://ijlter.org/index.php/ijlter/article/download/19759/pdf",
       "url": "https://doi.org/10.26803/ijlter.25.12.7"
     },
     {
@@ -204396,6 +204451,617 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.3390/agriengineering0004730551"
+    },
+    {
+      "id": "openalex-W7254163054",
+      "doi": "10.55785/jcar.5.4.11",
+      "title": "Motion Adaptation Framework for Humanoid Robots Considering Geometric Constraints in Construction Workspaces",
+      "title_zh": "",
+      "authors": [
+        "Kang Hyun Lee",
+        "So Ri Kim",
+        "Hui Young Yun",
+        "Ha Yeong Lee",
+        "Tae Hyeon Jeon",
+        "Dongmin Lee"
+      ],
+      "year": 2026,
+      "venue": "Journal of Construction Automation and Robotics",
+      "field": "计算机科学",
+      "topics": [
+        "Human Motion and Animation",
+        "Robot Manipulation and Learning",
+        "Robotic Locomotion and Control"
+      ],
+      "abstract": "Construction sites are densely packed with structures and obstacles, making it difficult for humanoid robots to move and work without interference. This study proposes a Construction-aware Primitive (CAP)-based motion adaptation framework that incorporates spatial constraints into a pretrained motion generation model. The method derives keyframes for locomotion, transition, and task postures based on the layouts of structures, travel paths, and task target points, and applies them to existing motion clips. The adjusted motion clips are used by the generative model MotionBricks to produce reference motions, which are then executed using SONIC, a whole-body motion tracking controller, without retraining either model. The method was evaluated in three virtual construction environments with different shoring layouts and travel paths. The median duration of overlap with structures before the work segment decreased in all environments. Reach error did not improve consistently in the as-executed results, but decreased in every environment in a diagnostic analysis that replaced the executed horizontal root position with the designed stopping position. However, on complex travel paths, motion tracking errors limited these improvements. This study presents a retraining-free approach for adapting generative motion models to construction workspace geometry and identifies its benefits and limitations.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.jcar.or.kr/articles/pdf/Zv0D/ksarc-2026-005-04-2.pdf",
+      "url": "https://doi.org/10.55785/jcar.5.4.11"
+    },
+    {
+      "id": "openalex-W7254213824",
+      "doi": "10.65137/q1rhd034",
+      "title": "Integrated Hydromorphometric Modeling for the Hydraulic Design of Circular Concrete Culverts: The Al Oruba Garyounis Road, Benghazi city.: The Al Oruba Garyounis Road, Benghazi",
+      "title_zh": "",
+      "authors": [
+        "لبنى سليمان بن طاهر",
+        "Lubna s. Ben Taher"
+      ],
+      "year": 2026,
+      "venue": "مجلة العلوم الإنسانية والتطبيقية",
+      "field": "工程学",
+      "topics": [
+        "Hydraulic flow and structures",
+        "Urban Stormwater Management Solutions",
+        "Civil and Structural Engineering Research"
+      ],
+      "abstract": "Severe flash flood vulnerabilities in coastal semi-arid urban centers like Benghazi, Libya, particularly along the Wadi Al Qattara outlet corridor, threaten critical infrastructure due to legacy decoupled designs. This study establishes an integrated hydro structural design framework for a 6 cell circular reinforced concrete culvert (D = 1.80m, width 15.0m) at the Al Oruba–Garyounis intersection. Catchment morphometrics and surface runoff were evaluated via ArcGIS DEM and SCS-CN modeling under 100-year IDF parameters. Hydraulics followed FHWA HDS-5, while structural responses under AASHTO LRFD Strength I and HL-93 live loads were analyzed using Autodesk Robot 2023. ACI 318-19 governed shear resistance, reinforcement detailing Ø18mm at 160mm), and crack control. Results confirm that inlet control governs (HWin= 2.16m), maintaining safe structural freeboard (4.80m) to prevent roadway overtopping. Foundation pressures (158.40kN/m2) remain well below allowable capacity (479kPa), shear capacity (ØVc= 180.11kN/m) exceeds demand without stirrups, and crack widths (0.18-0.21mm) comply with ACI limits (< 0.3mm).",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://khsj.elmergib.edu.ly/index.php/jhas/article/view/707"
+    },
+    {
+      "id": "openalex-W7254172875",
+      "doi": "10.47836/pbs.116",
+      "title": "Applied Artificial Intelligence and Autonomous Systems: Practical Frameworks Across Vision, Robotics, and Decision Intelligence",
+      "title_zh": "",
+      "authors": [
+        "Saaidal Razalli Azzuhri",
+        "Mumtaz Begum Mustafa"
+      ],
+      "year": 2026,
+      "venue": "Universiti Putra Malaysia Press eBooks",
+      "field": "计算机科学",
+      "topics": [
+        "Artificial Intelligence Applications",
+        "Robotics and Automated Systems",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "As artificial intelligence matures from narrow algorithmic benchmarks into enterprise-scale deployment, modern engineering demands solutions that bridge raw predictive power with real-world autonomy, interpretability, and physical-world execution. Applied Artificial Intelligence and Autonomous Systems: Practical Frameworks Across Vision, Robotics, and Decision Intelligence delivers an authoritative, cross-disciplinary compendium of applied research addressing the frontier challenges of intelligent automation. Across thirteen peer-reviewed chapters, this volume moves beyond isolated benchmarks to explore how cutting-edge paradigms—including agentic workflows, multimodal retrieval-augmented generation, explainable architectures, visual-inertial odometry, and physical robotics—solve mission-critical problems across industry, infrastructure, healthcare, and society. The work is organized around four core thematic intersections: 1) Multimodal Perception, Vision & Information Integrity: Investigates next-generation computer vision and content verification frameworks. Chapters explore weakly supervised video anomaly detection using residual temporal adaptation and center loss, agentic multi-actor networks combating online disinformation, and comparative multimodal RAG alongside vision-language models for field-ready crop leaf disease diagnosis. 2) Autonomous Robotics & Physical Cyber-Systems: Bridges algorithmic perception with operational mechanics in demanding physical environments. Contributions present autonomous unmanned aerial vehicle (UAV) systems for precision solar panel maintenance in tropical climates, confidence-driven cooperative multi-UAV swarms for aviation airframe inspection, and robust metric-aware visual-inertial odometry (VIO) for drone navigation in GPS-denied zones. 3) Financial Engineering, Risk & Explainable Intelligence: Addresses the high-stakes domain of automated decision-making and fraud mitigation. Readers will examine adaptive fraud detection uniting deep learning with reinforcement learning, agentic machine learning workflows that streamline loan risk assessment, and transparent multi-agent reasoning systems (TraderXplain) engineered to demystify LLM-driven algorithmic trading. 4) Societal Impact, Healthcare & Verifiable Trust: Highlights ethical, explainable, and tamper-proof implementations of AI in public and clinical sectors. Topics include interpretable hybrid CNNs for clinical cardiovascular screening via chest radiography, predictive analytics powering personalized educational curricula, zero-shot LLMs for evaluating multilingual and code-mixed educational outcomes, and the convergence of AI with blockchain ledgers to combat counterfeit goods in global supply chains.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.47836/pbs.116"
+    },
+    {
+      "id": "openalex-W4401703731",
+      "doi": "10.1142/s0219691326500505",
+      "title": "Deep selective encoder–decoder network with binary mask-guided multi-kernel denoising for high-density salt-and-pepper noise removal",
+      "title_zh": "",
+      "authors": [
+        "Chilakala Shanthi",
+        "U. S. N. Raju"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Wavelets, Multiresolution and Information Processing",
+      "field": "计算机科学",
+      "topics": [
+        "Image and Signal Denoising Methods",
+        "Image Enhancement Techniques",
+        "Advanced Image Processing Techniques"
+      ],
+      "abstract": "Salt-and-pepper noise degrades image quality and impairs computer vision tasks, including image classification, detection and segmentation. Although several deep learning models have been developed, these approaches typically apply uniform processing to both clean and noise pixels, resulting in unnecessary alterations to clean regions and loss of image details, particularly at high noise levels. Furthermore, mask-based methods that utilize fixed kernels often misclassify clean pixels as noise. To address these limitations, this paper proposes a Deep Selective Encoder–Decoder framework for salt-and-pepper noise removal. The proposed approach incorporates binary-mask-guided selective convolution to identify noise pixels and restore them using adequate neighboring information. Denoising block used multiple kernel sizes to accommodate varying noise densities and enhance semantic feature extraction. Selectively restored features are processed through the encoder–decoder network to reconstruct image details and improve overall reconstruction quality. Experimental evaluation on both grayscale and color images indicates that the proposed method surpasses existing techniques in quantitative metrics and visual quality. The results conform that the method effectively removes salt-and-pepper noise while preserving structural and edge details.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "http://dx.doi.org/10.2139/ssrn.4926481"
+    },
+    {
+      "id": "openalex-W7203892226",
+      "doi": "10.34257/gjcstf259171",
+      "title": "Factors Influencing the Formation of the Augmented Reality Systems",
+      "title_zh": "",
+      "authors": [
+        "Rokhaya Samb"
+      ],
+      "year": 2026,
+      "venue": "Global Journal of Computer Science and Technology",
+      "field": "计算机科学",
+      "topics": [
+        "Augmented Reality Applications",
+        "Robotics and Sensor-Based Localization",
+        "Interactive and Immersive Displays"
+      ],
+      "abstract": "The article identifies and analyzes factors that influence the formation, functioning, usability and efficiency of augmented reality (AR) systems. The first group of factors is determined by the technical characteristics of the system and information infrastructure. The quality of the sensors determines the degree of detail and reliability of the initial data; devices with low accuracy can cause delay, drift or jitter, which negatively affects the stability of the virtual object. Accurate positioning and tracking depend on GPS signals, visual-inertial odometry or marker-based systems that can be affected by multicanality interference, signal jamming or sensor noise resulting in mismatch between physical and virtual worlds. Network bandwidth limitations affect real-time data streaming, cloud rendering and multi-user synchronization, and unreliable connections result in skips or delays. The second group of factors refers to environmental conditions. Fluctuations in lighting can cause noise, decrease in contrast and disruption of object detection algorithms, which requires the use of reliable computer vision techniques. The article proposes a solution to problems that improves the quality of augmented reality content and is key to the creation and development of AR systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://globaljournals.org:/GJCST_Volume26/factors-influencing-the-formation-of-the-augmented-reality-systems.pdf?v=1784527025615",
+      "url": "https://doi.org/10.34257/gjcstf259171"
+    },
+    {
+      "id": "openalex-W7254181110",
+      "doi": "10.1162/qss.a.532",
+      "title": "Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics",
+      "title_zh": "",
+      "authors": [
+        "Rasul Khanbayov",
+        "Hasan Kurban"
+      ],
+      "year": 2026,
+      "venue": "Quantitative Science Studies",
+      "field": "社会科学",
+      "topics": [
+        "scientometrics and bibliometrics research",
+        "Psychology Research and Bibliometrics",
+        "Computational and Text Analysis Methods"
+      ],
+      "abstract": "Do research topics in artificial intelligence grow gradually, or do they advance through abrupt, detectable jumps? Analyzing 80,814 accepted main-track papers from five premier AI conferences (ACL, CVPR, ICLR, ICML, NeurIPS) spanning 2017 to 2025, we show major AI topics advance through topical phase transitions: remaining marginal for years, then surging across venues within one to three years. Large language models became the dominant cross-venue topic by 2025, diffusion models rose with comparable abruptness, and language-model methods crossed into computer vision via vision-language models, whereas reinforcement learning compounded smoothly, distinguishing genuine phase transitions from ordinary growth. This structure is our primary contribution: a large-scale, cross-venue characterization of how AI research reorganizes. We then ask whether a transition leaves a detectable footprint before it peaks. We define an early-warning signature, four publication-dynamics criteria frozen on 2017–2021 data, and evaluate it out of sample on 2023–2025 transitions, obtaining a precision of 22.5% and recall of 39% against a 12.2% base rate. Applied to 2025 data, the signature flags LLM reasoning, LLM agents, multimodal LLMs, retrieval-augmented generation, and flow matching as topics to monitor over 2026–2028. The source code is also publicly available on GitHub at https://github.com/KurbanIntelligenceLab/ai-phase-transitions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1162/qss.a.532"
+    },
+    {
+      "id": "openalex-W7254248961",
+      "doi": "10.29121/shodhkosh.v7.i2.2026.9561",
+      "title": "CULTURALLY CONDITIONED SENTIMENT COLOR PREDICTION: A CRITICAL REVIEW OF COLOR–EMOTION ASSOCIATIONS, MULTIMODAL LEARNING, CROSS-ATTENTION, GRAPH NEURAL NETWORKS, AND COLOR PALETTE GENERATION",
+      "title_zh": "",
+      "authors": [
+        "Vipashyana Jawale",
+        "Arvind Jagtap"
+      ],
+      "year": 2026,
+      "venue": "ShodhKosh: Journal of Visual and Performing Arts",
+      "field": "社会科学",
+      "topics": [
+        "Color perception and design",
+        "Digital Media and Visual Art",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "Color may have emotional, identity, cultural and design implications. But these implications are not necessarily based solely on. Psychological studies have also reported variation in lightness, saturation, language, culture and context, as well as recurring associations between colors and emotions. In contrast, computer vision and multimodal learning have facilitated advanced visual-emotion analysis, cross-modal attention, graph-based representation learning, and automatic palette generation. In this review, we discuss the effect of these research areas on the prediction of sentiment-oriented color palettes from images, including cultural context and captions. It uses a thematic narrative analysis of the 25 studies identified in the literature review for this project. Details of selected publications are verified by reference to academic or publisher records. The review is organized into six topics: color-emotion psychology, cross-cultural color semantics, visual emotion analysis, multi-modal and vision-language learning, graph attention, and palette generation. To summarize, the research does not provide an end-to-end solution to predict culturally conditioned images to palettes validated. It does provide useful components, but they are not completely connected. Thus, a research direction is proposed in the review to integrate explicit cultural conditioning, vision-language cross-attention, spatial-semantic graph and graph attention for predicting palettes. Moreover, it shows the evaluation process with emotion metrics, perceptual color difference, cultural-appropriateness judgment, human evaluation, and ablation studies. The proposed framework is intended as a research direction, not a finished implementation or experimental results.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.29121/shodhkosh.v7.i2.2026.9561"
+    },
+    {
+      "id": "openalex-W7254249912",
+      "doi": "10.3390/ani0004737638",
+      "title": "PandaTrack: A Computer Vision-Based Quantitative Spatial Behavioral Monitoring System for Captive Giant Pandas",
+      "title_zh": "",
+      "authors": [
+        "Kejun Wu",
+        "Jia Heng Li",
+        "Xueyang Fan",
+        "Xingyong Zhu",
+        "Kuixing Yang",
+        "Hao Zhang",
+        "Qinya Gao",
+        "Zihan Yin",
+        "Xinxin Fu",
+        "Peng Ren",
+        "Mingxi Li",
+        "Ye Wang"
+      ],
+      "year": 2026,
+      "venue": "Animals",
+      "field": "环境科学",
+      "topics": [
+        "Wildlife Ecology and Conservation",
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Computer vision technology has become an important approach to animal conservation and monitoring. However, existing computer vision-based monitoring methods for captive animals still have limitations in detection performance, long-term application, and result visualization. Moreover, most of these methods focus primarily on individual identification and behavior detection, with insufficient in-depth analysis and utilization of the data obtained after detection. To address these issues, we developed PandaTrack, a low-cost, artificial intelligence-based animal behavior monitoring system for captive giant pandas. The system integrates an improved YOLOv8n object detection model, movement trajectory extraction, grid-based spatial mapping, Getis–Ord Gi* hotspot and coldspot analysis, result visualization, and database storage. The results showed that the improved YOLOv8n model achieved a precision of 96.05% in giant panda object detection. This primarily reflects the performance of the object detection model and provides reliable detection capability for subsequent trajectory extraction and spatial behavior analysis. Beyond model detection performance, system-based analyses also revealed consistent functional-area utilization patterns across different exhibition halls, as well as differences in spatial utilization among individual pandas. The PandaTrack system provides empirical evidence for assessing spatial utilization patterns in captive giant pandas and offers a new approach to their research and management.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/ani0004737638"
+    },
+    {
+      "id": "openalex-W7254252641",
+      "doi": "10.55041/ijcope.v2i12.054",
+      "title": "AI-Enabled Intelligent Roadside Traffic Monitoring and Vehicle Classification System Using YOLO and Edge Computing",
+      "title_zh": "",
+      "authors": [
+        "Mohammed Salman Ali",
+        "Mohammed Shoaibuzzama Khan",
+        "Syeda Gauhar Fatima",
+        "H. Abdul Wasay"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Creative and Open Research in Engineering and Management",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Video Surveillance and Tracking Methods",
+        "Autonomous Vehicle Technology and Safety"
+      ],
+      "abstract": "Increasing vehicle density in urban road networks has created a growing demand for intelligent, automated, and reliable traffic-monitoring systems to support traffic management, surveillance, transportation planning, and smart-city development. Conventional traffic-monitoring approaches that rely on manual observation are time-consuming, labor-intensive, and difficult to maintain continuously, particularly when multiple vehicle categories and traffic movements must be monitored simultaneously. To address these challenges, this paper proposes an AI-enabled intelligent roadside traffic-monitoring and vehicle-classification system using You Only Look Once (YOLO) and edge computing. The proposed architecture integrates computer vision, deep-learning-based object detection, multi-object tracking, and virtual-line-based vehicle counting to automate traffic analysis from roadside camera footage. A fixed roadside camera captures real-time video frames, which are processed using Python and OpenCV before being passed to a YOLO-based detection model. The system is designed to identify and classify five major vehicle categories: cars, motorcycles, buses, trucks, and auto-rickshaws. Since auto-rickshaws are not represented as a separate category in the standard COCO dataset, a custom-annotated dataset and appropriate model training or fine-tuning are required to support their recognition. A tracking-by-detection mechanism is incorporated to maintain vehicle identities across consecutive frames, while a directional virtual-line-crossing algorithm prevents repeated counting of the same tracked vehicle. The resulting vehicle information is aggregated to generate class-wise traffic counts, directional flow statistics, and traffic-monitoring summaries. Furthermore, the proposed system considers local processing using Raspberry Pi-class hardware to reduce dependence on continuous cloud connectivity and enable edge-based video analytics. The implementation framework incorporates Python, OpenCV, YOLO, PyTorch, Ultralytics, and Raspberry Pi-based computing resources. System evaluation is designed around standard performance indicators, including precision, recall, F1-score, mean Average Precision (mAP), vehicle-counting error, processing speed, end-to-end latency, and hardware resource utilization. The evaluation protocol also considers variations in illumination, vehicle occlusion, traffic density, and vehicle size to examine the robustness of the proposed architecture. The graphical analysis included in this paper uses explicitly labelled illustrative data and does not represent experimentally measured performance. Overall, the proposed system provides a structured and reproducible framework for investigating automated vehicle classification, directional traffic counting, and real-time edge-based traffic analytics, with potential applications in smart-city surveillance, urban traffic management, highway monitoring, and intelligent transportation systems. Index Terms— Intelligent Transportation Systems, Vehicle Detection, Vehicle Classification, YOLO, Deep Learning, Object Tracking, Computer Vision, Edge Computing, Raspberry Pi, OpenCV, Automated Traffic Monitoring, Vehicle Counting.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.55041/ijcope.v2i12.054"
+    },
+    {
+      "id": "openalex-W7254253920",
+      "doi": "10.5281/zenodo.25600911",
+      "title": "Parallel Processing of Sobel Edge Detection on FPGA Using a Streaming RTL Architecture",
+      "title_zh": "",
+      "authors": [
+        "Rakshitha M R",
+        "Shruti Chavaj"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "Embedded Systems and FPGA Applications",
+        "Embedded Systems Design Techniques",
+        "Embedded Systems and FPGA Design"
+      ],
+      "abstract": "Edge detection is a fundamental low-level operation in digital image processing, widely utilized for object-boundary extraction, feature analysis, and computer vision preprocessing. Real-time vision systems require hardware architectures capable of processing continuous pixel streams with low latency and minimized on-chip memory overhead. This paper presents a modular, parameterized streaming Register-Transfer Level (RTL) accelerator for Sobel edge detection implemented in Verilog HDL and targeting Field-Programmable Gate Array (FPGA) platforms. The architecture comprises two row-delay line buffers, a 3x3 sliding window generator, parallel horizontal (Gx) and vertical (Gy) gradient computation units, a multiplier-free L1-norm gradient magnitude estimator (IGI = IGxI + IGyI), and a block-based adaptive thresholding stage. Multiplication by two in the Sobel kernels is replaced with arithmetic left shifts, and signed 12-bit datapaths preserve negative gradient precision. Functional verification is performed in Icarus Verilog with GTKWave signal-level inspection using an 8x8 horizontal step- edge test image (Case 3). The simulation processes 64 input pixels, produces 36 valid 3x3 windows, executes four block- based adaptive threshold updates following the sequence0 - 510 - 1020 - 0, and generates 28 valid binary edge outputs (12 edge pixels and 16 non-edge pixels). The documented results reflect verified RTL functional simulation and establish a reproducible baseline for future FPGA synthesis and hardware validation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25600911"
+    },
+    {
+      "id": "openalex-W7254255576",
+      "doi": "10.3390/ani0004766723",
+      "title": "FAMACHA, Packed Cell Volume, and Fecal Egg Count as Complementary Tools for Anemia and Gastrointestinal Nematode Monitoring in Small Ruminants: A Systematic Review and Future Directions",
+      "title_zh": "",
+      "authors": [
+        "Ramya Kota",
+        "Jayanta Banik",
+        "Aftab Siddique",
+        "Shreya Neelagiri",
+        "Goutham Kumar Isai",
+        "Phaneendra Batchu",
+        "David I. Shapiro‐Ilan",
+        "Cristina Pisani",
+        "Thomas H Terrill"
+      ],
+      "year": 2026,
+      "venue": "Animals",
+      "field": "生物学",
+      "topics": [
+        "Helminth infection and control",
+        "Parasite Biology and Host Interactions",
+        "Mollusks and Parasites Studies"
+      ],
+      "abstract": "Gastrointestinal nematode infections, especially haemonchosis, remain major constraints to sheep and goat health, productivity, and sustainable parasite control. FAMACHA scoring, packed cell volume (PCV), and fecal egg count (FEC) are widely used to assess anemia, parasite egg shedding, and treatment need, but these indicators are often interpreted separately rather than as complementary tools. This systematic review synthesized evidence on FAMACHA, PCV, and FEC for small-ruminant anemia and gastrointestinal nematode monitoring and identified gaps toward integrated, parasite-aware decision support. A Kitchenham-guided framework was used for literature organization, eligibility assessment, and evidence classification. Following reassessment using consistent eligibility criteria, 79 publications were retained in the core evidence base. Eleven publications (13.9%) employed artificial intelligence or machine learning approaches, including nine involving predictive classification or automated detection and two involving unsupervised genetic clustering. FEC was documented in 64 publications (81.0%), FAMACHA in 43 (54.4%), and PCV in 40 (50.6%). Forty-three publications (54.4%) incorporated two or more of these indicators. The evidence indicates that FAMACHA and PCV are most directly associated through anemia status, whereas the relationship of FEC with FAMACHA or PCV depends strongly on parasite composition, host resilience, and management context. Emerging technologies, including bioelectrical impedance analysis, computer vision, and automated fecal egg counting, demonstrate potential as complementary monitoring approaches but require further validation. Future research should prioritize integrated decision-support models combining clinical, hematological, parasitological, sensor-derived, animal-level, and environmental information.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.3390/ani0004766723"
+    },
+    {
+      "id": "openalex-W7254255759",
+      "doi": "10.5281/zenodo.25607037",
+      "title": "Published GPU-hours by research field",
+      "title_zh": "",
+      "authors": [
+        "FastGPU"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Parallel Computing and Optimization Techniques",
+        "Cloud Computing and Resource Management",
+        "Scientific Computing and Data Management"
+      ],
+      "abstract": "How many GPU-hours published studies say their work took: 39 runs in language models, medical images, computer vision, molecules and genomes, materials and climate, speech, robotics, and running a finished model over a dataset. Each row holds the work, what the authors report, the GPU, the GPU-hours, the reference and the address of the page that states it. It is for whoever has to put a number of GPU-hours into a proposal or a budget before they have run a pilot. Where the authors give a number of GPUs and a time, the two were multiplied. The rows for Amber, Whisper large-v3, olmOCR and ESMFold are worked out from the speed they measured. These are final runs unless the row says otherwise, so a whole project takes more. Every figure was read in the paper or on the project's own page on the day in the column read_on. Compiled by FastGPU, a price comparison for cloud GPUs; an AI read the papers. The figures are the authors' own: cite their work for them, and this record for the compilation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25607037"
+    },
+    {
+      "id": "openalex-W7254257536",
+      "doi": "10.1142/s0219467829500022",
+      "title": "A Survey on Computer Vision-Based Anomaly Detection in the Real World",
+      "title_zh": "",
+      "authors": [
+        "Srija Manimaran",
+        "Shreevarsinii Balasekar",
+        "R. Arulkumar",
+        "Trishank Samineni",
+        "Yamavarapu Bhanodai Yadav"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Image and Graphics",
+      "field": "计算机科学",
+      "topics": [
+        "Anomaly Detection Techniques and Applications",
+        "Industrial Vision Systems and Defect Detection",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "This paper provides a comprehensive review of computer vision-based anomaly detection methods for real-world applications, focusing on both image and video data. The review categorizes existing solutions into machine learning-based, deep learning-based, and other innovative approaches. For anomaly detection in images, we analyze machine learning and deep learning techniques used to identify deviations from normal patterns, highlighting their respective strengths and challenges. Similarly, for video anomaly detection, we explore approaches leveraging both traditional machine learning and advanced deep learning architectures to detect unusual events in dynamic environments. Key limitations of the current literature are discussed, including issues with scalability, real-time processing, and adaptability to complex scenarios. Finally, the paper outlines open issues and suggests future directions, aiming to guide researchers in enhancing robustness, accuracy, and efficiency in anomaly detection systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1142/s0219467829500022"
+    },
+    {
+      "id": "openalex-W7254263418",
+      "doi": "10.5281/zenodo.25602731",
+      "title": "Pandya EO-GeoAI Engine: Physics-Informed Sentinel-2 Change Segmentation with MC-Dropout Uncertainty and ONNX Deployment",
+      "title_zh": "",
+      "authors": [
+        "Jimit Rajeshkumar Pandya"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Remote-Sensing Image Classification",
+        "Remote Sensing and Land Use",
+        "Remote Sensing in Agriculture"
+      ],
+      "abstract": "End-to-end Earth Observation and Computer Vision pipeline for bi-temporal Sentinel-2 L2A (43QBF, Ahmedabad-Gandhinagar) optical land-cover change segmentation using ESA Sen2Cor SCL transition labels, geographically disjoint row-block splits (0 px cross-split overlap), a PyTorch PhysicsUNet with edge-aware total-variation regularization and Monte Carlo Dropout uncertainty estimation, ONNX Runtime CPU deployment (3.15x speedup, 3.8e-06 max abs parity diff), FastAPI with SQLite window-function telemetry, Docker packaging, and an interactive Leaflet dashboard. Sentinel-1 SAR items are metadata only with a local NISAR ingestion hook; no ground subsidence is claimed from optical-only data.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25602731"
+    },
+    {
+      "id": "openalex-W7254267505",
+      "doi": "10.3389/frai.2026.2001837",
+      "title": "Benchmarking vision-language models for face detection, facial landmark localization, and pareidolia resistance against classical computer vision baselines",
+      "title_zh": "",
+      "authors": [
+        "Inci Karamahmutoglu",
+        "Zehra Bilici"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Face recognition and analysis",
+        "Multimodal Machine Learning Applications",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Vision-Language Models (VLMs) are becoming increasingly capable across many visual tasks, but it is not yet clear how well they handle face-specific problems compared to classical detectors. This paper evaluates four open-source VLMs—OlmOCR-2-7B, Qwen3-VL-4B, Gemma-3-4B, and Ministral-3B—on three tasks: detecting real human faces, localizing five facial regions (right eye, left eye, nose, mouth, and forehead), and avoiding false detections on pareidolia images—everyday objects that look like faces but contain none. We compare all models against YOLO and MediaPipe under three prompting conditions: a direct prompt, a definition-only control and a chain-of-thought (CoT) prompt. On pareidolia images, false positive rates ranged from 0.2 to 28.2% with the direct prompt and from 0.0 to 18.5% with the CoT prompt. The definition-only control showed that this reduction was not explained by the face definition alone. For landmark localization, agreement with the MediaPipe and YOLOv8 region boxes was lowest for the eye regions in most cases. The results show that compact VLMs can perform as well as classical detectors on face detection, but differ considerably in how they handle pareidolia and face region localization tasks.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.2001837/pdf",
+      "url": "https://doi.org/10.3389/frai.2026.2001837"
+    },
+    {
+      "id": "openalex-W7254272769",
+      "doi": "10.17148/ijarcce.2026.1512165",
+      "title": "AUTONOMOUS UAV FOR REAL-TIME CRIME TOOL DETECTION USING ARTIFICIAL INTELLIGENCE",
+      "title_zh": "",
+      "authors": [
+        "Sugumaran V",
+        "Mohammed Aleem S A",
+        "Mohammed Owais",
+        "Jeevan M S",
+        "Murshid Ali"
+      ],
+      "year": 2026,
+      "venue": "IJARCCE",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Video Surveillance and Tracking Methods",
+        "UAV Applications and Optimization"
+      ],
+      "abstract": "Public-space surveillance is challenged by the limited coverage of fixed cameras and the need for continuous human observation. This paper presents a UAV-assisted computer-vision framework for detecting selected crimerelated objects from live video. The project combines a quadcopter platform, camera, GPS and wireless communication concept with a Python implementation using a trained YOLO model and OpenCV. Frames are acquired from a camera source, passed to the detector, filtered by a configurable confidence threshold, annotated with bounding boxes and labels, and displayed to the operator. When the configured target class is detected, the program issues a warning and writes an event record to a CSV file. Processed footage is stored as an MP4 video for later review. The supplied project report records a knife detection with 96.45% model confidence during a demonstration run, using a 50% confidence threshold and a five-second alert cooldown. The run log reports 1,250 processed frames. These values are reported as observed program output, not as a complete accuracy benchmark. The source report does not provide a labelled test-set confusion matrix, precision, recall, mAP or measured average frame rate; consequently, these are identified as evaluation measures requiring further controlled testing.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.17148/ijarcce.2026.1512165",
+      "url": "https://doi.org/10.17148/ijarcce.2026.1512165"
+    },
+    {
+      "id": "openalex-W7254249838",
+      "doi": "10.63567/0ky3e322",
+      "title": "Democratizing Information Access Through Automatic Easy Language Translation",
+      "title_zh": "",
+      "authors": [
+        "Stefan Bott",
+        "Nouran Khallaf",
+        "Horacio Saggion"
+      ],
+      "year": 2026,
+      "venue": "Journal of open access to law",
+      "field": "社会科学",
+      "topics": [
+        "Text Readability and Simplification",
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "abstract": "Linguistic accessibility is an underestimated asset for democratic participation. Lacking accessibility directly leads to the exclusion of several groups from democracy, such as persons who encounter difficulties making sense of complex content. The inclusion of people with language barriers in democracy is a sine qua non to guarantee full legitimacy of democratic outcomes. The European Commission (EC) has recently imposed new requirements across the European Union regarding the accessibility of products and services for people with disabilities following the ratification by the EU of the United Nations Convention on the Rights of Persons with Disabilities (UNCRPD). One way to guarantee equal access to information is through the human production of content in accessible language varieties, including Plain Language and Easy Language. However, producing or translating documents in Easy Language requires considerable effort and specialised expertise, which limits their availability. This paper addresses the automatic translation of complex information used in democratic processes, into Easy Language content, using natural language processing (NLP) methods based on state-of-the-art large language models (LLMs) to reduce linguistic barriers without undermining the original message. Our method relies on current Natural Language Processing techniques, such as carefully designed prompting to LLMs, to transform sentences into more accessible versions compliant with human-drafted accessibility guidelines. Our approach is multilingual, targeting languages such as Catalan, English, Italian and Spanish using the same underlying techniques. We make use of open models and carefully designed evaluation protocols to assess the suitability of our approach.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.63567/0ky3e322"
+    },
+    {
+      "id": "openalex-W7254312098",
+      "doi": "10.22214/ijraset.2026.86228",
+      "title": "An AI-Based Framework for Psychiatric Clinical Decision Support Using Natural Language Processing and Large Language Models",
+      "title_zh": "",
+      "authors": [
+        "Mahendra G",
+        "Afreen Zehra",
+        "Ganavi K S",
+        "Manya .",
+        "Sinchana S K"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Biomedical Text Mining and Ontologies",
+        "Machine Learning in Healthcare"
+      ],
+      "abstract": "Psychiatric clinical notes often contain unstructured descriptions of symptoms, making it difficult to systematically identify and organize relevant clinical information. This paper presents an AI-based psychiatric assistive tool designed to support healthcare professionals in reviewing psychiatric information. The proposed system integrates biomedical Natural Language Processing (NLP) using scispaCy for symptom-related information extraction and NegspaCy for negated symptoms. It also incorporates Large Language Model (LLM)-based contextual analysis through the Groq API to support the interpretation of clinical notes. The extracted information is organized to assist LLM-based preliminary assessment using DSM-5 criteria. The system also provides case-record management and automated report generation. The application is developed using React.js for the frontend and FastAPI for backend services, with SQLite for data persistence. The proposed tool aims to assist clinical information review and documentation while keeping healthcare professionals responsible for final clinical decisions. Further systematic evaluation and clinical validation are required to establish its reliability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86228",
+      "url": "https://doi.org/10.22214/ijraset.2026.86228"
+    },
+    {
+      "id": "openalex-W7254179615",
+      "doi": "10.1108/lht-01-2026-0006",
+      "title": "AI-powered conversational search for academic libraries: a RAG-enhanced approach",
+      "title_zh": "",
+      "authors": [
+        "Jhantu Mazumder",
+        "Tapas Kumar Das",
+        "Gayatri Panda",
+        "Shilpee Aggarwal"
+      ],
+      "year": 2026,
+      "venue": "Library Hi Tech",
+      "field": "计算机科学",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Library Services and Librarianship"
+      ],
+      "abstract": "Purpose This research aims to improve the retrieval of information for academic and research libraries by developing an efficient, intelligent conversational search system, using open-source tools to link users to contextually related information through the use of natural language processing (NLP) methods and large language models (LLMs) under a retrieval-augmented generation (RAG) framework. Design/methodology/approach A question-answer-based conversational search prototype was developed using LangChain, ChromaDB and the Llama-3.3-70B-Versatile LLM. A curated corpus of academic and research-library information was preprocessed and ingested. The prototype was evaluated using retrieval-augmented generation assessment (RAGAS) on nine selected RAG cases, and a human-mediated comparison of standalone LLM and RAG responses to 40 library queries was evaluated by five Library and Information Science practitioners. Findings In the human-mediated evaluation of 40 library queries, the RAG-based system achieved higher mean scores than the standalone LLM for answer correctness (1.725 vs 1.200), evidence grounding (1.675 vs 1.050) and hallucination-free responses (1.750 vs 1.300). In the nine selected RAG cases evaluated using RAGAS, overall Answer Correctness was 0.519 and Answer Similarity was 0.774. Answer Correctness across the paraphrase cases ranged from 0.272 to 0.671, showing that semantic similarity did not consistently correspond to factual correctness. Inter-rater reliability across the five evaluators, assessed with ordinal Krippendorff's alpha, ranged from 0.80 to 0.85 across metrics and systems. Research limitations/implications Evaluation was performed using an institution-specific corpus and 40 queries selected from the same 300-query set rather than an independent hold-out set. In addition, the prototype system uses preloaded data instead of direct integration with library management systems, institutional repositories and other data sources. Mean differences between systems are descriptive; system identity was withheld from evaluators, but blinding may be incomplete and no significance tests were calculated. Originality/value This work focuses on enhancing information retrieval in academic and research libraries. Open-source RAG and LLM approaches to library search are an emerging strand of the literature, including earlier related prototypes and domain-adjacent implementations. The contribution of the present study is best understood as a domain-specific implementation: it curates a dedicated academic/research-library dataset, integrates it into an open-source RAG pipeline and empirically tests the resulting prototype against a structured taxonomy of short-and long-range library queries. A gap remains for research that implements and evaluates such open-source conversational systems specifically within academic and research library environments, and this study addresses that gap.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/lht-01-2026-0006"
+    },
+    {
+      "id": "openalex-W7254143967",
+      "doi": "10.22214/ijraset.2026.86396",
+      "title": "AI-Driven Multimodal Physiological Monitoring for Stress and Depression Assessment in Women: A Critical Review of Biomarkers, Wearable Technologies, and Research Challenges",
+      "title_zh": "",
+      "authors": [
+        "Mahima Chitkara",
+        "S. V.A. V. Prasad"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "计算机科学",
+      "topics": [
+        "Emotion and Mood Recognition",
+        "Non-Invasive Vital Sign Monitoring",
+        "Digital Mental Health Interventions"
+      ],
+      "abstract": "Women's mental health is significantly impacted by stress and sadness, especially during times of hormonal and physiological changes linked to menstruation, pregnancy, and the postpartum period. Additionally, professional and lifestyle pressures have been shown to increase the risks associated with mental health in working women, making early detection of stress and depression crucial. There are a number of traditional screening techniques that rely on subjective assessments, such as creating questionnaires and sporadic clinician visits, which are ineffective or fail to document subclinical or ongoing changes in mental health status. The incredible advancements in AI, digital biomakers, and wearable sensors including as HRV, GSR, and EEG have made it easier to continuously monitor stress and mood-related changes in the real world. This has made it possible to identify danger in women at an early stage. This review paper thoroughly examines recent advancements in the field of AI-driven depression and stress prediction, particularly among women, since 2023–2025. It includes key steps of physiological signal preprocessing, behavioral modeling, feature engineering, multimodal data fusion, machine learning and deep learning framework, and explainable AI. Studies already conducted show that multimodal and customized modeling approaches are significantly more successful than unimodal or gender-neutral modeling pipelines; however, issues with dataset scarcity, diversity, long-term validation, interpretability, and physiological variability unique to women are still not adequately addressed. A conceptual system architecture that emphasizes customized, sex-specific, and professional stress-aware mental health prediction is suggested in order to fill in all these significant gaps. Future directions for creating dependable, comprehensible, and morally acceptable AI-based mental health monitoring for women were also discussed in the paper",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86396",
+      "url": "https://doi.org/10.22214/ijraset.2026.86396"
+    },
+    {
+      "id": "openalex-W7254167190",
+      "doi": "10.26803/ijlter.25.12.40",
+      "title": "AI-Supported Gamified Learning and Creative Communicative Performance in EFL Pre-Service Teachers: A Mixed-Methods Quasi-Experimental Study",
+      "title_zh": "",
+      "authors": [
+        "Gulnara Rizakhojayeva",
+        "Ziyoda Khalmatova"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Learning, Teaching and Educational Research",
+      "field": "社会科学",
+      "topics": [
+        "EFL/ESL Teaching and Learning",
+        "Educational Games and Gamification",
+        "English Language Learning and Teaching"
+      ],
+      "abstract": "The current study investigated the creative communicative performance of English as foreign language (EFL) pre-service teachers who participated in AI-supported gamified learning. The study employed an exploratory mixed-methods quasi-experimental design involving 60 B2-level pre-service teachers organized into two intact classes at a university in Kazakhstan. The implementation of the study lasted eight weeks. The experimental class (n=30) followed a teaching sequence that brought together group brainstorming, support from generative artificial intelligence (AI), critical appraisal of the AI’s output, gamified communicative tasks, and multimodal production. The comparison class (n=30) was taught using standard communicative methods. Before and after the intervention, students completed scenario-based speaking tasks that measured four aspects of creativity: fluency, flexibility, originality, and interactional creativity. Four separate analyses of covariance, each adjusting for the matching pre-test score, showed that the experimental class outperformed the comparison class on every dimension at post-test. The adjusted differences between classes ranged from 2.65 points (fluency) to 4.64 points (originality), and all remained statistically significant after Holm correction (p<.001). Following the intervention, 15 volunteers from the experimental class were interviewed. As a result, participants reported that the AI-supported approach made lessons more engaging and helped them generate ideas, express themselves creatively, and work with peers. However, they also raised concerns about relying too heavily on AI, the quality of its output, cognitive overload, and the less authentic feel of AI-mediated interaction.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijlter.org/index.php/ijlter/article/download/19725/pdf",
+      "url": "https://doi.org/10.26803/ijlter.25.12.40"
+    },
+    {
+      "id": "openalex-W7254252370",
+      "doi": "10.1108/mhsi-07-2026-0250",
+      "title": "Survey on intelligent systems for early detection of mental health disorders on social media",
+      "title_zh": "",
+      "authors": [
+        "T. Iswarya",
+        "R Varadarajulu",
+        "Sunil S"
+      ],
+      "year": 2026,
+      "venue": "Mental Health and Social Inclusion",
+      "field": "社会科学",
+      "topics": [
+        "Mental Health via Writing",
+        "Sentiment Analysis and Opinion Mining",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "Purpose The increased incidence of mental disorder conditions like depression and anxiety is a formidable challenge to worldwide wellness, as traditional diagnosis is hampered by unavailability, bias and time limitations. The unexpected explosion of online social networks like Instagram, Twitter, Facebook and Reddit has provided an enormous pool of user-provided data that mirror individuals’ emotional, cognitive and behavioural status. Leaning on this Web presence for pre-detection of mental health disorders presents a scalable and non-intrusive option compared to traditional tests. Design/methodology/approach This survey fully examines recent publications between 2011 and 2025 via social media monitoring using machine learning, deep learning (DL) and artificial intelligence (AI) methods. The questionnaire extensively discusses the data collection processes, methods of feature extraction linguistic, behavioural and multimodal features methods of embedding and classification algorithms. Findings Comparative studies reveal that support vector machines and random forests are well-suited with text data, whereas DL architectures such as convolutional neural networks, bidirectional long short-term memories and transformer-based models have better contextual awareness and generalization. Yet, problems regarding privacy, ethical compliance, linguistic bias and model interpretability remain. Originality/value This review points out present gaps and identifies ways for future research, such as explainable AI, multimodal data fusion and privacy-preserving architectures to apply. This works to be an exhaustive guide for researchers interested in",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/mhsi-07-2026-0250"
+    },
+    {
+      "id": "openalex-W7128703099",
+      "doi": "10.2196/91692",
+      "title": "On-Device Large Language Models for Predicting Daily Mental Well-Being From Multimodal Smartphone Sensing and Social Media Data: Longitudinal Feasibility Study",
+      "title_zh": "",
+      "authors": [
+        "Gavryel Martis",
+        "Rishikesh Deoghare",
+        "Shashank Ranjan",
+        "Roberta Bernardi",
+        "Ryan McConville"
+      ],
+      "year": 2026,
+      "venue": "JMIR Formative Research",
+      "field": "社会科学",
+      "topics": [
+        "Mental Health via Writing",
+        "Digital Mental Health Interventions",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "Background Conventional mental health assessment is episodic and misses day-to-day fluctuation. Smartphones and social media enable continuous passive monitoring of physical-world (activity and mobility) and virtual-world (online engagement) behavior. On-device large language models (LLMs) could enable privacy-aware processing of such multimodal data, but feasibility evidence is limited. Objective This study aimed to conduct a small-scale feasibility evaluation of a multimodal framework integrating smartphone passive sensing and social media engagement logs to predict daily mental well-being using lightweight LLMs, and to characterize trade-offs among accuracy, model size, and computational footprint. Methods We conducted a 1-month observational longitudinal study (spring 2025) at the University of Bristol, United Kingdom. A total of 10 adults (4 men, 6 women; aged ≥18 years) were recruited by convenience sampling. A custom Android app passively logged physical activity, audio context, location, and phone and app usage. Participants exported engagement archives from Instagram (Meta Platforms Inc; n=10), YouTube (Google LLC; n=9), and TikTok (ByteDance Ltd; n=4). Daily well-being was measured each evening via ecological momentary assessment (EMA) using the 14-item Warwick-Edinburgh Mental Well-Being Scale (WEMWBS; range 14‐70). Logs were summarized by an LLM into daily natural-language summaries, then input to 4 open-source LLMs (Llama 3.2-1B/3B; Gemma 3-1B/4B) under 4 conditions: zero-shot prompting, few-shot prompting, retrieval-augmented generation (RAG), and parameter-efficient instruction fine-tuning with 4-bit quantization. Person-days were chronologically split into training, validation, and test sets (80%, 10%, and 10%, respectively). Outcomes were mean absolute error (MAE), token-level output accuracy, and graphics processing unit memory usage. Results Across 10 participants for 30 days, 248 person-days of EMA data were retained. Instruction fine-tuning yielded the lowest test-set MAEs and highest token accuracy. With combined inputs, fine-tuned MAEs ranged from approximately 2.7 to 3.3 on the 14 to 70 scale (token accuracy ≥95%); the fine-tuned Llama 3.2-1B achieved an MAE of 2.76 (token accuracy 95%). Combining physical-world and virtual-world inputs yielded an approximately 10% relative MAE reduction vs single-modality inputs, but the small sample size and chronological splitting limit the generalizability of these estimates. Memory footprint for fine-tuned 1B models was approximately 1.6 to 1.7 GB. Zero-shot performance performed was poor (MAE ≈12‐28); few-shot prompting and RAG were intermediate. Conclusions In this small feasibility study, fine-tuned compact LLMs, with footprints compatible with on-device inference, predicted daily WEMWBS scores from multimodal smartphone behavioral data, and combining modalities produced modest gains over single modalities. These findings are preliminary feasibility evidence rather than evidence of generalizable predictive performance or clinical utility; larger, more diverse studies with participant-level held-out evaluation, prospective validation, and comparison with classical machine learning baselines are required before such systems can be considered for real-world mental health monitoring.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/91692"
     },
     {
       "id": "arxiv-2403.05530",
