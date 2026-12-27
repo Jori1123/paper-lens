@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T02:22:11.394839+00:00",
+    "updated_at": "2026-12-27T01:36:03.361964+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7908
+    "count": 7925
   },
   "papers": [
     {
@@ -1068,6 +1068,35 @@
       "open_access": true,
       "pdf_url": "https://www.nature.com/articles/s43247-026-03949-3.pdf",
       "url": "https://doi.org/10.1038/s43247-026-03949-3"
+    },
+    {
+      "id": "openalex-W4415030184",
+      "doi": "10.1109/tpami.2026.3767590",
+      "title": "A Birotation Solution for Relative Pose Problems",
+      "title_zh": "",
+      "authors": [
+        "Hongbo Zhao",
+        "Ziwei Long",
+        "Mengtan Zhang",
+        "Hanli Wang",
+        "Qijun Chen",
+        "Rui Fan"
+      ],
+      "year": 2026,
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Vision and Imaging",
+        "Robotics and Sensor-Based Localization",
+        "3D Surveying and Cultural Heritage"
+      ],
+      "abstract": "Relative pose estimation, a fundamental computer vision problem, has been extensively studied for decades. Existing methods either estimate and decompose the essential matrix or directly estimate the rotation and translation to obtain the solution. This article breaks the mold by tackling this traditional problem with a novel birotation solution. Three basis transformations are first introduced to bridge general relative pose estimation and birotation optimization. Since each basis transformation induces a distinct geometric constraint, three corresponding geometric metrics are derived to quantify the distances between the relative pose to be estimated and these basis transformations. Based on these metrics, three energy functions are constructed and minimized on the Riemannian manifold $\\mathrm{SO(3)}$ by iteratively updating two rotation matrices. The two rotation matrices and the basis transformation corresponding to the minimum energy are ultimately utilized to recover the relative pose. Extensive quantitative and qualitative evaluations across diverse relative pose estimation tasks demonstrate the superior performance of the proposed birotation solution. The project webpage is at mias.group/birotation-solution.",
+      "abstract_zh": "",
+      "citations": 9,
+      "popularity": 40,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2505.02025",
+      "url": "https://arxiv.org/abs/2505.02025"
     },
     {
       "id": "openalex-W4205478776",
@@ -7692,6 +7721,30 @@
       "open_access": true,
       "pdf_url": "https://arxiv.org/pdf/2609.12160",
       "url": "https://arxiv.org/abs/2609.12160"
+    },
+    {
+      "id": "openalex-W7254336731",
+      "doi": "10.58304/tc.261206",
+      "title": "AI as an Accessible Project Lead: Scaffolding Collaborative Learning Through Inclusive Design",
+      "title_zh": "",
+      "authors": [
+        "Krisztina Domjan"
+      ],
+      "year": 2026,
+      "venue": "TESOL Communications",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "Innovative Teaching and Learning Methods",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "abstract": "This design case study investigates how generative AI chatbots, functioning as Project Leads, can serve as structured pedagogical partners to support collaborative learning, metacognition, and equitable participation in first-year undergraduate courses. Drawing on Universal Design for Learning (UDL), the International Society for Transforming Education (ISTE) Empowered Learner standard, the Profile of an AI-Ready Graduate, and Self-Organised Learning Environments (SOLEs), the study examines how intentionally designed AI prompts shape student engagement across synchronous and hybrid modalities. The intervention was implemented over two semesters (Spring and Fall 2025) in first-year seminars at a U.S. university, with AI chatbots guiding domestic students and international English language learners through iterative planning, reasoning, evidence integration, and revision. Analysis of anonymized AI chat logs revealed that synchronous, in-person simulations, such as debates and dialogues, produced the deepest cognitive engagement. These contexts enabled equitable turn-taking, visible reasoning, and realtime Socratic revision as students applied course concepts under guided pressure. Hybrid multimodal projects demonstrated strong conceptual synthesis but exposed cognitive and technical strain points when task complexity and tool-switching exceeded student capacity. The refined Fall 2025 design, featuring structured checkpoints, second-attempt prompts, and explicit accountability cues, increased collaborative visibility and alignment with assessment criteria. Findings suggest that AI-mediated group work may be particularly productive when interaction conditions are deliberately structured to manage cognitive load and foreground metacognitive thinking. The study offers an adaptable instructional design model for using AI as a scaffolded project lead and highlights design principles for instructors seeking to integrate AI in ways that enhance— not replace—student agency, collaboration, and disciplinary reasoning.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://www.tesolcommunications.com/attachments/files/AMWVH9OGRJDODBLFYJGZDMJNJ9ZDZJFY2Y2EZDNM4ZTLKFYWQ03M2I18MDDMAY2FIEMDZI9MMRJ5OTVM8YTM0DNWQ4FLJAX3NDUYEMJY24LMFL.pdf",
+      "url": "https://doi.org/10.58304/tc.261206"
     },
     {
       "id": "openalex-W7117973916",
@@ -204913,7 +204966,7 @@
         "Mahendra G",
         "Afreen Zehra",
         "Ganavi K S",
-        "Manya .",
+        "Manya",
         "Sinchana S K"
       ],
       "year": 2026,
@@ -205062,6 +205115,399 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.2196/91692"
+    },
+    {
+      "id": "openalex-W7254450023",
+      "doi": "10.5281/zenodo.25618655",
+      "title": "Artificial Intelligence in Agronomy: Applications, Challenges and Future Prospects for Sustainable Crop Production",
+      "title_zh": "",
+      "authors": [
+        "Sanju Kumawat",
+        "Pushpa Kumawat"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Remote Sensing in Agriculture",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "Artificial intelligence (AI) is transforming agricultural research and crop management through the integration of machine learning, deep learning, computer vision, remote sensing, Robotics and Internet of Things technologies. These approaches enable the analysis of large and complex datasets to support crop monitoring, disease diagnosis, weed detection, yield forecasting, soil fertility assessment, irrigation scheduling and precision input management. Previous studies have demonstrated the potential of machine learning for agricultural prediction and classification (Liakos et al., 2018), deep learning for image-based plant disease identification (Mohanty et al., 2016; Ferentinos, 2018) and remote sensing for precision agriculture (Mulla, 2013). More recent reviews have examined AI-based yield estimation, plant disease recognition and crop–weed classification (Jabed and Murad, 2024; Pacal et al., 2024; Adhinata et al., 2024). Despite these advances, practical implementation remains constrained by inadequate field datasets, model transferability, limited interpretability, equipment costs, digital infrastructure and uneven access to technology. These challenges are especially relevant to smallholder farming systems, where recommendations must be affordable, locally appropriate and compatible with established agronomic practices. This review synthesises the major AI techniques and their applications in crop production, with particular attention to precision agronomy and Indian agriculture. It further examines research gaps related to explainable AI, multimodal data integration, agronomic model validation, resource-use efficiency and farmer-centred innovation. The review concludes that AI can strengthen sustainable agricultural production when its predictions are integrated with crop science, field experimentation, agricultural extension and economic assessment.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25618655"
+    },
+    {
+      "id": "openalex-W7254426965",
+      "doi": "10.29039/2308-0191-2026-14-5-c0081",
+      "title": "Barriers to the transition from deterministic planning to adaptive management of construction equipment use at the life cycle stages of capital construction projects",
+      "title_zh": "",
+      "authors": [
+        "Andrey Garyaev",
+        "Maksim Zheleznov"
+      ],
+      "year": 2026,
+      "venue": "Construction and Architecture",
+      "field": "工程学",
+      "topics": [
+        "BIM and Construction Integration",
+        "Construction Project Management and Performance",
+        "Construction Management and Sustainability"
+      ],
+      "abstract": "Relevance. Managing the use of construction equipment remains a bottleneck of life cycle management for capital construction projects: the current regulatory framework is oriented towards deterministic planning models based on average norms, while construction production is inherently stochastic, which leads to equipment downtime, desynchronization of technological flows and schedule deviations. Purpose – to systematize the barriers to the transition from deterministic planning to adaptive management of construction equipment use at the project life cycle stages and to substantiate directions for overcoming them. Methods – analysis of the current regulatory framework for construction organization, systematization of Russian and international publications on digital monitoring, computer vision and organizational-technological reliability of construction production, comparison of deterministic and adaptive resource-management paradigms. Results – four groups of barriers were identified and structured – regulatory-methodological, epistemological, organizational-technological and technical-infrastructural; their common cause is shown to be the gap between the technological capability of collecting equipment operation data and the organizational-methodological capability of transforming it into management decisions. Conclusions – overcoming the identified barriers requires integrating digital monitoring data and intelligent information-processing methods into the decision-making loop at all life cycle stages of the project, which is the subject of further development of an adaptive equipment-management methodology.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.29039/2308-0191-2026-14-5-c0081"
+    },
+    {
+      "id": "openalex-W7254431602",
+      "doi": "10.24433/co.6975633.v1",
+      "title": "Image Retrieval Budaya Indonesia",
+      "title_zh": "",
+      "authors": [
+        "Revindo Dewantara"
+      ],
+      "year": 2026,
+      "venue": "Code Ocean",
+      "field": "计算机科学",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Image Processing and 3D Reconstruction"
+      ],
+      "abstract": "This project presents an image retrieval system for Indonesian cultural heritage objects using computer vision techniques. The dataset consists of several categories of Indonesian cultural heritage, including traditional musical instruments, batik, traditional clothing, and traditional houses. The system implements and compares three image retrieval approaches: HSV Color Histogram, ORB (Oriented FAST and Rotated BRIEF), and a combination of Histogram and ORB features. The performance of each method is evaluated using Mean Average Precision (mAP), retrieval time, and similarity results. This project aims to analyze the effectiveness of different feature extraction methods in retrieving visually similar images from Indonesian cultural heritage datasets.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.24433/co.6975633.v1"
+    },
+    {
+      "id": "openalex-W7254437832",
+      "doi": "10.5281/zenodo.25629103",
+      "title": "Algebraic Geometry: The Hidden Mathematics of Real-World Problems",
+      "title_zh": "",
+      "authors": [
+        "Alamin Mustafa"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Polynomial and algebraic computation",
+        "Algebraic Geometry and Number Theory",
+        "Mathematics and Applications"
+      ],
+      "abstract": "Algebraic Geometry: The Hidden Mathematics of Real-World Problems is an accessible introduction to one of mathematics' most fascinating subjects, written for curious readers who may have little or no formal mathematical training. What connects a robot arm reaching a target, a mobile phone determining its location, a biological cell reaching a stable state, a secret message, and a power grid approaching instability? Beneath these seemingly unrelated problems lies a powerful mathematical language: algebraic geometry. Rather than beginning with abstract definitions and technical formalism, this book takes a different approach. Each chapter starts with a real-world problem and gradually introduces the mathematical ideas needed to understand it. Through intuitive explanations, visual examples, and step-by-step calculations, readers discover how polynomial equations describe geometric shapes, how algebra provides tools for studying them, and why these ideas have applications far beyond pure mathematics. The journey covers fundamental concepts including varieties, ideals, Gröbner bases, dimension, singularities, and parametrisation, while exploring their connections to robotics, computer vision, cryptography, error-correcting codes, biology, medicine, statistics, machine learning, optimisation, and data analysis. A dedicated background-mathematics section provides the essential foundations, from numbers, algebra, and coordinate geometry to vectors, matrices, rates of change, complex numbers, and modular arithmetic. No advanced mathematical background is assumed, and calculations are explained step by step. This book is particularly suited to students and professionals in medicine, biology, engineering, computer science, and data science, as well as anyone interested in understanding how abstract mathematical ideas become practical tools for solving real-world problems. You do not need to be a mathematician to appreciate algebraic geometry. You only need curiosity about the mathematics hidden beneath the problems we encounter every day.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25629103"
+    },
+    {
+      "id": "openalex-W7254445447",
+      "doi": "10.52578/3134-8572-2026-4-206-220",
+      "title": "ЕТТІ БАҒЫТТАҒЫ ІРІ ҚАРА МАЛДЫҢ МІНЕЗ-ҚҰЛҚЫ МЕН ӨНІМДІЛІГІН СИПАТТАЙТЫН ЦИФРЛЫҚ КӨРСЕТКІШТЕР ЖҮЙЕСІН ҚАЛЫПТАСТЫРУ",
+      "title_zh": "",
+      "authors": [
+        "Н. Қажғалиев",
+        "А. Турғанов"
+      ],
+      "year": 2026,
+      "venue": "Animal Husbandry and Aquaculture",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Animal Behavior and Welfare Studies",
+        "Livestock Farming and Management"
+      ],
+      "abstract": "In beef cattle production, supplementing conventional zootechnical measurements with daily behavioral data is increasingly important for assessing animal growth and development. This study aimed to systematize indicators obtainable through computer vision, intelligent video analytics, and complementary digital technologies and to establish a methodological basis for their integrated zootechnical assessment. The research was conducted as a narrative analytical literature review. Scientific publications from 2017 to 2026 were examined with respect to individual animal identification, behavior recognition, body measurement, live weight prediction, and body condition assessment. Classification, systematization, synthesis, and structural-functional modeling were applied. The resulting framework comprises 62 proposed digital and contextual indicators organized into six groups: identification (6), behavior (15), morphometry (11), productivity (10), health and welfare (9), and environmental conditions (11). Measurement units and acquisition methods were organized, and three implementation levels were proposed: basic, extended, and specialized. A conceptual individual digital profile was developed to integrate longitudinal data from different sources using a unique animal identifier. A statistical model was considered for examining potential associations between behavior and productivity while accounting for breed, age, sex, and management conditions. Validation approaches involve comparisons with conventional measurements, reference video observations, and veterinary assessments. Video-derived feeding duration does not replace direct measurements of feed intake, and behavioral deviations do not constitute clinical diagnoses. The practical relevance of the framework lies in its potential to support monitoring of productivity dynamics, early recognition of possible deviations, and informed farm management decisions. Implementation in Kazakhstan should account for breed characteristics, seasonal pasture and housing conditions, data quality, and technical resources. Measurement accuracy, predictive performance, and economic value remain to be established through subsequent on-farm experiments in independent herds.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.52578/3134-8572-2026-4-206-220"
+    },
+    {
+      "id": "openalex-W7254447581",
+      "doi": "10.29228/pastech.78",
+      "title": "An Intelligent Multi-Domain Computer Vision Platform with Offline Out-of-Scope Detection for Social Impact",
+      "title_zh": "",
+      "authors": [
+        "Pujitha Pappula",
+        "Narala Mounika",
+        "Naradala Manikanta",
+        "Pasupuleti Vijay Sai Prakash",
+        "Potharlanka Naga Madhu Vardhan",
+        "Chaliganji Kiran Babu"
+      ],
+      "year": 2026,
+      "venue": "Proceedings of Automotive Science and Technology",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Smart Agriculture and AI",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "abstract": "An image classifier that ends in a softmax layer can only divide its belief among the categories it was taught. It therefore produces a label for every picture it is shown, often with a high score, whether or not the picture belongs to any of those categories. Give a crop-disease model a photograph of a road and it will not complain; it will simply name a plant disease and sound sure about it. This paper presents Multi Vision Hub, a web application that puts five independently trained classifiers behind one interface: plant disease, waste, fruit quality, medical images and road damage. To let the application decline an image instead of mislabelling it, we wrote a small group of tests that look only at colour and geometry. Four of them run ahead of every model. The first is a face detector, paired with a second test that stops it from firing on leaves. The second recognises scans from the darkness of the frame border. The third measures plant material, but only in the centre of the picture. The fourth is a general ImageNet stage. Only the last one needs an internet connection. The five models were built by transfer learning and between them recognise 82 classes; their mean accuracy over 15,164 held-out test images is 96.55 percent. The main thing we set out to document, however, is four tests that did not work, why they did not work, and what we put in their place. With the network stage switched off, the replacement tests gave the right outcome on all nine of our cross-domain cases.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.29228/pastech.78"
+    },
+    {
+      "id": "openalex-W7254525532",
+      "doi": "10.20517/ais.2026.65",
+      "title": "Augmenting fast and slow cognition: a dual-process framework for artificial intelligence in acute care surgery",
+      "title_zh": "",
+      "authors": [
+        "Chloe K. Nobuhara",
+        "Alex H. F. Lee",
+        "Emma Gilman Burke",
+        "Anson Y. Zhou",
+        "Jeffrey K. Jopling",
+        "Joseph Derek Forrester",
+        "Ryan Peter Dumas"
+      ],
+      "year": 2026,
+      "venue": "Artificial Intelligence Surgery",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare and Education",
+        "Machine Learning in Healthcare",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "While enthusiasm for artificial intelligence (AI) is increasing rapidly, the trajectory of its integration in trauma, emergency general surgery, and surgical critical care remains unclear. Here, we review the potential use cases for each domain, by understanding how AI can augment both fast and slow styles of thinking and decision-making. In trauma, AI-driven triage tools such as the Automated Processing of the Physiological Registry for Assessment of Injury Severity (APPRAISE) algorithm identify patients at risk for massive hemorrhage during prehospital transport, potentially shifting care upstream and enabling life-saving interventions before hospital arrival. Within the operating room, machine learning algorithms predict perioperative complications and mortality with high accuracy, while computer vision applications enhance trauma video review efficiency for quality improvement. In emergency general surgery, perioperative risk calculators including the Predictive Optimal Trees in Emergency Surgery (POTTER) algorithm demonstrate superior discrimination compared to traditional scoring systems, and ambient intraoperative monitoring platforms show promise for improving surgical safety compliance. Within the surgical intensive care unit, AI synthesizes high-volume longitudinal data to support prognostication and detection of clinical deterioration. However, significant implementation barriers must be addressed. AI models risk perpetuating systemic inequities by encoding biases present in training data, while privacy concerns surrounding video-based surveillance and cybersecurity threats pose substantial risks to vulnerable patients. Moreover, liability allocation remains legally unsettled. Despite promising technical performance in retrospective validation cohorts, prospective evidence demonstrating improved patient outcomes is limited. This review synthesizes current advances and underscores the critical need for surgeon leadership in the human-centered design, evaluation, and implementation of AI.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://f.oaes.cc/xmlpdf/published/article/1f1399abe04b52b738fce42a805099e6/ais6065.pdf",
+      "url": "https://doi.org/10.20517/ais.2026.65"
+    },
+    {
+      "id": "openalex-W7254552249",
+      "doi": "10.5281/zenodo.25626577",
+      "title": "AI SMART CLASSROOM ANALYTICS",
+      "title_zh": "",
+      "authors": [
+        "Tanuja Jayvant Bolke",
+        "Pooja Prakash Tarlekar",
+        "Gayatri Shivaji Mangale",
+        "Gayatri Namdev Shende",
+        "Prachi P. Ajagekar"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Educational Technology and Pedagogy",
+        "Advanced Neural Network Applications",
+        "Online Learning and Analytics"
+      ],
+      "abstract": "AI Smart Classroom Analytics is a camera-based classroom monitoring and analytics system designed to assist educational institutions in observing two specific classroom events: student sleeping and mobile phone usage. Conventional classroom supervision depends mainly on continuous manual observation by teachers, which can become difficult in large classrooms or during long teaching sessions. The proposed system uses artificial intelligence and video processing to analyse live classroom video obtained through an IP Webcam or a compatible CCTV/RTSP camera. When the configured AI models identify a sleeping-related event or mobile phone usage, the system records the event with relevant session information, timestamp and model confidence where available. The application provides role-based access for Administrator, Teacher, Head of Department (HOD) and Principal. The Administrator manages departments, classrooms and user accounts; Teachers and HODs can access permitted classroom monitoring functions; and the Principal receives institution-level information through a read-only dashboard. Monitoring history, event summaries, analytics and reports help authorised users review recorded activity. The system is intended as a decision-support tool for classroom supervision and not as an automatic measure of student ability, discipline or academic performance. Its reliability depends on camera placement, lighting, video quality, model performance and suitable validation in real classroom conditions. The project demonstrates how computer vision can support structured classroom monitoring while requiring careful attention to privacy, access control and responsible use.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25626577"
+    },
+    {
+      "id": "openalex-W7254571315",
+      "doi": "10.83906/s3034624x27010058",
+      "title": "A Computer Vision Method for Automated Measurement of Pollen Tube Length in Petunia hybrida E. Vilm. and Nicotiana tabacum L.",
+      "title_zh": "",
+      "authors": [
+        "Tatiana P. Molchanova",
+        "Nikita Stasenko",
+        "Ya.Yu. Golivanov",
+        "Ekaterina Vladimirovna Zakharova"
+      ],
+      "year": 2026,
+      "venue": "Физиология растений / Russian Journal of Plant Physiology",
+      "field": "生物学",
+      "topics": [
+        "Cell Image Analysis Techniques",
+        "Image Processing Techniques and Applications",
+        "Plant Reproductive Biology"
+      ],
+      "abstract": "Pollen tube (PT) length is widely used in plant reproductive biology, but manual measurement is subjective, labour-intensive and poorly scalable. We propose a method for automatic measurement of PT length in microscopic images based on classical computer vision algorithms: object detection by colour difference from the background, skeletonization, and search for the longest path in the skeleton graph. For images taken through the microscope eyepiece, automatic calibration using the ocular micrometer, with correction for changes in camera magnification, was implemented. The method was applied to images of petunia (Petunia hybrida E. Vilm.; bright field and aniline blue fluorescence) and tobacco (Nicotiana tabacum L.; 75 images through the eyepiece) PTs. The physical diameter of the field of view, determined automatically from 43 images containing the scale, was 1819 µm (coefficient of variation 1.0%). Measurement accuracy was assessed on a paired sample: of 72 expert-annotated PTs, the program detected 61% (53% of detected objects were true PTs); the median relative length error (n = 44) was 15%. Compared with independent manual counting using the ocular micrometer (n = 248), the mean length of all detected objects (n = 523) was lower (73.7 ± 2.0 vs. 103.2 ± 2.1 µm), mainly because the algorithm includes short PT fragments; with the same threshold (≥50 µm), the means differed by 8%. The limitations of the method and its role as a basis for subsequent deep learning models are discussed.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.83906/s3034624x27010058"
+    },
+    {
+      "id": "openalex-W7254576233",
+      "doi": "10.57760/sciencedb.01gfr",
+      "title": "Paired Multi-Modal Facial Imaging Dataset",
+      "title_zh": "",
+      "authors": [
+        "Huiqi Sun",
+        "XuQiao"
+      ],
+      "year": 2026,
+      "venue": "ScienceDB",
+      "field": "医学",
+      "topics": [
+        "Cutaneous Melanoma Detection and Management",
+        "Face recognition and analysis",
+        "melanin and skin pigmentation"
+      ],
+      "abstract": "The Paired Multi-Modal Facial Imaging Dataset contains 1,278 participant-level facial imaging records acquired using the AISIA-Q2 skin analyzer. Each record consists of one white-light RGB image and eight corresponding device-generated outputs: parallel-polarized, cross-polarized, ultraviolet, blue-light, Wood’s light, melanin pigmentation, erythroid, and heat-map images. The dataset also includes clinical diagnostic categories, demographic information, and Fitzpatrick skin type, with all records partitioned by participant into training, validation, and held-out test subsets of 894, 128, and 256 participants, respectively. The paired images and metadata are intended to support research on multi-modal facial image translation, dermatological imaging analysis, and related computer vision tasks. For participant privacy, identifiable facial images and sensitive metadata are subject to controlled access. Researchers may request access under a Data Use Agreement, and an anonymous private link is provided for editorial and peer-review evaluation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.57760/sciencedb.01gfr"
+    },
+    {
+      "id": "openalex-W7254622598",
+      "doi": "10.5281/zenodo.25636273",
+      "title": "The Renewal of Intellectual Inheritance: Artificial Intelligence and the Work of the Next Editor",
+      "title_zh": "",
+      "authors": [
+        "Alexandra Cary"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Ethics and Social Impacts of AI",
+        "Publishing and Scholarly Communication",
+        "Cybernetics and Technology in Society"
+      ],
+      "abstract": "In 2025, the United States government discontinued its forty-five-year practice of maintaining a national record of weather and climate disasters causing at least one billion dollars in damage. Climate Central, a nonprofit research organization, assumed responsibility for the database in July and launched its continuation publicly in October. Adam Smith, who had directed the project at the National Oceanic and Atmospheric Administration for fifteen years, continued the research at its new institutional home. A year later, the organization revised its method of counting wildfires. Applied to the period from January 1980 through September 2026, the earlier method produced twenty-five annual wildfire entries accounting for 221 billion USD in damage. The revised method identified thirty-one individual fires accounting for 185.6 billion USD. Both figures were defensible. The difference arose from a change in what the record was designed to count. The Renewal of Intellectual Inheritance: Artificial Intelligence and the Work of the Next Editor examines the responsibilities arising when individuals and institutions employ accumulated intellectual work whose continued reliability depends upon the judgment, resources and authority of people who have yet to assume responsibility for it. An artificial intelligence system may acquire an extensive collection of human knowledge, make its contents available to millions of users and continue supplying answers long after the institutions responsible for their original preparation have revised them. The preservation of an intellectual inheritance consequently involves more than the survival of its existing contents. It requires provision for somebody capable of examining new evidence, disagreeing with earlier decisions, explaining the grounds of a revision and reaching the people who continue to rely upon an earlier account. The revision of the disaster database illustrates how substantially the meaning of a record can change without establishing that its previous editors were mistaken. Under the earlier method, the damage caused by separate wildfires during a calendar year could be combined into a single entry whenever their collective cost reached one billion dollars. The revised method examines which individual fires independently crossed that threshold. Several exceptionally costly fires occurring during the same year now appear separately, while smaller fires previously included through aggregation disappear from the qualifying total. The resulting difference of $35.4 billion represents damage included under one method and excluded under the other. It establishes no corresponding reduction in the physical or economic consequences of the fires. The revised classification also made previously obscured concentrations of damage available for examination. Twenty-three of the thirty-one qualifying fires occurred in California, accounting for $167 billion of the recorded losses. Twenty-six occurred between 2007 and 2026, compared with five between 1987 and 2006. Collectively, the qualifying fires caused an estimated 373 deaths and destroyed more than 79,500 structures. The decision to count individual events changed what researchers, insurers, public officials and residents could observe within the historical record. An institution inheriting an established collection therefore inherits an opportunity to reconsider the questions its predecessors asked, including questions whose importance could not have been anticipated when the original method was adopted. The paper distinguishes five conditions necessary for the continued intellectual usefulness of an inherited body of work. The first is the preservation of an identifiable edition that can still be opened and examined. The second is practical access to the entries and the evidence supporting them. The third is the presence of people capable of resolving disputes their predecessors never encountered. The fourth is provision for the time, labor and resources necessary to undertake revision. The fifth is recognized authority to amend the record, publish disagreement and communicate changes to those relying upon it. An institution may preserve every edition while losing the means of examining its sources. It may retain the sources and employ competent investigators while depriving them of the authority to issue an independent finding. Each condition can deteriorate separately while the collection remains publicly available. The difference between preserving an answer and preserving its history becomes particularly apparent when successive editions disagree. Climate Central’s July 2026 release recorded twenty-seven billion-dollar disasters for 2024. Its November release recorded twenty-six. The earlier publication subsequently carried a notice explaining that the wildfire methodology had changed and that annual counts had been revised. A reader asking what the July edition reported and another asking what the November edition reported are entitled to different answers. An artificial intelligence service retaining only the later figure may accurately describe the current record while being unable to reconstruct the earlier one. Supplying the newer figure in response to a historical question would misrepresent the record even if the figure itself were entirely accurate within its proper edition. The distinction acquires further significance when information has already entered insurance calculations, institutional filings, research publications or planning assumptions. A notice appended to the original publication can inform subsequent visitors while remaining invisible to those who obtained the figure before the revision. The paper proposes that services distributing such information retain the identity of the release employed, the period covered by the observation, the unit counted and a route to the explanation of its preparation. Where preserving the original edition is impracticable, a reference to an independent deposit may serve the same purpose. Where neither form of reconstruction remains possible, the limitations of the surviving account should be disclosed. The commercial arrangements supporting Wikipedia illustrate a different aspect of intellectual renewal. On January 15, 2026, the Wikimedia Foundation publicly identified Amazon, Meta, Microsoft, Mistral AI and Perplexity as partners of Wikimedia Enterprise, joining an existing group that included Google and several other technology companies. The service provides reliable, high-volume delivery of material otherwise available under open licensing arrangements. The Foundation’s commercial policy limits commercial revenue to thirty percent of its total annual revenue and directs receipts into its general fund. The arrangement supplies a means through which organizations making extensive use of a shared intellectual resource can contribute to the institution responsible for maintaining it. The availability of unrestricted revenue provides an institution with considerable flexibility in addressing changing needs. It also complicates any attempt to establish whether a particular commercial contribution preserved the capacity to investigate, revise or defend the material upon which the contributor depends. A payment may support equipment, administration, editorial infrastructure or another undertaking altogether. Oversight of a commercial agreement establishes little about whether a subsequent editor possesses the time, evidence and authority necessary to reconsider a disputed entry. The paper distinguishes the discharge of an agreed financial obligation from the practical renewal of the intellectual capacity that made the original transaction valuable. The interaction between automated assistance and the continued development of human expertise is examined through iNaturalist, a platform upon which participants submit observations of living organisms and other members contribute identifications. Accumulated identifications supply material for a computer vision model that recommends classifications to subsequent users. In its published objectives for the second half of 2026, iNaturalist identified efforts to reduce incorrect selections of species suggested by the model, improve its consistency and provide broader classifications where confidence in a specific identification was insufficient. The organization also described efforts to make useful explanatory comments previously supplied by experienced contributors more readily accessible. The arrangement creates a continuing relationship between the judgment accumulated within a community and the work subsequently returned to it. A model capable of resolving routine identification questions may release experienced observers to examine more difficult cases. Incorrect recommendations accepted by users may return to those same observers as additional work requiring investigation and correction. Even where automation reduces the total hours required, it may concentrate more demanding responsibilities among scarce specialists or reduce the occasions through which inexperienced participants acquire the judgment necessary to succeed them. The published plans do not establish which consequences predominate. They identify the importance of examining whether a community capable of supplying expertise today can continue developing the people who will exercise it tomorrow. A study by Liu and colleagues provides a quantitative examination of related questions in open-source software maintenance. The researchers followed 120,918 bug reports across 101 projects between January 2024 and September 2026, examining the stages of discovery, reporting, validation and resolution. Among reports receiving a definite verdict, the adjusted odds of validity were 2.25 times the comparison odds where artificial intelligence assisted with reproducing and testing a defect and 1.42 times where it assisted with diagnosis. The employment of artificial",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25636273"
+    },
+    {
+      "id": "openalex-W7254715729",
+      "doi": "10.5281/zenodo.25639209",
+      "title": "Investigating the Effect of Image Preprocessing on Deep Learning Based Cephalometric Landmark Detection",
+      "title_zh": "",
+      "authors": [
+        "Ferdi Güler",
+        "Batuhan Selamoglu"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Dentistry",
+      "topics": [
+        "Dental Radiography and Imaging",
+        "Orthodontics and Dentofacial Orthopedics",
+        "Medical Imaging and Analysis"
+      ],
+      "abstract": "Advances in computational imaging and artificial intelligence support the development of automated approaches to medical image processing. Cephalometric radiographs play an important role in the evaluation of craniofacial relationships and orthodontic treatment planning. However, manual analysis requires clinical expertise and can be time-consuming when numerous images need to be assessed. This project proposes an artificial intelligence-based approach to the automatic analysis of cephalometric images. The planned methodology includes image preprocessing steps, such as noise reduction, contrast enhancement, and normalization, followed by deep learning-based anatomical landmark detection. The system is intended to identify relevant anatomical landmarks and extract information to support orthodontic evaluation. The effect of preprocessing on landmark detection accuracy is planned to be evaluated. Implementation is planned using Python and machine learning and computer vision libraries. The project is currently at the proposal stage, and no experimental results are available. The proposed approach may support more efficient cephalometric image analysis and provide a basis for computer-assisted orthodontic evaluation. By combining artificial intelligence, computer vision, and digital image processing, the project aims to explore the potential of computational methods in this field. Improvements in detection accuracy and reductions in image assessment time will need to be demonstrated through experimental evaluation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25639209"
+    },
+    {
+      "id": "openalex-W7254499235",
+      "doi": "10.58346/jowua.2026.i4.365",
+      "title": "An Integrated Cross-Lingual Semantic–Morphological Feature Fusion Framework for Transformer-Based Classification of English–Arabic IT Terminology Adaptation",
+      "title_zh": "",
+      "authors": [
+        "Khaled Fahad Hassan Mayyas",
+        "Ahmad Taleb Alkhlouf",
+        "Eman Salem Takhshown Alawneh",
+        "Kawthar Lutfi Almoqbel",
+        "Nosaibah Alomari"
+      ],
+      "year": 2026,
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "linguistics and terminology studies",
+        "Topic Modeling"
+      ],
+      "abstract": "The increasing integration of English terminology into Arabic information technology has introduced challenges in cross-lingual semantic consistency, lexical borrowing, and morphological adaptation. Existing approaches provide limited integration of contextual semantic representations and Arabic morphological characteristics for accurate terminology classification. To address these challenges, this study proposes CrossLing-MorphFuseNet, an integrated cross-lingual semantic morphological feature fusion framework for transformer-based classification of English–Arabic IT terminology adaptation. The framework utilizes Arabic–English intra-word code-switching and parallel bilingual corpus resources to capture linguistic variations and contextual relationships. Initially, text normalization, tokenization, and language identification are performed to generate structured bilingual representations. Subsequently, multilingual contextual embeddings capture cross-lingual semantic relationships, while morphological feature extraction identifies affixation patterns, lexical structures, and intra-word language combinations. A feature fusion mechanism integrates these complementary representations to classify terminology into three categories: Arabic lexical equivalents, direct borrowings, and hybrid expressions. The classification performance is evaluated using accuracy, precision, recall, and macro-F1, complemented by semantic similarity and morphological integration assessments. The results indicate that CrossLing-MorphFuseNet achieves 91.7% classification accuracy and 91.0% macro-F1, outperforming the multilingual BERT baseline by 5.3 percentage points in macro-F1. Furthermore, Arabic lexical equivalents demonstrate a semantic similarity of 0.91 and morphological integration of 0.88, indicating the potential advantages of jointly incorporating semantic and morphological features. The proposed framework provides an effective computational approach for Arabic IT terminology classification, terminology normalization, cross-lingual information retrieval, and multilingual natural language processing.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.58346/jowua.2026.i4.365",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.365"
+    },
+    {
+      "id": "openalex-W7254606547",
+      "doi": "10.58346/jowua.2026.i4.363",
+      "title": "MOSAIC-Infra: A Multimodal Physics-Informed and Uncertainty-Aware Hybrid Artificial Intelligence Framework for Sustainable Infrastructure Health Assessment and Remaining Useful Life Prediction",
+      "title_zh": "",
+      "authors": [
+        "Resala Abdulla AlAdraj",
+        "Mohammed Hasan Al-Dulaimi",
+        "Qasem M. Kharma",
+        "Taher Mohamed Ghazal",
+        "Amer Ibrahim"
+      ],
+      "year": 2026,
+      "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+      "field": "工程学",
+      "topics": [
+        "Structural Health Monitoring Techniques",
+        "Infrastructure Maintenance and Monitoring",
+        "Structural Engineering and Materials Analysis"
+      ],
+      "abstract": "Structural health monitoring frameworks must incorporate diverse sensor data, structural mechanics, uncertainty quantification, and degradation prognostics for sustainable infrastructure Research has advanced multimodal damage detection, physics-informed learning, probabilistic deterioration modelling, and cross-asset adaptation, but these capabilities are often studied separately, limiting their integration into a unified infrastructure assessment and prognostic process. An integrated artificial intelligence framework that links structural condition assessment with uncertainty-aware service-life prediction under different environmental and operational scenarios is needed to address this fragmentation. This paper offers MOSAIC-Infra (Multimodal Observation, Structural-mechanics-informed Analytics and Intelligent Carbon-aware Infrastructure Management) to overcome this restriction. The first, Multimodal Physics-Informed Infrastructure Assessment (MPIA), integrates Sensor Multimodal Harmonization (SMH), Physics Feature Encoding (PFE), Spatiotemporal Graph Diagnosis (STGD) and Engineering Knowledge Assimilation (EKA) for physics-informed damage characterization. The second, Uncertainty-Aware Deterioration and Prognostic Intelligence (UADPI), combines Probabilistic Deterioration Understanding (PDU), Uncertainty Estimation and Propagation (UEP), Cross-Asset Representation and Domain Adaptation (CRDA) and Remaining Useful Life Forecasting (RULF) to model deterioration and predict structural service life. Experimental evaluation reports 96.2% damage detection accuracy, representing a 4.8-percentage-point improvement over the 91.4% baseline, alongside an 8.9% improvement in cross-asset generalization, a 22.3% reduction in RUL prediction error and a 22.0% reduction in uncertainty calibration error.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.58346/jowua.2026.i4.363",
+      "url": "https://doi.org/10.58346/jowua.2026.i4.363"
+    },
+    {
+      "id": "openalex-W7254514583",
+      "doi": "10.58218/alinea.v6i4.5358",
+      "title": "The Effect of Digital Storytelling on EFL Students' Speaking Performance and Creativity at MAN 2 Bireuen",
+      "title_zh": "",
+      "authors": [
+        "Husnul Khatimah",
+        "Silvi Listia Dewi",
+        "Misnar"
+      ],
+      "year": 2026,
+      "venue": "ALINEA Jurnal Bahasa Sastra dan Pengajarannya",
+      "field": "社会科学",
+      "topics": [
+        "Digital Storytelling and Education",
+        "EFL/ESL Teaching and Learning",
+        "English Language Learning and Teaching"
+      ],
+      "abstract": "Speaking proficiency and creativity are essential competencies in English as a Foreign Language (EFL) learning. However, conventional instruction may provide limited opportunities for students to develop both competencies through meaningful and creative communication. This study examined the effects of Digital Storytelling (DST) on EFL students’ speaking performance and creativity at MAN 2 Bireuen, Aceh, Indonesia. A quasi-experimental pretest–posttest control-group design involved 60 eleventh-grade students aged 16–17 years, consisting of an experimental group (n = 30) and a control group (n = 30). The experimental group participated in eight instructional sessions using Digital Storytelling, while the control group received conventional instruction. Data were collected through speaking performance assessments, a creativity rubric, and classroom implementation observations, and analyzed using descriptive and inferential statistics. The results showed that speaking performance increased by 22.84 points in the experimental group, compared with 9.33 points in the control group. Creativity scores also increased by 22.97 points in the experimental group and 7.49 points in the control group. Posttest comparisons revealed statistically significant differences between the groups in both speaking performance and creativity (p < .001). The reported effect sizes were large for speaking performance (Cohen’s d = 1.84) and creativity (Cohen’s d = 1.97). Classroom observations indicated an overall implementation rating of 94.3%, reflecting a high level of reported implementation fidelity. These findings suggest that Digital Storytelling can support EFL students’ speaking performance and creativity by integrating oral rehearsal, narrative development, and multimodal production. This study contributes to EFL instruction by examining two learning outcomes within a single quasi-experimental intervention.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.58218/alinea.v6i4.5358"
     },
     {
       "id": "arxiv-2403.05530",
