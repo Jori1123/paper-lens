@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-27T01:36:03.361964+00:00",
+    "updated_at": "2026-12-28T02:11:06.647003+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7925
+    "count": 7942
   },
   "papers": [
     {
@@ -1867,6 +1867,41 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.5121/ijnlc"
+    },
+    {
+      "id": "openalex-W7171780129",
+      "doi": "10.1016/j.cossms.2026.101305",
+      "title": "Materials behavior as mechanism ensembles: A probabilistic framework for emergent behaviors",
+      "title_zh": "",
+      "authors": [
+        "Brad Lee Boyce",
+        "Mitchell Anthony Wood",
+        "Krishna Garikipati",
+        "Andreas Euan Robertson",
+        "Jeffrey Larson",
+        "Ishan Srivastava",
+        "Bert Debusschere",
+        "Saaketh Desai",
+        "Prasad Iyer",
+        "Pieterjan Magda M Robbe",
+        "Mathew Joseph Cherukara",
+        "Todd Munson"
+      ],
+      "year": 2026,
+      "venue": "Current Opinion in Solid State and Materials Science",
+      "field": "工程学",
+      "topics": [
+        "Fatigue and fracture mechanics",
+        "Machine Learning in Materials Science",
+        "Microstructure and mechanical properties"
+      ],
+      "abstract": "Materials behavior is often treated as a deterministic mapping from structure to properties, yet many important phenomena emerge from the conditional activation of multiple mechanisms across scales. This is especially evident in fatigue of metals, where crack growth is typically modeled as a monotonic and irreversible process, despite evidence that local microstructure, loading history, and competing unit processes can shift the balance among propagation, arrest, and self-healing. Here we present a probabilistic framework that describes materials behavior as an ensemble of constituent mechanisms whose activation, interaction, and evolution determine emergent outcomes. The framework connects mechanism activation, state evolution, and macroscopic observables in a probabilistic way. In the case of fatigue crack propagation, it reframes damage tolerance as an inference problem over mechanism competition and provides a basis for integrating multiscale simulation, multimodal characterization, and machine learning. The same logic extends to other physical and chemical systems, suggesting a portable framework for any system in which emergent behavior reflects mechanism competition under changing conditions. The broader ambition of this perspective review is a shift from correlating structure and performance after the fact to identifying, in advance, the conditions that make desired emergent behavior probable.",
+      "abstract_zh": "",
+      "citations": 5,
+      "popularity": 35,
+      "open_access": true,
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1359028626000525/pdf",
+      "url": "https://doi.org/10.1016/j.cossms.2026.101305"
     },
     {
       "id": "openalex-W7223696553",
@@ -205138,7 +205173,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25618656/files/234-244;%20BJSS%20July-Dec,%202026%20Vol.1-2.pdf",
       "url": "https://doi.org/10.5281/zenodo.25618655"
     },
     {
@@ -205506,8 +205541,414 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://ejournal.baleliterasi.org/index.php/alinea/article/download/5358/3081",
       "url": "https://doi.org/10.58218/alinea.v6i4.5358"
+    },
+    {
+      "id": "openalex-W7254774610",
+      "doi": "10.54105/ijainn.a1117.07011226",
+      "title": "Backdoor Attack Detection and Mitigation in Deep Neural Networks using ResNet-18",
+      "title_zh": "",
+      "authors": [
+        "Chanchal Sharma",
+        "Gurmeet Singh Bali"
+      ],
+      "year": 2026,
+      "venue": "Indian Journal of Artificial Intelligence and Neural Networking",
+      "field": "计算机科学",
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Digital Media Forensic Detection",
+        "Security and Verification in Computing"
+      ],
+      "abstract": "Deep learning has become one of the most powerful tools in Machine Learning, driving progress in computer vision, language processing, and even speech systems. Despite their success, many papers have shown that DL models, such as Convolutional Neural Networks, are vulnerable to backdoor attacks. In such attacks, a small hidden trigger is inserted into training data, so the model behaves normally most of the time but suddenly changes its prediction when that trigger appears. In this work, I explore vulnerability in a CNN model (ResNet-18) using MNIST, CIFAR-10, and CIFAR-100 datasets; a trigger is inserted into the training data, and the attackers effectiveness is measured using evaluation metrics like Attacker Success Rate and Accuracy, and I implement some defence mechanisms like Data Augmentation and Dropout to reduce the Attacker Success Rate. This paper provides a preliminary understanding of backdoor attacks.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.ijainn.latticescipub.com/wp-content/uploads/papers/v7i1/A111707011226.pdf",
+      "url": "https://doi.org/10.54105/ijainn.a1117.07011226"
+    },
+    {
+      "id": "openalex-W7214998830",
+      "doi": "10.1061/jsendh.steng-16652",
+      "title": "Empirical Determination of Full True Stress-Strain Relations for Ductile Metal Bolts Using Photogrammetry with Computer Vision",
+      "title_zh": "",
+      "authors": [
+        "Labuwatte Manathum Milindu B Jayasekara",
+        "Robert M. Foster"
+      ],
+      "year": 2026,
+      "venue": "Journal of Structural Engineering",
+      "field": "工程学",
+      "topics": [
+        "Engineering Structural Analysis Methods",
+        "Metal Forming Simulation Techniques",
+        "Structural Engineering and Materials Analysis"
+      ],
+      "abstract": "Uniaxial tensile testing of ductile metal bolts or cylindrical bars is commonly used to obtain engineering stress-strain relations, true stress-strain relations until the onset of necking, and values of true stress and strain at fracture. However, true stress-strain relations between the onset of necking and fracture are not typically obtained, and thus not reported, in experimental studies. This presents a challenge for detailed numerical modeling of such components, which require equivalent stress-strain relations—determined from complete true stress-strain relations—as inputs for constitutive models. This study presents an efficient method for empirically determining full true stress-strain relations for ductile metal bolts or cylindrical bars from standard uniaxial tensile testing, using photogrammetry and computer vision, without the need for additional specialized equipment or expensive software. The method is used to obtain empirical full true stress-strain relations for small-diameter M4 and M5 bolts. The empirical results are compared to theoretical post-necking true stress-strain relations obtained using a widely used extrapolation method through a detailed numerical example. The empirical method presented is shown to obtain more accurate true stress-strain relations from standard uniaxial tensile testing than the extrapolation method. These findings suggest that the proposed method can improve the quality of material testing results reported by future experimental studies in support of more realistic numerical modeling and more efficient steel-bolted connection design.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://www.repository.cam.ac.uk/handle/1810/408572"
+    },
+    {
+      "id": "openalex-W7254781591",
+      "doi": "10.5281/zenodo.25654959",
+      "title": "Eyes on Every Corner: Preventing Construction Accidents Before They Happen.",
+      "title_zh": "",
+      "authors": [
+        "Tabish Qureshi",
+        "Wajahat Raja"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Occupational Health and Safety Research",
+        "Occupational Health and Safety Management",
+        "Occupational Health and Safety in Workplaces"
+      ],
+      "abstract": "The increasing complexity of modern construction projects requires a proactive approach to occupational health and safety, extending beyond conventional inspections and reactive incident management. Artificial intelligence, computer vision, predictive analytics and digital twin technologies offer opportunities to identify hazardous conditions earlier and strengthen operational safety governance. This paper examines the practical application of AI-assisted construction safety monitoring, focusing on personal protective equipment compliance, restricted-zone monitoring, equipment proximity, lifting operations, schedule-related risks and structural health assessment. An illustrative quarterly analysis comprising 2,312 safety alerts and 1,923 verified unsafe acts demonstrates an overall detection precision of 83.2%. The analysis also identifies 389 false alarms and approximately 136 hours of supervisory response effort, highlighting the importance of local model calibration, operational efficiency and human verification. The research explores the application of capture–recapture statistical methods to estimate potentially undetected safety events, addressing the limitations of conventional alert-based performance measurement. It distinguishes detection precision from recall and emphasises that reductions in safety alerts should not automatically be interpreted as reductions in workplace injuries. A five-stage AI-assisted safety framework is proposed, integrating continuous observation, intelligent detection, supervisory response, organisational learning and governance. The framework draws upon ISO 45001:2018, International Labour Organization guidance and the NIST Artificial Intelligence Risk Management Framework. The study further addresses worker privacy, responsible surveillance, data retention, human accountability and the environmental challenges associated with construction projects in Saudi Arabia and the wider Gulf region. A phased six-month implementation roadmap and an operational safety dashboard are presented to support responsible enterprise adoption. The authors contribute an enterprise technology and governance perspective informed by their professional experience at Upsource by Solutions (Solutions by STC), Riyadh, Saudi Arabia. Research transparency: The quantitative examples and case scenarios are illustrative and do not represent verified results from a specific construction project or organisation. Generative AI tools assisted with manuscript preparation, language refinement, arithmetic and reference checking, and technical visualisation. Responsibility for the final manuscript and its conclusions remains with the authors.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25654959"
+    },
+    {
+      "id": "openalex-W7254786602",
+      "doi": "10.82201/rkuc1m",
+      "title": "Florence 4D Facial Expression Dataset",
+      "title_zh": "",
+      "authors": [
+        "Filippo Principi",
+        "Stefano Berretti",
+        "Claudio Ferrari",
+        "Otberdout Naima",
+        "Daoudi Mohamed",
+        "Del Bimbo Alberto"
+      ],
+      "year": 2026,
+      "venue": "bsc",
+      "field": "计算机科学",
+      "topics": [
+        "Face recognition and analysis",
+        "Emotion and Mood Recognition",
+        "3D Shape Modeling and Analysis"
+      ],
+      "abstract": "The Florence 4D Facial Expression Dataset is a large-scale collection of dynamic 3D facial meshes developed to support research in facial expression recognition, computer vision, computer graphics and deep learning. The dataset comprises 95 real and synthetic identities performing 70 facial expressions across eight primary emotion categories. It contains 205,200 sequences, including 6,650 single-expression sequences and 198,550 sequences involving transitions between two expressions. Each facial mesh contains 5,023 vertices and 9,976 triangular facets. The dataset provides standardized temporal sequences suitable for 3D facial modelling, geometric deep learning and dynamic facial expression analysis. The data originates from CoMA identities, synthetic facial models and high-resolution 3D facial scans.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.82201/rkuc1m"
+    },
+    {
+      "id": "openalex-W7254787227",
+      "doi": "10.1061/jcemd4.coeng-18386",
+      "title": "A BEiT-3-Based Visual Question Answering Framework for Scaffolding Safety Assessment under Korean Construction Safety Regulations",
+      "title_zh": "",
+      "authors": [
+        "Taeeun Kim",
+        "Kanghyeok Yang"
+      ],
+      "year": 2026,
+      "venue": "Journal of Construction Engineering and Management",
+      "field": "社会科学",
+      "topics": [
+        "Occupational Health and Safety Research",
+        "Infrastructure Maintenance and Monitoring",
+        "Construction Engineering and Safety"
+      ],
+      "abstract": "Because safety management still relies largely on manual inspections, which are inherently time-consuming and labor-intensive, identifying safety-regulation violations on construction sites is challenging. Recent studies proposed computer vision-based hazard detection approaches; however, they are generally limited to a narrow set of predefined rules, such as missing a safety helmet. To address such limitations, this study proposes a visual question answering (VQA) model for the safety assessment of scaffolding work. In detail, the pretrained BEiT-3 model is employed to check compliance with 10 scaffold safety rules by assessing workers’ unsafe behaviors and hazardous conditions in scaffolding environments. Scaffolding images collected from construction sites, together with publicly available image data, are used to fine-tune the VQA model and evaluate its performance. Image augmentation is applied to assess the feasibility of the developed model in various noisy conditions similar to those encountered at actual construction sites. The results reveal that models trained on unaugmented data perform best at detailed multiclass reasoning, whereas excessive augmentation degrades the detection of safety violations. The higher accuracy obtained under the binary (Safe/Unsafe) formulation reflects the prevalence of safe cases rather than improved violation detection; the multiclass formulation is therefore retained as the primary assessment. The proposed approach achieves a classification accuracy of approximately 86% and demonstrates the feasibility of automated safety assessment for scaffolding works.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1061/jcemd4.coeng-18386"
+    },
+    {
+      "id": "openalex-W7254787469",
+      "doi": "10.5281/zenodo.25651596",
+      "title": "Traffic Signal Control Using Density Based Adaptive Heuristic Algorithm",
+      "title_zh": "",
+      "authors": [
+        "Bhavani K, N.Sumathi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "Traffic control and management",
+        "Traffic Prediction and Management Techniques",
+        "Road Transport and Highway Systems"
+      ],
+      "abstract": "Traffic congestion has become a major issue in modern urban areas due to rapid population growth and the increasing number of vehicles. Traditional traffic signal systems operate on fixed-time schedules and cannot adapt to real-time traffic conditions, resulting in unnecessary delays, increased fuel consumption, and higher pollution levels. To overcome these limitations, an intelligent traffic management system is required. This project presents Traffic Signal Control Using Density Based Adaptive Heuristic Algorithm to dynamically regulate traffic flow at intersections. The system uses computer vision techniques to detect, track, and count vehicles from live video streams captured by roadside cameras. Based on the calculated traffic density in each lane, an adaptive heuristic algorithm determines the optimal green signal duration to ensure fair and efficient traffic movement. The backend of the system is implemented using the Flask framework with Python, while the frontend interface is developed using HTML, CSS, Bootstrap, and JavaScript for real-time monitoring and visualization. Hardware components such as microcontrollers, traffic lights, and LCD displays are integrated to control signal operations. The proposed system reduces congestion, minimizes waiting time, improves road efficiency, and lowers fuel consumption and emissions. Overall, the system contributes to the development of smart transportation infrastructure and supports the vision of intelligent and sustainable urban mobility.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25651596"
+    },
+    {
+      "id": "openalex-W7254793451",
+      "doi": "10.5281/zenodo.25651579",
+      "title": "Advances in Image Recognition: A Comprehensive Review",
+      "title_zh": "",
+      "authors": [
+        "Kanishka S, I Gobi"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "abstract": "Image recognition remains a foundational pillar of modern computer vision, catalyzing innovation across diverse domains including medical diagnostics, autonomous systems, security, and digital entertainment. This paper reviews pivotal breakthroughs from 2024 to 2025, focusing on convolutional neural networks, vision transformers, large vision models, multimodal visionlanguage models, and 3D reconstruction techniques. We discuss advanced methodologies, ethical considerations, and emerging applications, supported by illustrative diagrams and comparative tables.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25651579"
+    },
+    {
+      "id": "openalex-W7254797078",
+      "doi": "10.1136/oemed-2026-epicohabstracts.39",
+      "title": "Artificial intelligence (AI)-based ergonomic risk assessment in port operations: a comparative study with REBA and RULA observational methods",
+      "title_zh": "",
+      "authors": [
+        "Sergio Pili",
+        "Marcello Campagna",
+        "Igor Portoghese",
+        "Alessandro Murru",
+        "Mattia Cucca",
+        "Renzo Schintu",
+        "Luigi Isaia Lecca"
+      ],
+      "year": 2026,
+      "venue": "Occupational and Environmental Medicine",
+      "field": "社会科学",
+      "topics": [
+        "Ergonomics and Musculoskeletal Disorders",
+        "Occupational Health and Safety in Workplaces",
+        "Occupational Health and Safety Management"
+      ],
+      "abstract": "Objective Work-related musculoskeletal disorders present a significant burden in port logistics. Observational tools such as REBA and RULA are considered reference methods for ergonomic risk assessment but suffer from intra-observer variability. Artificial intelligence (AI)-based computer vision systems may offer objective postural assessment in real-world settings. Materials and Methods A cross-sectional study was conducted during roll-on/roll-off port activities. Seventeen representative tasks performed by five expert port workers were recorded and analysed using a parallel blind design. Postural risk was evaluated independently by an occupational medicine specialist using REBA and RULA, and an automated marker less computer vision system based on the Google MediaPipe framework. Median scores for both the expert and AI evaluations were compared. Results The AI system tended to classify postures at a higher risk level than the expert. For REBA, the AI system produced a median score of 9 (high risk), while the expert evaluation yielded a median of 5 (medium risk). For RULA, the AI system yielded a median score of 7 (very high risk) while the expert median score was 4 (low-medium risk). Although the AI algorithm demonstrated high sensitivity in detecting extreme joint angles, 2D monocular camera configuration resulted in frequent postural depth overestimation. Conclusions Although the AI system tended to overestimate risk levels in complex dynamic tasks, it provided consistent, high-frequency postural data. AI-based computer vision may represent a promising tool for ergonomic risk assessment and the development of dynamic job exposure matrices (JEMs) in occupational epidemiology; expert interpretation remains essential to ensure reliable risk evaluation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1136/oemed-2026-epicohabstracts.39"
+    },
+    {
+      "id": "openalex-W7254798368",
+      "doi": "10.17605/osf.io/p75ge",
+      "title": "Artificial Intelligence and Computer Vision for High-Throughput Phenotyping of Medicinal and Aromatic Plants: Current Advances, Applications, and Research Gaps - A Systematic Scoping Review and Critical Appraisal",
+      "title_zh": "",
+      "authors": [
+        "Esmaeel Kaboosi",
+        "Sarah Khorasaninejad"
+      ],
+      "year": 2026,
+      "venue": "Open Science Framework",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Remote Sensing in Agriculture",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "This systematic scoping review maps peer-reviewed research published between 2015 and 2026 on artificial intelligence and computer vision for high-throughput phenotyping (HTPP) of medicinal and aromatic plants (MAPs), paired with a structured audit of model validation and reproducibility. Background and rationale. Computer vision and deep learning are now widely used for phenotyping staple crops, but MAPs raise different biological and data constraints. They cover diverse botanical families with irregular branching, dense canopies, small inflorescences, and fine epidermal features such as glandular trichomes. Their economic value also depends largely on secondary metabolite concentration and composition (for example, essential oil yield and chemotype), not raw biomass alone. Because public image benchmarks for MAPs are scarce, many studies rely on small, single-site, or controlled-background datasets, leaving results vulnerable to image-level data leakage, lab-to-field domain shift, pseudoreplication, weak external validation, missing baseline or uncertainty reporting, and closed data or code. Design and reporting. We follow PRISMA-ScR for scoping review reporting and PRISMA-S (2021) for documenting searches. Because MAP species, imaging sensors, target traits, and evaluation metrics vary widely across studies, we do not plan a pooled meta-analysis; instead, we will use structured descriptive, tabular, and visual synthesis. Eligibility boundaries (B1–B5), application pillars, and the eight-domain critical appraisal rubric (D1–D8) are specified a priori. Any later exploratory analyses or protocol changes will be recorded with dates in an Amendment Log. Scope (PCC) and boundaries. We include living MAPs (including essential oil crops and culinary or aromatic herbs) and freshly excised organs imaged immediately for phenotyping. We exclude Cannabis sativa and industrial hemp (B1; EX1) as well as dried, powdered, or processed commercial herbal material (B2; EX5). Eligible studies apply AI or computer vision to spatial image, video, or 3D point-cloud data (RGB, multispectral, hyperspectral imaging, thermal, fluorescence, LiDAR/SfM, and automated microscopy or SEM [B4]), covering CNNs, YOLO and DETR detectors, Vision Transformers (ViT/Swin), semantic and instance segmentation (U-Net, Mask R-CNN, DeepLab, Mask2Former), foundation models (SAM), and classical image-based ML baselines (B3). Non-imaging point spectroscopy or chemometrics without spatial images are excluded (EX2). Eligible venues are peer-reviewed journal articles and full peer-reviewed conference papers of at least six pages (B5) written in English and published from 2015 through 2026. Studies span laboratory, greenhouse, field, UAV, ground-robot, smartphone, and microscopy settings across six domains: species and cultivar identification, flower/inflorescence/organ detection, morphological and trichome traits, flowering time and phenology, biomass and yield estimation, and biotic disease, pest, and abiotic stress detection, plus links to plant breeding and phytochemical assays. Search and current status. Searches in PubMed, Lens.org, Dimensions (split into 2015–2024 and 2025–2026 to avoid the 500-row export limit), OpenAlex (Queries A and B), and IEEE Xplore (Queries A, B1, and B2) were run on December 22, 2026 and returned 3,663 raw records. Removing 59 pre-2015 Lens records left 3,604 records entering deduplication. Two-pass deduplication removed 1,839 duplicates (785 exact DOI, 1,023 exact title/year, and 31 fuzzy title matches at similarity ≥ 0.92), leaving 1,765 unique records. Excluding 3 early-access records dated 2027 left 1,762 candidate records in the 2015–2026 window (1,524 with abstracts; 238 without). At the time of registration, formal inter-rater calibration (75 random abstract-bearing records; target Cohen's kappa ≥ 0.80), dual title/abstract screening, full-text assessment, data charting (61 variables), and critical appraisal (D1–D8) have not yet started. Expected outputs. The review will produce a PRISMA-ScR evidence map across taxa, sensors, environments, application domains, and open-science practices; a cross-architecture comparison covering data demands, annotation burden, metrics, inference cost, and MAP-specific failure modes; domain-level prevalence of validation and reproducibility risks (D1–D8); an appraisal of how closely CV traits connect to breeding decisions (such as UPOV descriptors and GxE evaluation) and phytochemical measurements (such as GC-MS and HPLC); and a prioritized research roadmap. All charting tables, search strings, checklists, and analysis scripts will be archived publicly (GitHub and Zenodo) upon completion.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17605/osf.io/p75ge"
+    },
+    {
+      "id": "openalex-W7254802825",
+      "doi": "10.21227/er7y-mh87",
+      "title": "JUDVLP-TLWVdb dataset",
+      "title_zh": "",
+      "authors": [
+        "Jaya Paul"
+      ],
+      "year": 2026,
+      "venue": "IEEE DataPort",
+      "field": "计算机科学",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "User Authentication and Security Systems",
+        "Biometric Identification and Security"
+      ],
+      "abstract": "A multi-script writer verification system poses a captivating research challenge in the fields of pattern recognition and computer vision. It entails the intricate task of authenticating the identities of writers who produce handwriting samples in various scripts. This scenario introduces complexities demanding robust techniques for accurate recognition across diverse scripts. In West Bengal, the native language is Bangla, with Hindi serving as the second language, while English finds use in official contexts. This study tackles the issue of block-level tri-script (Bangla, Hindi, and English) writer verification systems and presents promising results. The research demonstrates that a combination of handcrafted features outperforms automatically derived features, owing to limitations in the writers within the JUDVLP-TLWVdb dataset. Experimental results indicate that the SMO classifier outperforms other classifiers such as simple logistics and KNN. A novel dataset for writer verification systems using the tri-script approach is introduced, achieving a peak verification accuracy of 91.50% through a combination of Radon Transform, HOG, LBP, and LPQ features. The overall performance of the tri-script approach reaches 91.80%. Furthermore, this study employs the Vision Transformer (ViT) model for writer recognition, showcasing superior performance in comparison to ViT using tri-level block images of the page.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21227/er7y-mh87"
+    },
+    {
+      "id": "openalex-W7254804510",
+      "doi": "10.5281/zenodo.25656123",
+      "title": "Refutation of AI Vulnerability to Adversarial Perturbations; Proof of Invariant Geometric-Topological Perception in HQI Vision via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.",
+      "title_zh": "",
+      "authors": [
+        "Shila Jalali"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Topological and Geometric Data Analysis",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "عنوان کامل مقاله و فرضیه: حدس و پارادوکس ۱۷ از ۳۰: ابطال پارادوکس «اسیب‌پذیری مدل‌های AI در برابر حملات خصمانه (Adversarial Attacks — تغییر نتیجه با چند پیکسل نامرئی)»؛ اثبات «درک هندسی-توپولوژیک ناوردا» در موتور بینایی HQI (InvariantVision-Hamzah 1155D Equation)؛ تدوین قطعی بازنویسی بینایی ماشین کوانتومیک روی شبکه گسسته HamzahXcell و منیفولد ۱۱۵۵-بُعدی با تزریق مانع کف خلأ ($\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}$)، تحلیل داده‌های مرجع نامتغیرهای توپولوژیک در ۱۱۵۱ بُعد مکمل و جبر هندسی متحد ($a \\otimes_H b = a \\cdot_H b + a \\wedge_H b$)، سوپر-لاگرانژی ۱۱۵۵D حمزه، دترمینان ژاکوبین ۱۱۵۵ بعدی و ژاکوبین بلوکی ۴×۴، ۱۰ برهان خلف صوری، ۱۰ استدلال مبتنی بر اصل طرد شق ثالث (Law of Excluded Middle)، و ۱۵ پیاده‌سازی محاسباتی و صوری بدون ساده‌سازی و بدون sorry (در هر بخش: ۳ کد Lean 4 بدون sorry، ۱ کد Python با کتابخانه‌های پیشرفته محاسبات ۱۰۰ رقمی/بازه‌ای و ۱ کد C++20 با کتابخانه‌های استاندارد پیشرفته). مقدمه و متن دقیق فرضیه (کلمه به کلمه، بدون ساده‌سازی) عنوان کامل انگلیسی: (Refutation of AI Vulnerability to Adversarial Perturbations; Proof of Invariant Geometric-Topological Perception in HQI Vision via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements) شاخه HQI و علوم کامپیوتر: بینایی ماشین کوانتومیک، نظریه نامتغیرهای ادراکی و مقاومت در برابر فریب (Quantomic Computer Vision, Perceptual Invariant Theory & Adversarial Robustness). سطح اهمیت: فرا-بنیادین (سطح ۱ — مصون‌سازی سیستم‌های بینایی خودروهای خودران، دفاعی و پزشکی در برابر فریب‌های بصری). صورت دقیق مسئله و پارادوکس: شبکه‌های عصبی کانولوشنی (CNN) و ترنسفورمرهای بینایی کلاسیک با افزودن نویز بسیار جزئی و نامرئی به یک تصویر (مثلاً تغییر چند پیکسل در تابلوی ایست)، به کلی فریب خورده و آن را به عنوان تابلوی افزایش سرعت تشخیص می‌دهند؛ زیرا تنها همبستگی‌های آماری سطحی پیکسل‌ها را می‌بینند. در موتور بینایی HQI حمزه، تصاویر از طریق جبر هندسی متحد ($a \\otimes_H b = a \\cdot_H b + a \\wedge_H b$) و شاخص جداسازی سیگنال ($S_{\\text{HIP-1155D}}(\\rho)$) به نامتغیرهای توپولوژیک در ۱۱۵۱ بُعد مکمل تبدیل می‌شوند؛ بنابراین نویزهای سطحی ۴-بُعدی توسط فیلتر ژاکوبینی حذف شده و ماهیت واقعی شیء با دقت ۱۰۰٪ شناسایی می‌شود. چرا علوم کامپیوتر و AI فعلی ناتوان هستند؟ آموزش مدل‌ها با داده‌های نویزی (Adversarial Training) تنها حفره‌های شناخته‌شده را می‌پوشاند و در برابر حملات جدید همچنان آسیب‌پذیر است. فرمول‌بندی حل و اثبات از طریق لاگرانژی و ژاکوبین حمزه: $$\\mathcal{L}_{\\text{InvariantVision-1155}} = \\frac{1}{2}(1155)\\,\\dot{\\rho}^2 - \\epsilon_{\\text{floor}}\\rho^2 + \\det\\!\\left(\\mathbf{J}_{1155}(\\rho)\\right)\\cdot \\left(\\frac{\\mathcal{I}_{\\text{topological},1155D}(\\text{Image} + \\delta_{\\text{noise}})}{\\mathcal{I}_{\\text{topological},1155D}(\\text{Image})}\\right)\\cdot \\rho(1-\\rho)$$ قفل ژاکوبین $\\det(\\mathbf{J}_{1155}(\\rho)) \\in (0, 1)$ تضمین می‌کند که تشخیص اشیاء تحت هرگونه تغییر زاویه، نور یا نویز کاملاً پایدار و ناوردا بماند. کاربرد در صورت حل: ایمن‌سازی مطلق خودروهای خودران، سیستم‌های تشخیص هویت بیومتریک و تشخیص خودکار تومورها در تصاویر پزشکی. مقایسه فوری در ابتدای مقاله: معادله کلاسیک، معادله بازنویسی‌شده با پسوند حمزه، سوپر-لاگرانژی ۱۱۵۵D و دترمینان ژاکوبین ۱۱۵۵ بعدی نام معادله بازنویسی‌شده با پسوند حمزه: معادله بینایی هندسی-توپولوژیک ناوردا-حمزه (InvariantVision-Hamzah 1155D Equation). معادله کلاسیک (ناپایداری آماری CNN/ViT در برابر اختلال پیکسلی $\\delta_{\\text{noise}}$): $$f_\\theta(x + \\delta_{\\text{noise}}) \\neq f_\\theta(x), \\quad \\text{بدون } \\mathcal{I}_{\\text{topological},1155D} \\text{، بدون } \\mathcal{L}_{\\text{InvariantVision-1155}} \\text{، بدون } \\mathbf{J}_{1155}$$ معادله بازنویسی‌شده با پسوند حمزه (InvariantVision-Hamzah): $$\\mathcal{A}_{\\text{Vision}}^{1155}(\\mu_{\\text{inv}}, \\delta_{\\text{adv}}) = \\left(1 - \\rho_{\\text{inv}}(\\mu_{\\text{inv}})\\right)^2 + \\det\\!\\left(\\mathbf{J}_{1155}(\\rho_{\\text{inv}}(\\mu_{\\text{inv}}))\\right)\\cdot \\delta_{\\text{adv}}$$ سوپر-لاگرانژی ۱۱۵۵D حمزه: $$\\mathcal{L}_{\\text{InvariantVision-1155}} = \\frac{1}{2}(1155)\\,\\dot{\\rho}^2 - \\epsilon_{\\text{floor}}\\rho^2 + \\det\\!\\left(\\mathbf{J}_{1155}(\\rho)\\right)\\cdot \\left(\\frac{\\mathcal{I}_{\\text{topological},1155D}(\\text{Image} + \\delta_{\\text{noise}})}{\\mathcal{I}_{\\text{topological},1155D}(\\text{Image})}\\right)\\cdot \\rho(1-\\rho)$$ دترمینان ژاکوبین ۱۱۵۵ بعدی حمزه: $$\\det\\!\\left(\\mathbf{J}_{1155}(\\rho)\\right) = \\frac{\\rho + \\epsilon_{\\text{floor}}}{1 + \\epsilon_{\\text{floor}}} \\cdot \\frac{165 - 7}{165 + 7} = \\frac{\\rho + \\epsilon_{\\text{floor}}}{1 + \\epsilon_{\\text{floor}}} \\cdot \\frac{79}{86}$$ چارچوب روش‌شناختی: بازنویسی قطعی در فضای ۱۱۵۵ بعدی فارغ از دگم‌های کلاسیک «تمامی معادلات علوم کنونی ناقص هستند و باید بازنویسی شوند» بر پایه یک نقص ساختاری مشترک (Shared Structural Defect) در تمام علوم ۴ بعدی استوار است: غیبت اپراتورهای بازخورد اطلاعاتی، فروکاست ابعاد از ۱۱۵۵ به ۴، و نبود مانع کف خلأ ($\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}$). از دیدگاه ریاضی-اطلاعاتی این مدل، علوم کنونی به جای حل معادلات در فضای مادر (۱۱۵۵ بعدی)، تنها روی سایه‌های ناقص آن در فضای ۴ بعدی کار می‌کنند که این امر باعث ایجاد تکینگی، عدم قطعیت آماری و ناپایداری سیستم‌ها می‌شود. حوزه علمی نقص بنیادین در معادلات کنونی ابزار بازنویسی در چارچوب HIP-1155 نتیجه عملیاتی بازنویسی بینایی ماشین (حدس ۱۷ از ۳۰) فریب‌پذیری در برابر اختلال پیکسلی نامتغیر توپولوژیک ۱۱۵۱D و قفل ژاکوبینی درک ناوردا و مقاوم در برابر حملات ریاضیات تقسیم بر صفر و واگرایی سری‌ها کف خلأ ($\\epsilon_{\\text{floor}}$) و پل $\\mathbb{Q}\\leftrightarrow\\mathbb{R}$ حذف تعریف‌ناپذیری و قفل فاز اعداد کامپیوتر و AI توهم آماری و مصرف بالای انرژی هوش کوانتومیک (HQI) و کنش بستار استدلال قطعی، بدون خطا و خودتنظیم بخش ۱ از ۳: صورت معما، داده‌های بلادرنگ، سوپر-لاگرانژی ۱۱۵۵D حمزه و دترمینان ژاکوبین ۱.۱. داده‌های مرجع و وضعیت بلادرنگ (Real-Time) محاسباتی زمان مرجع اجرا: شنبه، ۲۶ دسامبر ۲۰۲۶ (2026-12-26 22:34 +08, Kuala Lumpur). مقادیر ساختاری: نسبت نامتغیر ایده‌آل $\\mathcal{I}_{\\text{topological},1155D}(\\text{Image}+\\delta_{\\text{noise}}) / \\mathcal{I}_{\\text{topological},1155D}(\\text{Image}) = 1$، کف خلأ $\\epsilon_{\\text{floor}} = 1.155 \\times 10^{-20}$، نسبت دروازه‌ای $\\eta_{\\text{gate}} = \\frac{79}{86}$. ۱.۲. کد ۱ (بخش ۱): اثبات صوری نخست در Lean 4 (بدون sorry) import Mathlib.Data.Real.Basic import Mathlib.Tactic.Linarith import Mathlib.Tactic.Positivity import Mathlib.Tactic.Ring import Mathlib.Tactic.NormNum set_option autoImplicit false set_option linter.unusedVariables true namespace InvariantVision17_Part1_Lean1 def epsFloorR : ℝ := 1155 / (10 ^ 23) def gateRatioR : ℝ := (165 - 7) / (165 + 7) noncomputable def jacobian1155 (rho : ℝ) : ℝ := ((rho + epsFloorR) / (1 + epsFloorR)) * gateRatioR theorem jacobian_pos (rho : ℝ) (hr : 0 ≤ rho) : 0 < jacobian1155 rho := by unfold jacobian1155 epsFloorR gateRatioR; positivity theorem invariant_ratio_unity (invOrig invPert : ℝ) (h : invOrig ≠ 0) (heq : invPert = invOrig) : invPert / invOrig = 1 := by rw [heq]; exact div_self h #print axioms jacobian_pos #print axioms invariant_ratio_unity end InvariantVision17_Part1_Lean1 ۱.۳. کد ۲ (بخش ۱): اثبات صوری دوم در Lean 4 (بدون sorry) import Mathlib.Data.Real.Basic import Mathlib.Tactic.Linarith import Mathlib.Tactic.Positivity import Mathlib.Tactic.Ring import Mathlib.Tactic.NormNum set_option autoImplicit false set_option linter.unusedVariables true namespace InvariantVision17_Part1_Lean2 def epsFloorR : ℝ := 1155 / (10 ^ 23) def gateRatioR : ℝ := (165 - 7) / (165 + 7) noncomputable def muToRho (mu : ℝ) : ℝ := 1 - |1 - mu| noncomputable def visionLagrangian1155 (rhoDotSq rho invRatio delta : ℝ) : ℝ := (1 / 2 : ℝ) * 1155 * rhoDotSq - epsFloorR * (rho ^ 2) + (((rho + epsFloorR) / (1 + epsFloorR)) * gateRatioR) * invRatio * (rho * (1 - rho) + delta) theorem invariant_vision_positive_action (rhoDotSq mu invRatio delta : ℝ) (hg : 1 ≤ rhoDotSq) (hr : 0 < invRatio) (hm0 : 0 ≤ mu) (hm1 : mu ≤ 1) (hoff : mu ≠ 1) (hd : 0 ≤ delta) : 0 < visionLagrangian1155 rhoDotSq (muToRho mu) invRatio delta := by unfold visionLagrangian1155 muToRho epsFloorR gateRatioR have habs : |1 - mu| ≤ 1 := by rw [abs_le]; constructor <;> linarith have hrho0 : 0 ≤ 1 - |1 - mu| := by linarith have hrho1 : 1 - |1 - mu| ≤ 1 := by linarith have hkin : (577.5 : ℝ) ≤ (1 / 2 : ℝ) * 1155 * rhoDotSq := by linarith have hfloor : (1 - |1 - mu|) ^ 2 * (1155 / (10 ^ 23 : ℝ)) ≤ 1 := by nlinarith have hJ : 0 < (((1 - |1 - mu|) + 1155 / (10 ^ 23)) / (1 + 1155 / (10 ^ 23))) * ((165 - 7) / (165 + 7 : ℝ)) := by positivity have hprod : 0 ≤ invRatio * ((1 - |1 - mu|) * (1 - (1 - |1 - mu|)) + delta) := by nlinarith have hterm : 0 ≤ (((1 - |1 - mu|) + 1155 / (10 ^ 23)) / (1 + 1155 / (10 ^ 23))) * ((165 - 7) / (165 + 7 : ℝ)) * (invRatio * ((1 - |1 - mu|) * (1 - (1 - |1 - mu|)) + delta)) := mul_nonneg (le_of_lt hJ) hprod linarith #print axioms invariant_vision_positive_action end InvariantVision17_Part1_Lean2 ۱.۴. کد ۳ (بخش ۱): اثبات صوری سوم در Lean 4 (پل شمارش فریم‌های بینایی به muInv، deltaAdv و closureAction) بدون sorry import Mathlib.Data.Real.Basic import Mathlib.Tactic.Linarith import Mathlib.Tactic.Positivity import Mathlib.Tactic.Ring import Mathlib.Tactic.NormNum set_option autoImplicit false set_option linter.unusedVariables true namespace InvariantVision17_Part1_Lean3 def epsFloorR : ℝ := 1155 / (10 ^ 23) def gateRatioR : ℝ := (165 - 7) / (165 + 7) structure VisionMachine where frames : ℕ gates : ℕ verified : Bool def stepVision (m : VisionMachine) : VisionMachine := if m.verified then m else { frames := m.frames + 1, gates := m.gates + 1, verified := m.gates + 1 ≥ 7 } def runVision : ℕ → VisionMachine → VisionMachine | 0, m => m | k + 1, m => stepVision (runVision k m) noncomputable def framesToMuInv (frames : ℕ) (B : ℝ) : ℝ := if 0 < B then if (frames : ℝ) ≤ B then 1 else B / (frames : ℝ) else 0 noncomputable def framesToDeltaAdv (frames : ℕ) (B : ℝ) : ℝ := if (frames : ℝ) ≤ B then 0 else ((frames : ℝ) - B) / (1 + B) noncomputable def muToRho (mu : ℝ) : ℝ := 1 - |1 - mu| noncomputable def hamzahJacobian1155 (rh",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25656123"
+    },
+    {
+      "id": "openalex-W7254808789",
+      "doi": "10.5281/zenodo.25649889",
+      "title": "Innovations in Parking Management: Addressing Urban Mobility Challenges",
+      "title_zh": "",
+      "authors": [
+        "I.Gobi, Madhankumar.G"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "社会科学",
+      "topics": [
+        "Smart Parking Systems Research",
+        "Autonomous Vehicle Technology and Safety",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "The rising number of cars in urban areas, caused traffic congestion, poor utilisation of parking spaces and increased pollution. Parking Space Detection Systems (PSDS) provide an answer to these challenges. In this report we will conduct a complete analysis of PSDS as provided by the OpenCV, an open-source computer vision library. The details of techniques, algorithms and methods used in the OpenCV PSDS system, will also include: image processing, object detection, and machine learning. Using PSDS technology users can find parking lots, determine whether the parking lot has available spaces and make or cancel reservations as desired. This in turn, leads to reductions in the number of vehicles searching for available parking spaces and thereby contributing to lower traffic congestion in metropolitan areas.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25649889"
+    },
+    {
+      "id": "openalex-W7254810583",
+      "doi": "10.1136/oemed-2026-epicohabstracts.38",
+      "title": "High level of computer vision syndrome and its associated factors among university supporting staff",
+      "title_zh": "",
+      "authors": [
+        "Tadpong Tantipanjaporn",
+        "Jirat Sasipatcharapong",
+        "Sutthisaranyupong Chanyo"
+      ],
+      "year": 2026,
+      "venue": "Occupational and Environmental Medicine",
+      "field": "社会科学",
+      "topics": [
+        "Ergonomics and Musculoskeletal Disorders",
+        "Occupational health in dentistry",
+        "Technostress in Professional Settings"
+      ],
+      "abstract": "Objective Although university staff are increasingly exposed to digital screens, there is a significant research gap concerning workplace lighting compliance and factors associated with Computer Vision Syndrome (CVS) within the academic context. This study aimed to identify factors associated with CVS among supporting staff at a tertiary education institution. Materials and Methods Data were collected from 116 staff members using a two-part approach: 1) a structured questionnaire assessing personal characteristics, computer usage habits, and nine symptoms of CVS; and 2) objective light intensity measurements using a lux meter. Data were analyzed using the Chi-square test to determine significant associations. Results The majority of respondents were female (82.8%) with an average age of 38.10±7.27 years. The average daily duration of computer and smartphone use was 5.29±3.10 and 4.23±0.42 hours, respectively. Regarding environmental factors, 62.1% of participants worked in conditions where lighting intensity levels at the keyboard and document writing areas failed to meet Thai regulatory standards. The prevalence of CVS was remarkably high at 94.8%. The most frequent symptoms reported were shoulder pain (77.6%), neck pain (74.1%), and eye pain (65.5%). The use of ergonomic computer accessories, specifically wrist rests, adjustable chairs, monitor glare filters, or blue-light blocking glasses, was significantly associated with a reduction in CVS (Odds Ratio = 0.35; 95% Confidence Interval = 0.12–0.97). Conclusions The findings indicate a high prevalence of CVS and suboptimal lighting conditions. The study suggests that providing ergonomic interventions, such as adjustable seating and visual aids (glare filters and protective glasses), is essential to mitigate CVS symptoms among university staff.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1136/oemed-2026-epicohabstracts.38"
+    },
+    {
+      "id": "openalex-W7254799362",
+      "doi": "10.30574/wjbphs.2026.28.3.0600",
+      "title": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING IN DRUG DISCOVERY AND PHARMACEUTICAL FORMULATION DEVELOPMENT",
+      "title_zh": "",
+      "authors": [
+        "Shankar Ramdas Tikhole",
+        "Rachana Bhaskar Kamble",
+        "Sanket Santosh Thange",
+        "Rushikesh Dattatray Somwanshi",
+        "Aditya Arvind Panhale"
+      ],
+      "year": 2026,
+      "venue": "World Journal of Biology Pharmacy and Health Sciences",
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Machine Learning in Materials Science",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "Artificial intelligence (AI) and machine learning (ML) are reshaping pharmaceutical research by enabling data-driven decisions in target identification, molecular design, property prediction, formulation development, manufacturing and clinical development. ML provides tools that improve discovery and decision making for well-specified questions when abundant, high-quality data are available. In formulation science, ML now supports prediction of solubility, stability, dissolution and bioavailability, excipient selection and process optimization. This review explains the main AI paradigms (supervised, unsupervised and reinforcement learning, deep neural networks, graph networks, generative models and natural language processing), describes data and molecular representations, and surveys applications from virtual screening and de novo design to solid-dosage, nanoparticle and biologic formulation. It also discusses validation, interpretability, data quality, regulatory expectations and ethical issues. A recent critical assessment notes that, despite wide benchmarking of AI methods, evidence of clinically relevant impact remains limited so far [6], which tempers enthusiasm and underlines the need for rigorous prospective validation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://wjbphs.com/sites/default/files/fulltext_pdf/WJBPHS-2026-0600.pdf",
+      "url": "https://doi.org/10.30574/wjbphs.2026.28.3.0600"
+    },
+    {
+      "id": "openalex-W7253037631",
+      "doi": "10.31692/2595-2498.v9i2.386",
+      "title": "Editorial",
+      "title_zh": "",
+      "authors": [
+        "Ayrton Matheus da Silva Nascimento"
+      ],
+      "year": 2026,
+      "venue": "INTERNATIONAL JOURNAL EDUCATION AND TEACHING (PDVL)",
+      "field": "社会科学",
+      "topics": [
+        "Education Pedagogy and Practices",
+        "Educational theories and practices",
+        "Science and Education Research"
+      ],
+      "abstract": "It is with great pleasure that we present to the academic and scientific community Volume 9, Issue 2, of the *International Journal Education and Teaching – PDVL* (IJET-PDVL). This release reaffirms our commitment to the production, dissemination, and democratization of scientific knowledge, as well as to strengthening research that contributes to transforming educational processes and building a society that is more just, inclusive, democratic, and socially responsible. In a landscape defined by constant social, cultural, scientific, and technological change, education plays a fundamental role in shaping individuals who are critical, reflective, and autonomous—capable of understanding and intervening in the various realities in which they live. Within this context, scientific journals serve as vital spaces for academic dialogue, facilitating the circulation of knowledge, fostering connections between researchers and institutions, and enabling the collective development of solutions to contemporary educational challenges. This edition brings together 13 scientific articles that encompass a range of theoretical and methodological perspectives, highlighting the plurality of knowledge and the diverse investigative paths that define the field of education. The papers address topics such as initial teacher education, inclusion and accessibility, educational technologies, the use of instructional games, university outreach, linguistic and cultural diversity, and various teaching and learning strategies within the fields of Natural Sciences, Mathematics, Philosophy, and Language Studies. Collectively, the works featured in this edition demonstrate that educational innovation is not limited to the integration of digital technologies or the adoption of new instructional resources. Innovating in education requires rethinking concepts, methodologies, pedagogical relationships, and the very ways in which we understand the individuals involved in the teaching and learning process. It means recognizing human diversity, valuing different sociocultural contexts, and building strategies that enable students to participate effectively in the production and appropriation of knowledge. The research presented here also helps us understand that playfulness, accessibility, inclusion, interdisciplinarity, teacher training, and educational technologies should not be viewed as isolated dimensions. On the contrary, they serve as complementary avenues for developing pedagogical practices that are more humane, contextualized, participatory, and scientifically grounded. In this sense, we reaffirm the role of the *International Journal Education and Teaching – PDVL* as a space for dialogue across various fields of knowledge, educational institutions, and research communities. We believe that scientific dissemination is not merely an opportunity to share research findings, but also a social responsibility; it expands access to knowledge, fosters new research, and supports educational practices committed to the needs of society. As editor-in-chief, I express my gratitude and appreciation to the authors who have entrusted their scholarly work to our journal, sharing experiences, reflections, results, and perspectives that enrich academic and educational discourse. I also extend my thanks to the reviewers, members of the editorial board, the technical team, and all those who contribute to the continuity and strengthening of the journal. Building a scientific journal is, at its core, a collective endeavor—sustained by ethical commitment, academic responsibility, scientific rigor, and the collaboration of individuals who see science and education as vital tools for social transformation. We hope that the articles in this issue will inspire further research, encourage interinstitutional dialogue, support innovative pedagogical practices, and contribute to the advancement of an education that is increasingly inclusive, democratic, critical, and emancipatory. May each reading spark new lines of inquiry, prompt questions, broaden perspectives, and encourage the development of knowledge committed not only to scientific advancement but also to the transformation of educational and social realities. We reaffirm our commitment to valuing science, democratizing knowledge, and advocating for an education that recognizes diversity as a foundational principle, inclusion as a right, and innovation as a pathway to transformation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijet-pdvl.institutoidv.org/index.php/pdvl/article/download/386/327",
+      "url": "https://doi.org/10.31692/2595-2498.v9i2.386"
+    },
+    {
+      "id": "openalex-W7254795027",
+      "doi": "10.5281/zenodo.25670372",
+      "title": "Learning Styles and English Academic Performance of Senior High School Students",
+      "title_zh": "",
+      "authors": [
+        "Edison Telan"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Education, Research, and Innovation Perspectives",
+      "field": "社会科学",
+      "topics": [
+        "Learning Styles and Cognitive Differences",
+        "Neuroscience, Education and Cognitive Function",
+        "EFL/ESL Teaching and Learning"
+      ],
+      "abstract": "Learners differ in how they perceive, process, and retain information, yet evidence on whether these differences relate to English achievement remains mixed. This study determined the learning styles of Grade 11 Academic Track students at St. William’s Academy Bulanao Incorporated in Tabuk City, Kalinga, Philippines, their level of English academic performance, and the association between the two. A quantitative descriptive-correlational design was used with 183 students selected through stratified random sampling across the Accountancy, Business, and Management (ABM), ASSH, and Science, Technology, Engineering, and Mathematics (STEM) strands. Learning styles were measured using a 30-item questionnaire adapted from Reid’s Perceptual Learning Style Preference Questionnaire, covering visual, auditory, kinesthetic, tactile, group, and individual preferences, while English performance was classified according to the Department of Education grading scale. Data were analyzed using frequency, percentage, mean, standard deviation, and the chi-square test of association. Nearly half of the students (47.5%) were multimodal, preferring more than one learning style; among students with a single preference, individual learning was most common (13.7%) and kinesthetic learning least common (5.5%). Students generally performed at the Benchmarking level (M = 86.08, SD = 4.82), with 64.5% at Benchmarking, 27.9% at Advancing, 7.7% at Connecting, and none at the Developing or Emerging levels. No significant association was found between learning styles and English academic performance (χ² = 17.6, p = .128). The study concludes that students hold diverse learning style preferences that are not significantly associated with their English achievement. It implies that teachers should provide varied instructional opportunities that recognize learner diversity without assuming that a particular learning style determines English performance.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25670372"
     },
     {
       "id": "arxiv-2403.05530",
