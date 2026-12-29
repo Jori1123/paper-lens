@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-28T02:11:06.647003+00:00",
+    "updated_at": "2026-12-29T04:13:56.357303+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7942
+    "count": 7957
   },
   "papers": [
     {
@@ -3936,6 +3936,31 @@
       "url": "https://doi.org/10.1073/pnas.2521811123"
     },
     {
+      "id": "openalex-W7225149288",
+      "doi": "10.71086/iajss/v13i4/iajss1326",
+      "title": "Digital Transformation Strategies for Sustainable Organizational and Workforce Development",
+      "title_zh": "",
+      "authors": [
+        "Lukas Müller",
+        "Anna Keller"
+      ],
+      "year": 2026,
+      "venue": "International Academic Journal of Social Sciences",
+      "field": "社会科学",
+      "topics": [
+        "Corporate Management and Leadership",
+        "Digital Innovation in Industries",
+        "Digital Economy and Transformation"
+      ],
+      "abstract": "Digital transformation has become a highly useful approach that organizations can employ to increase operational efficiency, innovation, competitiveness, and sustainable development. The introduction of technologies such as artificial intelligence (AI), cloud computing, IoT, big data analytics, automation, and digital collaboration platforms affects the way in which organizations deliver value and manage their resources. Nonetheless, digital transformation entails more than the introduction of innovative technologies. The restructuring of organizations, training of their employees, development of their digital skills, leadership, culture, cybersecurity practices, and governance are all essential aspects of digital transformation. The paper focuses on the ways in which digital transformation strategies may lead to sustainable development of organizations by enhancing the capabilities of their employees. The study deals with the interrelationships between digital technologies, organizational operations, sustainability, employee capabilities, and strategic decision-making. Special emphasis is put on such aspects of digital transformation as digital skills development, reskilling and upskilling, digital leadership, data-driven decision-making, process optimization, employee engagement, and flexibility in work organization. Major barriers are also addressed. In addition, a theoretical framework is put forth which outlines how digital transformation could have an impact on economic, social, and environmental sustainability via organizational and workforce development approaches. Finally, it is concluded in the study that organizations can ensure sustainability in their digital transformations when technology adoption is combined with human-centered approaches to workforces.",
+      "abstract_zh": "",
+      "citations": 2,
+      "popularity": 29,
+      "open_access": true,
+      "pdf_url": "https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1326/3163",
+      "url": "https://doi.org/10.71086/iajss/v13i4/iajss1326"
+    },
+    {
       "id": "openalex-W7154965075",
       "doi": "10.1186/s40478-026-02415-7",
       "title": "A standardized framework resolves ambiguity in motor neuron loss across neurodegenerative diseases",
@@ -6877,31 +6902,6 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1093/gpbjnl/qzag114"
-    },
-    {
-      "id": "openalex-W7225149288",
-      "doi": "10.71086/iajss/v13i4/iajss1326",
-      "title": "Digital Transformation Strategies for Sustainable Organizational and Workforce Development",
-      "title_zh": "",
-      "authors": [
-        "Lukas Müller",
-        "Anna Keller"
-      ],
-      "year": 2026,
-      "venue": "International Academic Journal of Social Sciences",
-      "field": "社会科学",
-      "topics": [
-        "Corporate Management and Leadership",
-        "Digital Innovation in Industries",
-        "Digital Economy and Transformation"
-      ],
-      "abstract": "Digital transformation has become a highly useful approach that organizations can employ to increase operational efficiency, innovation, competitiveness, and sustainable development. The introduction of technologies such as artificial intelligence (AI), cloud computing, IoT, big data analytics, automation, and digital collaboration platforms affects the way in which organizations deliver value and manage their resources. Nonetheless, digital transformation entails more than the introduction of innovative technologies. The restructuring of organizations, training of their employees, development of their digital skills, leadership, culture, cybersecurity practices, and governance are all essential aspects of digital transformation. The paper focuses on the ways in which digital transformation strategies may lead to sustainable development of organizations by enhancing the capabilities of their employees. The study deals with the interrelationships between digital technologies, organizational operations, sustainability, employee capabilities, and strategic decision-making. Special emphasis is put on such aspects of digital transformation as digital skills development, reskilling and upskilling, digital leadership, data-driven decision-making, process optimization, employee engagement, and flexibility in work organization. Major barriers are also addressed. In addition, a theoretical framework is put forth which outlines how digital transformation could have an impact on economic, social, and environmental sustainability via organizational and workforce development approaches. Finally, it is concluded in the study that organizations can ensure sustainability in their digital transformations when technology adoption is combined with human-centered approaches to workforces.",
-      "abstract_zh": "",
-      "citations": 1,
-      "popularity": 25,
-      "open_access": true,
-      "pdf_url": "https://iaiest.com/iaj/index.php/IAJSS/article/download/IAJSS1326/3163",
-      "url": "https://doi.org/10.71086/iajss/v13i4/iajss1326"
     },
     {
       "id": "openalex-W7223252327",
@@ -205616,8 +205616,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25654959"
+      "pdf_url": "https://zenodo.org/records/25654960/files/AI-Assisted%20Construction%20Safety.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25654960"
     },
     {
       "id": "openalex-W7254786602",
@@ -205949,6 +205949,405 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.5281/zenodo.25670372"
+    },
+    {
+      "id": "openalex-W7254831480",
+      "doi": "10.62527/joiv.10.6-2.7085",
+      "title": "A Confidence-Guided Dynamic Visual Agent Graph for Autonomous Industrial Defect Understanding",
+      "title_zh": "",
+      "authors": [
+        "Mohammad Babrdel Bonab",
+        "Noor Azeera Abdul Aziz",
+        "Roopak Sinha",
+        "Chen Kang Lee",
+        "Mohd Zin Mokhtar"
+      ],
+      "year": 2026,
+      "venue": "JOIV: International Journal on Informatics Visualization",
+      "field": "工程学",
+      "topics": [
+        "Industrial Vision Systems and Defect Detection",
+        "Infrastructure Maintenance and Monitoring",
+        "Non-Destructive Testing Techniques"
+      ],
+      "abstract": "Automated visual inspection has become an essential component of modern industrial manufacturing systems, where early and accurate defect detection directly affects product quality, production efficiency, and operational cost. In recent years, deep learning models have achieved remarkable performance in industrial defect classification and anomaly detection tasks. However, most existing approaches rely on a single visual representation and perform decision-making through a fixed processing pipeline, which may limit their adaptability when images exhibit varying defect characteristics, noise levels, lighting conditions, or surface textures. This paper presents Vision Agent, a multi-agent computer vision framework for autonomous industrial defect understanding. The proposed framework introduces a Confidence-Guided Dynamic Visual Agent Graph (CG-DVAG), in which multiple specialized visual agents collaboratively analyze an image from different perspectives, including image quality, texture patterns, edge structures, regional characteristics, and deep visual representations. Rather than relying on a single feature space, the framework dynamically coordinates agent interactions and adjusts their influence based on the reliability of the extracted visual evidence. To support robust decision-making, we develop a visual consensus learning mechanism to aggregate confidence-weighted predictions from individual agents. In addition, an adaptive agent activation strategy enables the framework to emphasize informative visual agents while reducing the contribution of less reliable ones under challenging imaging conditions. The overall architecture provides a more flexible and interpretable alternative to conventional vision systems while maintaining strong defect recognition capability. We evaluate the proposed approach on industrial defect inspection datasets and compare it with several machine learning and deep learning baselines. Experimental results show that collaborative visual reasoning improves defect recognition performance and provides more stable decisions across diverse defect categories. The findings suggest that multi-agent visual collaboration offers a promising direction for next-generation intelligent inspection systems in smart manufacturing environments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.7085"
+    },
+    {
+      "id": "openalex-W7254843359",
+      "doi": "10.5281/zenodo.25675876",
+      "title": "Precision Shrimp Farming: Integrating IOT, Sensors and Automation for Sustainable Aquaculture",
+      "title_zh": "",
+      "authors": [
+        "Rakesh Ramratan Jadhav",
+        "Mayuri U. Dongare",
+        "Diksha R. Jadhav",
+        "Tousif G. Kazi",
+        "Nilesh Balkrishna Mirajkar"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "环境科学",
+      "topics": [
+        "Water Quality Monitoring Technologies",
+        "Innovations in Aquaponics and Hydroponics Systems",
+        "Fisheries and Aquaculture Studies"
+      ],
+      "abstract": "Shrimp aquaculture is increasingly managed under intensive production conditions, in which rapid changes in dissolved oxygen, temperature, pH, salinity, and nitrogenous wastes can alter feeding, growth, survival, and environmental performance. Standard sampling and experience-based management may not detect short-lived changes or precisely inform timely intervention. Precision shrimp farming combines connected sensors, Internet of Things (IoT) networks, data analytics, and automated equipment to support continuous note and responsive farm management; this review is blending recent literature published mainly from 2022 to 2026 on water-quality sensing, IoT architectures, automated aeration and feeding, machine learning, computer vision, biofloc, and recirculating systems, and sustainability considerations. Published studies show the feasibility of remote monitoring and sensor-triggered control; however, emerging work is employing predictive models to biomass estimation, feeding decisions, and disease recognition. However, performance rests on sensor calibration, representative data, trustworthy connectivity, energy supply, system maintenance, and farmer capacity. Automation should therefore be designed as a human-supervised decision-support system rather than an autonomous replacement for husbandry. The review suggests a blended framework for small and medium shrimp farms and identifies priorities for field validation, affordability, and cybersecurity-use assessment.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25675876"
+    },
+    {
+      "id": "openalex-W7254842546",
+      "doi": "10.62527/joiv.10.6-2.3140",
+      "title": "Leveraging Yolov7 for Enhanced Object Detection in Retail Environments",
+      "title_zh": "",
+      "authors": [
+        "M.Najhan M.Shawal",
+        "Aziah Khamis"
+      ],
+      "year": 2026,
+      "venue": "JOIV: International Journal on Informatics Visualization",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Smart Agriculture and AI",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "abstract": "This paper presents an automated object detection development system that can detect objects from images or video streams, including previously stored videos and real-time camera inputs. This project involves the latest technologies, such as computer vision and machine learning, to automate the detection and retrieval of objects in a retail environment. Thus, the research aims to enhance the performance of such systems in real-world scenarios. The system utilizes a powerful Python program to leverage YOLO for object detection and robotics for precise identification and location of products, optimizing inventory management while significantly reducing the need for human intervention. The project algorithm is proposed by compiling the dataset and taking as many photos as possible. Then, the dataset was labeled in the Roboflow platform and trained with YOLOv7 after deployment. This study will evaluate a retail environment's object recognition and retrieval system using Google Colab's Python environment. Consequently, empty shelf space at a retail establishment was detected in the image, stream image, and recorded video. To evaluate the proposed design, the confusion matrix was used to assess the model's accuracy and precision. Overall, using object detection algorithms in retail environments has proven highly successful. The YOLOv7 model has demonstrated remarkable accuracy in identifying and categorizing items in retail-relevant images and videos. This is based on the promising results of Yolov7, which outperforms YOLOv5 in terms of confidence.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.3140"
+    },
+    {
+      "id": "openalex-W7254844104",
+      "doi": "10.62527/joiv.10.6-2.4490",
+      "title": "Optimizing Convolutional Neural Network for Surface Defect Detection on Solar Panels in Smart Farming Applications",
+      "title_zh": "",
+      "authors": [
+        "Ninuk Wiliani",
+        "- Andiani",
+        "Yaddarabullah Yaddarabullah",
+        "Adi Wahyu Pribadi",
+        "Dipa Teruna Awaloedin",
+        "Titik Khawa",
+        "Suzaimah Binti Ramli"
+      ],
+      "year": 2026,
+      "venue": "JOIV: International Journal on Informatics Visualization",
+      "field": "工程学",
+      "topics": [
+        "Industrial Vision Systems and Defect Detection",
+        "Infrastructure Maintenance and Monitoring",
+        "Advanced Neural Network Applications"
+      ],
+      "abstract": "The continuous operation of solar-powered agricultural infrastructure relies heavily on the physical integrity of photovoltaic panels. However, surface irregularities, such as cracks, scratches, and stains, severely degrade power conversion efficiency and lead to energy deficits in smart farming systems. This research aims to enhance the automated detection and classification performance of photovoltaic surface imperfections through model architecture optimization and robust data augmentation. The study utilized a balanced dataset of 10,000 solar panel images categorized into four distinct classes: non-defect, crack, scratch, and stain. The methodological framework involved developing a custom Convolutional Neural Network (CNN) architecture featuring optimized convolutional blocks, ReLU activation, MaxPooling, dropout regularization, and a Softmax output layer. Data preprocessing included normalization, stratified sampling, and geometric and noise-injection augmentations to mitigate overfitting. Comprehensive evaluations using 10-fold cross-validation showed that the proposed CNN achieved an overall classification accuracy of 85.9%, with an average sensitivity of 84.6%, specificity of 84.7%, and precision of 72.5%. Additionally, Area Under the ROC Curve (AUC-ROC) values exceeded 0.84 across all defect categories, confirming strong feature discrimination even under noisy, low-light, and low-resolution image conditions where test accuracy reached 87.4%. These empirical findings validate the practical utility of CNN-based computer vision for automated, proactive maintenance in smart agriculture. Implications for further research include integrating the optimized model into real-time embedded edge-computing devices and employing transfer learning techniques to extend cross-domain diagnostic adaptability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.4490"
+    },
+    {
+      "id": "openalex-W7254852536",
+      "doi": "10.12731/3033-5965-2026-16-4-492",
+      "title": "Robotic road construction complex with physical AI",
+      "title_zh": "",
+      "authors": [
+        "O. I. Maksimychev",
+        "Mukhamadjon I. Ismailov",
+        "К.А. Баринов",
+        "Dmitry V. Akselrod",
+        "Vladimir S. Aleksandrov"
+      ],
+      "year": 2026,
+      "venue": "Transportation and Information Technologies in Russia",
+      "field": "计算机科学",
+      "topics": [
+        "Reinforcement Learning in Robotics",
+        "Geotechnical and construction materials studies",
+        "Soil Mechanics and Vehicle Dynamics"
+      ],
+      "abstract": "Background. Road construction automation runs into an environment that pre-programmed cycles describe poorly: soil density varies, the hydraulics is heavy, and obstacles do not appear on schedule. Rigid algorithms fail, while density is checked selectively and mostly after the pass, so non-uniformity is detected too late. The way out is the transition to physical artificial intelligence, which ties computation to contact mechanics. Purpose. To propose the architecture and algorithmic support of a road construction robotic complex (an autonomous vibratory roller) that integrates physical AI methods for precision compaction of pavements in a non-deterministic site environment. Materials and methods. Computer vision, reinforcement learning, sensor fusion and simulation are used. Hazardous control modes of heavy machinery were rehearsed in a high-fidelity virtual environment built on ROS 2. Control is arranged in three levels: sensor data fusion, neural trajectory planning and adaptive control of the hydraulics. Layer stiffness is estimated from the spectrum of vertical roller acceleration, and the reward includes physical penalties for the jumping mode. Results. A three-level architecture, a multi-sensor fusion subsystem and a Safe DRL algorithm with physics-informed constraints are proposed. In simulation, the coefficient of variation of pavement stiffness dropped to 1.58%, the share of the area with standard density reached 98.4%, the site processing time decreased by 22%, and specific fuel consumption by 16.5%. Jumping modes of the roller are suppressed within 0.4–0.6 s, which protects the machine and the mineral material of the mixture.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://ijournal-as.com/jour/index.php/ijas/article/view/492"
+    },
+    {
+      "id": "openalex-W7254829949",
+      "doi": "10.84055/4f9jqv80",
+      "title": "Pengembangan Digital-Based Adaptive Learning dalam Pembelajaran Ekonomi Berbasis Altruisme: Systematic Literature Review",
+      "title_zh": "",
+      "authors": [
+        "Cut Malasiwi"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "计算机科学",
+      "topics": [
+        "Educational Technology and E-Learning",
+        "Intelligent Tutoring Systems and Adaptive Learning",
+        "Multimedia Learning Systems"
+      ],
+      "abstract": "Pembelajaran ekonomi perlu dikembangkan tidak hanya untuk membentuk peserta didik yang rasional secara ekonomi, tetapi juga memiliki kepedulian terhadap kesejahteraan orang lain, masyarakat, dan bangsa. Artikel ini bertujuan mengkaji pengembangan digital-based adaptive learning dalam pembelajaran ekonomi berbasis altruisme melalui pemetaan model/strategi pembelajaran, platform digital adaptif, efektivitasnya terhadap kompetensi ekonomi dan karakter sosial, serta merumuskan desain konseptual awal model pembelajaran yang dapat diterapkan. Penelitian ini menggunakan metode systematic literature review dengan mengacu pada pendekatan PRISMA. Artikel ditelusuri melalui database Scopus dan Google Scholar pada rentang 2016 hingga 2026. Dari 76 dokumen awal, 21 artikel dinilai pada tahap teks lengkap dan 6 artikel memenuhi kriteria inklusi. Hasil kajian menunjukkan bahwa belum ada studi yang mengintegrasikan pembelajaran adaptif digital, nilai altruisme, dan materi ekonomi secara bersamaan. Pendekatan pembelajaran yang teridentifikasi bersifat eksperiensial dan kontekstual, meliputi service-learning, pembelajaran berbasis permainan, pembelajaran berbasis proyek/sosioformatif, serta model kontekstual berbasis kearifan lokal. Teknologi yang digunakan meliputi sumber belajar digital, platform konferensi video, permainan edukasi digital, platform pendidikan keuangan digital, dan machine learning untuk memetakan sikap peserta didik, sedangkan adaptivitas dalam arti personalisasi otomatis belum dioperasionalkan secara eksplisit. Studi-studi tersebut melaporkan kontribusi terhadap perilaku prososial, altruisme dan tanggung jawab sosial, kompetensi sosial-emosional, serta pengetahuan dan perilaku keuangan, meskipun sebagian besar bukti bersifat deskriptif atau berasal dari tinjauan naratif. Berdasarkan sintesis tersebut, artikel ini merumuskan desain konseptual awal model pembelajaran yang mencakup sintaks, sistem sosial, prinsip reaksi, sistem pendukung, dampak instruksional, dan dampak pengiring. Referensi Alkan, H. I. (2020). A challenge to homo economicus: Behavioral economics. In Examining the relationship between economics and philosophy (pp. 176–195). IGI Global. https://doi.org/10.4018/978-1-7998-1037-7.ch009 Andreoni, J. (1990). Impure altruism and donations to public goods: A theory of warm-glow giving. The Economic Journal, 100(401), 464–477. https://doi.org/10.2307/2234133 Aromataris, E., Fernandez, R., Godfrey, C. M., Holly, C., Khalil, H., & Tungpunkom, P. (2015). Summarizing systematic reviews: Methodological development, conduct and reporting of an umbrella review approach. International Journal of Evidence-Based Healthcare, 13(3), 132–140. https://doi.org/10.1097/XEB.0000000000000055 Ayu, S. P. (2025). Digital Empathy dan Moral Elevation: Implikasi untuk Pendidikan dan Pengembangan Karakter Siswa: Penelitian. Jurnal Pengabdian Masyarakat dan Riset Pendidikan, 4(2), 12329-12335. https://doi.org/10.31004/jerkin.v4i2.3743 Batson, C. D. (2011). Altruism in humans. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780195341065.001.0001 Birjali, M., Beni-Hssane, A., & Erritali, M. (2018). A novel adaptive e-learning model based on Big Data by using competence-based knowledge and social learner activities. Applied Soft Computing, 69, 14–32. https://doi.org/10.1016/j.asoc.2018.04.030 Capraro, V., & Perc, M. (2021). Mathematical foundations of moral preferences. Journal of the Royal Society Interface, 18(175), Article 20200880. https://doi.org/10.1098/rsif.2020.0880 Cartwright, E. (2024). Behavioral economics (4th ed.). Routledge. Chaudhry, I. S., Khan, A. J., & El Refae, G. A. (2025). Youth demographics and prosocial values shaping learning priorities: A path to equity-oriented responsible education. The International Journal of Management Education, 23 (3), Article 101230. https://doi.org/10.1016/j.ijme.2025.101230 Farias, C., & Balardini, F. (2019). Teaching social economics: Bringing the real world into the classroom and taking the classroom into the real world. International Journal of Social Economics, 46(8), 960–976. https://doi.org/10.1108/IJSE-05-2018-0253 Fehr, E., & Schmidt, K. M. (1999). A theory of fairness, competition, and cooperation. The Quarterly Journal of Economics, 114 (3), 817–868. https://doi.org/10.1162/003355399556151 Ferguson, R. (2012). Learning analytics: Drivers, developments and challenges. International Journal of Technology Enhanced Learning, 4(5/6), 304–317. https://doi.org/10.1504/IJTEL.2012.051816 Ge, H., Zhu, X., & Jiang, X. (2024). A summary of the research methods of artificial intelligence in teaching. In B. Wang, Z. Hu, X. Jiang, & Y.-D. Zhang (Eds.), Multimedia technology and enhanced learning (pp. 187–196). Springer. https://doi.org/10.1007/978-3-031-50580-5_15 Gilligan, C. (1982). In a different voice: Psychological theory and women’s development. Harvard University Press. Global Education Monitoring Report Team. (2023). Global education monitoring report 2023: Technology in education—A tool on whose terms? UNESCO. https://doi.org/10.54676/UZQV8501 Gusenbauer, M., & Haddaway, N. R. (2020). Which academic search systems are suitable for systematic reviews or meta-analyses? Evaluating retrieval qualities of Google Scholar, PubMed, and 26 other resources. Research Synthesis Methods, 11(2), 181–217. https://doi.org/10.1002/jrsm.1378 Hong, Q. N., Fàbregues, S., Bartlett, G., Boardman, F., Cargo, M., Dagenais, P., Gagnon, M.-P., Griffiths, F., Nicolau, B., O’Cathain, A., Rousseau, M.-C., Vedel, I., & Pluye, P. (2018). The Mixed Methods Appraisal Tool (MMAT) version 2018 for information professionals and researchers. Education for Information, 34(4), 285–291. https://doi.org/10.3233/EFI-180221 Hwang, G.-J., Xie, H., Wah, B. W., & Gašević, D. (2020). Vision, challenges, roles and research issues of artificial intelligence in education. Computers and Education: Artificial Intelligence, 1, Article 100001. https://doi.org/10.1016/j.caeai.2020.100001 Joyce, B., Weil, M., & Calhoun, E. (2015). Models of teaching (9th ed.). Pearson. Kontis, S., & Anastasiadou, S. (2025). Affective artificial intelligence in e-learning: Towards emotion-aware educational technologies for mental wellbeing and inclusion. European Conference on e-Learning, 24 (1), 402–407. https://doi.org/10.34190/ecel.24.1.4131 Lockwood, C., Munn, Z., & Porritt, K. (2015). Qualitative research synthesis: Methodological guidance for systematic reviewers utilizing meta-aggregation. International Journal of Evidence-Based Healthcare, 13(3), 179–187. https://doi.org/10.1097/XEB.0000000000000062 Mancone, S., Tosti, B., Corrado, S., Spica, G., Zanon, A., & Diotaiuti, P. (2024). Youth, money, and behavior: The impact of financial literacy programs. Frontiers in Education, 9, Article 1397060. https://doi.org/10.3389/feduc.2024.1397060 Mekvabishvili, R. (2023). On the importance of altruism, prosocial behavior and Christian love in behavioral economics research. Economic Thought, 11 (1), 37–53. https://hdl.handle.net/10419/315845 Moola, S., Munn, Z., Tufanaru, C., Aromataris, E., Sears, K., Sfetcu, R., Currie, M., Lisy, K., Qureshi, R., Mattis, P., & Mu, P. (2020). Chapter 7: Systematic reviews of etiology and risk. In E. Aromataris & Z. Munn (Eds.), JBI manual for evidence synthesis. JBI. https://doi.org/10.46658/JBIMES-20-08 Murzyn, D., Mroczek, T., Czyżewska, M., & Jezierska, K. (2025). Environmental awareness and responsibility: A machine learning analysis of Polish university students. Sustainability, 17 (19), Article 8577. https://doi.org/10.3390/su17198577 Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan, S. E., Chou, R., Glanville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E. W., Mayo-Wilson, E., McDonald, S., ... Moher, D. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, Article n71. https://doi.org/10.1136/bmj.n71 Patil, A. A., Joshi, H., Shinde, P., Jadhav, J., & Pise, G. (2024). Adaptive tutoring systems: Crafting personalized learning experiences. In 2024 2nd International Conference on Advances in Computation, Communication and Information Technology (ICAICCIT) (Vol. 1, pp. 261–266). IEEE. Rabin, M. (1993). Incorporating fairness into game theory and economics. American Economic Review, 83(5), 1281–1302. Rafiuddin, Budiningsih, C. A., Suwarjo, Megawati, Puspitasari, E., & Harefa, E. (2024). Development of a social sciences learning model based on local wisdom Pangngadakkang Tupanrita by utilizing digital resources to improve prosocial behavior of elementary school students South Sulawesi Province, Indonesia. Revista de Gestão Social e Ambiental, 18 (8), Article e05186. https://doi.org/10.24857/rgsa.v18n8-062 Rawls, J. (1971). A theory of justice. Harvard University Press. Reigeluth, C. M., & Carr-Chellman, A. A. (Eds.). (2009). Instructional-design theories and models: Building a common knowledge base (Vol. 3). Routledge. Ruan, S., & Lu, K. (2025). Adaptive deep reinforcement learning for personalized learning pathways: A multimodal data-driven approach with real-time feedback optimization. Computers and Education: Artificial Intelligence, 100463. https://doi.org/10.1016/j.caeai.2025.100463. Ruggeri, K., Jarke, H., Friedemann, M., & Naru, F. (2021). An introduction to behavioral economics. In Psychology and behavioral economics: Applications for public policy (pp. 36–49). Routledge. https://doi.org/10.4324/9781003181873-3 Russell, S. J., & Norvig, P. (2016). Artificial intelligence: A modern approach (3rd ed.). Pearson. Santos, O. C. (2016). Emotions and personality in adaptive e-learning systems: An affective computing perspective. International Journal of Artificial Intelligence in Education, 26(2), 733–755. https://doi.org/10.1007/s40593-016-0103-2 Savery, J. R. (2006). Overview of problem-based learning: Definitions and distinctions. Interdisciplinary Journal of Problem-Based Learning, 1(1), 9–20. https://doi.org/10.7771/1541-5015.1002 Sen, A. K. (1977). Rational fools: A critique of the behavioral foundations of economic theory. Philosophy & Public Affairs, 6(4), 317–344. Shute, V. J. (2008). Focus on formative feedback. Review of Educational Research, 78(1), 153–189. https://doi.org/10.3102/0034654307313795 Siemens, G. (2013). Learning analytics: The emergence of a discipline. American Behavioral Scientist, 57(10), 1380–1400. https://doi.org/10.1177/0002764213498851 Silveira, J. R., Tymoshchuk, O., & Veloso, A. I. (2025). Digital educational games to promote social emotional learning in preschool-aged children: Trends and challenges in co-design. Interaction Design and Architecture(s) Journal, 67, 109–129. https://doi.org/10.55612/s-5002-067-005 Slavin, R. E. (2019). Educational psychology: Theory and practice (12th ed.). Pearson. Spotton Visano, B. (2019). Defying the dominant discourse: Why contesting neoliberalism needs critical pedagogy in economics education. Critical Studies in Education, 60(3), 321–339. https://doi.org/10.1080/17508487.2016.1255981 Tran, K. N. P., Weng, C., Tran-Nguyen, P. L., Astatke, M., & Tran, N.-P.-D. (2024). What are tutors’ perceptions of an online tutoring project—Digital Learning Companion—during the COVID-19 pandemic? A case study in Taiwan. Universal Access in the Information Society, 23, 1409–1425. https://doi.org/10.1007/s10209-023-00976-1 Tufanaru, C., Munn, Z., Aromataris, E., Campbell, J., & Hopp, L. (2020). Chapter 3: Systematic reviews of effectiveness. In E. Aromataris & Z. Munn (Eds.), JBI manual for evidence synthesis. JBI. https://doi.org/10.46658/JBIMES-20-04 Urbina, D. A., & Ruiz-Villaverde, A. (2019). A critical review of homo economicus from five approaches. The American Journal of Economics and Sociology, 78(1), 63–93. https://doi.org/10.1111/ajes.12258 Xie, H., Chu, H.-C., Hwang, G.-J., & Wang, C.-C. (2019). Trends and development in technology-enhanced adaptive/personalized learning: A systematic review of journal publications from 2007 to 2017. Computers & Education, 140, Article 103599. https://doi.org/10.1016/j.compedu.2019.103599 Zawacki-Richter, O., Marín, V. I., Bond, M., & Gouverneur, F. (2019). Systematic review of research on artificial intelligence applications in higher education: Where are the educators? International Journal of Educational Technology in Higher Education, 16, Article 39. https://doi.org/10.1186/s41239-019-0171-0 Zheng, W. (2024). Intelligent e-learning design for art courses based on adaptive learning algorithms and artificial intelligence. Entertainment Computing. https://doi.org/10.1016/j.entcom.2024.100713. Zulpykhar, Z., Kariyeva, K., Sadvakassova, A., Zhilmagambetova, R., & Nariman, S. (2025). Assessing the effectiveness of personalized adaptive learning in teaching mathematics at the college level. International Journal of Engineering Pedagogy, 15(4), 4–22. https://doi.org/10.3991/ijep.v15i4.52797",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.84055/4f9jqv80"
+    },
+    {
+      "id": "openalex-W7254830002",
+      "doi": "10.5281/zenodo.25686192",
+      "title": "Edge-AI Enabled Smart Surveillance System for Real-Time Threat Detection in Educational Institutes",
+      "title_zh": "",
+      "authors": [
+        "Daniyal Niaz",
+        "Abdul Raheem",
+        "Muhammad Shehroz"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "IoT and Edge/Fog Computing",
+        "Video Surveillance and Tracking Methods",
+        "Fire Detection and Safety Systems"
+      ],
+      "abstract": "Conference abstract (not a full paper). Presented at 1st International Conference on Convergent Engineering and Sustainable Technologies (EngiWeave 2026), 15-16 December 2026, Government College University Faisalabad, Faisalabad, Pakistan. Traditional CCTV systems in educational institutes largely depend on continuous human monitoring, which can delay the identification of security incidents. Cloud-based surveillance may also introduce latency, bandwidth requirements, and privacy concerns. This project proposes an Edge-AI enabled smart surveillance system to support real-time threat detection and emergency response across educational campuses. The system integrates local AI-based detection, embedded response and communication, and user-facing monitoring and emergency interfaces. Live camera streams are processed locally using an edge-AI device with deep-learning and computer-vision techniques, including OpenCV. The AI-based detection system is designed to identify visual threats such as weapons, persons, fire, and smoke, while face recognition using an InsightFace/ArcFace-based approach supports the identification of blacklisted persons and verification of authorized security personnel. Additional tracking and activity-analysis techniques are used to support the detection of unauthorized entry, fighting, smoking and vaping, and overcrowding. Detected events are validated across consecutive video frames and assigned one of four threat levels to determine the appropriate response. An ESP32-based response node receives event messages through MQTT or Firebase and controls local alarms, indicators, displays, and voice announcements. A GSM module can send SMS messages and place calls to designated institute personnel. The design further incorporates environmental and motion sensors, physical emergency push buttons, and a student mobile application with an SOS function and live-location sharing. Video is processed locally on campus, while only alert data is transmitted to response components. The system will be evaluated using precision, recall, F1-score, mean average precision, processing frame rate, false-alarm rate, and end-to-end alert delay. The proposed integrated architecture aims to improve campus situational awareness, support faster coordinated responses, and strengthen privacy-conscious security monitoring. Keywords: Edge artificial intelligence; Educational institute security; Emergency response; Internet of Things; Smart surveillance",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25686192"
+    },
+    {
+      "id": "openalex-W7254830846",
+      "doi": "10.5281/zenodo.25684270",
+      "title": "Correlation Analysis of Performance Evaluation Metrics for Background Subtraction Algorithms on the CDnet 2014 Dataset",
+      "title_zh": "",
+      "authors": [
+        "Antonio Carvalho",
+        "Fátima L. S. Nunes",
+        "Helton Hideraldo Bíscaro"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Image Processing Techniques",
+        "Image and Video Quality Assessment",
+        "Video Surveillance and Tracking Methods"
+      ],
+      "abstract": "This dataset contains experimental results and statistical analyses derived from the evaluation of classical Single-Frame Image Super-Resolution (SFISR) methods using surveillance images from the CDnet 2014 benchmark dataset. The research investigates the performance of classical image interpolation and reconstruction methods, focusing on image quality, structural preservation, and the relationships between image characteristics and super-resolution performance. The dataset includes quantitative image quality measurements, experimental results, and correlation analyses organized in electronic spreadsheets. These data support the comparative evaluation of super-resolution methods and the investigation of relationships between image characteristics and reconstruction quality. The statistical analyses were conducted using Microsoft Excel to investigate correlations between the variables evaluated in the experiments. This dataset is provided to promote research transparency, reproducibility, and the reuse of experimental results in future studies on image super-resolution, digital image processing, and computer vision. The original images belong to the CDnet 2014 benchmark dataset and are not redistributed as part of this repository. This deposit contains derived research data generated through the experimental and statistical procedures conducted in this study. The original benchmark dataset is described in: Wang, Y., Jodoin, P.-M., Porikli, F., Konrad, J., Benezeth, Y., & Ishwar, P. (2014). CDnet 2014: An Expanded Change Detection Benchmark Dataset. IEEE Conference on Computer Vision and Pattern Recognition Workshops, 387–394.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25684270"
+    },
+    {
+      "id": "openalex-W7254832959",
+      "doi": "10.47665/tb.43.4.023",
+      "title": "Evaluating AI-based malaria diagnostics using the Readiness-Impact-Equity (RIE) framework: A scoping review",
+      "title_zh": "",
+      "authors": [
+        "A.C.H. Tang",
+        "K. Hasikin",
+        "A.S. Mohd Khairuddin",
+        "P.C.S. Divis",
+        "M. Rohmatillah",
+        "Y.H. Lee",
+        "R. Ngui"
+      ],
+      "year": 2026,
+      "venue": "Tropical biomedicine",
+      "field": "医学",
+      "topics": [
+        "Malaria Research and Control",
+        "Biosensors and Analytical Detection",
+        "Digital Imaging for Blood Diseases"
+      ],
+      "abstract": "Malaria remains a leading cause of avoidable mortality in low-and middle-income countries, with the WHO African Region accounting for about 94% of cases and 95% of deaths, and Malaysia reporting most of the world's zoonotic Plasmodium knowlesi cases. Most evaluations of diagnostic tools focus on analytical accuracy and overlook deployment readiness, clinical impact, and equitable access. This study applies the Readiness-Impact-Equity (RIE) framework, an integrative appraisal lens grounded in ASSURED/REASSURED, IDEAL, Target Product Profile, and ISPOR-MCDA constructs, through a PRISMA-ScR scoping review of artificial-intelligence (AI) and digital malaria diagnostics, with a Malaysian P. knowlesi case study as illustration. PubMed/MEDLINE, Scopus, Web of Science, IEEE Xplore, and Embase were searched (2014-2025) using a pre-specified Boolean string combining malaria-detection terms with AI, deep-learning, and computer-vision descriptors. Two raters scored each included study independently. Conventional modalities (RDT, microscopy, PCR/qPCR, LAMP) were scored from WHO, Cochrane and FIND evidence as comparative context, not pooled with the AI evidence base, and composite scores were re-computed under two alternative weight scenarios. Of 4 612 records identified, 34 AI/digital studies met the inclusion criteria. Cost information appeared in 5 of 34 studies, regulatory-pathway documentation in 0 of 34, and clinical-outcome endpoints in 0 of 34; 26 of 34 studies (76.5%) used data from a single region or institution, and only four attempted external validation. AI/digital systems had median scores of 2.9 for Readiness, 3.1 for Impact and 3.1 for Equity, and scored below every conventional modality on Impact. RDTs scored highest for Readiness (4.6) and Equity (4.6), and PCR/ qPCR highest for Impact (4.0); RDTs, light microscopy and LAMP scored > 3.0 on all three pillars. The RIE framework integrates translational-evaluation constructs into one appraisal tool. Readiness and equity gaps must be closed before AI tools can deliver population-health gains, particularly in resourceconstrained sub-Saharan African settings.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.47665/tb.43.4.023",
+      "url": "https://doi.org/10.47665/tb.43.4.023"
+    },
+    {
+      "id": "openalex-W7254840842",
+      "doi": "10.5281/zenodo.25693833",
+      "title": "Edge-First Assistive Goggles",
+      "title_zh": "",
+      "authors": [
+        "Channaveer"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "Health Professions",
+      "topics": [
+        "Assistive Technology in Communication and Mobility",
+        "Advanced Neural Network Applications",
+        "IoT and Edge/Fog Computing"
+      ],
+      "abstract": "* Objective: Existing assistive wearables for visually impaired users rely on cloud-based vision APIs, causing multi-second latency and failing in dead zones. This paper presents an offline-first spatial awareness system that executes real-time physical safety and cognitive AI concurrently on constrained CPU-only hardware. * Methodology: To eliminate Python Global Interpreter Lock (GIL) starvation, the architecture replaces standard threading with zero-GIL multiprocessing workers communicating via detached queues. A protected main loop runs YOLOv8n object detection, BoT-SORT tracking, and Depth Anything V2 drop-off estimation, while isolated OS processes asynchronously execute DeepFace recognition, InsightFace social-cue analysis, EasyOCR spatial text reading, and SQLite visual memory. A native Windows SAPI5 Priority Audio Arbitrator manages alerts with instant emergency interruption, while internet connectivity is reserved strictly for Telegram webhook and live video Guardian SOS talkback. * Key Findings: Benchmarked on a CPU-only AMD Ryzen 5 5000 Series laptop (8 GB RAM), standard Python threading degraded from 25.5 FPS to 0.4 FPS under concurrent workloads. Zero-GIL multiprocessing with thread pinning sustained 15–29.5 FPS (28–50 ms YOLOv8n inference) during active OCR and face recognition, while reducing InsightFace latency from 6,255 ms to ~200 ms. * Conclusions: Decoupling real-time hazard detection from asynchronous cognitive processes delivers dependable, offline assistive navigation on consumer hardware, reserving connectivity solely for human-in-the-loop emergencies. Keywords: Assistive Technology, Computer Vision, Edge AI, Monocular Depth Estimation, Multiprocessing, Visually Impaired Navigation Preprint Notice: This manuscript is an open-access scientific preprint published in the Global Youth Science Journal (GYSJ) Preprints repository. It has not undergone formal journal peer review. Permanent Repository URL: https://globalyouthsciencejournal.app/preprint/202612.0045",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25693833"
+    },
+    {
+      "id": "openalex-W7254849246",
+      "doi": "10.84143/qw59kg67",
+      "title": "Performance of Automated Image Captioning Techniques in Radiology: A Particular Review of the IU X-Ray Dataset",
+      "title_zh": "",
+      "authors": [
+        "Suheda Semih Acmali",
+        "Yasin Ortakcı"
+      ],
+      "year": 2026,
+      "venue": "OpenAlex",
+      "field": "计算机科学",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Artificial Intelligence in Healthcare and Education",
+        "Image Retrieval and Classification Techniques"
+      ],
+      "abstract": "The automated generation of radiology reports is a game-changing fusion of computer vision and natural language processing to reduce increasing diagnostic pressure on clinical practitioners. This review provides a methodical assessment of architectural advancements and performance trajectories while reviewing the literature that uses the Indiana University (IU) Chest X-Ray dataset over the period of 2021-2025. During this period, there has been a marked transition from traditional convolutional-recurrent architectures to advanced Transformer-based architectures, defined multimodal foundation models, and systems that are enhanced with clinical knowledge. The present paper will discuss the progression of these architectures while reviewing how current models address unique challenges inherent in radiological data, such as multi-view consistency, sparsity of data, and the semantic gap between visual findings and professional medical language. In reviewing ten studies that use the IU Chest X-Ray dataset, we discuss the history of computed metrics (e.g., BLEU, ROUGE, METEOR) while thinking critically about the metrics relevancy to clinical accuracy. We conclude that while the increase in complexity of the architectures has led to improved linguistic fluency, it is still essential to integrate domain knowledge, knowledge graphs, and reinforcement learning from human feedback before these models can operate reliably in the clinical space.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.84143/qw59kg67"
+    },
+    {
+      "id": "openalex-W7254829947",
+      "doi": "10.62527/joiv.10.6-2.7088",
+      "title": "Vision-Language Alignment for Monocular Depth Estimation",
+      "title_zh": "",
+      "authors": [
+        "Younghun Song",
+        "Hyun Yoo",
+        "Kyungyong Chung",
+        "Chang Jeong-Hyeon"
+      ],
+      "year": 2026,
+      "venue": "JOIV: International Journal on Informatics Visualization",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Vision and Imaging",
+        "Advanced Neural Network Applications",
+        "Image Processing Techniques and Applications"
+      ],
+      "abstract": "Monocular Depth Estimation (MDE) remains an inherently ill-posed problem because it relies solely on 2D visual features and shows severe limitations in predicting depth in geometrically ambiguous situations, such as textureless surfaces or severe occlusions. These limitations are critical in safety-sensitive applications—including autonomous driving and intelligent public safety platforms—where inaccurate spatial reasoning leads to misinterpretation of the scene. This study aims to overcome these limitations by leveraging the rich semantic priors of natural language about spatial relationships and scene geometry. For empirical validation, we utilized the standard indoor and outdoor benchmark datasets, NYU Depth V2 and KITTI, ensuring comprehensive evaluation across diverse environments. Our core method introduces a novel framework, Language Describes Depth, which innovatively applies Vision-Language Models to MDE. We designed a Cross-Modal Alignment Module that explicitly synchronizes text embeddings, generated from descriptive scene prompts, with multi-scale visual features. This mechanism injects linguistic semantic depth cues directly into the visual feature space, effectively resolving the geometric ambiguity associated with conventional pixel-level matching. Experimental results demonstrate that our approach achieves superior quantitative and qualitative performance, significantly surpassing current state-of-the-art models. Notably, the model shows remarkable robustness in preserving sharp object boundaries in challenging regions while demonstrating excellent zero-shot generalization. Ultimately, this text-guided spatial reasoning framework provides a promising foundation for advanced risk assessment and anomaly interpretation. Furthermore, applying knowledge distillation for real-time processing and incorporating temporal contexts for spatio-temporal depth estimation present clear pathways for future research.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.7088"
+    },
+    {
+      "id": "openalex-W7254838362",
+      "doi": "10.22214/ijraset.2026.86453",
+      "title": "Occupancy-Aware Intelligent Energy Management Sys-tems for Smart Classrooms and University Campuses: A Review",
+      "title_zh": "",
+      "authors": [
+        "Chethan Kumar R",
+        "Vishalkumar Guggari",
+        "Dharani Priyan",
+        "Veeresha"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "工程学",
+      "topics": [
+        "Building Energy and Comfort Optimization",
+        "Smart Grid Energy Management",
+        "Building energy efficiency and sustainability"
+      ],
+      "abstract": "Educational buildings represent one of the most energy-intensive segments of the public sector, consuming up to 60% more energy per square meter than commercial office buildings due to fluctuating academic timetables, high peak occupant densities, and persistent reliance on static, schedule-based heating, ventilation, air-conditioning (HVAC), and lighting controls. This review paper presents a comprehensive synthesis of 36 peer-reviewed studies published between 2018 and 2026 on occupancy-aware intelligent energy management systems for smart classrooms and university campuses. The literature is systematically analyzed across four interrelated dimensions: (1) direct, indirect, vision-based, and multimodal occupancy sensing technologies; (2) data-driven modeling, deep learning, physics-informed frameworks, federated learning, and digital twins; (3) reactive, zoned, staged, adaptive lighting, model predictive control (MPC), metaheuristic, and deep reinforcement learning (DRL) actuation strategies; and (4) real-world deployment challenges spanning sensor bias, privacy governance, economic feasibility, and standardization. Across field trials and validated simulations, occupancy-aware control consistently delivers 15%–41% energy savings in low-cost classroom prototypes, 40%–70% reductions in campus-wide HVAC and adaptive lighting loads, and up to 61%–63% improvements in grid energy flexibility during occupied peak periods without compromising thermal comfort or indoor air quality (IAQ). Finally, this review consolidates critical research gaps and outlines a four-pillar roadmap toward scalable, privacy-preserving, and human-centric smart classroom ecosystems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86453",
+      "url": "https://doi.org/10.22214/ijraset.2026.86453"
+    },
+    {
+      "id": "openalex-W7254838719",
+      "doi": "10.62527/joiv.10.6-2.5479",
+      "title": "Enhancing Text-Image Multimodal Sentiment Analysis with BERT, ViT, Cross-Modal Attention, and Contrastive Learning",
+      "title_zh": "",
+      "authors": [
+        "Yoannes Romando Sipayung",
+        "Mochamad Agung Wibowo",
+        "Ridwan Sanjaya"
+      ],
+      "year": 2026,
+      "venue": "JOIV: International Journal on Informatics Visualization",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Multimodal Machine Learning Applications",
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "abstract": "Multimodal sentiment classification requires models that can extract target-relevant information across text and images while keeping their representations semantically consistent. This study proposes a framework combining BERT-based target-conditioned text encoding, Vision Transformer-based image representation, text-guided cross-modal attention, and bidirectional contrastive learning. We tested it on the Twitter-2017 dataset against four baselines: BERT-only, BERT+ViT, CLIP, and an adapted CLMLF implementation. Beyond the single-run evaluation, the proposed model, BERT-only, and adapted CLMLF each ran independently across five random seeds. Over those repeated runs, the proposed model averaged the highest accuracy, 0.6924 ± 0.0080, and Macro-F1, 0.6801 ± 0.0119. Its Macro-F1 gain over BERT-only remained statistically significant after Holm correction (adjusted p-value = 0.0262; paired effect size d_z = 2.32). However, the accuracy differences and the Macro-F1 gap against adapted CLMLF were not statistically significant. Ablation results also showed that cross-modal attention and contrastive learning work complementarily to improve classification performance. Target-conditioned cross-modal interaction and representation alignment can improve balanced sentiment classification, though broader validation across more datasets and vision-language baselines is still needed. Future work should evaluate additional multimodal sentiment datasets, run more repeated experiments, compare results across a broader range of pretrained vision-language architectures, improve handling of class imbalance, and develop more robust interpretability methods to distinguish target-relevant visual evidence from visually salient but misleading content.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.62527/joiv.10.6-2.5479"
+    },
+    {
+      "id": "openalex-W7254849441",
+      "doi": "10.70102/afts.2026.1837.570",
+      "title": "AN ADAPTIVE ENSEMBLE LEARNING FRAMEWORK WITH ASPECT-BASED SENTIMENT EXTRACTION FOR E-COMMERCE CUSTOMER REVIEW ANALYSIS",
+      "title_zh": "",
+      "authors": [
+        "M. Sangeetha",
+        "K. Nimala"
+      ],
+      "year": 2026,
+      "venue": "Archives for Technical Sciences",
+      "field": "计算机科学",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Topic Modeling",
+        "Emotion and Mood Recognition"
+      ],
+      "abstract": "In view of the growing number of customer opinions in online shopping, it seems necessary to develop automated methods that will allow for classifying sentiments related to various product/service attributes. Sentiment classification using traditional techniques usually involves the assignment of sentiment to an entire review and thus, does not take into account separate sentiments concerning aspects of the product or service under consideration. Additionally, fixed-weight ensembles restrict adaptability because they involve the assignment of predetermined weights to individual classifiers. This study introduces the Adaptive Ensemble Learning Framework (AELF) for the aspect-based sentiment analysis of e-commerce customer reviews. The AELF framework comprises aspect candidate extraction, contextual aspect representation, aspect-sentiment pair generation, and sentiment classification by multiple models. The framework is analyzed in terms of accuracy, precision, recall, F1-score, and AUROC as well as through comparative, robustness, and ablation analyses. AELF obtained 94.27% accuracy, 94.03% precision, 93.61% recall, 93.82% F1-score, and 0.976 AUROC. When compared with the fixed-weight ensemble, AELF raised the F1-score from 91.64% to 93.82% and the AUROC from 0.961 to 0.976. Aspect-level analysis gave 93.04% macro-average F1-score, whereas individual aspect F1-scores varied between 91.40% and 94.80%. Under 10% textual noise conditions, the F1-score reduced from 93.82% to 92.27%, and elimination of aspect extraction, contextual representation, and adaptive weighting led to F1-scores of 89.98%, 90.82%, and 91.45%, correspondingly. Thus, it is possible to conclude that the combination of aspect-oriented representation with adaptive ensemble learning ensures efficient and relatively robust fine-grained sentiment classification. In addition, the proposed approach can contribute to better understanding of customers' opinions regarding specific product and service aspects. Further research may include multilingual and cross-domain reviews, implicit aspect extraction, continual learning, and multimodal customer feedback.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.70102/afts.2026.1837.570"
     },
     {
       "id": "arxiv-2403.05530",
