@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-29T04:13:56.357303+00:00",
+    "updated_at": "2026-12-30T02:44:21.746512+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7957
+    "count": 7969
   },
   "papers": [
     {
@@ -206003,7 +206003,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25675877/files/020605.pdf",
       "url": "https://doi.org/10.5281/zenodo.25675876"
     },
     {
@@ -206038,7 +206038,7 @@
       "title_zh": "",
       "authors": [
         "Ninuk Wiliani",
-        "- Andiani",
+        "Andiani",
         "Yaddarabullah Yaddarabullah",
         "Adi Wahyu Pribadi",
         "Dipa Teruna Awaloedin",
@@ -206348,6 +206348,317 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.70102/afts.2026.1837.570"
+    },
+    {
+      "id": "openalex-W7254889396",
+      "doi": "10.22214/ijraset.2026.86464",
+      "title": "RK3: An AI-Based Autonomous Waste Collection and Segregation Robot",
+      "title_zh": "",
+      "authors": [
+        "Rithu Shree H M",
+        "Kruthi D B",
+        "Keerthana K R",
+        "Keerthana C H",
+        "Gowreesha H B"
+      ],
+      "year": 2026,
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "field": "环境科学",
+      "topics": [
+        "Municipal Solid Waste Management",
+        "Waste Management and Recycling",
+        "Robotics and Automated Systems"
+      ],
+      "abstract": "Waste in public places such as campuses, parks and bus stands is still collected and sorted largely by hand, which is slow, unhygienic for workers and often leaves recyclable material mixed with food waste. This paper presents RK3, a low-cost mobile robot that finds waste with a camera, assigns it to one of three classes (recyclable dry, non-recyclable dry or wet waste), moves towards it while avoiding obstacles, and drops it into the matching compartment of a three-section bin. A Raspberry Pi 3 handles image capture, OpenCV preprocessing, Gemma AI-based detection and classification, and the overall decision logic. An Arduino Uno R3 drives the DC motors, reads an ultrasonic distance sensor and controls the SG90 servo motors of a 3D-printed robotic arm. Component-level and full-cycle tests on a prototype showed that the robot could detect waste samples, stop or turn away from obstacles, pick up a light item and place it into the bin. The tests also exposed limits in lighting sensitivity, payload, bin size, sensing range and battery life. These are discussed together with directions for improvement.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.86464",
+      "url": "https://doi.org/10.22214/ijraset.2026.86464"
+    },
+    {
+      "id": "openalex-W7160971711",
+      "doi": "10.58011/navw-9d25",
+      "title": "Enabling agriculture 4.0 on analog pointer-needle setups with computer vision-based reading methods: the case for legacy penetrometer gauge reading",
+      "title_zh": "",
+      "authors": [
+        "Pablo Andrés Bustos González"
+      ],
+      "year": 2026,
+      "venue": "Universidad de Chile",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Soil Management and Crop Yield"
+      ],
+      "abstract": "Agriculture 4.0 faces significant challenges in integrating legacy analogue equipment, such as soil penetrometers, into digital workflows due to technical incompatibility and cost constraints. This study addresses these by developing a low-cost, open-source computer vision (CV) based method for automated reading of analogue penetrometer pointer meters. The methodology employs a smartphone-based image acquisition protocol with a Polylactic acid (PLA) 3D-printed mount for consistent framing and image stability. It utilizes the Segment Anything Model (SAM) to segment the gauge dial and needle. Key innovations include automated localization of dial features, angular optimization for center alignment, and needle tip alignment via iterative line sweeps. The algorithm was calibrated and validated on the PEN3-v1 dataset (3,186 images under heterogeneous lighting), achieving the following accuracy metrics: concordance correlation coefficient (CCC) of 0.9982, mean absolute error (MAE) of 0.519°, and mean relative error (MRE) of 1.545%. These results surpass volunteer human readers (MAE: 1.332°, MRE: 12.285%) and prior CV-based reading methods. The method enables precise and low-cost digitization of penetration resistance readings, reducing training required for sampling, and facilitating soil monitoring for precision agriculture. It demonstrates strong generalization potential for other analog gauges (e.g., tensiometers or pressure meters) and is fully replicable using open-source tools.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://repositorio.uchile.cl/bitstream/2250/210098/1/2026_Pablo_Bustos_Gonzalez.pdf",
+      "url": "https://repositorio.uchile.cl/handle/2250/210098"
+    },
+    {
+      "id": "openalex-W7254859162",
+      "doi": "10.5281/zenodo.25717835",
+      "title": "Solar Panel Fault Detection Using Computer Vision and Deep Learning",
+      "title_zh": "",
+      "authors": [
+        "Muntazir Mehdi",
+        "Umer Tanveer",
+        "Abdul Ahad",
+        "Azhar Farid"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "工程学",
+      "topics": [
+        "Industrial Vision Systems and Defect Detection",
+        "Infrastructure Maintenance and Monitoring",
+        "Electrical Fault Detection and Protection"
+      ],
+      "abstract": "Conference abstract (not a full paper). Presented at 1st International Conference on Convergent Engineering and Sustainable Technologies (EngiWeave 2026), 15-16 December 2026, Government College University Faisalabad, Faisalabad, Pakistan. Solar energy is becoming an important source of electricity because it is clean renewable and helps reduce dependence on traditional energy resources. However, the performance of solar panels can be affected by different faults and environmental conditions including dust accumulation, birds drop, electrical damage, snow covered and physical damage. If these problems are not detected on time, they may reduce the efficiency and reliability of solar power systems. This project proposes a system for solar panel fault detection using computer vision and deep learning. A drone will be used to capture RGB images of solar panels from suitable angles so that large areas can be inspected more easily in less time, than through manual checking. The captured images will be collected and prepared for analysis using image preprocessing techniques. After preprocessing a deep learning model will be trained to learn the visual features of normal and faulty solar panels. Computer vision techniques will help process and analyze the images while the deep learning model will be used to identify and classify visible faults. The proposed system will focus on detecting faults such as cracks, dust, shading, and other visible surface problems, depending on the available dataset. Its performance will be evaluated using suitable measures to understand how accurately it can recognize different panel conditions. By combining drone-based image collection with automated image analysis, this project aims to make solar panel inspection faster, easier and more consistent. It may also help reduce the need for time-consuming manual inspection and support timely maintenance. Overall, the proposed approach aims to provide a practical way to monitor solar panels and improve the operation and maintenance of solar energy systems. Keywords: Solar Panel Fault Detection, Computer Vision, Deep Learning, RGB Images, Image Classification, Automated Solar Panel Inspection.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25717835"
+    },
+    {
+      "id": "openalex-W7254860269",
+      "doi": "10.55041/ijcope.v2i12.055",
+      "title": "Real-Time Object Detection and Position-Aware Voice Guidance for Visually Impaired People",
+      "title_zh": "",
+      "authors": [
+        "Akash H. M.",
+        "Nithya N.",
+        "Shivaprasad G. N.",
+        "Harshavardhan B. N",
+        "Shruthi M V"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Creative and Open Research in Engineering and Management",
+      "field": "Health Professions",
+      "topics": [
+        "Assistive Technology in Communication and Mobility",
+        "Advanced Neural Network Applications",
+        "Tactile and Sensory Interactions"
+      ],
+      "abstract": "Visually impaired people often face difficulty identifying surrounding objects and judging the position and proximity of obstacles while moving through unfamiliar environments. Conventional mobility aids provide valuable support but may not identify an object or describe its location. This paper presents a camera-based assistive prototype that combines real-time object detection with position-aware voice alerts. A webcam supplies live frames to an embedded Raspberry Pi platform. OpenCV performs frame acquisition and pre-processing, while a YOLOv8 model developed using PyTorch and trained in Google Colab detects and classifies objects. The centre of each detected bounding box is used to assign the object to left, centre or right zones. An ultrasonic sensor measures the distance of an obstacle located in front of the device; for side-zone objects, an approximate camera-geometry estimate may be used where calibration data are available. A risk-analysis stage prioritises nearby hazards and generates concise messages, which are converted into speech and played through an earphone or speaker. The design integrates sensing, visual inference, spatial interpretation and audio feedback in a single pipeline intended for portable operation. The prototype workflow and component-level design are described, together with an evaluation protocol based on precision, recall, mean average precision, frame rate, position accuracy, distance error and response time. Numerical performance claims are deliberately withheld until measurements from a held-out test set and controlled distance trials are recorded. The system is intended as a supplementary aid and does not replace a white cane, guide dog or established mobility training. Keywords— Assistive Technology; YOLOv8; Object Detection; Computer Vision; Raspberry Pi; Voice Guidance.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ijcope.org/wp-content/uploads/2026/12/REAL-TIME-OBJECT-DETECTION-AND-POSITION-AWARE-VOICE-GUIDANCE-FOR-VISHUALLY-IMPAIRED-PEOPLE.pdf",
+      "url": "https://doi.org/10.55041/ijcope.v2i12.055"
+    },
+    {
+      "id": "openalex-W7254860712",
+      "doi": "10.20535/2786-8729.10.2026.380709",
+      "title": "A multicriteria method for adaptive offloading of neural network inference between a mobile client and a server",
+      "title_zh": "",
+      "authors": [
+        "Volodymyr Shymkovych",
+        "Артем Кущ",
+        "Łukasz Ścisło"
+      ],
+      "year": 2026,
+      "venue": "Information, computing and intelligent systems",
+      "field": "计算机科学",
+      "topics": [
+        "IoT and Edge/Fog Computing",
+        "Mobile and Web Applications",
+        "Cloud Computing and Remote Desktop Technologies"
+      ],
+      "abstract": "Mobile applications increasingly execute neural network inference on the smartphone or on a server. However, changes in connectivity, server load, and battery charge make fixed execution placement inefficient and unreliable. The study aims to improve the efficiency and reliability of allocating inference requests between a mobile client and a server under changing operating conditions. The object of the study is the process of allocating inference computations for mobile applications between a client and a server. The subject is methods of their adaptive multicriteria allocation. An adaptive multicriteria offloading method is proposed. In one per-request decision on the client, it combines a queue-aware latency estimate with an uncertainty margin, battery-dependent weighting of modeled energy, expected accuracy, and congestion-dependent server cost. Hysteresis and probing of options with outdated estimates keep decisions stable and restore server execution after the network recovers. In simulation, its mean latency exceeded that of minimum-latency allocation, the strongest baseline, by only 3–9 ms in seven of eight scenarios, with higher expected accuracy. Under persistent weak signal, it had more deadline misses (2.0% versus 0.4%). After prolonged network degradation, it restored server execution in all 30 runs, whereas minimum-latency allocation did so in only 5. Remote-only execution, which keeps offloading over degraded connectivity, missed 19.8% of deadlines in a mobility scenario versus 0.3% for the method. In a real-server experiment, its latency did not differ significantly from that of minimum-latency allocation, but it always resumed server execution after network recovery. The method suits mobile computer vision applications that share inference servers without central coordination",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.20535/2786-8729.10.2026.380709"
+    },
+    {
+      "id": "openalex-W7254863937",
+      "doi": "10.17632/7jzjyp3p6s",
+      "title": "SafetyBD: A Diverse Roadside Object Detection Dataset under Varying Weather and Lighting Conditions for Assisting Visually Impaired Pedestrians",
+      "title_zh": "",
+      "authors": [
+        "Abdulla Al Mahmud Mugdo",
+        "Anindya Majumdar",
+        "Shahidul Islam Abir",
+        "M Shahidur Rahman"
+      ],
+      "year": 2026,
+      "venue": "Mendeley Data",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Autonomous Vehicle Technology and Safety",
+        "Infrastructure Maintenance and Monitoring"
+      ],
+      "abstract": "SafetyBD is a large-scale roadside object detection dataset developed to support research on assistive computer vision systems for blind and visually impaired people (BVIP). Reliable vision-based assistive technologies have the potential to improve independent mobility and environmental awareness for BVIP. However, their development remains challenging due to the limited availability of large-scale datasets capturing unstructured roadside environments from the perspective of walking pedestrians, particularly in developing countries. To address this gap, SafetyBD provides a diverse collection of real-world roadside images captured from a pedestrian viewpoint across 27 districts of Bangladesh. The dataset comprises 27,059 manually annotated images with 126,023 bounding-box annotations covering 16 object categories. It captures diverse and challenging roadside environments under varying weather conditions, including sunny, cloudy, rainy, and foggy conditions, as well as different illumination conditions, including daytime, nighttime, and dusk. The dataset is designed to facilitate the development, evaluation, and benchmarking of object detection methods in complex pedestrian-view environments. Its diverse scenes, environmental variations, and object distributions provide opportunities to investigate the robustness and generalization of computer vision models under real-world conditions. As part of the accompanying benchmark study, four state-of-the-art object detection models—YOLOv11s, YOLOv11x, YOLOv12x, and RT-DETR-X—and the segmentation-based SAM3 model were evaluated. Among the object detection models, YOLOv12x achieved the best performance, with 76.3% mAP@50 and 57.8% mAP@50–95. SAM3 achieved 84.0% mAP@50 and 68.8% mAP@50–95. Further analysis indicates that object geometry and visual consistency can substantially influence detection performance, beyond the effect of class frequency alone. Dataset contents and characteristics: - 27,059 manually annotated roadside images. - 126,023 bounding-box annotations. - 16 object categories. - Images collected across 27 districts of Bangladesh. - Four weather conditions: sunny, cloudy, rainy, and foggy. - Three lighting conditions: day, night, and dusk. - Pedestrian-view roadside scenes representing unstructured real-world environments. SafetyBD is intended to support research in object detection, computer vision, scene understanding, assistive navigation, pedestrian safety, and robust visual perception. Researchers can use this dataset to train and evaluate object detection models, investigate environmental effects on detection performance, develop assistive vision applications, and establish benchmarks for pedestrian-oriented computer vision systems, particularly in resource-diverse and developing-country environments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.17632/7jzjyp3p6s"
+    },
+    {
+      "id": "openalex-W7254864508",
+      "doi": "10.1117/12.3140123",
+      "title": "Computer vision-based traffic flow monitoring and analysis: an applied research framework for urban intersection management",
+      "title_zh": "",
+      "authors": [
+        "Junsheng Zhou"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Traffic Engineering and Transportation System (ICTETS)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Video Surveillance and Tracking Methods",
+        "Traffic control and management"
+      ],
+      "abstract": "Urban traffic congestion challenges transportation efficiency and safety. This paper presents a computer vision framework integrating YOLOv5m and DeepSORT for real-time vehicle detection, counting, and speed estimation from surveillance cameras. Evaluated on UA-DETRAC and a four-week field deployment at three Beijing intersections, the system achieved 93.7% mAP@0.5, 96.2% counting accuracy (MAPE 3.8%), speed MAE 3.1km/h, and 28.4 FPS. Continuous operation showed 99.2% availability; a two-week signal integration trial reduced intersection delay by 14.6%. The paper further contributes a theoretical treatment of homography calibration and perturbation compensation, an analysis of night-time degradation, and a model compression trade-off assessment for edge deployment.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1117/12.3140123"
+    },
+    {
+      "id": "openalex-W7254864785",
+      "doi": "10.70267/icsscs-2026.2026.30.298307",
+      "title": "Knowledge Mapping and Evolutionary Trends of Artificial Intelligence Research on Football in China: A CiteSpace-Based Bibliometric Analysis of CNKI Literature (1997–2025)",
+      "title_zh": "",
+      "authors": [
+        "Muyang Li"
+      ],
+      "year": 2026,
+      "venue": "Exploring Science Academic Conference Series",
+      "field": "社会科学",
+      "topics": [
+        "scientometrics and bibliometrics research",
+        "Diverse Approaches in Healthcare and Education Studies",
+        "Sports Performance and Training"
+      ],
+      "abstract": "Football, a data-intensive sport, is increasingly adopting artificial intelligence (AI), but the growth of the literature has not yet consolidated into a clear knowledge structure. This study uses 856 publications from the China National Knowledge Infrastructure (CNKI) published between 1997 and 2025 as its sample and applies CiteSpace 6.4.R1 to conduct a bibliometric analysis from four dimensions: publication output, author and institutional collaboration, keyword co-occurrence and clustering, and time-zone evolution. The results show that publication output follows a phased pattern of “initial growth–high level–decline–recovery.” The two increases closely followed the rise of RoboCup in 1997 and the deep learning boom after 2021 and coincided with periods around the World Cup. The collaboration networks are “locally concentrated but globally sparse”: the average degree is 0.71 for the author network but only 0.34 for the institutional network, and neither a stable group of core authors nor a cross-institutional collaboration network has formed. The thematic structure is dominated by technical concepts such as AI, soccer robots, path planning, and computer vision, whereas application topics such as campus football, football training, and physical training form only very small clusters. Core concepts remain stable over long periods, whereas application-related keywords change more rapidly. The findings indicate that growth in AI research on football in China fluctuates mainly with external technological trends and attention to competitions. Collaboration remains concentrated within groups, and the topics emphasize technical concepts while applications lag behind; reusable research data, methods, and conclusions have not yet been established. Future work should repeatedly measure a small set of fixed problems, organize cross-institutional collaboration around shared match data, and transfer the technical accumulation from robot football to real league and youth-training matches.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.70267/icsscs-2026.2026.30.298307"
+    },
+    {
+      "id": "openalex-W7254865462",
+      "doi": "10.21203/rs.3.rs-12140399/v1",
+      "title": "Patient Leakage in Public Alzheimer MRI Datasets Inflates Reported Computer Vision Performance",
+      "title_zh": "",
+      "authors": [
+        "Md. Farhan Shahriyar",
+        "Abdullah Md Raihan"
+      ],
+      "year": 2026,
+      "venue": "Research Square",
+      "field": "医学",
+      "topics": [
+        "Dementia and Cognitive Impairment Research",
+        "Machine Learning and Data Classification",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "Public Alzheimer MRI slice datasets are widely used to benchmark deep learning models, and many studies on them report accuracies above 95%, usually under random slice-level splits. This study shows that the file numbers of a widely used four-class dataset encode the patient, recovers the patient of every slice and confirms the assignment with image similarity: the most similar slice belongs to the same patient for 95.1% of slices, against 2.0% by chance. Seven public versions of the dataset, including re-uploads, resized copies and augmented releases, are also examined to test whether the distributed splits inflate results. None provides a slice-to-patient mapping, and every distributed or random split places all test patients in training. Frozen ResNet50 and ViT-B/16 features are then evaluated with five classifiers under a random slice split, a split by image-similarity groups and a patient split. The similarity-group split still leaves 99.5% of test slices with the same patient in training. The best three-class macro-F1 falls from 98.1% under the random split to 51.3% under the patient split. Across all 15 combinations of features and classifiers, the random split raises macro-F1 by a median of 17.7 percentage points (p < 0.001). In the four-class task, macro-F1 of logistic regression on fused features falls from 71.7% to 36.2%, and the recall of the most severe class falls to zero. Published accuracies on this dataset lie within the range of the leaky protocol. The recovered slice-to-patient mapping of all versions is released to support patient-level evaluation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21203/rs.3.rs-12140399/v1"
+    },
+    {
+      "id": "openalex-W7254868608",
+      "doi": "10.5281/zenodo.25706873",
+      "title": "IMPROVING IMAGE DETECTION AND CLASSIFICATION MODELS IN COMPUTER VISION SYSTEMS BASED ON ARTIFICIAL INTELLIGENCE TECHNOLOGIES",
+      "title_zh": "",
+      "authors": [
+        "Hasanov Umid Jumayevich"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Smart Agriculture and AI"
+      ],
+      "abstract": "computer vision, artificial intelligence, image classification, object detection, convolutional neural network, MobileNetV3, attention mechanism, feature pyramid, transfer learning, focal loss, knowledge distillation, quantization, ablation study. This article develops a method for improving image detection and classification models intended for devices with limited computing resources. Classical methods, convolutional neural networks and Transformer-based models are compared, and the trade-off between accuracy and computational cost is formulated as a constrained optimisation problem. A hybrid model is proposed in which a lightweight MobileNetV3 backbone, a channel and spatial attention block and a multi-scale feature fusion module serve two output heads, one for classification and one for detection. The training scheme combines transfer learning, label smoothing, focal loss and a localisation loss, followed by knowledge distillation and INT8 quantization. Analytical estimates of the number of parameters are obtained for the added modules, and an experimental protocol with a leakage-free data split and an ablation plan is defined. The approach can be applied in agriculture, medicine, industrial quality control and transport.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.5281/zenodo.25706873"
+    },
+    {
+      "id": "openalex-W7254869871",
+      "doi": "10.65405/afc6te33",
+      "title": "An Intelligent Real-Time System for Exam Cheating Detection using Computer Vision and Deep Neural Networks",
+      "title_zh": "",
+      "authors": [
+        "Abdulghani Abied",
+        "AllaEddin Gribi",
+        "Malak  T.  Khalaf"
+      ],
+      "year": 2026,
+      "venue": "Comprehensive Journal of Science",
+      "field": "社会科学",
+      "topics": [
+        "Academic integrity and plagiarism",
+        "Human Pose and Action Recognition",
+        "Face recognition and analysis"
+      ],
+      "abstract": "The rapid digital transformation in education has introduced new challenges to academic integrity during examinations. Traditional monitoring that relies solely on human supervision is no longer sufficient due to the large number of students and increasingly sophisticated cheating methods. This study aims to develop an integrated real-time cheating detection system based on computer vision and deep learning. The system combines object detection (YOLOv11), pose estimation (MediaPipe), head orientation analysis using the Perspective-n-Point algorithm, and (GhostFaceNet) for facial recognition. The system processes live video streams to identify suspicious behaviors such as looking away, hand proximity to the face, and interaction with unauthorized objects like mobile phones and books. A multi-component suspicion scoring mechanism assigns relative weights: head orientation (75%), hand proximity to the face (15%), and hand-object interaction (10%), producing a unified suspicion score. The system achieves a high frame rate (FPS), ensuring smooth display and immediate responsiveness through a Flask-based interface, while reducing false alarms via temporal smoothing with Exponential Moving Average (EMA) and a deduplication mechanism. Furthermore, the system adheres to privacy standards by storing only suspicious frames and automatically deleting data to safeguard student information. This work represents a practical and academic contribution to strengthening academic integrity and reducing human errors in exam monitoring.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://cjos.histr.edu.ly/index.php/journal/article/download/2926/2608",
+      "url": "https://doi.org/10.65405/afc6te33"
+    },
+    {
+      "id": "openalex-W7254908682",
+      "doi": "10.24090/ijrme.v4i2.16774",
+      "title": "Pre-Tertiary School Background and Freshman Mathematics Learning Styles",
+      "title_zh": "",
+      "authors": [
+        "Gebremichael Gebrehiwot",
+        "Hailu Nigus",
+        "Abreha Tesfay Weldeslassie",
+        "Ataklti Abraha",
+        "Gebreslassie Tesfay"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Research in Mathematics Education",
+      "field": "社会科学",
+      "topics": [
+        "Learning Styles and Cognitive Differences",
+        "Mathematics Education and Programs",
+        "Evaluation of Teaching Practices"
+      ],
+      "abstract": "Understanding students' previous schooling as a determinant of teaching strategies is key for constructing equitable learning experiences in higher education level. This quantitative investigation was performed at Mekelle University with 347 first-year Basic Mathematics students in relation to school background variations in learning styles preferences with Fleming's VARK model. A cross-sectional research design was used. A validated VARK Inventory (α = 0.82–0.87) was used. Kinesthetic learning was the most frequently reported preference (38.04%) followed by multimodal (25.07%). Aural learning was the least frequently reported preference (8.07%). Learning style category was not significantly associated with school type, χ²(12) = 18.34, p = 0.106. In contrast, there were significant academic performance differences obtained between school types, F(3,343) = 12.61, p < 0.001, η² = 0.099. Students from non-governmental schools earned a larger proportion of A grades (78.26%) than public schools (15.48%). Moreover, qualitative student narratives (n = 347) suggested that school background played an integral part in regulating strategic adaptability and metacognitive awareness though discrete learning category similarity was non-significant. The disparity in learning styles in contrast to the dominant lecture-based instruction presents a hurdle of engagement as merely 8.07% are aural. The findings suggest there is a barrier of engagement that necessitates providing adequate transition programs particularly for students from schools with limited resources.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://ejournal.uinsaizu.ac.id/index.php/ijrme/article/download/16774/5240",
+      "url": "https://doi.org/10.24090/ijrme.v4i2.16774"
     },
     {
       "id": "arxiv-2403.05530",
