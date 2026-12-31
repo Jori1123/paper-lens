@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T02:44:21.746512+00:00",
+    "updated_at": "2026-12-31T02:47:51.379536+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 7969
+    "count": 7994
   },
   "papers": [
     {
@@ -1904,6 +1904,30 @@
       "url": "https://doi.org/10.1016/j.cossms.2026.101305"
     },
     {
+      "id": "openalex-W7160920676",
+      "doi": "10.68792/012.02.2026",
+      "title": "Artificial Intelligence in Human Resource Management: Opportunities for Digital Transformation and Administrative Performance Improvement among Employees in the Palestinian Health Sector",
+      "title_zh": "",
+      "authors": [
+        "Sa'ed Basheer"
+      ],
+      "year": 2026,
+      "venue": "Global Journal of Research and Studies",
+      "field": "社会科学",
+      "topics": [
+        "AI and HR Technologies",
+        "Impact of AI and Big Data on Business and Society",
+        "Artificial Intelligence Applications"
+      ],
+      "abstract": "This study examines the role of artificial intelligence (AI) in human resource management within the Palestinian healthcare sector, focusing on opportunities for digital transformation and improvements in employees' administrative performance. It addresses a gap in understanding how the strategic use of AI can support administrative efficiency, institutional communication, employee motivation, and productivity. The study adopted a convergent parallel mixed-methods design using concurrent triangulation. Quantitative data were collected through an electronic questionnaire completed by 75 participants from human resource departments and hospitals. The qualitative component comprised 43 Delphi interviews with experts and managers from Palestine and abroad. A systematic literature review followed the PRISMA framework. Data were analyzed using SPSS version 26 and MAXQDA version 2020. Participants rated AI's contribution to administrative performance highly. A strong positive correlation was found between the assessed role of AI and perceived administrative performance (r = 0.618), with no statistically significant differences across the reported demographic variables. Participants linked successful adoption to digital skills, institutional awareness, and suitable technological infrastructure. The main challenges were shortages of digitally skilled personnel, high costs, and absent regulatory legislation. The study recommends a comprehensive national strategy to build capacity, develop policies, and strengthen partnerships. It proposes a three-stage implementation roadmap comprising infrastructure development, capacity building, and continuous evaluation.",
+      "abstract_zh": "",
+      "citations": 5,
+      "popularity": 35,
+      "open_access": true,
+      "pdf_url": "https://gjshr.cz/ArticlesFiles/Article-24.pdf",
+      "url": "https://doi.org/10.68792/012.02.2026"
+    },
+    {
       "id": "openalex-W7223696553",
       "doi": "10.5281/zenodo.23661380",
       "title": "An independent rebuild, kernel replay and statement audit of the openai/NavierStokesAndEuler breakdown theorems (independently rebuilt and audited; not a claim that a Clay problem is solved)",
@@ -2163,6 +2187,66 @@
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3873132"
+    },
+    {
+      "id": "openalex-W7214387852",
+      "doi": "10.1057/s41599-026-09144-1",
+      "title": "Artificial Intelligence for environmental sustainability: a systematic review of applications, impact pathways, and governance implications",
+      "title_zh": "",
+      "authors": [
+        "Anh Tuan Vu",
+        "Hang Trinh Thi Thu"
+      ],
+      "year": 2026,
+      "venue": "Humanities and Social Sciences Communications",
+      "field": "环境科学",
+      "topics": [
+        "Innovation, Sustainability, Human-Machine Systems",
+        "Artificial Intelligence Applications",
+        "Environmental Sustainability and Technology"
+      ],
+      "abstract": "The escalating urgency of climate change and environmental degradation has intensified demand for scalable solutions that strengthen system resilience and support progress toward the Sustainable Development Goals. Artificial intelligence offers substantial potential to enhance environmental monitoring and decision support, yet the evidence remains dispersed across domains, methods, and industry contexts. This study provides a systematic review of AI for environmental sustainability, synthesizing evidence from 493 identified journal articles. The review examines how AI is applied to environmental sustainability and identifies the main barriers affecting its outcomes. It uses an impact-pathway framework to explain how institutional capacity and governance shape the environmental effects of AI deployment. Findings indicate that AI applications concentrate in infrastructure-intensive sectors, particularly transportation, communication, and electric, gas, and sanitary services, followed by cross-cutting domains spanning IT-enabled environmental applications, water systems, and resource management. Across sectors, supervised and unsupervised learning, deep learning, forecasting, anomaly detection, and optimization-oriented approaches are most prevalent, while text-intensive approaches such as natural language processing (NLP) and sequence mining remain comparatively underexplored. The review shows that net sustainability outcomes depend on the balance between measurable environmental gains and the operational and lifecycle burdens of AI deployment. The proposed framework identifies governance capacity, Green AI engineering, and infrastructure choices as factors that shape this balance.",
+      "abstract_zh": "",
+      "citations": 4,
+      "popularity": 33,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09144-1_reference.pdf",
+      "url": "https://doi.org/10.1057/s41599-026-09144-1"
+    },
+    {
+      "id": "openalex-W7221564433",
+      "doi": "10.1038/s41597-026-08386-7",
+      "title": "MIMIC-IV-Echo: An Echocardiography Dataset Integrated with the MIMIC-IV Ecosystem",
+      "title_zh": "",
+      "authors": [
+        "Brian J. Gow",
+        "Ahram Han",
+        "Nathaniel R. Greenbaum",
+        "Tom Joseph Pollard",
+        "Jonathan W. Waks",
+        "Benjamin Moody",
+        "Alistair E. W. Johnson",
+        "Elizabeth Herbst",
+        "Parastou Eslami",
+        "Takeshi Tohyama",
+        "Roger G. Mark",
+        "Steven Horng"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Healthcare",
+        "Artificial Intelligence in Healthcare and Education",
+        "Cardiovascular Function and Risk Factors"
+      ],
+      "abstract": "MIMIC-IV-Echo is a publicly available dataset of echocardiographic imaging and structured quantitative measurements linked to the MIMIC-IV clinical database. The module includes more than 7,000 transthoracic echocardiogram studies in DICOM format acquired between 2017 and 2019, accompanied by over 200,000 structured measurement studies spanning transthoracic, transesophageal, and stress echocardiography from 2008 through 2022. Imaging files retain their original multi-frame structure and acquisition characteristics, while structured measurements provide clinician-reviewed quantitative parameters recorded during routine clinical interpretation. All records are deidentified and linked to the broader MIMIC-IV ecosystem through shared identifiers and date shifting, enabling integration with hospital, ICU, emergency department, laboratory, medication, and clinical note data. By providing both raw echocardiographic imaging and associated quantitative measurements, MIMIC-IV-Echo supports a wide range of research applications in cardiovascular imaging, multimodal learning, phenotyping, and clinical outcome modeling. The dataset is freely available on PhysioNet.",
+      "abstract_zh": "",
+      "citations": 4,
+      "popularity": 33,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08386-7_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-08386-7"
     },
     {
       "id": "openalex-W4366303919",
@@ -2754,6 +2838,32 @@
       "open_access": true,
       "pdf_url": "https://arxiv.org/pdf/2606.12595",
       "url": "https://arxiv.org/abs/2606.12595"
+    },
+    {
+      "id": "openalex-W7214297028",
+      "doi": "10.1057/s41599-026-08897-z",
+      "title": "Gen Z’s digital activism: youth-led protests and political crises in Asia",
+      "title_zh": "",
+      "authors": [
+        "Phul Prasad Subedi",
+        "Bhumiswor Sharma",
+        "Abiral Sangroula"
+      ],
+      "year": 2026,
+      "venue": "Humanities and Social Sciences Communications",
+      "field": "社会科学",
+      "topics": [
+        "Social Media and Politics",
+        "Youth, Politics, and Society",
+        "Sociopolitical Dynamics in Russia"
+      ],
+      "abstract": "This study examines the role of Generation Z (Gen Z) in shaping political crises and social protests across 20 Asian countries between 2019 and 2025, with a focus on the dynamics of digital activism. Through qualitative content and sentiment analysis using natural language processing (NLP) methods, this research uncovers how Gen Z mobilizes leaderless, digitally driven movements against corruption, economic inequality, and authoritarian governance. Findings reveal common cross-country patterns, including hybrid online–offline tactics, symbolic acts of resistance, and decentralized leadership structures. While social media amplifies youth voices and accelerates mobilization, it simultaneously increases vulnerability to state repression, producing divergent outcomes ranging from leadership change to reinforced authoritarian control. The discussion highlights critical implications for governance, digital rights, and youth political participation, underscoring the urgent need for inclusive policies that address both democratic engagement and socioeconomic grievances. This article contributes to the broader understanding of post-digital activism and its transformative potential in the Global South.",
+      "abstract_zh": "",
+      "citations": 3,
+      "popularity": 31,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41599-026-08897-z_reference.pdf",
+      "url": "https://doi.org/10.1057/s41599-026-08897-z"
     },
     {
       "id": "openalex-W4212768633",
@@ -7780,6 +7890,37 @@
       "open_access": true,
       "pdf_url": "https://www.tesolcommunications.com/attachments/files/AMWVH9OGRJDODBLFYJGZDMJNJ9ZDZJFY2Y2EZDNM4ZTLKFYWQ03M2I18MDDMAY2FIEMDZI9MMRJ5OTVM8YTM0DNWQ4FLJAX3NDUYEMJY24LMFL.pdf",
       "url": "https://doi.org/10.58304/tc.261206"
+    },
+    {
+      "id": "openalex-W7166657661",
+      "doi": "10.1038/s41597-026-08738-3",
+      "title": "Multi-sensor dataset of a tendon-driven continuum robot in dynamic motion",
+      "title_zh": "",
+      "authors": [
+        "Andrea Gotelli",
+        "Tongjia Zheng",
+        "Angela Peloso",
+        "Spencer Teetaert",
+        "Puspita Triana Dewi",
+        "Greg Zetko",
+        "Chengnan Shentu",
+        "Jessica Burgner-Kahrs"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "机器人学",
+      "topics": [
+        "Soft Robotics and Applications",
+        "Robotic Mechanisms and Dynamics",
+        "Robotic Locomotion and Control"
+      ],
+      "abstract": "We present a multi-sensor dataset of a single-segment tendon-driven continuum robot undergoing quasi-static motions, dynamic trajectories, and contact interactions with a tracked object in the workspace. Six sensing modalities are recorded synchronously: optical motion capture of five disk poses along the backbone, fiber-optic distributed strain sensing (with shape reconstruction), tendon tension and displacement, base force–torque, and an external object pose and contact force. The dataset is organized into three subsets targeting distinct research tasks: quasi-static configurations for mechanical parameter identification and static model validation; dynamic trajectories (planar sweeps, star patterns, circular paths, and Lissajous curves at two actuation speeds) for dynamics modeling, state estimation, and learning-based methods; and dynamic motions with simultaneous contact measurements for contact interaction analysis. Both raw sensor recordings and processed data (low-pass filtered at 15 Hz, uniformly resampled at 100 Hz, and time-aligned) are provided in a consistent file structure with documented variable naming. Dataset quality is characterized through cross-modal validation, including pairwise cross-correlation of all sensor streams and force–kinematics consistency checks. The robot platform is assembled from commercially available components with a fully documented design.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08738-3_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-08738-3"
     },
     {
       "id": "openalex-W7117973916",
@@ -60206,10 +60347,10 @@
       ],
       "year": 2026,
       "venue": "Humanities and Social Sciences Communications",
-      "field": "社会科学",
+      "field": "Agricultural and Biological Sciences",
       "topics": [
-        "Survey Methodology and Nonresponse",
-        "Digital Marketing and Social Media",
+        "Food Safety and Hygiene",
+        "Regulation and Compliance Studies",
         "Data-Driven Disease Surveillance"
       ],
       "abstract": "Foodborne illnesses present a significant public health challenge, as traditional restaurant inspection systems are often constrained by limited resources, infrequent monitoring cycles, and difficulties in ensuring sustained compliance with hygiene standards. This study examines the potential of online consumer reviews as a decentralized, real-time complement to conventional inspections in enhancing restaurant hygiene. Using a unique dataset of Yelp reviews and official inspection records from Arizona restaurants (2015–2020), we apply natural language processing (NLP) techniques to identify that 4.6% of all reviews contain hygiene-related complaints, and we assess their associations with subsequent inspection outcomes. Our findings show that hygiene-related complaints are strongly associated with future hygiene violations. For non-claimed restaurants, a single hygiene-related complaint is associated with a 75.4% increase in the expected number of violations at the next inspection. In contrast, for claimed restaurants, this relationship is associated with a 3.3% decrease. Furthermore, some chain restaurants—although they did not publicly respond to complaints—appear to adopt more proactive internal strategies: each additional complaint is associated with a 6.3% reduction in priority violations, after controlling for relevant covariates. These results suggest that online reviews may help reduce information asymmetries and may create incentives for improvements in hygiene practices. By illustrating how consumer-generated feedback can supplement traditional regulatory mechanisms, this study contributes to both the public health and online review literature. It also offers actionable implications for consumers, restaurant managers, platform operators, and policymakers. Incorporating online review signals into public health surveillance systems may enhance the efficiency and effectiveness of food safety monitoring, ultimately helping to reduce the risk of foodborne illnesses.",
@@ -77935,7 +78076,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s40494-026-03038-w_reference.pdf",
       "url": "https://doi.org/10.1038/s40494-026-03038-w"
     },
     {
@@ -104080,7 +104221,7 @@
         "Lexicography and Language Studies",
         "Topic Modeling"
       ],
-      "abstract": "Abstract Arabic is a linguistically and culturally rich language with a vast vocabulary that spans scientific, religious, and literary domains. However, large-scale lexical datasets linking Arabic words to precise definitions remain limited. We present MURAD (Multi-domain Unified Reverse Arabic Dictionary), an open lexical dataset with 96,243 word–definition pairs. The data come from trusted reference works and educational sources. Extraction used a hybrid pipeline integrating direct text parsing, optical character recognition, and automated reconstruction. This pipeline is designed to improve accuracy and minimize extraction noise. Its output undergoes validation through systematic quality checks and human review. Each record pairs a target word with its standardized Arabic definition and includes metadata specifying the source domain. The dataset encompasses terms from linguistics, Islamic studies, mathematics, physics, psychology, and engineering, supporting both computational linguistics and lexicographic research. Potential applications include reverse dictionary modeling, semantic retrieval, and educational tools. The release of this resource is intended to advance Arabic natural language processing and facilitate reproducible research on Arabic lexical semantics.",
+      "abstract": "Arabic is a linguistically and culturally rich language with a vast vocabulary that spans scientific, religious, and literary domains. However, large-scale lexical datasets linking Arabic words to precise definitions remain limited. We present MURAD (Multi-domain Unified Reverse Arabic Dictionary), an open lexical dataset with 96,243 word–definition pairs. The data come from trusted reference works and educational sources. Extraction used a hybrid pipeline integrating direct text parsing, optical character recognition, and automated reconstruction. This pipeline is designed to improve accuracy and minimize extraction noise. Its output undergoes validation through systematic quality checks and human review. Each record pairs a target word with its standardized Arabic definition and includes metadata specifying the source domain. The dataset encompasses terms from linguistics, Islamic studies, mathematics, physics, psychology, and engineering, supporting both computational linguistics and lexicographic research. Potential applications include reverse dictionary modeling, semantic retrieval, and educational tools. The release of this resource is intended to advance Arabic natural language processing and facilitate reproducible research on Arabic lexical semantics.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
@@ -110356,7 +110497,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09550-5_reference.pdf",
       "url": "https://doi.org/10.1057/s41599-026-09550-5"
     },
     {
@@ -147206,12 +147347,12 @@
         "Vehicle License Plate Recognition",
         "Advanced Neural Network Applications"
       ],
-      "abstract": "Abstract This paper introduces the Persian Handwritten Digits and Symbols Dataset (PHDD), an open benchmark designed to facilitate research in Persian optical character recognition (OCR) and pattern recognition. The dataset comprises 40,214 grayscale images of handwritten Persian numerals and mathematical symbols, collected from about 200 volunteer students at the University of Zanjan. The dataset was processed through a fully automated pipeline developed in Python using OpenCV. The pipeline performs character detection, automatic cropping, denoising, normalization, and resizing to 28 × 28 pixels, yielding uniform, high-quality images stored in lossless PNG format. All preprocessing scripts and the full data-generation workflow are publicly available. Beyond dataset compilation, a convolutional neural network (CNN) was trained for feature extraction and multi-class classification, producing robust descriptor embeddings. A two-dimensional visualization of these learned descriptors using the t-SNE technique reveals compact, well-separated clusters, demonstrating the discriminative power of the extracted features. PHDD provides a valuable foundation for applications in deep learning, computer vision, image classification, and OCR, enabling reproducible studies in handwritten digit and symbol recognition.",
+      "abstract": "This paper introduces the Persian Handwritten Digits and Symbols Dataset (PHDD), an open benchmark designed to facilitate research in Persian optical character recognition (OCR) and pattern recognition. The dataset comprises 40,214 grayscale images of handwritten Persian numerals and mathematical symbols, collected from about 200 volunteer students at the University of Zanjan. The dataset was processed through a fully automated pipeline developed in Python using OpenCV. The pipeline performs character detection, automatic cropping, denoising, normalization, and resizing to 28 × 28 pixels, yielding uniform, high-quality images stored in lossless PNG format. All preprocessing scripts and the full data-generation workflow are publicly available. Beyond dataset compilation, a convolutional neural network (CNN) was trained for feature extraction and multi-class classification, producing robust descriptor embeddings. A two-dimensional visualization of these learned descriptors using the t-SNE technique reveals compact, well-separated clusters, demonstrating the discriminative power of the extracted features. PHDD provides a valuable foundation for applications in deep learning, computer vision, image classification, and OCR, enabling reproducible studies in handwritten digit and symbol recognition.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08453-z_reference.pdf",
       "url": "https://doi.org/10.1038/s41597-026-08453-z"
     },
     {
@@ -172471,12 +172612,12 @@
         "Financial Reporting and XBRL",
         "Corporate Taxation and Avoidance"
       ],
-      "abstract": "Abstract The financial condition and business environment of a firm are difficult to fully capture using only the quantitative figures presented in financial statements. Business reports and audit reports contain important information that complements structured financial data—such as business structure, risk factors, accounting policies, management judgments, and audit opinions—in the form of text and tables. However, existing financial and tax panels and corporate disclosure document corpora are generally provided separately, and publicly available data resources that directly link quantitative data with original disclosure documents at the same firm–year level remain limited. Moreover, procedures for collecting disclosure documents, identifying firms, matching fiscal years, cleaning XML, restoring table structures, and converting text vary across researchers, which may undermine the reproducibility of analyses and the comparability of findings across studies. To mitigate these problems, this study constructs KOTAX, an integrated corporate disclosure corpus linked to a financial and tax panel of Korean listed firms. KOTAX consists of 25,145 firm–year observations for 2,259 firms listed on KOSPI and KOSDAQ from 2011 to 2025, together with 60,908 linked documents—business reports, separate audit reports, and consolidated audit reports—covering 2,256 of these firms. The firm–year panel extends the construction methodology of our prior dataset, KoTaP, to fiscal year 2025; the newly added elements are two tax-payment volatility measures (TaxPaid_Sale_SD3/SD5) and the firm–year-level linkage to original disclosure documents. Each document is linked to a panel observation by firm identifier, fiscal year, and report type, and we provide deterministic processing code that generates cleaned XML, structure-preserving text, and hierarchical JSON from the original XML. This enables researchers to combine quantitative financial and tax information with unstructured disclosure information at the same unit of analysis, and to conduct research on text analysis, financial figure extraction, table understanding, structure-based retrieval, and retrieval-augmented generation in a reproducible manner. Although its empirical coverage is Korean, the resource is not tax-specific: it can support research in financial reporting, auditing, disclosure, corporate governance, financial natural language processing, table understanding, and document retrieval, and it provides a non-U.S. benchmark for testing the portability of methods developed on other filing systems. The deterministic linkage and processing framework can also be adapted to other jurisdictions with jurisdiction-specific collection and parsing rules, supporting reproducible cross-market comparative research.",
+      "abstract": "The financial condition and business environment of a firm are difficult to fully capture using only the quantitative figures presented in financial statements. Business reports and audit reports contain important information that complements structured financial data—such as business structure, risk factors, accounting policies, management judgments, and audit opinions—in the form of text and tables. However, existing financial and tax panels and corporate disclosure document corpora are generally provided separately, and publicly available data resources that directly link quantitative data with original disclosure documents at the same firm–year level remain limited. Moreover, procedures for collecting disclosure documents, identifying firms, matching fiscal years, cleaning XML, restoring table structures, and converting text vary across researchers, which may undermine the reproducibility of analyses and the comparability of findings across studies. To mitigate these problems, this study constructs KOTAX, an integrated corporate disclosure corpus linked to a financial and tax panel of Korean listed firms. KOTAX consists of 25,145 firm–year observations for 2,259 firms listed on KOSPI and KOSDAQ from 2011 to 2025, together with 60,908 linked documents—business reports, separate audit reports, and consolidated audit reports—covering 2,256 of these firms. The firm–year panel extends the construction methodology of our prior dataset, KoTaP, to fiscal year 2025; the newly added elements are two tax-payment volatility measures (TaxPaid_Sale_SD3/SD5) and the firm–year-level linkage to original disclosure documents. Each document is linked to a panel observation by firm identifier, fiscal year, and report type, and we provide deterministic processing code that generates cleaned XML, structure-preserving text, and hierarchical JSON from the original XML. This enables researchers to combine quantitative financial and tax information with unstructured disclosure information at the same unit of analysis, and to conduct research on text analysis, financial figure extraction, table understanding, structure-based retrieval, and retrieval-augmented generation in a reproducible manner. Although its empirical coverage is Korean, the resource is not tax-specific: it can support research in financial reporting, auditing, disclosure, corporate governance, financial natural language processing, table understanding, and document retrieval, and it provides a non-U.S. benchmark for testing the portability of methods developed on other filing systems. The deterministic linkage and processing framework can also be adapted to other jurisdictions with jurisdiction-specific collection and parsing rules, supporting reproducible cross-market comparative research.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08701-2_reference.pdf",
       "url": "https://doi.org/10.1038/s41597-026-08701-2"
     },
     {
@@ -177154,7 +177295,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s40494-026-03073-7_reference.pdf",
       "url": "https://doi.org/10.1038/s40494-026-03073-7"
     },
     {
@@ -177178,12 +177319,12 @@
         "Insect-Plant Interactions and Control",
         "Advanced Neural Network Applications"
       ],
-      "abstract": "Lepidopteran defoliators drive continuous yield losses in global maize production. Current computer vision datasets focus on late-stage, macroscopic defoliation, missing the temporal progression of early-stage herbivory. Here, we present a chronologically resolved dataset of 14,642 unaugmented images tracking maize leaf bite marks. The collection records feeding patterns from four primary pests ( Spodoptera frugiperda , Spodoptera litura , Mythimna separata , and Agrotis ipsilon ). Each image contains tripartite annotations: pest species, estimated larval instar, and chronological age. Standardized rearing combined with high-resolution flatbed scanning captures the micro-textural boundaries of the bite marks. Baseline multi-task learning and cross-instar evaluations quantify the morphological distribution shifts occurring across developmental stages. By linking visual phenotypes to developmental timelines, this dataset establishes a controlled-environment benchmark for evaluating fine-grained visual classification (FGVC) and developmental domain adaptation, providing a foundation for future early warning research.",
+      "abstract": "Lepidopteran defoliators drive continuous yield losses in global maize production. Current computer vision datasets focus on late-stage, macroscopic defoliation, missing the temporal progression of early-stage herbivory. Here, we present a chronologically resolved dataset of 14,642 unaugmented images tracking maize leaf bite marks. The collection records feeding patterns from four primary pests (Spodoptera frugiperda, Spodoptera litura, Mythimna separata, and Agrotis ipsilon). Each image contains tripartite annotations: pest species, estimated larval instar, and chronological age. Standardized rearing combined with high-resolution flatbed scanning captures the micro-textural boundaries of the bite marks. Baseline multi-task learning and cross-instar evaluations quantify the morphological distribution shifts occurring across developmental stages. By linking visual phenotypes to developmental timelines, this dataset establishes a controlled-environment benchmark for evaluating fine-grained visual classification (FGVC) and developmental domain adaptation, providing a foundation for future early warning research.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08441-3_reference.pdf",
       "url": "https://doi.org/10.1038/s41597-026-08441-3"
     },
     {
@@ -178038,12 +178179,12 @@
         "Multimodal Machine Learning Applications",
         "Infrastructure Maintenance and Monitoring"
       ],
-      "abstract": "Fabric defect detection plays a critical role in intelligent textile manufacturing, where reliable identification of surface anomalies is essential for maintaining product quality and production efficiency. Although numerous fabric defect datasets have been proposed, existing resources primarily focus on visual modalities and lack structured semantic descriptions of defects, limiting their applicability to emerging vision-language learning paradigms. To address this limitation, we introduce LangFabric , the first language-annotated multimodal fabric dataset designed for fabric defect detection in real textile production environments. LangFabric consists of 6,384 paired samples, each comprising a high-resolution fabric image and a corresponding structured textual description. The dataset covers 16 distinct fabric texture categories and 12 defect types, including both structural and non-structural anomalies. In addition to pixel-level semantic segmentation masks for precise defect localization, each image is annotated with structured textual prompts describing defect category, structural attributes, spatial location, and relative size. The data are collected inline from an industrial air-jet loom under realistic manufacturing conditions, ensuring practical variability in texture patterns and illumination. By systematically integrating visual and linguistic modalities, LangFabric provides a comprehensive benchmark for multimodal fabric defect analysis, research on anomaly detection, one-class learning, and vision-language alignment research under realistic industrial data distributions. We anticipate that LangFabric will facilitate the development of more robust, interpretable, and semantically-aware industrial inspection systems.",
+      "abstract": "Fabric defect detection plays a critical role in intelligent textile manufacturing, where reliable identification of surface anomalies is essential for maintaining product quality and production efficiency. Although numerous fabric defect datasets have been proposed, existing resources primarily focus on visual modalities and lack structured semantic descriptions of defects, limiting their applicability to emerging vision-language learning paradigms. To address this limitation, we introduce LangFabric, the first language-annotated multimodal fabric dataset designed for fabric defect detection in real textile production environments. LangFabric consists of 6,384 paired samples, each comprising a high-resolution fabric image and a corresponding structured textual description. The dataset covers 16 distinct fabric texture categories and 12 defect types, including both structural and non-structural anomalies. In addition to pixel-level semantic segmentation masks for precise defect localization, each image is annotated with structured textual prompts describing defect category, structural attributes, spatial location, and relative size. The data are collected inline from an industrial air-jet loom under realistic manufacturing conditions, ensuring practical variability in texture patterns and illumination. By systematically integrating visual and linguistic modalities, LangFabric provides a comprehensive benchmark for multimodal fabric defect analysis, research on anomaly detection, one-class learning, and vision-language alignment research under realistic industrial data distributions. We anticipate that LangFabric will facilitate the development of more robust, interpretable, and semantically-aware industrial inspection systems.",
       "abstract_zh": "",
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08651-9_reference.pdf",
       "url": "https://doi.org/10.1038/s41597-026-08651-9"
     },
     {
@@ -191902,7 +192043,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09819-9_reference.pdf",
       "url": "https://doi.org/10.1057/s41599-026-09819-9"
     },
     {
@@ -206268,7 +206409,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://joiv.org/index.php/joiv/article/viewFile/7088/2029",
       "url": "https://doi.org/10.62527/joiv.10.6-2.7088"
     },
     {
@@ -206659,6 +206800,543 @@
       "open_access": true,
       "pdf_url": "https://ejournal.uinsaizu.ac.id/index.php/ijrme/article/download/16774/5240",
       "url": "https://doi.org/10.24090/ijrme.v4i2.16774"
+    },
+    {
+      "id": "openalex-W7254872547",
+      "doi": "10.47116/apjcri.2026.12.80",
+      "title": "Characteristics and Outcomes of Nurse-Led Digital Health Interventions for Older Adults: A Scoping Review",
+      "title_zh": "",
+      "authors": [
+        "Jeong Eun Sim"
+      ],
+      "year": 2026,
+      "venue": "Asia-pacific Journal of Convergent Research Interchange",
+      "field": "医学",
+      "topics": [
+        "Technology Use by Older Adults",
+        "Telemedicine and Telehealth Implementation",
+        "Mobile Health and mHealth Applications"
+      ],
+      "abstract": "This study aimed to map nurse-led digital health interventions for older adults and identify the types of digital technologies, intervention characteristics, nursing roles, and major outcomes. A scoping review was conducted according to the Joanna Briggs Institute methodology and reported following the PRISMA Extension for Scoping Reviews (PRISMA-ScR). Relevant studies published from database inception to June 3, 2026, were searched in international and Korean databases. Fifteen studies were included in the final analysis. Digital technologies included remote monitoring, mobile applications, web-based telehealth, smartphones, telepresence robots, smart devices, and social media platforms. Remote interventions accounted for 46.7% of the studies, while 53.3% combined digital or remote approaches with planned face-to-face components. The most frequent nursing role was self-management facilitator (73.3%), followed by health educator and health status monitor/clinical assessor (66.7% each), and feedback provider (60.0%). The most frequently evaluated outcomes were physical, clinical, or functional outcomes (80.0%), followed by quality of life (66.7%), self-management or health behavior outcomes and digital or intervention implementation-related outcomes (60.0% each), psychological outcomes (53.3%), and healthcare utilization outcomes (46.7%). Safety and economic outcomes were evaluated in only 13.3% and 6.7% of the studies, respectively. These findings indicate that nurses perform diverse professional roles in digital health interventions beyond technology-mediated monitoring. Future interventions should integrate digital technologies with clearly defined nursing roles while considering older adults’ health status and ability to use digital technologies.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "http://apjcriweb.org/content/vol12no12/80.pdf",
+      "url": "https://doi.org/10.47116/apjcri.2026.12.80"
+    },
+    {
+      "id": "openalex-W7254914416",
+      "doi": "10.47116/apjcri.2026.12.30",
+      "title": "Robot-Manipulation (RX) Transition and Dual-Use Supply Chain Reconfiguration of Automotive Parts Firms in Jeonnam-Gwangju: A Design-Science Analysis Based on Synthetic Archetypes",
+      "title_zh": "",
+      "authors": [
+        "Hyun-Soo Oh"
+      ],
+      "year": 2026,
+      "venue": "Asia-pacific Journal of Convergent Research Interchange",
+      "field": "社会科学",
+      "topics": [
+        "Supply Chain Resilience and Risk Management",
+        "Coopetition, Strategic Alliances and Business Networks",
+        "Impact of AI and Big Data on Business and Society"
+      ],
+      "abstract": "As regional manufacturing shifts toward physical AI and robot-based automation, automotive parts suppliers embedded in captive subcontracting relationships face structural vulnerabilities stemming from single-domain demand dependence. This study examines how the diffusion of robot-manipulation (RX) capability enables a dual-use, vehicle-plus-robot reconfiguration of the Jeonnam-Gwangju automotive parts supply chain. Adopting a design-science approach, we construct a fully specified synthetic network of four firm-level ego-network archetypes, disclose the complete node and tie lists, and compare a fourteen-node single-domain baseline with a seventeen-node dual-use configuration using four structural metrics and deterministic resilience tests. Under the stated diffusion rules, dual-use adoption increases effective size, lowers constraint, and raises the betweenness of the adopting archetypes, whereas the captive supplier remains structurally locked by construction; an alternative rule permitting a single direct dual-use tie releases this lock, confirming its dependence on the rule. A size-matched placebo scenario separates scale effects from domain-diversification effects, and multi-node removal tests quantify the residual vulnerability of brokerage-dependent indirect paths under simultaneous broker failures. A sensitivity analysis across thirty deterministic configurations preserves the ranking of the two extreme archetypes, whereas the boundary between the two intermediate archetypes remains unstable. The study provides a transferable, fully reproducible structural framework with computed archetype benchmarks for regional RX policy, serving as a design baseline rather than an estimate of empirical effects.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "http://apjcriweb.org/content/vol12no12/30.pdf",
+      "url": "https://doi.org/10.47116/apjcri.2026.12.30"
+    },
+    {
+      "id": "openalex-W7255101156",
+      "doi": "10.1108/jfmm-04-2025-0166",
+      "title": "Conversational sophistication and perceived anthropomorphism in AI-mediated luxury service encounters",
+      "title_zh": "",
+      "authors": [
+        "Coral Cenizo"
+      ],
+      "year": 2026,
+      "venue": "Journal of Fashion Marketing and Management",
+      "field": "社会科学",
+      "topics": [
+        "AI in Service Interactions",
+        "Customer Service Quality and Loyalty",
+        "Social Robot Interaction and HRI"
+      ],
+      "abstract": "Purpose This study examines how perceived anthropomorphism in Artificial intelligence (AI) chatbots is associated with consumer satisfaction in AI-mediated online service interactions. It further investigates how this relationship is moderated by the chatbot’s conversational sophistication and users’ attitudes toward artificial intelligence attitude toward artificial intelligence (ATAI). Design/methodology/approach A between-subjects online experiment was conducted using a simulated version of Louis Vuitton’s e-commerce website. Participants interacted with either a low or high conversational sophistication chatbot. Perceived anthropomorphism, ATAI and experimental condition were analyzed using hierarchical regression to test a moderated moderation model predicting consumer satisfaction. Findings The fitted model reveals a three-way interaction between perceived anthropomorphism, conversational sophistication and ATAI. More favorable attitudes toward AI are associated with a stronger positive anthropomorphism–satisfaction relationship under high conversational sophistication and a stronger negative relationship under low conversational sophistication. These estimates remain provisional pending verification of the underlying response records. Originality/value This study advances a context-sensitive perspective on perceived anthropomorphism by examining conversational sophistication and users’ attitudes toward AI as joint boundary conditions of its association with satisfaction. Unlike prior work on embodied humanoid service robots, service-failure reactions to anthropomorphized chatbots, or aggregate effects of anthropomorphism across service technologies, it focuses on text-based luxury e-commerce encounters and uses the broader logic of uncanny incongruity to explain when perceived anthropomorphism is associated with higher versus lower satisfaction, without testing the classic non-linear uncanny valley curve.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1108/jfmm-04-2025-0166"
+    },
+    {
+      "id": "openalex-W7254901906",
+      "doi": "10.47116/apjcri.2026.12.04",
+      "title": "Knowledge Structure and Development Trends of Artificial Intelligence Applications in Museums: A Bibliometric Analysis",
+      "title_zh": "",
+      "authors": [
+        "Xu Tong Ding",
+        "Yi Xuan Zhou"
+      ],
+      "year": 2026,
+      "venue": "Asia-pacific Journal of Convergent Research Interchange",
+      "field": "社会科学",
+      "topics": [
+        "Museums and Cultural Heritage",
+        "Libraries and Information Services",
+        "Library Services and Librarianship"
+      ],
+      "abstract": "With the rapid advancement of artificial intelligence (AI) technologies, their applications in museums have expanded across exhibition and display, cultural heritage preservation, collection management, and public services. However, a systematic understanding of the knowledge structure, research hotspots, and evolutionary trends of AI applications in museums remains limited. This study analyzes publications related to AI applications in museums indexed in the Web of Science Core Collection (WoSCC) database. This study adopts a bibliometric approach, integrating VOSviewer, CiteSpace, and Pajek to examine research development trends, contributing countries and institutions, knowledge foundations, and thematic evolution. The results demonstrate that research on AI applications in museums has developed continuously since 2000, with rapid growth emerging after 2022. China, Italy, England, and the United States have made significant contributions, while universities and research institutions constitute the primary research contributors. This field's knowledge base is mainly associated with machine learning, deep learning, digital cultural heritage, museum digital transformation, and smart museums. Research themes have evolved from early explorations of image processing, object tracking, and interactive technologies toward broader applications, including virtual reality, augmented reality, computer vision, intelligent analysis, collection management, user acceptance, user experience, and service evaluation. Overall, AI applications in museums have become an interdisciplinary research field that integrates computer technologies, cultural heritage studies, and museum practices, reflecting the growing integration of technological innovation with museum digitalization and intelligent development.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "http://apjcriweb.org/content/vol12no12/4.pdf",
+      "url": "https://doi.org/10.47116/apjcri.2026.12.04"
+    },
+    {
+      "id": "openalex-W7255094166",
+      "doi": "10.66194/gvncijsv1i2-014",
+      "title": "A REVIEW OF ARTIFICIAL INTELLIGENCE TECHNIQUES FOR MEDICAL IMAGE SEGMENTATION",
+      "title_zh": "",
+      "authors": [
+        "M. THILAGAM ."
+      ],
+      "year": 2026,
+      "venue": "International Journal of Scientia",
+      "field": "计算机科学",
+      "topics": [
+        "Medical Image Segmentation Techniques",
+        "Advanced Neural Network Applications",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "abstract": "Medical image segmentation is a crucial task in computer-aided diagnosis (CAD) that is used to identify and outline anatomical structures, organs, tissues, and pathological regions from medical images. Accurate segmentation is crucial for diagnosis, treatment planning, disease monitoring, surgical guidance, and quantitative image analysis. Traditional image analysis techniques like thresholding, region growing, edge detection, and clustering are simple but not always effective for handling noise, low contrast, intensity variation, and complex anatomical structures. With the advent of machine learning and deep learning, medical image segmentation has been enhanced with automatic feature extraction and learning from data. Among these methods, CNN- and U-Net-based approaches have been popular for leveraging context and precise spatial localization. Recent developments include long-range context, generalization, and transferability models such as Vision Transformers, CNN-Transformer hybrid models, and foundation models like SAM and MedSAM. However, issues such as limited annotated data, domain shift, computational cost, uncertainty, poor generalization, and clinical validation remain. This review provides an overview of the development of AI methods for medical image segmentation, key methodological advances, required datasets, evaluation metrics, gaps in current research, and future perspectives. It emphasises the importance of achieving segmentation accuracy alongside efficiency, generalisation, explainability, and clinical reliability.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.66194/gvncijsv1i2-014"
+    },
+    {
+      "id": "openalex-W7172007472",
+      "doi": "10.1038/s40494-026-02825-9",
+      "title": "Lightweight transfer learning for weathering pattern recognition in stone cultural heritage: validation at Yungang Grottoes",
+      "title_zh": "",
+      "authors": [
+        "Yuan Cheng",
+        "Haomin Yu",
+        "Jiamei Xue",
+        "Jizhong Huang",
+        "Hongbin Yan"
+      ],
+      "year": 2026,
+      "venue": "npj Heritage Science",
+      "field": "Earth and Planetary Sciences",
+      "topics": [
+        "Building materials and conservation",
+        "Advanced Neural Network Applications",
+        "Infrastructure Maintenance and Monitoring"
+      ],
+      "abstract": "Accurate identification of weathering patterns is crucial for monitoring and preserving stone cultural heritage. While computer vision techniques offer promising solutions for weathering pattern identification, practical challenges exist in field applications, particularly regarding model deployment efficiency and real-time processing capabilities. This study proposes a transfer learning framework using four lightweight pre-trained architectures (DenseNet-121, Inception-v3, MobileNet-v3-small, and ResNet-18), adapted through fine-tuning and iterative L1 pruning for efficient weathering pattern classification. Using the UNESCO World Heritage Site Yungang Grottoes as a case study, a dataset of 1000 images of five weathering patterns (powdery, plate, strip, sheet, and crack weathering) was constructed under varied field conditions. MobileNet-v3-small achieved the best classification performance with 94.15% precision and an F1-score of 94.02%, while maintaining a compact model size of only 5.95 MB. All models support real-time inference, with ResNet-18 reaching up to 5754.89 FPS. This study provides an efficient framework for field monitoring in resource-constrained environments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s40494-026-02825-9_reference.pdf",
+      "url": "https://doi.org/10.1038/s40494-026-02825-9"
+    },
+    {
+      "id": "openalex-W7214061321",
+      "doi": "10.1038/s41597-026-08347-0",
+      "title": "Vineyard RGB-D, LiDAR and GNSS/RTK datasets for grapevine segmentation and localisation to enable autonomous robotic pruning",
+      "title_zh": "",
+      "authors": [
+        "Francisco Oliveira",
+        "João Tomás Castro",
+        "Daniel Queirós da Silva",
+        "José Boaventura",
+        "Mário Campos Cunha",
+        "Filipe N. Santos"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "Agricultural and Biological Sciences",
+      "topics": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Robotics and Sensor-Based Localization"
+      ],
+      "abstract": "Agricultural robotics is becoming increasingly relevant for executing arduous tasks where human labour is scarce. Grapevine pruning is a seasonal task that, when performed manually, requires a worker to perform selective cutting of the grapevine canes. For a robot to conduct this type of task autonomously, it needs to navigate the vineyard rows without colliding with the grapevines, as well as retain information regarding each grapevine to perform the operation. This work presents datasets collected in a vineyard, comprising RGB and depth images, LiDAR and GNSS/RTK data, acquired using both a handheld device and a mobile robot. Furthermore, 494 RGB images obtained from the handheld device recordings were annotated with segmentation masks in YOLO format. The datasets support the development and evaluation of computer vision, localisation, mapping and sensor fusion algorithms for autonomous robots. Technical validation demonstrates the consistency and usability of the annotated data for training deep learning models.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08347-0_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-08347-0"
+    },
+    {
+      "id": "openalex-W7240561418",
+      "doi": "10.1038/s41597-026-08685-z",
+      "title": "An Annotated Dataset for Plastic Waste Detection and Classification Across Diverse Outdoor Environments Using Deep Learning",
+      "title_zh": "",
+      "authors": [
+        "Md. Mijanur Rahman",
+        "Tarek Rahman",
+        "Mst Asifa Khatun",
+        "Afsana Mimi",
+        "Mst. Farha Musharrat Monira"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Waste Management and Recycling",
+        "Microplastics and Plastic Pollution"
+      ],
+      "abstract": "Plastic waste poses a growing challenge to environmental management and urban sustainability, creating a need for automated systems capable of detecting, localizing, and classifying discarded plastic materials in real-world environments. Although advances in computer vision and deep learning have enabled automated waste recognition, diverse, accurately annotated, and deployment-oriented datasets remain essential for developing robust and generalizable detection models. Here, we present PlasticVision-BD an annotated plastic-waste image dataset collected from diverse outdoor environments across Dhaka, Bangladesh. The dataset contains 6,356 high-quality images with 7,918 object-level annotations covering five common plastic-waste categories: Plastic-Bottle, Plastic-Cup, Plastic-Packet, Plastic-Straw, and Polythene. Images were captured using four different smartphone devices under naturally varying weather and illumination conditions, viewpoints, camera-to-object distances, object scales, backgrounds, and scene complexities. Each target object was manually annotated using bounding boxes to support supervised object detection and multi-object localization. The dataset was systematically preprocessed, augmented, and partitioned into training, validation, and test subsets using a 70:20:10 ratio. Technical validation was performed using small variants of YOLOv8, YOLOv12, and YOLOv26 for 50 epochs. YOLOv8 achieved an mAP@50 of 0.903 and mAP@50—95 of 0.671, YOLOv12 achieved 0.908 and 0.670, respectively, while YOLOv26 achieved 0.907 and 0.681. The corresponding precision, recall, and F1-score values further demonstrated consistent detection performance across the evaluated architectures. By combining real-world environmental variability, object-level annotations, structured dataset organization, and benchmark validation, this dataset provides a practical resource for research in plastic-waste detection, environmental monitoring, intelligent waste management, and robust computer vision.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08685-z_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-08685-z"
+    },
+    {
+      "id": "openalex-W7241986838",
+      "doi": "10.1038/s40494-026-03112-3",
+      "title": "Gazing at “Jinling Blue”: component-level segmentation and visual representation in heritage tourism images",
+      "title_zh": "",
+      "authors": [
+        "Jing Liang",
+        "Xiaoxiao Rao"
+      ],
+      "year": 2026,
+      "venue": "npj Heritage Science",
+      "field": "计算机科学",
+      "topics": [
+        "Image Processing and 3D Reconstruction",
+        "3D Surveying and Cultural Heritage",
+        "Cultural Heritage Management and Preservation"
+      ],
+      "abstract": "Tourism practices and social media have reshaped how cultural heritage is visually represented, yet how architectural form is selectively translated into heritage imagery remains underexplored, especially where historical references are limited. Focusing on the “Jinling Blue” phenomenon, this study investigates visual representation at the component level. A semantic-segmentation framework identified eight architectural components in user-generated tourism images, achieving an FG mIoU of 0.6940 ± 0.0037 and an FG Dice score of 0.8170 ± 0.0031. Downstream analysis revealed an uneven visual system in which Ridge, Wazuo Jianbian, and Bofeng formed a stable structural skeleton, while other components varied more selectively around it. Repetition and variation thus operated as interrelated features of the same representational process. The study demonstrates how computer vision can be extended beyond object recognition to provide quantitative evidence for interpreting visual representation in heritage tourism.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s40494-026-03112-3_reference.pdf",
+      "url": "https://doi.org/10.1038/s40494-026-03112-3"
+    },
+    {
+      "id": "openalex-W7249938930",
+      "doi": "10.1038/s41597-026-08907-4",
+      "title": "A Multi-View Video Dataset for Pediatric Gait Assessment",
+      "title_zh": "",
+      "authors": [
+        "Meihuan Huang",
+        "Boyi Li",
+        "Long Xu",
+        "Yifan Shen",
+        "Turong Chen",
+        "Xue Bai",
+        "Zhenkun Gu",
+        "Jianguo Cao",
+        "Meizhen Huang",
+        "Richard Huan Xu",
+        "Xu Cao"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "计算机科学",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Gait Recognition and Analysis",
+        "Cerebral Palsy and Movement Disorders"
+      ],
+      "abstract": "Gait abnormalities are common in children with neurological and orthopedic disorders, yet conventional three-dimensional gait analysis is costly, technically demanding, and not widely accessible. Computer vision-based markerless gait assessment offers a promising alternative; however, clinically annotated pediatric gait video datasets remain scarce. Here, we introduce ChildGait-MV, a publicly available multi-view pediatric gait dataset comprising 145 children with diverse gait disorders and 1,728 gait recordings collected from sagittal and coronal views using RGB cameras or smartphones. The dataset provides machine-readable 2D human pose sequences, pose-derived gait motion parameters, human segmentation masks and bounding boxes, and comprehensive clinical metadata. Clinical annotations include diagnosis, cerebral palsy gait pattern, GMFCS level, and detailed Edinburgh Visual Gait Scale (EVGS) scores covering 17 parameters for each limb. Technical validation demonstrated high inter-rater agreement and annotation reliability, supporting the quality of the clinical labels. ChildGait-MV provides a standardized open resource for developing and benchmarking computer vision-based pediatric gait assessment, pathological gait recognition, and clinically interpretable markerless gait analysis.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08907-4_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-08907-4"
+    },
+    {
+      "id": "openalex-W7252943269",
+      "doi": "10.1038/s41597-026-08757-0",
+      "title": "AI-Enabled Synthesis of Open Source Multi-Attribute, Temporal Dataset Related to Data Centers in Virginia",
+      "title_zh": "",
+      "authors": [
+        "Riya Ghate",
+        "J J Chen",
+        "Aparna Kishore",
+        "Madhav V. Marathe"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "计算机科学",
+      "topics": [
+        "Cloud Computing and Resource Management",
+        "Impact of Light on Environment and Health",
+        "Remote Sensing and Land Use"
+      ],
+      "abstract": "Data centers are among the fastest-growing loads on the U.S. electrical grid. Virginia, the world’s largest data center market, is an ideal testbed for analyzing energy and infrastructure impacts. However, researchers and policymakers lack open, consistent facility-level data for effective regional planning and impact analysis. Existing datasets are often inaccurate, outdated, or too expensive for open use. We present VDC-SENSE (Virginia Data Center Satellite-derived ENergy and Spatial Estimates), an open multi-attribute dataset of 382 data center facilities in Virginia, constructed from remote sensing and public geospatial data using computer vision, machine learning, and statistical models. Each record provides 18 facility attributes: spatial footprint and geometry, construction year, IT whitespace and built-out power capacity, three distinct 24-hour power profiles, and contextual proximity to electrical, transportation, water, and residential infrastructure. Spatial detections achieve Pearson r > 0.99 against two independent facility registries; construction year estimates achieve 86.4% within-one-bin accuracy. The dataset can be regenerated as new imagery becomes available and supports energy systems modeling, grid planning, and policy analysis.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08757-0_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-08757-0"
+    },
+    {
+      "id": "openalex-W7255037728",
+      "doi": "10.68295/srj/etuw8336",
+      "title": "AI IN EMPLOYABILITY: SKILL DEVELOPMENT OR OVERDEPENDENCE? EVIDENCE FROM AI-DRIVEN INTERVIEW READINESS PLATFORMS",
+      "title_zh": "",
+      "authors": [
+        "Ranu Srivastava"
+      ],
+      "year": 2026,
+      "venue": "SRJ: International Journal of Scientific Research",
+      "field": "人工智能",
+      "topics": [
+        "Artificial Intelligence in Education",
+        "Higher Education and Employability",
+        "AI and HR Technologies"
+      ],
+      "abstract": "This chapter examines the dual role of AI-driven interview readiness platforms in shaping graduate employability - specifically, whether such technologies genuinely foster skill development or whether they risk encouraging overdependence that undermines authentic career preparedness. Drawing on empirical data from a dataset of 460 undergraduate and postgraduate students who underwent parallel assessments - one conducted through an AI-driven interview readiness platform employing natural language processing and automated scoring, and the other conducted by trained faculty evaluators - this chapter conducts a rigorous comparative analysis of scoring divergences, pass/fail discrepancies, and integrity score validity. The findings reveal that while AI in employability tools offer scalable, cost-effective formative support, they exhibit significant limitations in assessing non-verbal communication, contextual reasoning, and holistic professional readiness. A 13.4% gap in final pass rates between AI and faculty assessors underscores the argument that AI can assist but cannot wholly replace human judgement. The chapter offers pedagogical recommendations for integrating these tools responsibly within entrepreneurial education frameworks, emphasising the complementary - rather than substitutive - role of AI in preparing work-ready graduates.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://journalsrj.com/article/ai-in-employability-skill-development-or-overdependence-evidence-from-ai-driven-interview-readiness-platforms/pdf",
+      "url": "https://doi.org/10.68295/srj/etuw8336"
+    },
+    {
+      "id": "openalex-W7133284520",
+      "doi": "10.1038/s41597-026-09093-z",
+      "title": "A Classical Chinese readability dataset based on a five-level framework",
+      "title_zh": "",
+      "authors": [
+        "Ning Zhao",
+        "Yaoyu Wei",
+        "Lei Lei"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "社会科学",
+      "topics": [
+        "Text Readability and Simplification",
+        "Digital Humanities and Scholarship",
+        "Second Language Acquisition and Learning"
+      ],
+      "abstract": "Classical Chinese is the written language of the Chinese classics and serves a cornerstone of East Asia’s literary tradition and civilization. Despite its historical and cultural significance, computational resources for Classical Chinese remain scarce, particularly datasets annotated with readability information. Such datasets can provide a foundational infrastructure for multiple research communities, such as natural language processing, digital humanities, psycholinguistics, and language education. In response to this need, the present study introduces CC-READ, a readability dataset for Classical Chinese. A five-level readability framework aligned with three levels of school education (i.e., elementary, junior high, and senior high schools) is first proposed to provide clear and reliable standards for evaluating the readability of Classical Chinese texts. We selected texts from in-curricular and extracurricular reading materials. Under the five-level readability framework, all texts were annotated with expert-assigned readability levels. In addition, we conducted technical validation using classical Chinese texts from nationally prescribed Chinese language textbooks to assess the validity of the proposed five-level readability grading framework and the resulting readability annotations in CC-READ.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-09093-z_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-09093-z"
+    },
+    {
+      "id": "openalex-W7214960116",
+      "doi": "10.1057/s41599-026-09234-0",
+      "title": "Automated assessment and cross-system benchmarking of Chinese reading text difficulty via multi-model analysis",
+      "title_zh": "",
+      "authors": [
+        "Ke Shen",
+        "Lu Xue",
+        "Shuangyun Yao"
+      ],
+      "year": 2026,
+      "venue": "Humanities and Social Sciences Communications",
+      "field": "社会科学",
+      "topics": [
+        "Text Readability and Simplification",
+        "Second Language Acquisition and Learning",
+        "Natural Language Processing Techniques"
+      ],
+      "abstract": "Text difficulty assessment is a significant task in natural language processing (NLP) and language education, providing an important basis for reading material selection and curriculum articulation. Using computational models as analytical tools, this study develops and evaluates a multidimensional automated framework for assessing the difficulty of Chinese reading texts in the International Baccalaureate Diploma Programme (IBDP), with the aim of investigating the construct of reading text difficulty and its cross-system correspondences. We extracted 173 features across five linguistic dimensions (character, lexical, syntactic, discourse, and affective features) and compared machine learning (ML), deep learning (DL), and large language model (LLM) approaches in terms of predictive performance, interpretability, and applicability. The findings indicate that Chinese reading text difficulty within the IBDP context examined in this study is multidimensional and continuous, with partly overlapping boundaries between adjacent levels. Lexical and character features made the strongest contributions to level differentiation, while syntactic, discourse, and affective features provided complementary evidence. The three computational approaches offered complementary methodological evidence: raw-text BERT achieved the highest accuracy (91.18%), feature-based XGBoost combined relatively high accuracy (85.00%) with interpretability, and the LLM showed potential for preliminary screening in zero-shot settings. The selected model was then applied to HSK reading texts, and its predictions were triangulated with external expert judgments and linguistic-feature analysis. HSK Level 4 (L4) texts were generally below the IBDP Ab Initio range; HSK L5 formed a transitional range between Ab Initio and SL; and HSK L6 was closest to HL while retaining some overlap with SL. Together, these findings show that cross-system benchmarking can reveal not only approximate correspondences but also differences in difficulty ranges and proficiency-progression patterns across assessment systems. The framework thereby provides a transparent text-level basis for reading-material selection, curriculum articulation, and future cross-system benchmarking.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09234-0_reference.pdf",
+      "url": "https://doi.org/10.1057/s41599-026-09234-0"
+    },
+    {
+      "id": "openalex-W7220468385",
+      "doi": "10.1057/s41599-026-09225-1",
+      "title": "A dual-modal hotel recommendation method utilizing the generalized Shapley-Choquet integral",
+      "title_zh": "",
+      "authors": [
+        "Fanyong Meng",
+        "Qi Wang"
+      ],
+      "year": 2026,
+      "venue": "Humanities and Social Sciences Communications",
+      "field": "社会科学",
+      "topics": [
+        "Multi-Criteria Decision Making",
+        "Recommender Systems and Techniques",
+        "Digital Marketing and Social Media"
+      ],
+      "abstract": "This paper examines hotel management and consumer decision-making within the platform economy. Online reviews serve as key instruments for analyzing complex consumer behavior. The new method converts computational techniques—such as natural language processing, multimodal sentiment analysis, and fuzzy mathematics—into quantitative analytical tools. The analytical framework systematically explores consumers’ latent interactive psychology. First, a data-driven hotel rating indicator system provides detailed characterization of service experiences. Second, sentiment scores, derived from textual and image-based analyses, integrate cross-modal sensory experiences through confidence levels, thereby reducing cognitive biases in emotional expression. The method accounts for heterogeneous consumer preferences and psychological interactions among attributes. A 2-additive measure, based on sentiment scores, dynamically determines attribute importance. The generalized Shapley value and Choquet integral comprehensively capture compensation patterns across attribute subsets. Personalized demands are mined from consumers’ historical accommodation records. A triple-hybrid similarity method screens candidate hotels and enables personalized recommendations. The case study demonstrates that the proposed method effectively captures consumers’ multisensory and multi-attribute decision-making characteristics. The findings offer robust managerial implications and support precise hotel service design and dynamic supply-demand alignment within the platform economy ecosystem.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09225-1_reference.pdf",
+      "url": "https://doi.org/10.1057/s41599-026-09225-1"
+    },
+    {
+      "id": "openalex-W7247693194",
+      "doi": "10.1057/s41599-026-09807-z",
+      "title": "An analysis of the securitization of Russia’s Arctic policy based on knowledge graph technology",
+      "title_zh": "",
+      "authors": [
+        "Peiying Lv",
+        "Yuan Tao",
+        "Danyang Li",
+        "Li Jie"
+      ],
+      "year": 2026,
+      "venue": "Humanities and Social Sciences Communications",
+      "field": "社会科学",
+      "topics": [
+        "Arctic and Russian Policy Studies",
+        "Global Energy Security and Policy",
+        "European Politics and Security"
+      ],
+      "abstract": "This study combines natural language processing and knowledge graph analysis with the Copenhagen School framework to examine official Russian Arctic policy documents issued between 2001 and 2023. It identifies three phases of securitization. Phase I (2001–2013) established a sovereignty-centred framework through spatial delineation, rights claims, and institutional authorization. Phase II (2014–2021) linked sanctions, demographic, public-health, and governance risks to strategic national interests, extending security logic across economic, societal, environmental, and governance sectors and embedding it in legislation and administrative mandates. Phase III (2022–2023) integrated maritime, environmental, and information policies within an emerging macro-securitization structure. Longitudinal analysis reveals “entity continuity–functional recoding”: stable core entities acquired new relations and functions extending from resource development and spatial governance to strategic autonomy, infrastructure operation, and comprehensive security provision. Russia’s Arctic securitization was therefore cumulative and increasingly institutionalized. Sovereignty remained its strategic anchor, while external pressures and domestic governance demands progressively incorporated resources, population, the environment, infrastructure, and technological capacity into a composite governance space linking development with strategic defence.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09807-z_reference.pdf",
+      "url": "https://doi.org/10.1057/s41599-026-09807-z"
+    },
+    {
+      "id": "openalex-W7248867221",
+      "doi": "10.1057/s41599-026-09522-9",
+      "title": "Justifying the unjustifiable: a structural topic model analysis of the Hungarian media representation of the Russo-Ukrainian war",
+      "title_zh": "",
+      "authors": [
+        "Domonkos Sík",
+        "Márton Gosztonyi",
+        "Renáta Németh",
+        "Zsófia Rakovics",
+        "Ildikó Barna"
+      ],
+      "year": 2026,
+      "venue": "Humanities and Social Sciences Communications",
+      "field": "社会科学",
+      "topics": [
+        "News Media Framing and Political Communication",
+        "Media Influence and Politics",
+        "Populism, Right-Wing Movements"
+      ],
+      "abstract": "Since 2010, Hungary has become a prime example of a nationalist-populist government characterized by a highly centralized media system and sustained ideological opposition to liberal democratic norms. This paper analyzes the discourses of both government-aligned and independent media from a distinctive perspective by examining the boundaries of “justification.” Since coming to power in 2010, the government has taken control of a large segment of the media and transformed it into an instrument of centralized government propaganda, much of which has revolved around scapegoating narratives. The outbreak of the Russo-Ukrainian war represented a crucial stress test for a government propaganda system that had proven effective for more than a decade. Prime Minister Orbán relativized Putin’s responsibility for the conflict while framing Zelensky as a new scapegoat. This narrative ran counter to the prevailing Western moral consensus, which attributes responsibility for the war to Russian aggression, and conflicted with the Hungarian collective memory of the Soviet suppression of the 1956 Revolution. Because this position was difficult to justify in terms of the normative repertoires available in the Hungarian and European public spheres, we examine how government media attempted to address this challenge. We analyzed a corpus of 88,466 online news articles published between 2010 and 2023 across six Hungarian media outlets. Methodologically, the study employs natural language processing, specifically structural topic modeling (STM), to map thematic structures, temporal dynamics, and ideological differences in war-related narratives across government-aligned and independent media. The analysis shows that Hungarian media discourse on the war is not dominated exclusively by populist propaganda. Within the substantively relevant discourse, about one-third is structured purely around friend-enemy distinctions, while the remainder relies, at least in part, on argumentative justifications. However, when confronted with difficult moral questions, such as Russia’s responsibility for the war, government media frequently resort to silence or strategic reframing rather than explicit justification. The study concludes that, although populist media systems can partially adapt through strategic framing and selective engagement with public debate, they face structural constraints when attempting to justify extreme moral positions. These findings highlight both the resilience and the vulnerabilities of contemporary populist communication, suggesting that moral crises can expose weaknesses in otherwise tightly controlled discursive environments.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41599-026-09522-9_reference.pdf",
+      "url": "https://doi.org/10.1057/s41599-026-09522-9"
+    },
+    {
+      "id": "openalex-W7214965830",
+      "doi": "10.1038/s41538-026-01186-8",
+      "title": "Transformer-based multimodal deep learning and its application in flavor-nutrition synchronous evaluation",
+      "title_zh": "",
+      "authors": [
+        "Wenxi Qi",
+        "Meiqi Ding",
+        "Yi Zhang",
+        "Bo Wang",
+        "Che Shen",
+        "Dengyong Liu"
+      ],
+      "year": 2026,
+      "venue": "npj Science of Food",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Spectroscopy and Chemometric Analyses",
+        "Food Nutrient Composition and Product Development"
+      ],
+      "abstract": "Flavor chemistry and nutritional quality are the core attributes determining the commercial value and consumer acceptance of ready-to-eat meals. This study developed a Transformer-based multimodal deep learning framework that integrates systematic flavor chemistry profiles, physicochemical nutrient indices, and visual features to achieve intelligent synchronous assessment of flavor and nutritional quality of ready-to-eat meals solely from product images. The model achieved 91.5% classification accuracy in distinguishing 32 ready-to-eat meal variants, comprising pork-, chicken-, and beef-based meals, and demonstrated strong predictive performance for key nutrients, with determination coefficients ( R 2 ) of 0.86 for protein, 0.80 for fat, and 0.79 for carbohydrate after weighted-Huber optimization, indicating high consistency with physicochemical measurements. Systematic flavor chemistry characterization via headspace solid-phase microextraction/gas chromatography-mass spectrometry (HS-SPME/GC-MS) identified 77 volatile flavor compounds, among which 22 key odor-active compounds with an odor activity value (OAV) ≥ 1 were screened, with aldehydes and spice-derived terpenes identified as major contributors to flavor differentiation among products. Consumer evaluation ( n = 100) revealed that flavor attributes dominated purchase decisions, and the model accurately identified core flavor descriptors of products. The proposed model provides a rapid image-based approach for predicting flavor-related attributes and nutritional quality of ready-to-eat meals. In the future, the framework could serve as an AI-assisted quality-control tool in centralized kitchens or ready-to-eat meal enterprises, while also being developed into a consumer-oriented AI application for image-based estimation of macronutrients and calories and personalized meal recommendations based on flavor preferences and nutritional needs.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41538-026-01186-8_reference.pdf",
+      "url": "https://doi.org/10.1038/s41538-026-01186-8"
+    },
+    {
+      "id": "openalex-W7225827736",
+      "doi": "10.1038/s41597-026-08625-x",
+      "title": "Multimodal Czech online handwriting and cognitive data from children with and without handwriting disabilities",
+      "title_zh": "",
+      "authors": [
+        "Katarína Zvončáková",
+        "Jiří Mekyska",
+        "Adam Klocek",
+        "Ján Mucha",
+        "Zoltán Galáž"
+      ],
+      "year": 2026,
+      "venue": "Scientific Data",
+      "field": "社会科学",
+      "topics": [
+        "Writing and Handwriting Education",
+        "Children's Physical and Motor Development",
+        "Motor Control and Adaptation"
+      ],
+      "abstract": "Handwriting is a fundamental skill that significantly influences academic achievement and cognitive development. Despite its importance, open-access datasets combining online handwriting data with comprehensive cognitive profiles are scarce, particularly for children with handwriting disabilities. We present a multimodal dataset consisting of online handwriting and cognitive assessment data from 276 Czech children (ages 8–12), including 161 individuals with handwriting disabilities. The data acquisition utilized a Wacom Cintiq 16 tablet and a digital pen to record 16 graphomotor and writing tasks, capturing high-resolution x-y coordinates, pressure, azimuth, and pen tilt at an average frequency of 167 Hz. Alongside these raw data, the dataset includes scores from standardized assessments of cognitive abilities, visuospatial skills, phonological awareness, and self-reported handwriting proficiency. We provide raw data in SVC format and integrated, preprocessed records in JSON and RDS formats, supported by specialized Python and R processing scripts. This resource is intended to facilitate research in graphonomics, machine learning, and educational psychology, providing a benchmark for the development and comparison of computational methods for analyzing children’s handwriting.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41597-026-08625-x_reference.pdf",
+      "url": "https://doi.org/10.1038/s41597-026-08625-x"
+    },
+    {
+      "id": "openalex-W7240262539",
+      "doi": "10.1038/s41398-026-04584-4",
+      "title": "Multimodal lipid biomarker signatures of cannabis use disorder identified through machine learning analyses",
+      "title_zh": "",
+      "authors": [
+        "L. Cinnamon Bidwell",
+        "Marco A. Ortiz Torres",
+        "Trish Le",
+        "Raeghan L. Mueller",
+        "Benjamin Witter",
+        "Cristina Sempio",
+        "Jost Klawitter",
+        "Angela D. Bryan",
+        "Kent E. Hutchison"
+      ],
+      "year": 2026,
+      "venue": "Translational Psychiatry",
+      "field": "医学",
+      "topics": [
+        "Cannabis and Cannabinoid Research",
+        "Metabolomics and Mass Spectrometry Studies",
+        "Fatty Acid Research and Health"
+      ],
+      "abstract": "Machine learning was applied to high-dimensional biobehavioral data spanning exogenous cannabinoids, endocannabinoids, and bioactive lipid mediators (primarily oxylipins and related eicosanoid derivatives) to identify multivariate signatures of cannabis use disorder (CUD). Harmonized data from cannabis-focused cohorts (Discovery sample: N = 504; Validation sample: N = 181) with clinical and comprehensive biomarker measures were analyzed using elastic net regression with standardized predictors and training-set imputation. Three panels of circulating biomarkers: cannabinoids (16), endocannabinoids (17), and lipid mediators (55), were modeled individually and in combination in relation to CUD symptoms. Performance was assessed via nested cross-validation (10 outer, 5 inner folds), with RMSE and R² computed. In discovery analysis ( N = 504), the combined model including all three biomarker panels showed the strongest performance (RMSE = 1.34, R² = 0.35), with individual panel models showing lower, but meaningful associations (R² range: 0.23–0.28). These models were used to identify stable marker composites and generate weighted aggregate predictors, which were then tested in an independent external dataset ( N = 181) to assess reproducibility. In the validation sample, the association between the integrated three-panel composite and CUD was successfully reproduced, and among all individual panels and two-panel combinations tested, every significant model included the lipid mediator panel. Integrating lipid mediators, endocannabinoids, and exogenous cannabinoids produced the strongest and externally validated lipid-relevant biosignature of CUD symptoms, underscoring the value of integrating multiple lipid signaling pathways. Lipid mediators emerged as particularly informative contributors, supporting an emerging role for lipid signaling in CUD.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.nature.com/articles/s41398-026-04584-4_reference.pdf",
+      "url": "https://doi.org/10.1038/s41398-026-04584-4"
     },
     {
       "id": "arxiv-2403.05530",
