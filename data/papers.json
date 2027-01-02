@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T02:46:36.830125+00:00",
+    "updated_at": "2027-01-02T02:43:02.152045+00:00",
     "source": "OpenAlex",
     "queries": [
       "artificial intelligence",
@@ -10,7 +10,7 @@
       "multimodal learning"
     ],
     "window_years": 10,
-    "count": 8141
+    "count": 8154
   },
   "papers": [
     {
@@ -63,8 +63,8 @@
       ],
       "abstract": "Vision-language-action (VLA) models translate multimodal observations into low-level robot actions. During robot operation, each control period sets an inference deadline, and overruns leave the robot acting on stale observations, reducing task success. Meeting this deadline motivates on-device or nearby edge execution, where a single robot requires batch-1 inference outside the design point of LLM serving systems. Although VLA architectures combine familiar vision-language, autoregressive, and diffusion-style components, their runtime behavior in this batch-1 control setting remains uncharacterized. We characterize four representative VLA models on an edge GPU server and two onboard SoCs, using single-inference profiling and 43,200 closed-loop episodes. Action tensor dimensionality determines whether a stage is memory- or compute-bound, platform balance can shift that bottleneck, and GPU frequency scaling yields a platform-dependent energy-latency sweet spot. In closed-loop operation, overlapping inference with action execution creates an accuracy-speed-energy tradeoff, and no configuration is Pareto-dominant across deployment SLOs. These results guide joint design of VLA model architectures, hardware, and runtime policies.",
       "abstract_zh": "",
-      "citations": 10,
-      "popularity": 41,
+      "citations": 11,
+      "popularity": 42,
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3845814.3850089"
@@ -118,8 +118,8 @@
       ],
       "abstract": "Physical AI models such as Vision-Language-Action (VLA) architectures enable generalist robotic policies through large-scale transformer backbones and diffusion-based action decoders. While edge GPU platforms excel at parallelizing the compute-intensive vision-transformer workloads, they exhibit fundamental limitations for the Diffusion Action Expert (DAE) module: the iterative denoising process requires repeated parameter loading from DRAM across multiple steps, resulting in memory-bound performance where the GPU’s massive computational throughput remains underutilized. This mismatch between DAE’s I/O-intensive characteristics and GPU’s compute-centric architecture motivates a heterogeneous acceleration approach. This paper presents EdgeDAE, a heterogeneous FPGA-GPU system that strategically partitions workloads based on computational characteristics. We offload the perception-heavy vision-transformer to GPU while accelerating DAE inference on FPGA through complete on-chip parameter storage in BRAM/URAM. This architecture eliminates the memory bottleneck by co-designing quantization strategies, fixed-point arithmetic, and hardware-efficient random number generation for the FPGA fabric. Compared to an edge GPU baseline, EdgeDAE reduces end-to-end inference latency by 52.5% for Octo-Small and 38.7% for Octo-Base, with up to 2.10 × higher throughput; compared to a consumer GPU (RTX 4090), it achieves ∼ 17 × higher energy efficiency.",
       "abstract_zh": "",
-      "citations": 3,
-      "popularity": 31,
+      "citations": 4,
+      "popularity": 33,
       "open_access": true,
       "pdf_url": "",
       "url": "https://doi.org/10.1145/3840404.3848278"
@@ -292,6 +292,31 @@
       "open_access": false,
       "pdf_url": "",
       "url": "https://doi.org/10.1039/d6ta08873b"
+    },
+    {
+      "id": "openalex-W7131273556",
+      "doi": "10.54870/1551-3440.1694",
+      "title": "Multimodal interpretation of notation",
+      "title_zh": "",
+      "authors": [
+        "Dave Hewitt",
+        "Jenni Ingram"
+      ],
+      "year": 2027,
+      "venue": "The Mathematics Enthusiast",
+      "field": "数学",
+      "topics": [
+        "Mathematics Education and Teaching Techniques",
+        "Visual and Cognitive Learning Processes",
+        "Mathematics Education and Pedagogy"
+      ],
+      "abstract": "Challenges related to the teaching and learning of formal notation in school mathematics are widely documented, and specifically in relation to the underlying mathematical structures that the notation is intended to convey. In this article, we draw on embodied cognition to examine the interactions among three students working with the software Grid Algebra. Embodied cognition emphasises the role of gesture and movement in learning and understanding mathematics. Grid Algebra uses movement to direct students’ attention to mathematical operations on numbers and numerical expressions within the grid and the structure of these operations, while the software takes care of the formal notation of the numerical expressions that describe these sequences of operations. We analyse how different modes of communication work together to scaffold students’ fluency with operations and the formal notation representing these operations and the order in which they are performed. The dynamic between notation, speech, movement and position allows students to educate their interpretation of mathematical notation through the movements and positions that they are very familiar with.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 25,
+      "open_access": true,
+      "pdf_url": "https://ora.ox.ac.uk/objects/uuid:2a65e27a-fce6-42d3-a030-0c0803bfae48/files/r7d278w32b",
+      "url": "https://ora.ox.ac.uk/objects/uuid:2a65e27a-fce6-42d3-a030-0c0803bfae48/files/r7d278w32b"
     },
     {
       "id": "openalex-W7222388319",
@@ -3122,7 +3147,7 @@
         "Paramjit Singh 3"
       ],
       "year": 2027,
-      "venue": "SRI PADMAVATI MAHILA VISVAVIDYALAYAM",
+      "venue": "Home",
       "field": "计算机科学",
       "topics": [
         "Ethics and Social Impacts of AI",
@@ -3135,7 +3160,7 @@
       "popularity": 18,
       "open_access": true,
       "pdf_url": "",
-      "url": "https://doi.org/10.82471/6hcye-qev55"
+      "url": "https://jyanavispmvv.in/index.php/files/article/view/339"
     },
     {
       "id": "openalex-W7252506211",
@@ -3217,7 +3242,7 @@
       "title": "A CONCEPTUAL FRAMEWORK FOR AI-ENABLED HOMECARE PHARMACOVIGILANCE: INTEGRATING MEDICATION ADHERENCE MONITORING, INTELLIGENT CASE MANAGEMENT, AND SAFETY SIGNAL DETECTION",
       "title_zh": "",
       "authors": [
-        "Mamatha Bellamkonda*1, Mohammed Sheikh1, Sanjay Thanki1, Abu Aleem1,  Shwetal Milind Gaikwad, Ronak Patel1, Jason Smith1"
+        "Mamatha Bellamkonda*1, Mohammed Sheikh1, Sanjay Thanki1, Abu Aleem1, Shwetal Milind Gaikwad, Ronak Patel1, Jason Smith1"
       ],
       "year": 2027,
       "venue": "World Journal of Pharmacy and Pharmaceutical Sciences",
@@ -3232,8 +3257,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25777575"
+      "pdf_url": "https://zenodo.org/records/25777576/files/1%20WJPPS%2033310%20.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25777576"
     },
     {
       "id": "openalex-W7255255542",
@@ -3256,8 +3281,8 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.5281/zenodo.25784173"
+      "pdf_url": "https://zenodo.org/records/25784174/files/19%20WJPPS%2033641.pdf",
+      "url": "https://doi.org/10.5281/zenodo.25784174"
     },
     {
       "id": "openalex-W7253033920",
@@ -3283,31 +3308,6 @@
       "open_access": true,
       "pdf_url": "https://iaesprime.com/index.php/csit/article/download/805/767",
       "url": "https://doi.org/10.11591/csit.v8i1.p213-218"
-    },
-    {
-      "id": "openalex-W7131273556",
-      "doi": "10.54870/1551-3440.1694",
-      "title": "Multimodal interpretation of notation",
-      "title_zh": "",
-      "authors": [
-        "Dave Hewitt",
-        "Jenni Ingram"
-      ],
-      "year": 2027,
-      "venue": "The Mathematics Enthusiast",
-      "field": "数学",
-      "topics": [
-        "Mathematics Education and Teaching Techniques",
-        "Visual and Cognitive Learning Processes",
-        "Mathematics Education and Pedagogy"
-      ],
-      "abstract": "Challenges related to the teaching and learning of formal notation in school mathematics are widely documented, and specifically in relation to the underlying mathematical structures that the notation is intended to convey. In this article, we draw on embodied cognition to examine the interactions among three students working with the software Grid Algebra. Embodied cognition emphasises the role of gesture and movement in learning and understanding mathematics. Grid Algebra uses movement to direct students’ attention to mathematical operations on numbers and numerical expressions within the grid and the structure of these operations, while the software takes care of the formal notation of the numerical expressions that describe these sequences of operations. We analyse how different modes of communication work together to scaffold students’ fluency with operations and the formal notation representing these operations and the order in which they are performed. The dynamic between notation, speech, movement and position allows students to educate their interpretation of mathematical notation through the movements and positions that they are very familiar with.",
-      "abstract_zh": "",
-      "citations": 0,
-      "popularity": 18,
-      "open_access": true,
-      "pdf_url": "https://ora.ox.ac.uk/objects/uuid:2a65e27a-fce6-42d3-a030-0c0803bfae48/files/r7d278w32b",
-      "url": "https://ora.ox.ac.uk/objects/uuid:2a65e27a-fce6-42d3-a030-0c0803bfae48/files/r7d278w32b"
     },
     {
       "id": "openalex-W7254837149",
@@ -3982,7 +3982,7 @@
       "citations": 0,
       "popularity": 18,
       "open_access": true,
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25780599/files/2%20WJAHR%204271.pdf",
       "url": "https://doi.org/10.5281/zenodo.25780598"
     },
     {
@@ -4035,6 +4035,158 @@
       "open_access": false,
       "pdf_url": "",
       "url": "https://doi.org/10.68894/episteme/24"
+    },
+    {
+      "id": "openalex-W7254144340",
+      "doi": "10.5528/wjtm.127878",
+      "title": "Role of translational biomarkers in precision selection for organ preservation strategies in rectal cancer: A narrative mini-review",
+      "title_zh": "",
+      "authors": [
+        "Sameh Hany Emile"
+      ],
+      "year": 2027,
+      "venue": "World Journal of Translational Medicine",
+      "field": "医学",
+      "topics": [
+        "Colorectal Cancer Surgical Treatments",
+        "MRI in cancer diagnosis",
+        "Radiomics and Machine Learning in Medical Imaging"
+      ],
+      "abstract": "As rates of clinical complete response after neoadjuvant therapy for rectal cancer have increased recently, particularly after the introduction of total neoadjuvant therapy, organ-preservation strategies have gained wider acceptance. However, watch-and-wait non-operative management remains limited by the imperfect accuracy of current assessment tools, including digital rectal examination, endoscopy, and imaging, in detecting occult residual disease that would preclude non-operative management. Therefore, new methods for assessing response after neoadjuvant therapy have been investigated. In particular, translational biomarkers may shift organ-preservation strategies from subjective response assessment toward more biologically informed precision selection. This narrative mini-review examined the role of novel response prediction and monitoring tools, including circulating tumor DNA, quantitative magnetic resonance imaging and radiomics, artificial intelligence-assisted imaging and endoscopy, and molecular and immune biomarkers. Because no single biomarker currently offers sufficient sensitivity and specificity to replace conventional assessments, a more practical approach would be the multimodal integration of clinical, radiologic, endoscopic, molecular, and computational information. We propose a translational roadmap progressing from biomarker association and prediction to demonstration of incremental value, clinical utility, and patient benefit. The goal is to move watch-and-wait beyond conventional response assessment into a precision oncology model.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=127878&filepath=8E31D0401EB18CD6271A9142AB7E05E343EAF2C62051443D98D3372CC584B54C2DEB8E4CA9191345",
+      "url": "https://doi.org/10.5528/wjtm.127878"
+    },
+    {
+      "id": "openalex-W7255368667",
+      "doi": "10.33899/jes.v36i1.63656",
+      "title": "Deep Computer Vision Framework for Automated Waste Classification and Recycling Systems",
+      "title_zh": "",
+      "authors": [
+        "Ahmed S. Abdullah"
+      ],
+      "year": 2027,
+      "venue": "Mağallaẗ al-tarbiyaẗ wa-al-ʻilm",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Municipal Solid Waste Management",
+        "Waste Management and Recycling"
+      ],
+      "abstract": "يُعدّ فصل النفايات بكفاءة أمرًا بالغ الأهمية لتحسين معدل إعادة التدوير، إلا أن الفصل اليدوي للنفايات عملية شاقة ومستهلكة للوقت ومكلفة. تُقدّم هذه الورقة البحثية نظام DeepWCF، وهو نظام آلي لفصل النفايات يعتمد على رؤية الحاسوب، وذلك بفضل اعتماده على شبكة عصبية ثنائية المسار مع آلية انتباه مكاني للقنوات ودمج ميزات متعددة المقاييس خفيفة الوزن. يتكون DeepWCF من فرعين، أحدهما يستخدم DenseNet-201 لاستخراج الميزات الدقيقة، والآخر يستخدم EfficientNet-B3 لنمذجة السياق العام. يتم دمج هذين الفرعين عبر وحدة دمج تكيفية موجهة بالانتباه، وبالتالي، ولمعالجة تحديات مثل تشابه فئات النفايات بصريًا وعدم توازن توزيع الفئات في مجموعات البيانات، نعتمد دالة خسارة هجينة تجمع بين الإنتروبيا المتقاطعة الموزونة وتنعيم التصنيفات. تم تقييم DeepWCF على ثلاث مجموعات بيانات متاحة للجمهور: TrashNet (6 فئات، 2527 صورة)، وWaste Class V2 (فئتان، 25077 صورة)، ومجموعة بيانات Kaggle Waste المكونة من 12 فئة (15535 صورة)، لذلك حقق DeepWCF المقترح دقة بنسبة 97.62% و98.41% و98.03% على مجموعات البيانات هذه على التوالي. يحقق نموذج DeepWCF المقترح دقةً تبلغ 97.62% و98.41% و98.03% على مجموعات البيانات المذكورة على التوالي، متفوقًا بذلك على أحدث الشبكات مثل ResNet-50 وEfficientNet-B0 وDenseNet-201. علاوة على ذلك، أجرينا دراسات تحليلية أظهرت أن جميع المكونات تُسهم في تحسين الأداء: وحدة الانتباه تُسهم بنسبة 1.8%، والمسار المزدوج يُسهم بنسبة 2.1%، والخسارة المختلطة تُسهم بنسبة 0.9%. يتميز نموذج DeepWCF المقترح بالمتانة والكفاءة، وله تطبيقات محتملة في أنظمة إعادة تدوير النفايات الذكية في المدن.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.33899/jes.v36i1.63656"
+    },
+    {
+      "id": "openalex-W7255418252",
+      "doi": "10.67224/ijamhs.2027.v02i01.02",
+      "title": "Frequency of Computer-Related Ocular Symptoms Among Video Display Terminal Operators Around Imo State University, Owerri, Nigeria",
+      "title_zh": "",
+      "authors": [
+        "Ihekaire Desmond Eberechukwu",
+        "Enwereuzo Chibuike Nnadozie"
+      ],
+      "year": 2027,
+      "venue": "International Journal of Applied Medical and Health Sciences",
+      "field": "社会科学",
+      "topics": [
+        "Ergonomics and Musculoskeletal Disorders",
+        "Occupational health in dentistry",
+        "Technostress in Professional Settings"
+      ],
+      "abstract": "Long-term use of video display terminals (VDTs) may be linked to a number of eye and vision problems, commonly referred to as computer vision syndrome (CVS) or digital eye strain (DES). Occupational computer users. Local data on symptom patterns may be relevant for eye-health promotion and preventive measures in the workplace. Objectives: To assess the prevalence and pattern of self-reported computer related ocular complaints among VDT operators working in and around Imo State University, Owerri, Nigeria.A descriptive cross-sectional study was carried out among 150 VDT operators selected from business centers inside and surrounding Imo State University, Owerri. A systematic questionnaire and brief ocular history were used to collect data. Visual acuity for near and distance was measured. External and internal ocular examinations were done. Symptoms were reported in terms of frequencies. Because the questionnaire was not a validated CVS assessment instrument and no established diagnostic procedure was followed, the results were regarded as self-reported ocular symptom frequencies rather than proven CVS diagnoses. The sample consisted of 150 respondents. Demographic data were available for 148 participants (86 men [58.1%] and 62 women [41.9 %]). The ages recorded ranged from 17 to 47 years. Overall, there were 304 symptom endorsements across 9 symptom categories. The most common symptom was eye strain (78/150; 52.0%), followed by headache (58/150; 38.7%), blurred vision (39/150; 26.0%), tearing (28/150; 18.7%), eye ache (24/150; 16.0%), itching (23/150; 15.3%), double vision (19/150; 12.7%), photophobia (18/150; 12.0%), and sandy or foreign body sensation (17/150; 11.3%). 146 (97.3%) of participants had at least one eye symptom. Eye strain, headache and blurred vision were the most frequent computer-related ocular symptoms reported by the VDT operators surveyed. While 97.3% of participants reported at least one symptom, this represents the rate of occurrence of symptoms in the research population and should not be construed as the prevalence of clinically confirmed CVS. More research is needed utilising established evaluation instruments and thorough measures of exposure to digital devices.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.67224/ijamhs.2027.v02i01.02"
+    },
+    {
+      "id": "openalex-W7252232338",
+      "doi": "10.53941/tgina.2027.100008",
+      "title": "A Comprehensive Survey on Graphs, LLMs and Agents: From Graph Learning to Graph Engineering",
+      "title_zh": "",
+      "authors": [
+        "Suxue Ma",
+        "Charų C. Aggarwal",
+        "João Manuel Portela da Gama",
+        "Nitesh V. Chawla",
+        "Jia Wu",
+        "Philip S. Yu"
+      ],
+      "year": 2027,
+      "venue": "Transactions on Graph Intelligence and Network Applications",
+      "field": "计算机科学",
+      "topics": [
+        "Advanced Graph Neural Networks",
+        "Topic Modeling",
+        "Graph Theory and Algorithms"
+      ],
+      "abstract": "Large language models (LLMs) have demonstrated strong capabilities in language understanding and reasoning, but they still process information primarily as token sequences, which can obscure structural dependencies. Graphs provide a natural representation for structural information by encoding objects as nodes and their relations as edges. This has motivated a growing body of work integrating graphs with LLMs and, more recently, with LLM-based agents. Existing surveys usually examine the integration of graphs and LLMs separately from the use of graphs in LLM-based agent systems, making it difficult to compare the roles assigned to graphs and identify challenges shared across the two settings. We review these research directions within a common taxonomy comprising three functional roles of graphs, namely graph as data, graph as knowledge, and graph as infrastructure. We also define graph engineering as an umbrella concept encompassing the diverse roles of graphs in LLM-based agent systems. We organise the review into three categories covering the use of LLMs for graph learning, the incorporation of graph structure into LLM-based language understanding and reasoning, and the integration of graphs into LLM-based agent systems. We synthesise representative methods, compare their integration mechanisms, and connect design choices that are often studied in isolation. We also identify shared challenges and emerging opportunities for graph integration into LLMs and LLM-based agents.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "https://media.sciltp.com/articles/2612005980/2612005980.pdf",
+      "url": "https://doi.org/10.53941/tgina.2027.100008"
+    },
+    {
+      "id": "openalex-W7255383159",
+      "doi": "10.21608/jocu.2026.528390.1580",
+      "title": "The Economics of AI-Driven Zoning: A Conceptual Framework and Synthesis of Early Evidence",
+      "title_zh": "",
+      "authors": [
+        "Abdel-Hameed Nawar"
+      ],
+      "year": 2027,
+      "venue": "مجلة السياسة والاقتصاد",
+      "field": "社会科学",
+      "topics": [
+        "Urban Planning and Valuation",
+        "Local Governance and Planning",
+        "Urban Planning and Governance"
+      ],
+      "abstract": "This study examines whether artificial intelligence can improve land-use efficiency through zoning reform. It develops a conceptual framework that integrates law, economics, urban planning, and public policy, with AI as a technological interface constrained by constitutional safeguards. Using a mixed-methods approach, the analysis draws on established theories of transaction costs, public choice, and land-use regulation and synthesizes evidence from three scholarly-documented cases selected for their transparent methodology, policy relevance, applied methodological and spatial diversity, and joint text-spatial integration. These include a nationwide natural language processing audit of United States zoning codes, a critical assessment of the limits of AI in zoning interpretation from the National Zoning Atlas, and a multi-objective optimization framework for sustainability trade-offs in Chicago. The synthesis suggests that AI tools can reduce manual coding burdens and reveal systemic inequities in land-use patterns, yet it also shows that efficiency gains cannot be assumed without validation. Persistent limitations include measurement error from automated extraction, selection effects, spatial reasoning gaps, and risks of bias amplification. The paper argues that AI should complement rather than substitute for human judgment. It concludes with actionable priorities for transparent, inclusive, and ethically governed deployment. JEL Classification Codes: D23; H71; K11; O33; R52; R31",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.21608/jocu.2026.528390.1580"
+    },
+    {
+      "id": "openalex-W7255417696",
+      "doi": "10.1515/mc-2026-0072",
+      "title": "Microanalysis of recursive processes in two girls’ multimodal productions within a digital learning environment",
+      "title_zh": "",
+      "authors": [
+        "Pilar del Carmen Bonilla Valencia",
+        "Diana Patricia De Castro Daza",
+        "Yenny Otálora"
+      ],
+      "year": 2027,
+      "venue": "Multimodal Communication",
+      "field": "社会科学",
+      "topics": [
+        "Literacy, Media, and Education",
+        "Digital Storytelling and Education",
+        "Language, Discourse, Communication Strategies"
+      ],
+      "abstract": "This article examines the emergence of recursive processes and multimodality of two 11-year-old girls during the joint production of a video and a story within a digital learning environment. The embedded-single case study method is used and a microanalysis of the interaction sequences between the girls and the technology during the process of multimodal production is undertaken. This research highlights three results. First, recursive processes emerge in the movements among creation scenarios where multiple sets of communication modes are articulated with various specific functions to create the multimodal productions within the digital activities. Second, during the dyad’s creative process different semiotic orchestrations emerge, according to the particularities of the discursive genres and the creative demands of each production. Third, the joint creation of multimodal productions requires girls to assume a position of coauthorship, promoting agency through the expression of their interests, initiatives and decision-making. In conclusion, recursive processes are multisemiotic because the participants’ creative acts are mediated by digital interactive activities demanding the articulation of varied communication modes with differentiated functions, configuring a multimodal experience. The interrelation between recursion and multimodality is specified in a computer-mediated, collaborative learning activity which favors dialogicity for the dyad’s joint creation of contemporary productions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 18,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1515/mc-2026-0072"
     },
     {
       "id": "openalex-W7134947125",
@@ -8094,6 +8246,34 @@
       "url": "https://doi.org/10.71086/iajss/v13i4/iajss1326"
     },
     {
+      "id": "openalex-W7162013742",
+      "doi": "10.1190/image2026-4534619.1",
+      "title": "OpenSeisML: Open large-scale real seismic and well-log dataset for generative AI",
+      "title_zh": "",
+      "authors": [
+        "Ipsita Bhar",
+        "Huseyin Tuna Erdinc",
+        "Thales Souza",
+        "Charles Jones",
+        "Felix J. Herrmann"
+      ],
+      "year": 2026,
+      "venue": "Second International Meeting for Applied Geoscience & Energy",
+      "field": "Earth and Planetary Sciences",
+      "topics": [
+        "Seismic Imaging and Inversion Techniques",
+        "Geological Modeling and Analysis",
+        "Seismic Waves and Analysis"
+      ],
+      "abstract": "The advent of machine learning (ML) and computer vision has significantly accelerated seismic inversion workflows by reducing the computational cost of traditionally expensive iterative methods. However, the development and evaluation of ML methods remains limited by the scarcity of realistic velocity models, as most high-quality data are privately owned by oil and gas companies. To address this gap, we present OpenSeisML, a collection of real seismic datasets designed to support generative AI (Gen-AI) workflows for seismic inversion. The datasets are curated from publicly available surveys in the UK National Data Repository (NDR). When seismic volumes are in the time domain and wells are in depth, a time-to-depth conversion is required. We use checkshot data to establish the time–depth relationship and construct a velocity model through interpolation for accurate conversion of post-stack seismic data. Here, we present an automated data curation pipeline that enables seismic data preparation while ensuring reproducibility. The objective is to train a generative model that captures the statistical distribution of subsurface properties, enabling the synthesis of multiple statistically consistent realizations for uncertainty quantification which can act as a prior for seismic inversion.",
+      "abstract_zh": "",
+      "citations": 2,
+      "popularity": 27,
+      "open_access": true,
+      "pdf_url": "https://arxiv.org/pdf/2605.20539",
+      "url": "https://arxiv.org/abs/2605.20539"
+    },
+    {
       "id": "openalex-W7154965075",
       "doi": "10.1186/s40478-026-02415-7",
       "title": "A standardized framework resolves ambiguity in motor neuron loss across neurodegenerative diseases",
@@ -11944,6 +12124,57 @@
       "open_access": true,
       "pdf_url": "https://www.nature.com/articles/s41597-026-08738-3_reference.pdf",
       "url": "https://doi.org/10.1038/s41597-026-08738-3"
+    },
+    {
+      "id": "openalex-W7254249838",
+      "doi": "10.63567/0ky3e322",
+      "title": "Democratizing Information Access Through Automatic Easy Language Translation",
+      "title_zh": "",
+      "authors": [
+        "Stefan Bott",
+        "Nouran Khallaf",
+        "Horacio Saggion"
+      ],
+      "year": 2026,
+      "venue": "Journal of open access to law",
+      "field": "社会科学",
+      "topics": [
+        "Text Readability and Simplification",
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "abstract": "Linguistic accessibility is an underestimated asset for democratic participation. Lacking accessibility directly leads to the exclusion of several groups from democracy, such as persons who encounter difficulties making sense of complex content. The inclusion of people with language barriers in democracy is a sine qua non to guarantee full legitimacy of democratic outcomes. The European Commission (EC) has recently imposed new requirements across the European Union regarding the accessibility of products and services for people with disabilities following the ratification by the EU of the United Nations Convention on the Rights of Persons with Disabilities (UNCRPD). One way to guarantee equal access to information is through the human production of content in accessible language varieties, including Plain Language and Easy Language. However, producing or translating documents in Easy Language requires considerable effort and specialised expertise, which limits their availability. This paper addresses the automatic translation of complex information used in democratic processes, into Easy Language content, using natural language processing (NLP) methods based on state-of-the-art large language models (LLMs) to reduce linguistic barriers without undermining the original message. Our method relies on current Natural Language Processing techniques, such as carefully designed prompting to LLMs, to transform sentences into more accessible versions compliant with human-drafted accessibility guidelines. Our approach is multilingual, targeting languages such as Catalan, English, Italian and Spanish using the same underlying techniques. We make use of open models and carefully designed evaluation protocols to assess the suitability of our approach.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 23,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.63567/0ky3e322"
+    },
+    {
+      "id": "openalex-W7255418849",
+      "doi": "10.2196/108321",
+      "title": "Scope, Outcome Definition, and Baseline Comparison in Pediatric Urological Surgery Duration Prediction",
+      "title_zh": "",
+      "authors": [
+        "Bilgi İşler",
+        "Ahmet Murat Bayraktar"
+      ],
+      "year": 2026,
+      "venue": "JMIR Medical Informatics",
+      "field": "计算机科学",
+      "topics": [
+        "Machine Learning in Healthcare",
+        "Artificial Intelligence in Healthcare",
+        "Healthcare Operations and Scheduling Optimization"
+      ],
+      "abstract": "Background: Zhao et al recently reported a multimodal deep learning framework for predicting the duration of pediatric urological surgery, combining structured patient, surgeon and procedure variables with large language model derived embeddings of electronic medical record text, and achieving a mean absolute error (MAE) of 11.39 minutes. Objective: To appraise the clinical scope, internal consistency and benchmarking of that report. Methods: We examined the published text, tables and figures against the stated claims, and compared the reported predictor set with the recognised determinants of operative duration in pediatric genital and inguinal surgery. Results: Four issues were identified. First, the Abstract states that the severity of urinary tract malformations was explicitly modeled, yet all four analysed procedures are genital or inguinal and no such variable appears in Table 1. Second, the outcome interval begins at anesthesia induction, but no anesthesia variable is included among the predictors. Third, the Introduction and the Results report opposite permutation importance findings for the same features. Fourth, model performance is benchmarked only against a pooled global mean (MAE 19.0579 minutes) rather than against a procedure-specific historical mean or the surgeon's own booked estimate. Conclusions: The framework is a useful contribution to a difficult problem, but the stated scope, the internal inconsistency and the choice of comparator warrant correction. Three of the four points can be addressed from the published material without new data.",
+      "abstract_zh": "",
+      "citations": 1,
+      "popularity": 23,
+      "open_access": true,
+      "pdf_url": "",
+      "url": "https://doi.org/10.2196/108321"
     },
     {
       "id": "openalex-W7117973916",
@@ -209002,32 +209233,6 @@
       "url": "https://doi.org/10.17148/ijarcce.2026.1512165"
     },
     {
-      "id": "openalex-W7254249838",
-      "doi": "10.63567/0ky3e322",
-      "title": "Democratizing Information Access Through Automatic Easy Language Translation",
-      "title_zh": "",
-      "authors": [
-        "Stefan Bott",
-        "Nouran Khallaf",
-        "Horacio Saggion"
-      ],
-      "year": 2026,
-      "venue": "Journal of open access to law",
-      "field": "社会科学",
-      "topics": [
-        "Text Readability and Simplification",
-        "Natural Language Processing Techniques",
-        "Topic Modeling"
-      ],
-      "abstract": "Linguistic accessibility is an underestimated asset for democratic participation. Lacking accessibility directly leads to the exclusion of several groups from democracy, such as persons who encounter difficulties making sense of complex content. The inclusion of people with language barriers in democracy is a sine qua non to guarantee full legitimacy of democratic outcomes. The European Commission (EC) has recently imposed new requirements across the European Union regarding the accessibility of products and services for people with disabilities following the ratification by the EU of the United Nations Convention on the Rights of Persons with Disabilities (UNCRPD). One way to guarantee equal access to information is through the human production of content in accessible language varieties, including Plain Language and Easy Language. However, producing or translating documents in Easy Language requires considerable effort and specialised expertise, which limits their availability. This paper addresses the automatic translation of complex information used in democratic processes, into Easy Language content, using natural language processing (NLP) methods based on state-of-the-art large language models (LLMs) to reduce linguistic barriers without undermining the original message. Our method relies on current Natural Language Processing techniques, such as carefully designed prompting to LLMs, to transform sentences into more accessible versions compliant with human-drafted accessibility guidelines. Our approach is multilingual, targeting languages such as Catalan, English, Italian and Spanish using the same underlying techniques. We make use of open models and carefully designed evaluation protocols to assess the suitability of our approach.",
-      "abstract_zh": "",
-      "citations": 0,
-      "popularity": 18,
-      "open_access": true,
-      "pdf_url": "",
-      "url": "https://doi.org/10.63567/0ky3e322"
-    },
-    {
       "id": "openalex-W7254312098",
       "doi": "10.22214/ijraset.2026.86228",
       "title": "An AI-Based Framework for Psychiatric Clinical Decision Support Using Natural Language Processing and Large Language Models",
@@ -211231,6 +211436,139 @@
       "open_access": true,
       "pdf_url": "https://www.nature.com/articles/s41398-026-04584-4_reference.pdf",
       "url": "https://doi.org/10.1038/s41398-026-04584-4"
+    },
+    {
+      "id": "openalex-W7235732399",
+      "doi": "10.22266/ijies2026.1231.46",
+      "title": "MVST: A Multi-view Spatio-temporal Transformer for Skill-aware Tennis Stroke Recognition from Skeleton Sequences",
+      "title_zh": "",
+      "authors": [
+        "Ibnu Asror",
+        "Maman Abdurohman",
+        "Bayu Erfianto",
+        "Achmad Rizal"
+      ],
+      "year": 2026,
+      "venue": "International journal of intelligent engineering and systems",
+      "field": "计算机科学",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Sports Dynamics and Biomechanics",
+        "Hand Gesture Recognition Systems"
+      ],
+      "abstract": "This paper proposes a Multi-View Spatio-Temporal Transformer (MVST) for skill-aware tennis stroke recognition from paired skeleton sequences. Estimating a player's skill level from movement patterns, beyond recognizing the performed action itself, remains a challenging problem in computer vision. A shared transformer encoder models spatial landmark relationships and temporal motion dynamics, while back-view and side-view representations are fused to reduce viewpoint ambiguity. A Cross-View Alignment (CVA) objective is introduced as an auxiliary contrastive loss that aligns view-level embeddings of the same stroke instance during training, with no inference overhead. On a self-collected dataset of eight subjects and 96 paired stroke instances, evaluated under a reproducible five-seed, four-fold subject-independent protocol, MVST with CVA achieves a final-epoch accuracy of 0.83, showing higher mean accuracy than ST-GCN, SkateFormer and SA-TDGFormer while achieving comparable performance to CTR-GCN with 2.4 times fewer parameters and 1.4 times fewer FLOPs. A leave-one-subject-out analysis achieves 0.85 skill-classification accuracy on subjects excluded from training, indicating that the learned representation can generalize to unseen subjects within this cohort.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 16,
+      "open_access": true,
+      "pdf_url": "https://doi.org/10.22266/ijies2026.1231.46",
+      "url": "https://doi.org/10.22266/ijies2026.1231.46"
+    },
+    {
+      "id": "openalex-W7204962150",
+      "doi": "10.1016/j.matchemphys.2026.133578",
+      "title": "Interpretable multimodal machine learning for mechanical property prediction in 9% Cr steels: Evidence and limits from 29 alloys",
+      "title_zh": "",
+      "authors": [
+        "Adisa Rasak",
+        "Samuel Ifada"
+      ],
+      "year": 2026,
+      "venue": "Materials Chemistry and Physics",
+      "field": "人工智能",
+      "topics": [
+        "Machine Learning in Materials Science",
+        "Microstructure and Mechanical Properties of Steels",
+        "Fusion materials and technologies"
+      ],
+      "abstract": "Predicting mechanical properties directly from alloy composition and microstructure can accelerate alloy design, yet it remains unclear whether multimodal machine learning genuinely outperforms single-modality approaches under rigorous validation and whether its learned representations are consistent with physical metallurgy. We developed an interpretable multimodal framework combining SEM microstructure images and elemental composition to predict Yield Stress, Ultimate Tensile Stress, Elongation, and Reduction of Area using 246 samples across 29 alloys from the NETL EDX 9% Cr steel dataset. Models were evaluated using alloy-level leave-one-alloy-out cross-validation across three seeds to minimize data leakage and artificial accuracy inflation. Multimodal fusion showed statistically equivalent overall accuracy to single-modality baselines (NMAE: 0.7847 vs. 0.7846 vs. 0.7805; all pairwise p > 0.24), although it was the best-performing approach specifically for Ultimate Tensile Stress. Quantitative Grad-CAM analysis identified a minority of spatially coherent activation patterns consistent with grain- or phase-boundary features, alongside predominant boundary-attention behavior associated with the small-sample regime. SHAP analysis revealed property- and representation-dependent composition importance, with Boron and Chromium prominent in the standalone model and Boron providing the clearest recurring signal across representations. These signals were qualitatively consistent with established metallurgical strengthening mechanisms but did not establish causality. Monte Carlo Dropout uncertainty estimates were severely miscalibrated, with 16.6–30.5% empirical coverage against a 95% nominal target. Overall, this study establishes a rigorously validated, dual-explainability framework for characterizing the capabilities and limitations of multimodal materials informatics under small-data conditions and identifies physically plausible composition–property relationships for further investigation.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 16,
+      "open_access": true,
+      "pdf_url": "https://www.researchsquare.com/article/rs-10863282/latest.pdf",
+      "url": "https://doi.org/10.21203/rs.3.rs-10863282/v1"
+    },
+    {
+      "id": "openalex-W7212081297",
+      "doi": "10.26599/commtr.2026.9640052",
+      "title": "ROSE: Roadside oversight-guided scenario enhancement with self-supervised coupling for multimodal perception",
+      "title_zh": "",
+      "authors": [
+        "Guoyu Zhang",
+        "Peng Hang",
+        "Xin Xia",
+        "Jian Sun"
+      ],
+      "year": 2026,
+      "venue": "Communications in Transportation Research",
+      "field": "工程学",
+      "topics": [
+        "Autonomous Vehicle Technology and Safety",
+        "Advanced Neural Network Applications",
+        "Multimodal Machine Learning Applications"
+      ],
+      "abstract": "With the rapid advancement of autonomous driving and intelligent transportation systems (ITSs), roadside perception—an essential component of vehicle-to-everything (V2X) communication—has become a critical foundation for large-scale traffic monitoring and data-driven safety decisions. However, under adverse environmental conditions such as rain, snow, fog, and nighttime, current roadside perception systems often face limited training data, high annotation costs, and significant performance degradation due to poor model robustness. To tackle these challenges without relying on additional labeled data, this study introduces roadside oversight-guided scenario enhancement (ROSE), a unified closed-loop framework designed to enhance the resilience and adaptability of roadside multimodal perception systems. ROSE integrates three key components: (1) Roadside integrated sensor augmentation (RISA), a first-order physics-guided cross-modal augmentation module that generates physically plausible and semantically aligned adverse-weather samples; (2) SSL Coupling, a cross-modal self-supervised learning network that facilitates robust feature alignment; and (3) a curriculum scheduling mechanism guided by vision-language models (VLMs) to adaptively prioritize learning difficulty. Experimental results show that ROSE achieves competitive detection accuracy while providing improved robustness and cross-modal consistency across adverse weather scenarios, demonstrating strong generalization potential for roadside multimodal perception under challenging environmental conditions. These findings suggest that ROSE offers a practical and effective pathway toward building resilient V2X cooperative perception systems.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 16,
+      "open_access": true,
+      "pdf_url": "https://www.sciopen.com/local/article_pdf/10.26599/COMMTR.2026.9640052.pdf",
+      "url": "https://doi.org/10.26599/commtr.2026.9640052"
+    },
+    {
+      "id": "openalex-W7214965516",
+      "doi": "10.1142/s0218001426400707",
+      "title": "CNN-HMM Hybrid Model for Real-Time Cognitive Assessment and Adaptive Interaction in Experiential Educational Games",
+      "title_zh": "",
+      "authors": [
+        "Lijuan Tang"
+      ],
+      "year": 2026,
+      "venue": "International Journal of Pattern Recognition and Artificial Intelligence",
+      "field": "计算机科学",
+      "topics": [
+        "Intelligent Tutoring Systems and Adaptive Learning",
+        "Educational Games and Gamification",
+        "Online Learning and Analytics"
+      ],
+      "abstract": "Traditional experiential educational games suffer from limited real-time cognitive perception and rigid feedback mechanisms, which fail to deliver personalized learning experiences for users of different age groups. To address this issue, this study proposes an improved Convolutional Neural Network-Hidden Markov Model (CNN-HMM) hybrid model integrated with channel attention, a neural emission network and a differentiable forward algorithm. The framework extracts multimodal behavioral features and realizes dynamic cognitive state inference and real-time adaptive teaching regulation. We conduct experiments on 302 participants covering children, adolescents, college students and working adults. The results show that the proposed model achieves an average prediction accuracy of 0.939 for learner cognitive states. It reduces task completion time significantly, with cognitive adaptation rate and feedback adaptation rate both exceeding 0.92. Ablation tests verify the synergistic effect of each core module. Cross-cohort generalization experiments and statistical tests confirm the model’s strong robustness and universality. This work provides an effective technical solution for intelligent design of educational games and offers a reliable reference for adaptive learning system development.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 16,
+      "open_access": false,
+      "pdf_url": "",
+      "url": "https://doi.org/10.1142/s0218001426400707"
+    },
+    {
+      "id": "openalex-W7220982602",
+      "doi": "10.3389/frai.2026.2027603",
+      "title": "Artificial intelligence for cardiovascular assessment using electrocardiography and chest X-ray: a systematic review",
+      "title_zh": "",
+      "authors": [
+        "Rovian Pinto",
+        "Anjan Gudigar",
+        "Raghavendra U",
+        "Jo James",
+        "Jyothi Samanth",
+        "Mukund Aravind Prabhu",
+        "Massimo Salvi"
+      ],
+      "year": 2026,
+      "venue": "Frontiers in Artificial Intelligence",
+      "field": "医学",
+      "topics": [
+        "ECG Monitoring and Analysis",
+        "Artificial Intelligence in Healthcare and Education",
+        "Artificial Intelligence in Healthcare"
+      ],
+      "abstract": "Cardiovascular diseases remain the leading cause of death worldwide, motivating scalable, low-cost screening tools. Electrocardiography (ECG) and chest radiography (CXR) are widely available first-line examinations providing complementary electrophysiological and structural information, yet artificial intelligence (AI) studies on these modalities have rarely been reviewed jointly. Following PRISMA 2020 guidelines, this systematic review analyzes deep learning approaches for cardiovascular assessment based on ECG images, CXR, and combined ECG–CXR data. Scopus, Web of Science, and IEEE Xplore were searched for journal articles published between 2015 and 2026. Fifty-four studies were included: 35 ECG-based, 14 CXR-based, and five multimodal. ECG studies mainly addressed myocardial infarction and arrhythmias using convolutional, hybrid, and transformer-based models; nearly half relied on the same small public dataset, often reporting near-perfect accuracy without external validation. CXR studies focused on congenital heart disease and left ventricular abnormalities. Five heterogeneous multimodal studies provided preliminary evidence of added value of ECG–CXR integration for aortic dissection, aortic stenosis and ischemic risk stratification, although only four used patient-level paired data and only one integrated both modalities within a single model. Explainability, predominantly post-hoc, was reported in about one third of studies and rarely clinically validated. Cross-modal foundation models and clinically validated explainability are promising future directions.",
+      "abstract_zh": "",
+      "citations": 0,
+      "popularity": 16,
+      "open_access": true,
+      "pdf_url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.2027603/pdf",
+      "url": "https://doi.org/10.3389/frai.2026.2027603"
     },
     {
       "id": "arxiv-2403.05530",
